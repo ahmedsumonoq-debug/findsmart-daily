@@ -5385,20 +5385,6 @@
         ["GODONLIF Candle Warmer Lamp", "Flameless candle glow and scent — with a timer, dimmer and two bulbs included.", "assets/products/candle-warmer-lamp.jpg", "https://www.amazon.com/dp/B0CTJGJL2T?tag=findsmart0f-20"]
       ];
 
-      function affiliateDealsHtml() {
-        if (activeFilter !== "All" && activeFilter !== "Shopping") return "";
-        var cards = AMAZON_DEALS.map(function (p) {
-          var off = (p[4] && p[5]) ? '<span class="off">−' + Math.round((1 - p[4] / p[5]) * 100) + '%</span>' : '';
-          var price = p[4] ? '<div class="price"><b>$' + p[4] + '</b>' + (p[5] ? '<s>$' + p[5] + '</s>' : '') + '</div>' : '<span class="check-price">Check price on Amazon</span>';
-          return '<article class="deal-card shop-card rv"><div class="deal-img"><img src="' + p[2] + '" alt="' + esc(p[0]) + '" loading="lazy" />' + off + '</div><div class="cbody"><span class="cat">Amazon</span><h3>' + esc(p[0]) + '</h3><p class="benefit">' + esc(p[1]) + '</p>' + price + '<a class="deal-btn" href="' + p[3] + '" target="_blank" rel="sponsored nofollow noopener">View Deal</a></div></article>';
-        }).join("");
-        return '<div class="sec-head"><h2>Today’s Deals — FindsMart Picks</h2><span class="idea">Affiliate Picks</span></div>' +
-        '<p class="sec-sub">The ten products readers are searching for and buying right now — every one checked on Amazon on <b>Dec 9, 2026</b>. Where a live price could not be verified, the card honestly says <b>Check price on Amazon</b> instead of printing a number.</p>' +
-        '<section class="shop-grid" aria-label="Affiliate deals">' + cards + '</section>' +
-        '<p class="disclosure"><b>How this earns:</b> tapping a deal takes you to the product’s own Amazon page with full details and checkout. If you buy through our link, Amazon pays FindsMart Daily a small commission — <b>you pay exactly the same price</b>. See our <a href="#/disclosure">Affiliate Disclosure</a>.</p>' +
-        '<p style="margin-top:14px;"><a class="btn" href="#/shop">Browse all products in the Shop →</a></p>';
-      }
-
       var AFF_PROGRAMS = [
         {
           name: "Amazon Associates",
@@ -7533,8 +7519,6 @@
         picksHtml() +
 
         dealsHtml() +
-
-        affiliateDealsHtml() +
 
         affiliateProgramsHtml() +
 
