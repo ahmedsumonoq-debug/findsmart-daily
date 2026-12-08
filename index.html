@@ -986,6 +986,8 @@
       .aff-prod { display:grid; gap:2px; padding:10px 12px; border:1px solid var(--rule); border-radius:8px; background:rgba(255,255,255,.45); }
       html[data-theme="dark"] .aff-prod, html[data-theme="grey"] .aff-prod { background:rgba(0,0,0,.20); }
       .aff-prod-name { font-size:14px; font-weight:700; line-height:1.35; color:var(--ink); }
+      .aff-prod-link { color:inherit; text-decoration:none; }
+      .aff-prod-link:hover { color:var(--accent); text-decoration:underline; }
       .aff-prod-note { font-size:12.5px; line-height:1.45; color:var(--ink-soft); }
       .aff-prod-price { font-size:12.5px; font-weight:700; color:var(--accent); }
       .aff-prod-price .aff-checked { font-weight:600; color:var(--muted); }
@@ -5229,11 +5231,18 @@
           whatYouFind: "Electronics, home and kitchen, books, toys, gift items and everyday essentials — all sold and shipped by Amazon or its sellers.",
           bestFor: "Gift guides, home finds and general tech round-ups where range matters more than specialist advice.",
           tags: ["Electronics", "Home & Kitchen", "Books", "Gifts"],
+          live: true,
           products: [
-            ["Apple AirPods Pro (2nd Generation) with MagSafe Case", "Wireless earbuds · USB-C charging · Active Noise Cancelling"],
-            ["Amazon Echo Dot (5th Gen)", "Smart speaker with Alexa · compact everyday smart-home starter"],
-            ["Kindle Paperwhite (16 GB)", "6.8-inch glare-free display · waterproof · battery lasts weeks"],
-            ["Instant Pot Duo 7-in-1 Electric Pressure Cooker, 6 Quart", "Pressure cooker, slow cooker and rice cooker in one appliance"]
+            ["Apple AirPods Pro 3", "Wireless earbuds · Active Noise Cancelling · Live Translation · Heart Rate Sensing", "https://www.amazon.com/dp/B0FQFB8FMG?tag=findsmart0f-20"],
+            ["Apple AirTag (2nd Generation)", "Track keys, bags and more with your iPhone · Precision Finding", "https://www.amazon.com/dp/B0GJTFXNRX?tag=findsmart0f-20"],
+            ["Apple Watch SE 3 (GPS, 40mm)", "Smartwatch · health and sleep tracking", "https://www.amazon.com/dp/B0HJ9ZNRKT?tag=findsmart0f-20"],
+            ["Oura Ring 5 (Silver)", "Smart ring · sleep, fitness and readiness tracking", "https://www.amazon.com/dp/B0GRK1N94H?tag=findsmart0f-20"],
+            ["Kindle Paperwhite (16 GB, 2024)", "7-inch glare-free display · waterproof · battery lasts weeks", "https://www.amazon.com/dp/B0CFPJYX7P?tag=findsmart0f-20"],
+            ["JBL Flip 7", "Portable waterproof speaker · 16 hours playtime", "https://www.amazon.com/dp/B0DMV3BMGP?tag=findsmart0f-20"],
+            ["Owala FreeSip Water Bottle (24 oz)", "Insulated stainless steel · leakproof lid · straw + swig", "https://www.amazon.com/dp/B0BZYCJK89?tag=findsmart0f-20"],
+            ["Stanley Quencher H2.0 Tumbler (40 oz)", "Insulated tumbler · handle + straw · fits car cup holders", "https://www.amazon.com/dp/B0CJZW65R3?tag=findsmart0f-20"],
+            ["LANEIGE Lip Sleeping Mask (Berry)", "Overnight lip treatment · Vitamin C + shea butter", "https://www.amazon.com/dp/B07XXPHQZK?tag=findsmart0f-20"],
+            ["GODONLIF Candle Warmer Lamp", "Flameless candle warmer · timer + dimmer · 2 bulbs included", "https://www.amazon.com/dp/B0CTJGJL2T?tag=findsmart0f-20"]
           ]
         },
         {
@@ -5303,7 +5312,9 @@
         var cards = AFF_PROGRAMS.map(function (p) {
           var tags = p.tags.map(function (t) { return "<span>" + esc(t) + "</span>"; }).join("");
           var prods = p.products.map(function (pr) {
-            return '<li class="aff-prod"><span class="aff-prod-name">' + esc(pr[0]) + '</span><span class="aff-prod-note">' + esc(pr[1]) + '</span><span class="aff-prod-price">Price: Check price at the store <span class="aff-checked">· Product checked Dec 8, 2026</span></span></li>';
+            var nm = pr[2] ? '<a class="aff-prod-link" href="' + esc(pr[2]) + '" target="_blank" rel="sponsored nofollow noopener">' + esc(pr[0]) + '</a>' : esc(pr[0]);
+            var ck = pr[2] ? 'Dec 9, 2026' : 'Dec 8, 2026';
+            return '<li class="aff-prod"><span class="aff-prod-name">' + nm + '</span><span class="aff-prod-note">' + esc(pr[1]) + '</span><span class="aff-prod-price">Price: Check price at the store <span class="aff-checked">· Product checked ' + ck + '</span></span></li>';
           }).join("");
           return '<article class="aff-card">' +
             '<div class="aff-card-top"><span class="cat">' + esc(p.catLabel) + '</span><span class="aff-region">' + esc(p.region) + '</span></div>' +
@@ -5315,14 +5326,14 @@
               '<div class="aff-tags" aria-label="Categories">' + tags + '</div>' +
             '</div>' +
             '<div class="aff-products"><span class="aff-meta-lbl">Real products in this programme</span><ul class="aff-prod-list">' + prods + '</ul></div>' +
-            '<div class="aff-status"><span class="aff-dot" aria-hidden="true"></span>Affiliate links coming soon</div>' +
+            '<div class="aff-status"><span class="aff-dot" aria-hidden="true"></span>' + (p.live ? 'Live on Amazon — tap a product to shop' : 'Affiliate links coming soon') + '</div>' +
           '</article>';
         }).join("");
         return '<div class="sec-head"><h2>Affiliate Programmes We Use</h2><span class="idea">Partner Stores</span></div>' +
         '<p class="sec-sub">Five programmes, five different strengths — a general marketplace, two electronics retailers, a digital-products marketplace and a health network. Each card lists real products sold through that programme. We do not print a price we have not verified: where a live price cannot be confirmed at publish time, the product says <b>Check price at the store</b> instead of showing a made-up number.</p>' +
-        '<div class="aff-disclosure-banner" role="note"><svg class="aff-disc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01" stroke-linecap="round"/></svg><p style="margin:0;"><strong>Affiliate Disclosure:</strong> We may earn a commission when you buy through links on this page. It never changes the price you pay. Right now no affiliate link on this page is live — each programme below is marked \u201CAffiliate links coming soon\u201D until the owner\u2019s account is approved and the real link is added. See our full <a href="#/disclosure" style="color:var(--accent);font-weight:700;">Affiliate Disclosure</a>.</p></div>' +
+        '<div class="aff-disclosure-banner" role="note"><svg class="aff-disc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01" stroke-linecap="round"/></svg><p style="margin:0;"><strong>Affiliate Disclosure:</strong> We may earn a commission when you buy through links on this page. It never changes the price you pay. Amazon links below are live — the other programmes are marked \u201CAffiliate links coming soon\u201D until the owner\u2019s account is approved and the real link is added. See our full <a href="#/disclosure" style="color:var(--accent);font-weight:700;">Affiliate Disclosure</a>.</p></div>' +
         '<section class="aff-grid" aria-label="Affiliate programmes">' + cards + '</section>' +
-        '<p class="disclosure"><b>How to read the prices:</b> \u201CCheck price at the store\u201D means the product is real and listed in that programme, but its price changes too often — sales, stock and region — to print honestly here. Product names and listings were checked on <b>Dec 8, 2026</b>. When the affiliate accounts are approved, each \u201Ccoming soon\u201D label is replaced by the real store link for that product, and only then can a commission be earned.</p>';
+        '<p class="disclosure"><b>How to read the prices:</b> \u201CCheck price at the store\u201D means the product is real and listed in that programme, but its price changes too often — sales, stock and region — to print honestly here. Product names and listings were checked on <b>Dec 8, 2026</b>. Amazon\u2019s links are live now, so a purchase through them can earn a commission; the other programmes\u2019 \u201Ccoming soon\u201D labels change to real store links when their accounts are approved.</p>';
       }
 
       function digitalProductsHtml() {
