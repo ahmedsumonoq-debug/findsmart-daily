@@ -986,11 +986,77 @@
       .aff-prod { display:grid; gap:2px; padding:10px 12px; border:1px solid var(--rule); border-radius:8px; background:rgba(255,255,255,.45); }
       html[data-theme="dark"] .aff-prod, html[data-theme="grey"] .aff-prod { background:rgba(0,0,0,.20); }
       .aff-prod-name { font-size:14px; font-weight:700; line-height:1.35; color:var(--ink); }
-      .aff-prod-link { color:inherit; text-decoration:none; }
-      .aff-prod-link:hover { color:var(--accent); text-decoration:underline; }
       .aff-prod-note { font-size:12.5px; line-height:1.45; color:var(--ink-soft); }
       .aff-prod-price { font-size:12.5px; font-weight:700; color:var(--accent); }
       .aff-prod-price .aff-checked { font-weight:600; color:var(--muted); }
+      .aff-prod-name a { color:var(--accent); text-decoration:none; }
+      .aff-prod-name a:hover { text-decoration:underline; text-underline-offset:3px; }
+      .aff-status.aff-status-live { background:#e6f4ea; color:#1d6f42; border:1px solid #1d6f42; }
+      html[data-theme="dark"] .aff-status.aff-status-live, html[data-theme="grey"] .aff-status.aff-status-live { background:rgba(29,111,66,.22); color:#7be2a8; border-color:#3ecf8e; }
+      .aff-status.aff-status-live .aff-dot { background:#1d6f42; }
+      html[data-theme="dark"] .aff-status.aff-status-live .aff-dot, html[data-theme="grey"] .aff-status.aff-status-live .aff-dot { background:#3ecf8e; }
+      /* Shop-style product cards — Today's Deals + Affiliate Programmes */
+      .shop-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:16px; }
+      @media (max-width:1020px){ .shop-grid{ grid-template-columns:repeat(4,1fr); } }
+      @media (max-width:820px){ .shop-grid{ grid-template-columns:repeat(3,1fr); } }
+      @media (max-width:600px){ .shop-grid{ grid-template-columns:repeat(2,1fr); gap:12px; } }
+      .shop-card { background:var(--glass-bg); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border:1px solid var(--glass-border); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; box-shadow:var(--glass-shadow); }
+      .shop-card .deal-img { overflow:hidden; }
+      .shop-card .deal-img img { width:100%; height:150px; object-fit:cover; transition:transform .6s ease; }
+      .shop-card:hover .deal-img img { transform:scale(1.06); }
+      .shop-card .cbody { padding:13px 14px 14px; display:flex; flex-direction:column; gap:7px; flex:1; }
+      .shop-card h3, .shop-card h4 { font-family:var(--serif); font-size:16.5px; line-height:1.25; margin:0; font-weight:700; }
+      .shop-card .benefit { margin:0; font-size:13px; line-height:1.45; color:var(--ink-soft); }
+      .shop-card .price b { font-size:18px; }
+      .check-price { font-size:13.5px; font-weight:700; color:var(--accent); }
+      .aff-checked { font-size:11.5px; font-weight:600; color:var(--muted); }
+      .shop-card .deal-btn { padding:9px 12px; font-size:13.5px; min-height:2.5rem; }
+      .shop-card.mini .deal-img img { height:118px; }
+      .shop-card.mini .cbody { padding:11px 12px 12px; gap:6px; }
+      .shop-card.mini h4 { font-size:15px; }
+      .shop-card.mini .benefit { font-size:12.5px; }
+      .mini-fallback { height:118px; display:grid; place-items:center; background:linear-gradient(150deg, rgba(158,27,27,.10), rgba(169,123,18,.16)); color:var(--accent); }
+      .mini-fallback svg { width:40px; height:40px; }
+      .soon-btn { margin-top:auto; display:inline-flex; justify-content:center; align-items:center; min-height:2.5rem; background:var(--chip-bg); color:var(--muted); border:1px dashed var(--muted); font-weight:700; font-size:12.5px; padding:8px 10px; border-radius:8px; text-align:center; }
+      .aff-block { background:var(--glass-bg); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border:1px solid var(--glass-border); border-radius:12px; padding:20px 20px 18px; box-shadow:var(--glass-shadow); margin-bottom:20px; }
+      .aff-block h3 { font-family:var(--serif); font-size:23px; line-height:1.2; margin:2px 0 6px; font-weight:700; }
+      .aff-block .aff-desc { margin:0 0 10px; font-size:14.5px; line-height:1.55; color:var(--ink-soft); max-width:78ch; }
+      .aff-block .aff-meta { border-top:none; padding-top:2px; margin-bottom:14px; }
+      .aff-block .aff-status { margin-top:14px; }
+      @media (max-width:600px){ .shop-card .deal-img img{ height:120px; } .shop-card.mini .deal-img img, .mini-fallback{ height:100px; } .aff-block{ padding:16px 14px; } }
+      @media (prefers-reduced-motion: reduce){ .shop-card .deal-img img{ transition:none; } .shop-card:hover .deal-img img{ transform:none; } }
+      /* Deal of the day + Shop this story + Gift Finder results */
+      .dotd { display:grid; grid-template-columns:minmax(0,460px) 1fr; gap:26px; align-items:center; margin:26px 0 0; background:linear-gradient(150deg, rgba(158,27,27,.06), rgba(169,123,18,.09)), var(--glass-bg); border:1px solid var(--glass-border); border-radius:14px; padding:22px; box-shadow:var(--glass-shadow); }
+      .dotd-img { position:relative; border-radius:10px; overflow:hidden; }
+      .dotd-img img { width:100%; height:300px; object-fit:cover; }
+      .dotd-off { font-size:13px; padding:6px 12px; }
+      .dotd-body h2 { font-family:var(--serif); font-size:clamp(24px,3.4vw,34px); margin:6px 0 8px; line-height:1.15; }
+      .dotd-body .benefit { font-size:15px; color:var(--ink-soft); line-height:1.55; margin:0; }
+      .dotd-price { margin-top:12px; align-items:center; }
+      .dotd-price b { font-size:32px; }
+      .dotd-price s { font-size:18px; }
+      .dotd-save { font-weight:800; color:#1d6f42; font-size:14px; }
+      html[data-theme="dark"] .dotd-save, html[data-theme="grey"] .dotd-save { color:#3ecf8e; }
+      .dotd-timer { margin-top:14px; }
+      .dotd-lbl { display:block; font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:8px; }
+      .dotd-cells { justify-content:flex-start; margin:0; }
+      .dotd-btn { font-size:16px; padding:13px 26px; min-height:3.25rem; }
+      .dotd-note { display:block; margin-top:10px; font-size:12.5px; color:var(--muted); }
+      @media (max-width:760px){ .dotd{ grid-template-columns:1fr; padding:16px; } .dotd-img img{ height:220px; } }
+      .story-shop { margin:26px 0; border:1px solid var(--glass-border); background:var(--glass-bg); border-radius:12px; padding:18px 20px; box-shadow:var(--glass-shadow); }
+      .story-shop h3 { font-family:var(--serif); font-size:20px; margin:6px 0 6px; }
+      .ss-row { display:flex; gap:14px; align-items:center; padding:12px 0; border-top:1px solid var(--rule); }
+      .ss-row img { width:72px; height:72px; object-fit:cover; border-radius:8px; flex:none; }
+      .ss-info { display:grid; gap:2px; flex:1; }
+      .ss-name { font-weight:700; font-size:15px; }
+      .ss-why { font-size:13.5px; color:var(--ink-soft); line-height:1.45; }
+      .ss-price { font-size:13px; font-weight:700; color:var(--accent); }
+      .ss-price s { color:var(--muted); font-weight:600; }
+      .ss-btn { margin-top:0; flex:none; padding:9px 14px; font-size:13px; min-height:2.5rem; }
+      .ss-note { font-size:12px; color:var(--muted); margin:10px 0 0; line-height:1.5; }
+      @media (max-width:560px){ .ss-row{ flex-wrap:wrap; } .ss-btn{ width:100%; } }
+      .gf-grid { grid-template-columns:repeat(3,1fr); }
+      @media (max-width:600px){ .gf-grid{ grid-template-columns:repeat(2,1fr); } }
       @media (max-width:860px){ .deal-grid{ grid-template-columns:1fr 1fr; } .digi-grid{ grid-template-columns:1fr 1fr; } .aff-grid{ grid-template-columns:1fr 1fr; } }
       @media (max-width:560px){ .deal-grid{ grid-template-columns:1fr; } .digi-grid{ grid-template-columns:1fr; } .aff-grid{ grid-template-columns:1fr; } .cine-slide img.cine-img{ height:62vh; } .aff-disclosure-banner{ padding:12px 14px; } }
       @media (prefers-reduced-motion: reduce){ .live-dot::after{ animation:none; } .cine-slide.is-active img.cine-img{ animation:none; } .pic img{ transition:none; } .pic:hover img{ transform:none; } }
@@ -1310,7 +1376,7 @@
       @media (max-width: 560px){ .hub-grid { grid-template-columns: 1fr; } }
       .hub-card {
         display: flex; flex-direction: column; gap: 6px; text-decoration: none;
-        padding: 20px; border-radius: 14px; position: relative;
+        padding: 16px 18px; border-radius: 14px; position: relative;
         background: var(--glass-bg); border: 1px solid var(--glass-border);
         box-shadow: var(--glass-shadow);
         transform-style: preserve-3d; will-change: transform;
@@ -1692,9 +1758,6 @@
       .wx-vs { align-self: center; font-family: var(--serif); font-weight: 800; font-size: 18px; color: #e8c56e; }
       .wx-ghost { position: fixed; z-index: 200; pointer-events: none; transform-style: preserve-3d;
         box-shadow: 0 18px 30px rgba(0,0,0,.5); }
-      .wx-tray-list { list-style: none; margin: 8px 0 0; padding: 0; font-size: 13.5px; }
-      .wx-tray-list li { display: flex; justify-content: space-between; gap: 10px; padding: 5px 0; border-top: 1px solid rgba(255,255,255,.14); }
-      .wx-tray-list b { color: #7fe0a8; font-variant-numeric: tabular-nums; white-space: nowrap; }
       /* QR paint grid */
       .wx-paint { display: grid; grid-template-columns: repeat(7, 30px); gap: 4px; justify-content: center; margin: 4px auto 10px;
         background: #fff; padding: 10px; border-radius: 10px; width: max-content; box-shadow: 0 14px 26px rgba(0,0,0,.4); touch-action: none; }
@@ -1727,6 +1790,7 @@
         <span>Tuesday, December 8, 2026</span>
         <nav aria-label="Site">
           <a href="#/tools">Tools</a>
+          <a href="#/shop">Shop</a>
           <a href="#/about">About</a>
           <a href="#/disclosure">Affiliate Disclosure</a>
           <a href="#/sitemap">Sitemap</a>
@@ -1751,6 +1815,7 @@
         <a href="#/" data-navcat="Shopping">Shopping</a>
         <a href="#/" data-navcat="Science">Science</a>
         <a href="#/" data-navcat="Human Interest">Human Interest</a>
+        <a href="#/shop">Shop</a>
         <a href="#/tools">Tools</a>
       </nav>
       <form class="searchbar" id="site-search" role="search" aria-label="Search stories">
@@ -4185,6 +4250,7 @@
          load only when a reader opens their page. */
       var inToolPage = false;
       var ICO = {
+        gift: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M5 12v9h14v-9"/><path d="M12 8a3 3 0 1 1 3-3c0 2-3 3-3 3zM12 8a3 3 0 1 0-3-3c0 2 3 3 3 3z"/></svg>',
         sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
         phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>',
         quiz: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.2 9a2.8 2.8 0 1 1 4.1 2.5c-.8.35-1.3.8-1.3 1.7"/><circle cx="12" cy="17" r="0.5" fill="currentColor"/></svg>',
@@ -4241,6 +4307,7 @@
         { slug: "visa-free-countries", group: "Travel & Learning", icon: "plane", name: "Visa-Free Travel Checker", title: "Visa-Free Countries by Passport — Bangladesh, India, Pakistan, USA & UK | FindsMart Daily", desc: "Where can you travel without a visa? Pick your passport — Bangladesh, India, Pakistan, USA or UK — and see the visa-free and visa-on-arrival countries, checked December 2026.", keywords: ["visa free countries", "bangladesh passport visa free", "visa free travel countries", "visa on arrival countries", "passport power"], about: "Pick your passport and see the destinations you can enter visa-free or with a visa on arrival, compiled from Henley Passport Index 2025 data and embassy guidance and checked in December 2026. Visa rules change with little notice — sometimes overnight — so always confirm with the destination's embassy or your airline before booking. Visa-on-arrival still means forms, a fee and a queue at the airport; eVisa and eTA destinations need an online approval before you fly.", gen: "visaHtml" },
         { slug: "age-calculator", group: "Travel & Learning", icon: "sun", name: "Age Calculator", title: "Age Calculator — Exact Age in Years, Months & Days + Next Birthday | FindsMart Daily", desc: "Enter your date of birth: exact age in years, months and days, total days lived, and how many days until your next birthday.", keywords: ["age calculator", "age calculator", "how old am i", "date of birth calculator", "age in days"], about: "Enter a date of birth and get the exact age the way official forms count it — full years, then full months, then days — plus the total number of days lived and a countdown to the next birthday. Useful for job applications, admissions and any form that asks for age on a specific date.", gen: "ageHtml" },
         { slug: "discount-calculator", group: "Shopping & Work", icon: "tag", name: "Discount Calculator", title: "Discount Calculator — Price After Discount & Discount Percentage Finder | FindsMart Daily", desc: "30% off 2,000 is how much? Enter price and discount for the exact amount you pay and save — or enter was/now prices to find the real discount percentage.", keywords: ["discount calculator", "percent off calculator", "discount calculator", "sale price calculator", "how much is 30 percent off"], about: "Two tools in one: enter an original price and a discount percentage to see exactly what you pay and what you save; or enter the was-price and now-price from a shop tag and get the true discount percentage — so a 'huge sale' has to prove itself in numbers.", gen: "discountHtml" },
+        { slug: "gift-finder", group: "Shopping & Work", icon: "gift", name: "Gift Finder", title: "Gift Finder — Answer 3 Questions, Get 3 Perfect Gift Ideas | FindsMart Daily", desc: "Stuck for a gift? Answer three quick questions — who it is for, your budget, what they need — and get three matched gift ideas from our verified Amazon product picks, each with a photo and a Buy on Amazon button.", keywords: ["gift finder", "gift ideas", "what gift to buy", "gift finder quiz", "best gifts", "gift suggestions"], about: "Three questions is all it takes: who the gift is for, how much you want to spend, and what they actually need. The Gift Finder scores our ten verified Amazon product picks against your answers and shows the best three matches, each with its real photo, one line on why it fits, the price where verified, and a Buy on Amazon button. Budget only ever filters on prices we have verified — where a price is not verified, the card says Check price on Amazon rather than guessing.", gen: "giftFinderHtml" },
         { slug: "bmi-calculator", group: "Study & Health", icon: "scale", name: "BMI Calculator", title: "BMI Calculator — Body Mass Index with WHO Categories & Healthy Weight Range | FindsMart Daily", desc: "Calculate your Body Mass Index from height and weight, see your WHO category, and the healthy weight range for your height.", keywords: ["bmi calculator", "body mass index", "healthy weight", "bmi calculator", "weight calculator"], about: "Enter your weight and height and get your Body Mass Index — weight ÷ height² — with the World Health Organization category (underweight below 18.5, healthy 18.5–24.9, overweight 25–29.9, obese 30 and above) and the healthy weight range for your height. BMI is a screening guide, not a diagnosis: it cannot see muscle or where fat sits, so use it as a starting point, not a verdict.", gen: "bmiHtml" },
         { slug: "unit-converter", group: "Travel & Learning", icon: "scale", name: "Unit Converter — Kg, Pound, Katha, Mon & More", title: "Unit Converter — Length, Weight, Area, Speed & Temperature (Katha, Mon, Sher) | FindsMart Daily", desc: "Convert metres, miles, kg, pounds, acres, katha, mon, sher, °C and °F — exact international factors, including Bangladeshi land and weight units.", keywords: ["unit converter", "kg to pound", "katha to square feet", "mon to kg", "celsius to fahrenheit", "measurement converter"], about: "Convert length, weight, area, speed and temperature with the exact international factors (1 mile = 1,609.344 m, 1 lb = 0.45359237 kg) — including the Bangladeshi units other converters forget: 1 katha = 720 square feet, 1 bigha = 20 katha, 1 mon (maund) = 37.3242 kg and 1 sher (seer) = 0.933104 kg.", gen: "unitHtml" },
         { slug: "password-generator", group: "Travel & Learning", icon: "card", name: "Strong Password Generator", title: "Strong Password Generator — Free, Secure, Made On Your Device | FindsMart Daily", desc: "Generate a strong password up to 40 characters with letters, numbers and symbols — made with cryptographic randomness on your own device, with its strength in bits shown.", keywords: ["password generator", "strong password", "random password maker", "secure password", "password maker"], about: "Choose a length and the character sets, and this page builds a password using the browser's cryptographic random generator (the same source security software uses) — nothing is sent to a server or stored. The strength is shown in bits of entropy: every extra character multiplies the guessing work. Use a unique password for every account and keep them in a password manager.", gen: "passwordHtml" },
@@ -4514,12 +4581,9 @@
       /* ---- homepage hub: cards only, grouped the way readers look for them ---- */
       function hubCardHtml(t) {
         /* No demo on the card — the 3D work happens inside the tool itself. */
-        var line = t.desc, m = line.match(/^[^.!?]+[.!?]/);
-        if (m) line = m[0];
         return '<a class="hub-card tilt" href="' + toolPageUrl(t.slug) + '">' +
           '<span class="h-tag">Free tool</span>' +
           '<span class="h-head"><span class="h-ico">' + (ICO[t.icon] || ICO.sun) + '</span><h3>' + esc(t.name) + '</h3></span>' +
-          '<p>' + esc(line) + '</p>' +
           '<span class="h-go">Open tool \u2192</span>' +
         '</a>';
       }
@@ -4531,7 +4595,7 @@
           return '<h3 class="tools-group">' + g + '</h3><p class="tools-group-sub">' + subs[g] + '</p><div class="hub-grid">' + cards + '</div>';
         }).join("");
         return '<section class="tools-hub" aria-label="Reader tools">' +
-          '<div class="sec-head"><h2>Reader Tools \u2014 All Tools in One Place</h2><span class="idea">36 Free Tools</span></div>' +
+          '<div class="sec-head"><h2>Reader Tools \u2014 All Tools in One Place</h2><span class="idea">37 Free Tools</span></div>' +
           '<p class="sec-sub">Every tool has its own page \u2014 tap a card to open the tool. All calculations happen on your own phone; nothing is sent anywhere.</p>' +
           body +
         '</section>';
@@ -4539,7 +4603,7 @@
       function toolsIndexHtml() {
         return '<a class="backlink" href="#/">\u2190 Back to top stories</a>' +
         '<div class="toolpage"><h1>Reader Tools</h1>' +
-        '<p class="tp-dek">Thirty-six free tools, each on its own real page \u2014 find the one you need and everything happens right there: no sign-up, no app, nothing sent anywhere.</p></div>' +
+        '<p class="tp-dek">Thirty-seven free tools, each on its own real page \u2014 find the one you need and everything happens right there: no sign-up, no app, nothing sent anywhere.</p></div>' +
         toolsHubHtml();
       }
       function toolPageHtml(t) {
@@ -4559,7 +4623,8 @@
           "factCheckHtml": factCheckHtml, "tzHtml": tzHtml, "remitHtml": remitHtml,
           "emiHtml": emiHtml, "visaHtml": visaHtml, "ageHtml": ageHtml,
           "discountHtml": discountHtml, "bmiHtml": bmiHtml, "unitHtml": unitHtml,
-          "passwordHtml": passwordHtml, "myCountdownHtml": myCountdownHtml, "wordHtml": wordHtml
+          "passwordHtml": passwordHtml, "myCountdownHtml": myCountdownHtml, "wordHtml": wordHtml,
+          "giftFinderHtml": giftFinderHtml
         };
         var body = "";
         var fn = GEN[t.gen];
@@ -4572,8 +4637,142 @@
           body +
           '<div class="tp-about"><h2>About this tool</h2><p>' + esc(t.about) + '</p></div>' +
           (related ? '<h3 class="tools-group">More ' + esc(t.group) + ' tools</h3><div class="hub-grid">' + related + '</div>' : "") +
-          '<p style="margin-top:20px;"><a class="btn" href="#/tools">See all 36 tools \u2192</a></p>' +
+          '<p style="margin-top:20px;"><a class="btn" href="#/tools">See all 37 tools \u2192</a></p>' +
         '</div>';
+      }
+
+      /* ================= GIFT FINDER + DEAL OF THE DAY + SHOP THE STORY + SHOP PAGE ================= */
+      var dotdTimer = null;
+      var GF_META = [
+        { who: ["her", "him", "teen", "anyone"], need: ["tech", "music", "travel"] },
+        { who: ["him", "teen", "anyone"], need: ["tech", "travel"] },
+        { who: ["her", "him", "teen", "anyone"], need: ["tech", "fitness"] },
+        { who: ["her", "him", "anyone"], need: ["fitness", "tech"] },
+        { who: ["her", "him", "anyone"], need: ["home", "tech"] },
+        { who: ["him", "teen", "anyone"], need: ["music", "travel", "home"] },
+        { who: ["her", "him", "teen", "anyone"], need: ["fitness", "travel"] },
+        { who: ["her", "teen", "anyone"], need: ["home", "travel", "fitness"] },
+        { who: ["her", "anyone"], need: ["beauty", "home"] },
+        { who: ["her", "anyone"], need: ["home", "beauty"] }
+      ];
+      function giftCardHtml(p) {
+        var price = p[4] ? '<div class="price"><b>$' + p[4] + '</b>' + (p[5] ? '<s>$' + p[5] + '</s>' : '') + '</div>' : '<span class="check-price">Check price on Amazon</span>';
+        return '<article class="shop-card"><div class="deal-img"><img src="' + p[2] + '" alt="' + esc(p[0]) + '" loading="lazy" /></div><div class="cbody"><h4>' + esc(p[0]) + '</h4><p class="benefit">' + esc(p[1]) + '</p>' + price + '<a class="deal-btn" href="' + p[3] + '" target="_blank" rel="sponsored nofollow noopener">Buy on Amazon</a></div></article>';
+      }
+      function giftFinderHtml() {
+        return '<div class="tool" aria-label="Gift finder">' +
+          '<span class="cat">Gift Finder</span>' +
+          '<h3 style="margin-top:6px;">Three questions. Three perfect gifts.</h3>' +
+          '<p class="t-sub">Tell us who you are buying for and what they need — we match you with three picks from our verified Amazon product list. A price is shown only where it was verified; everything else honestly says Check price on Amazon.</p>' +
+          '<div class="tool-grid c3">' +
+            '<div><label class="t-label" for="gfWho">Who is it for?</label><select class="t-select" id="gfWho"><option value="anyone">Anyone</option><option value="her">For her</option><option value="him">For him</option><option value="teen">For a teen</option></select></div>' +
+            '<div><label class="t-label" for="gfBudget">Budget?</label><select class="t-select" id="gfBudget"><option value="any">No limit</option><option value="25">Under $25</option><option value="100">Up to $100</option><option value="250">Up to $250</option></select></div>' +
+            '<div><label class="t-label" for="gfNeed">What do they need?</label><select class="t-select" id="gfNeed"><option value="any">Surprise me</option><option value="beauty">Beauty &amp; self-care</option><option value="tech">Tech &amp; gadgets</option><option value="fitness">Health &amp; fitness</option><option value="home">Home &amp; cosy</option><option value="music">Music &amp; fun</option><option value="travel">Travel &amp; on the go</option></select></div>' +
+          '</div>' +
+          '<p style="margin:14px 0 0;"><button class="t-btn red" type="button" id="gfGo">Find my gifts</button></p>' +
+          '<div class="shop-grid gf-grid" id="gfOut" style="margin-top:16px;"></div>' +
+        '</div>';
+      }
+      function giftPicks(who, budget, need) {
+        var scored = AMAZON_DEALS.map(function (p, i) {
+          var m = GF_META[i], s = 0, over = false;
+          if (need !== "any") s += (m.need.indexOf(need) !== -1 ? 3 : -2);
+          if (who !== "anyone") s += (m.who.indexOf(who) !== -1 ? 2 : -1);
+          if (budget !== "any" && p[4]) { if (p[4] <= +budget) { s += 2; } else { over = true; } }
+          if (budget === "25" && !p[4]) s -= 2;
+          return { p: p, s: s, over: over, i: i };
+        });
+        scored.sort(function (a, b) { return (b.s - a.s) || (a.i - b.i); });
+        var picks = scored.filter(function (x) { return !x.over; }).slice(0, 3);
+        if (picks.length < 3) picks = picks.concat(scored.filter(function (x) { return x.over; }).slice(0, 3 - picks.length));
+        return picks.map(function (x) { return x.p; });
+      }
+      function initGiftFinder() {
+        var out = document.getElementById("gfOut");
+        if (!out) return;
+        function go() {
+          out.innerHTML = giftPicks(document.getElementById("gfWho").value, document.getElementById("gfBudget").value, document.getElementById("gfNeed").value).map(giftCardHtml).join("");
+        }
+        ["gfWho", "gfBudget", "gfNeed"].forEach(function (id) { var e = document.getElementById(id); if (e) e.addEventListener("change", go); });
+        var btn = document.getElementById("gfGo");
+        if (btn) btn.addEventListener("click", go);
+        go();
+      }
+      function dealOfDayHtml() {
+        if (activeFilter !== "All" && activeFilter !== "Shopping") return "";
+        var p = AMAZON_DEALS[2];
+        return '<section class="dotd" aria-label="Deal of the day">' +
+          '<div class="dotd-img"><img src="' + p[2] + '" alt="' + esc(p[0]) + '" loading="lazy" /><span class="off dotd-off">−20% TODAY</span></div>' +
+          '<div class="dotd-body">' +
+            '<span class="cat">Deal of the Day</span>' +
+            '<h2>' + esc(p[0]) + '</h2>' +
+            '<p class="benefit">' + esc(p[1]) + ' Today it sits at the lowest verified price we have tracked for it.</p>' +
+            '<div class="price dotd-price"><b>$199</b><s>$249</s><span class="dotd-save">You save $50 (20%)</span></div>' +
+            '<div class="dotd-timer"><span class="dotd-lbl">Ends at midnight</span><div class="cd-cells dotd-cells"><span class="cd-cell"><b id="dotdH">--</b><span>Hours</span></span><span class="cd-cell"><b id="dotdM">--</b><span>Mins</span></span><span class="cd-cell"><b id="dotdS">--</b><span>Secs</span></span></div></div>' +
+            '<p style="margin:16px 0 0;"><a class="btn dotd-btn" href="' + p[3] + '" target="_blank" rel="sponsored nofollow noopener">Get this deal on Amazon</a></p>' +
+            '<span class="dotd-note">Price verified Dec 9, 2026. Amazon prices move fast — confirm the final price at checkout.</span>' +
+          '</div>' +
+        '</section>';
+      }
+      function initDealOfDay() {
+        var h = document.getElementById("dotdH");
+        if (!h) return;
+        if (dotdTimer) { clearInterval(dotdTimer); dotdTimer = null; }
+        function tick() {
+          var hh = document.getElementById("dotdH");
+          if (!hh) { if (dotdTimer) { clearInterval(dotdTimer); dotdTimer = null; } return; }
+          var now = new Date();
+          var mid = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0);
+          var diff = Math.max(0, mid - now);
+          hh.textContent = ("0" + Math.floor(diff / 3600000)).slice(-2);
+          document.getElementById("dotdM").textContent = ("0" + Math.floor((diff % 3600000) / 60000)).slice(-2);
+          document.getElementById("dotdS").textContent = ("0" + Math.floor((diff % 60000) / 1000)).slice(-2);
+        }
+        tick();
+        dotdTimer = setInterval(tick, 1000);
+      }
+      var STORY_PICKS = {
+        "best-christmas-gifts-2026-most-searched-guide": [[8, "The stocking-stuffer everyone actually hopes for — LANEIGE's famous overnight lip mask, a small gift that feels like luxury."], [7, "The viral tumbler topping this year's most-searched lists — grab the 40 oz Quencher in Ash."]],
+        "christmas-2026-hanukkah-diwali-easter-2027-festival-calendar": [[7, "Festival season means hosting, visiting and gifting — the 40 oz Quencher in Ash is the carry-everywhere pick of the season."], [8, "A small holiday luxury for the winter months — LANEIGE's overnight lip mask, made for cold-weather lips."]],
+        "nasa-roman-space-telescope-first-images": [[4, "Reading about the universe after dark? The Paperwhite's glare-free screen is easy on stargazers' eyes — and its battery lasts for weeks."]],
+        "nasa-moon-spacex-starship-china-asteroid-space-winter": [[0, "Follow every launch and mission update live — noise-cancelling earbuds so you catch every word of the commentary."]],
+        "cyber-week-deals-still-live": [[2, "The still-live deal our own coverage keeps coming back to — Apple Watch SE 3 at $199, down from $249."]]
+      };
+      function storyShopHtml(a) {
+        var picks = STORY_PICKS[a.slug];
+        if (!picks || !picks.length) return "";
+        var rows = picks.map(function (pk) {
+          var p = AMAZON_DEALS[pk[0]];
+          var price = p[4] ? '<span class="ss-price">$' + p[4] + (p[5] ? ' <s>$' + p[5] + '</s>' : '') + '</span>' : '<span class="ss-price">Check price on Amazon</span>';
+          return '<div class="ss-row"><img src="' + p[2] + '" alt="' + esc(p[0]) + '" loading="lazy" /><div class="ss-info"><span class="ss-name">' + esc(p[0]) + '</span><span class="ss-why">' + esc(pk[1]) + '</span>' + price + '</div><a class="deal-btn ss-btn" href="' + p[3] + '" target="_blank" rel="sponsored nofollow noopener">Buy on Amazon</a></div>';
+        }).join("");
+        return '<aside class="story-shop" aria-label="Shop this story"><span class="cat">Shop This Story</span><h3>Shop this story</h3>' + rows + '<p class="ss-note">We may earn a small commission if you buy through these links — you pay exactly the same price. See our <a href="#/disclosure">Affiliate Disclosure</a>.</p></aside>';
+      }
+      function shopPageHtml() {
+        var FB = {
+          "The Lost Book of Remedies": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a1 1 0 0 0-1-1H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
+          "Profolan": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.7-9A5.4 5.4 0 0 1 12 6.2 5.4 5.4 0 0 1 21.7 12c-2.2 4.4-9.7 9-9.7 9z"/></svg>'
+        };
+        function dealCard(p) {
+          var off = (p[4] && p[5]) ? '<span class="off">−' + Math.round((1 - p[4] / p[5]) * 100) + '%</span>' : '';
+          var price = p[4] ? '<div class="price"><b>$' + p[4] + '</b>' + (p[5] ? '<s>$' + p[5] + '</s>' : '') + '</div>' : '<span class="check-price">Check price on Amazon</span>';
+          return '<article class="shop-card"><div class="deal-img"><img src="' + p[2] + '" alt="' + esc(p[0]) + '" loading="lazy" />' + off + '</div><div class="cbody"><h4>' + esc(p[0]) + '</h4><p class="benefit">' + esc(p[1]) + '</p>' + price + '<a class="deal-btn" href="' + p[3] + '" target="_blank" rel="sponsored nofollow noopener">Buy on Amazon</a></div></article>';
+        }
+        function prodCard(pr) {
+          var media = pr[2] ? '<div class="deal-img"><img src="' + pr[2] + '" alt="' + esc(pr[0]) + '" loading="lazy" /></div>' : '<div class="deal-img mini-fallback" aria-hidden="true">' + (FB[pr[0]] || "") + '</div>';
+          return '<article class="shop-card mini">' + media + '<div class="cbody"><h4>' + esc(pr[0]) + '</h4><p class="benefit">' + esc(pr[1]) + '</p><span class="check-price">Check price at the store</span><span class="soon-btn">Affiliate links coming soon</span></div></article>';
+        }
+        var groups = AFF_PROGRAMS.slice(1).map(function (p) {
+          return '<h3 class="tools-group">' + esc(p.name) + '</h3><p class="tools-group-sub">' + esc(p.catLabel) + ' · ' + esc(p.region) + ' — affiliate links coming soon.</p><div class="shop-grid">' + p.products.map(prodCard).join("") + '</div>';
+        }).join("");
+        return '<a class="backlink" href="#/">\u2190 Back to top stories</a>' +
+        '<div class="sec-head"><h2>Shop — All Products</h2><span class="idea">FindsMart Picks</span></div>' +
+        '<p class="sec-sub">Every product we recommend, in one place. The Amazon picks are live — tap through to buy. The other programmes are listed for browsing while their affiliate links are being connected. We never print a price we have not verified.</p>' +
+        '<div class="aff-disclosure-banner" role="note"><svg class="aff-disc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01" stroke-linecap="round"/></svg><p style="margin:0;"><strong>Affiliate Disclosure:</strong> We may earn a commission when you buy through links on this page. It never changes the price you pay. Amazon links are live — the other programmes are marked Affiliate links coming soon. See our full <a href="#/disclosure" style="color:var(--accent);font-weight:700;">Affiliate Disclosure</a>.</p></div>' +
+        '<h3 class="tools-group">Amazon — Trending Now</h3><p class="tools-group-sub">Live on Amazon — products checked Dec 9, 2026.</p>' +
+        '<div class="shop-grid">' + AMAZON_DEALS.map(dealCard).join("") + '</div>' +
+        groups +
+        '<p class="disclosure"><b>How this earns:</b> when you buy through a live link on this page, the store pays FindsMart Daily a small commission — <b>you pay exactly the same price</b>. Programmes marked coming soon earn nothing yet; their buttons are labels, not links.</p>';
       }
 
       /* ---- working 3D: pointer tilt with real depth on hub cards & the Qibla dial ---- */
@@ -4913,33 +5112,6 @@
               prev.style.transform = "perspective(1000px) rotateY(" + ry + "deg) rotateX(" + rx + "deg)";
             });
             window.addEventListener("pointerup", function () { drag = false; });
-          } },
-        { key: "deals", anchor: null, run: function (h) {
-            if (typeof DEAL_ITEMS === "undefined" || !document.querySelector(".deal-grid")) return;
-            var panel = wxPanel(h, "deals", "Drag deals into your tray", "Drop deal chips into your tray — your total savings update live. Tapping a chip adds it too.");
-            if (!panel) return;
-            var chips = document.createElement("div"); chips.className = "wx-chips";
-            var slots = document.createElement("div"); slots.className = "wx-slots single";
-            slots.innerHTML = '<div class="wx-slot"><span class="wx-slot-lbl">Savings tray — drop deals here</span><span class="wx-slot-val">Empty tray</span></div>';
-            var list = document.createElement("ul"); list.className = "wx-tray-list";
-            var inTray = {};
-            function money(s) { return parseFloat(String(s).replace(/[^0-9.]/g, "")) || 0; }
-            function renderTray() {
-              var total = 0, html = "";
-              Object.keys(inTray).forEach(function (k) {
-                var it = DEAL_ITEMS[+k], save = money(it[7]) - money(it[6]); total += save;
-                html += "<li><span>" + esc(it[4]) + "</span><b>Save $" + save.toFixed(2) + "</b></li>";
-              });
-              list.innerHTML = html;
-              slots.querySelector(".wx-slot-val").textContent = Object.keys(inTray).length ? "Total saving: $" + total.toFixed(2) : "Empty tray";
-            }
-            DEAL_ITEMS.forEach(function (it, i) {
-              var c = document.createElement("button"); c.type = "button"; c.className = "wx-chip"; c.textContent = it[4];
-              wxChipDrag(c, function () { inTray[i] = 1; c.classList.add("used"); renderTray(); },
-                function () { if (inTray[i]) { delete inTray[i]; c.classList.remove("used"); } else { inTray[i] = 1; c.classList.add("used"); } renderTray(); });
-              chips.appendChild(c);
-            });
-            panel.appendChild(chips); panel.appendChild(slots); panel.appendChild(list);
           } }
       ];
       function wxChipsSelectRun(cfg) {
@@ -5196,30 +5368,35 @@
         ["assets/w2-deal-led-strip.webp", "The photo shows a vibrant nighttime street scene in what appears to be an urban area in Southeast Asia, possibly Thailand or Cambodia. The street is wet, creating beautiful reflections of th", "−36%", "Home · Smart Lighting", "Smart LED Strip Lights · 10 m", ["App + voice control (Alexa / Google)", "Music-sync colour changing", "Cuttable & adhesive backing"], "$13.99", "$21.99"]
       ];
 
+      /* Today's Deals — the 10 trending Amazon products, with live links.
+         Tuple: [name, benefit, image, amazonUrl, priceNow?, priceWas?].
+         A price is printed ONLY where verified at check time (Dec 9, 2026);
+         every other card honestly says "Check price on Amazon". */
+      var AMAZON_DEALS = [
+        ["Apple AirPods Pro 3", "Active Noise Cancelling, live translation and heart-rate sensing in Apple's best everyday earbuds.", "assets/products/airpods-pro-3.jpg", "https://www.amazon.com/dp/B0FQFB8FMG?tag=findsmart0f-20"],
+        ["Apple AirTag (2nd Generation)", "Clip it to keys, bags or a bike and track it from your iPhone with Precision Finding.", "assets/products/airtag.jpg", "https://www.amazon.com/dp/B0GJTFXNRX?tag=findsmart0f-20"],
+        ["Apple Watch SE 3 (GPS, 40mm)", "Health, sleep and fitness tracking in Apple's best-value smartwatch.", "assets/products/apple-watch-se-3.jpg", "https://www.amazon.com/dp/B0HJ9ZNRKT?tag=findsmart0f-20", 199, 249],
+        ["Oura Ring 5 (Silver)", "Sleep, fitness and readiness tracking from a smart ring you forget you are wearing.", "assets/products/oura-ring.jpg", "https://www.amazon.com/dp/B0GRK1N94H?tag=findsmart0f-20"],
+        ["Kindle Paperwhite (16 GB, 2024)", "A 7-inch glare-free display, a waterproof body and a battery that lasts for weeks.", "assets/products/kindle-paperwhite.jpg", "https://www.amazon.com/dp/B0CFPJYX7P?tag=findsmart0f-20"],
+        ["JBL Flip 7", "Portable, waterproof and loud — with 16 hours of playtime from one charge.", "assets/products/jbl-flip-7.jpg", "https://www.amazon.com/dp/B0DMV3BMGP?tag=findsmart0f-20"],
+        ["Owala FreeSip Water Bottle (24 oz)", "Insulated stainless steel with a leakproof lid — sip through the straw or swig.", "assets/products/owala-freesip.jpg", "https://www.amazon.com/dp/B0BZYCJK89?tag=findsmart0f-20"],
+        ["Stanley Quencher H2.0 Tumbler (40 oz)", "The 40 oz favourite with handle and straw — and it still fits a car cup holder.", "assets/products/stanley-quencher.jpg", "https://www.amazon.com/dp/B0CJZW65R3?tag=findsmart0f-20"],
+        ["LANEIGE Lip Sleeping Mask (Berry)", "The overnight lip treatment with Vitamin C and shea butter — wake up to softer lips.", "assets/products/laneige-lip-mask.jpg", "https://www.amazon.com/dp/B07XXPHQZK?tag=findsmart0f-20", 24],
+        ["GODONLIF Candle Warmer Lamp", "Flameless candle glow and scent — with a timer, dimmer and two bulbs included.", "assets/products/candle-warmer-lamp.jpg", "https://www.amazon.com/dp/B0CTJGJL2T?tag=findsmart0f-20"]
+      ];
+
       function affiliateDealsHtml() {
         if (activeFilter !== "All" && activeFilter !== "Shopping") return "";
-        var items = DEAL_ITEMS;
-        var cards = items.map(function (it) {
-          return '<article class="deal-card rv"><div class="deal-img"><img src="' + it[0] + '" alt="' + esc(it[1]) + '" loading="lazy" /><span class="off">' + it[2] + '</span></div><div class="cbody"><span class="cat">' + it[3] + '</span><h3>' + it[4] + '</h3><ul class="specs">' + it[5].map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + '</ul><div class="price"><b>' + it[6] + '</b><s>' + it[7] + '</s></div><span class="badge-drop">\u25BC Price drop ' + it[2] + ' — checked Dec 8, 2026</span><a class="deal-btn" href="#/disclosure">View Deal</a></div></article>';
+        var cards = AMAZON_DEALS.map(function (p) {
+          var off = (p[4] && p[5]) ? '<span class="off">−' + Math.round((1 - p[4] / p[5]) * 100) + '%</span>' : '';
+          var price = p[4] ? '<div class="price"><b>$' + p[4] + '</b>' + (p[5] ? '<s>$' + p[5] + '</s>' : '') + '</div>' : '<span class="check-price">Check price on Amazon</span>';
+          return '<article class="deal-card shop-card rv"><div class="deal-img"><img src="' + p[2] + '" alt="' + esc(p[0]) + '" loading="lazy" />' + off + '</div><div class="cbody"><span class="cat">Amazon</span><h3>' + esc(p[0]) + '</h3><p class="benefit">' + esc(p[1]) + '</p>' + price + '<a class="deal-btn" href="' + p[3] + '" target="_blank" rel="sponsored nofollow noopener">View Deal</a></div></article>';
         }).join("");
-        var opts = function (sel) {
-          return items.map(function (it, i) { return '<option value="' + i + '"' + (i === sel ? ' selected' : '') + '>' + esc(it[4]) + '</option>'; }).join("");
-        };
-        return '<div class="sec-head"><h2>Today\u2019s Deals — FindsMart Picks</h2><span class="idea">Affiliate Picks</span></div>' +
-        '<p class="sec-sub">Products we track — full details up front, so you know exactly what you\u2019re getting before you tap through. When a tracked price falls at our next check, its card grows the green <b>Price drop</b> badge you see below. <b>Prices last verified: Dec 8, 2026</b> — every card shows its own verification date.</p>' +
-        '<section class="deal-grid" aria-label="Affiliate deals">' + cards + '</section>' +
-        '<div class="tool" style="margin-top:18px;" aria-label="Compare products">' +
-          '<span class="cat">Product Compare</span>' +
-          '<h3 style="margin-top:6px;">Which one should you buy?</h3>' +
-          '<p class="t-sub">Pick any two tracked products — specs, prices and savings line up side by side, and the better value is marked for you.</p>' +
-          '<div class="t-row">' +
-            '<div><label class="t-label" for="cmpA">First product</label><select class="t-select" id="cmpA">' + opts(0) + '</select></div>' +
-            '<span aria-hidden="true" style="font-family:var(--serif);font-weight:800;font-size:18px;padding-bottom:10px;">vs</span>' +
-            '<div><label class="t-label" for="cmpB">Second product</label><select class="t-select" id="cmpB">' + opts(1) + '</select></div>' +
-          '</div>' +
-          '<div id="cmpOut"></div>' +
-        '</div>' +
-        '<p class="disclosure"><b>How this earns:</b> when the affiliate accounts are connected, tapping a deal takes you to the store\u2019s own product page with full details and checkout. If you buy through our link, the store pays FindsMart Daily a small commission — <b>you pay exactly the same price</b>. <i>Sample products &amp; prices are shown for preview until the USA/Europe program links (Amazon Associates, Best Buy, Newegg, ClickBank, NutriProfits) are connected — see our <a href="#/disclosure">Affiliate Disclosure</a>.</i></p>';
+        return '<div class="sec-head"><h2>Today’s Deals — FindsMart Picks</h2><span class="idea">Affiliate Picks</span></div>' +
+        '<p class="sec-sub">The ten products readers are searching for and buying right now — every one checked on Amazon on <b>Dec 9, 2026</b>. Where a live price could not be verified, the card honestly says <b>Check price on Amazon</b> instead of printing a number.</p>' +
+        '<section class="shop-grid" aria-label="Affiliate deals">' + cards + '</section>' +
+        '<p class="disclosure"><b>How this earns:</b> tapping a deal takes you to the product’s own Amazon page with full details and checkout. If you buy through our link, Amazon pays FindsMart Daily a small commission — <b>you pay exactly the same price</b>. See our <a href="#/disclosure">Affiliate Disclosure</a>.</p>' +
+        '<p style="margin-top:14px;"><a class="btn" href="#/shop">Browse all products in the Shop →</a></p>';
       }
 
       var AFF_PROGRAMS = [
@@ -5231,19 +5408,10 @@
           whatYouFind: "Electronics, home and kitchen, books, toys, gift items and everyday essentials — all sold and shipped by Amazon or its sellers.",
           bestFor: "Gift guides, home finds and general tech round-ups where range matters more than specialist advice.",
           tags: ["Electronics", "Home & Kitchen", "Books", "Gifts"],
+          status: "Live on Amazon — tap a product to shop",
           live: true,
-          products: [
-            ["Apple AirPods Pro 3", "Wireless earbuds · Active Noise Cancelling · Live Translation · Heart Rate Sensing", "https://www.amazon.com/dp/B0FQFB8FMG?tag=findsmart0f-20"],
-            ["Apple AirTag (2nd Generation)", "Track keys, bags and more with your iPhone · Precision Finding", "https://www.amazon.com/dp/B0GJTFXNRX?tag=findsmart0f-20"],
-            ["Apple Watch SE 3 (GPS, 40mm)", "Smartwatch · health and sleep tracking", "https://www.amazon.com/dp/B0HJ9ZNRKT?tag=findsmart0f-20"],
-            ["Oura Ring 5 (Silver)", "Smart ring · sleep, fitness and readiness tracking", "https://www.amazon.com/dp/B0GRK1N94H?tag=findsmart0f-20"],
-            ["Kindle Paperwhite (16 GB, 2024)", "7-inch glare-free display · waterproof · battery lasts weeks", "https://www.amazon.com/dp/B0CFPJYX7P?tag=findsmart0f-20"],
-            ["JBL Flip 7", "Portable waterproof speaker · 16 hours playtime", "https://www.amazon.com/dp/B0DMV3BMGP?tag=findsmart0f-20"],
-            ["Owala FreeSip Water Bottle (24 oz)", "Insulated stainless steel · leakproof lid · straw + swig", "https://www.amazon.com/dp/B0BZYCJK89?tag=findsmart0f-20"],
-            ["Stanley Quencher H2.0 Tumbler (40 oz)", "Insulated tumbler · handle + straw · fits car cup holders", "https://www.amazon.com/dp/B0CJZW65R3?tag=findsmart0f-20"],
-            ["LANEIGE Lip Sleeping Mask (Berry)", "Overnight lip treatment · Vitamin C + shea butter", "https://www.amazon.com/dp/B07XXPHQZK?tag=findsmart0f-20"],
-            ["GODONLIF Candle Warmer Lamp", "Flameless candle warmer · timer + dimmer · 2 bulbs included", "https://www.amazon.com/dp/B0CTJGJL2T?tag=findsmart0f-20"]
-          ]
+          checked: "Dec 9, 2026",
+          products: AMAZON_DEALS
         },
         {
           name: "Best Buy",
@@ -5254,10 +5422,10 @@
           bestFor: "Laptops, TVs and appliances — purchases where store pickup, installation and after-sales support matter.",
           tags: ["Laptops", "TVs", "Audio", "Appliances"],
           products: [
-            ["Apple MacBook Air 13-inch with M3 Chip", "Lightweight laptop sold at Best Buy · 256 GB SSD configuration"],
-            ["Sony WH-1000XM5 Wireless Noise-Cancelling Headphones", "Over-ear headphones · industry-leading noise cancelling"],
-            ["Samsung 55-inch Crystal UHD 4K Smart TV", "4K smart TV · exact model and panel vary by year — check the listing"],
-            ["Apple Watch Series 10 (GPS)", "Smartwatch · larger display · health and sleep tracking"]
+            ["Apple MacBook Air 13-inch with M3 Chip", "Lightweight laptop sold at Best Buy · 256 GB SSD configuration", "assets/products/macbook-air-m3.jpg"],
+            ["Sony WH-1000XM5 Wireless Noise-Cancelling Headphones", "Over-ear headphones · industry-leading noise cancelling", "assets/products/sony-wh1000xm5.jpg"],
+            ["Samsung 55-inch Crystal UHD 4K Smart TV", "4K smart TV · exact model and panel vary by year — check the listing", "assets/products/samsung-crystal-uhd-tv.jpg"],
+            ["Apple Watch Series 10 (GPS)", "Smartwatch · larger display · health and sleep tracking", "assets/products/apple-watch-series-10.jpg"]
           ]
         },
         {
@@ -5269,10 +5437,10 @@
           bestFor: "PC building, gaming hardware and upgrades — readers who compare specs before they buy.",
           tags: ["PC Parts", "Gaming", "Components", "Upgrades"],
           products: [
-            ["AMD Ryzen 7 7800X3D Processor", "8-core gaming CPU · 3D V-Cache · AM5 socket"],
-            ["Samsung 990 PRO 2TB PCIe 4.0 NVMe SSD", "High-speed internal SSD for gaming and creator PC builds"],
-            ["ASUS ROG Strix GeForce RTX 4070 OC Graphics Card", "12 GB GDDR6X GPU · stock and price move fast — check before you go"],
-            ["MSI PRO B650 WiFi Motherboard", "AM5 motherboard for Ryzen 7000-series builds · WiFi built in"]
+            ["AMD Ryzen 7 7800X3D Processor", "8-core gaming CPU · 3D V-Cache · AM5 socket", "assets/products/ryzen-7800x3d.jpg"],
+            ["Samsung 990 PRO 2TB PCIe 4.0 NVMe SSD", "High-speed internal SSD for gaming and creator PC builds", "assets/products/samsung-990-pro.jpg"],
+            ["ASUS ROG Strix GeForce RTX 4070 OC Graphics Card", "12 GB GDDR6X GPU · stock and price move fast — check before you go", "assets/products/rtx-4070-rog.jpg"],
+            ["MSI PRO B650 WiFi Motherboard", "AM5 motherboard for Ryzen 7000-series builds · WiFi built in", "assets/products/msi-b650.jpg"]
           ]
         },
         {
@@ -5284,10 +5452,10 @@
           bestFor: "Learning and DIY topics: skills courses, plans and guides where a download is the product.",
           tags: ["Ebooks", "Courses", "Software", "Downloads"],
           products: [
-            ["Teds Woodworking", "Digital pack of woodworking plans and projects · instant download"],
-            ["Pianoforall", "Online piano course · ebooks with embedded audio and video lessons"],
-            ["Singorama", "Singing course · downloadable audio lessons and vocal software"],
-            ["The Lost Book of Remedies", "Book on traditional plant remedies · print and digital editions via ClickBank"]
+            ["Teds Woodworking", "Digital pack of woodworking plans and projects · instant download", "assets/products/teds-woodworking.jpg"],
+            ["Pianoforall", "Online piano course · ebooks with embedded audio and video lessons", "assets/products/pianoforall.jpg"],
+            ["Singorama", "Singing course · downloadable audio lessons and vocal software", "assets/products/singorama.jpg"],
+            ["The Lost Book of Remedies", "Book on traditional plant remedies · print and digital editions via ClickBank", ""]
           ]
         },
         {
@@ -5299,10 +5467,10 @@
           bestFor: "Health and wellness round-ups, with a clear note to check ingredients and consult a professional before use.",
           tags: ["Supplements", "Wellness", "Nutrition", "Beauty"],
           products: [
-            ["Green Barley Plus", "Green barley extract capsules · NutriProfits catalogue supplement"],
-            ["Cappuccino MCT", "Coffee with MCT oil · from the weight-management range"],
-            ["Detoxyn", "Food supplement in the NutriProfits catalogue · detox range"],
-            ["Profolan", "Hair supplement for men · NutriProfits catalogue product"]
+            ["Green Barley Plus", "Green barley extract capsules · NutriProfits catalogue supplement", "assets/products/green-barley-plus.jpg"],
+            ["Cappuccino MCT", "Coffee with MCT oil · from the weight-management range", "assets/products/cappuccino-mct.jpg"],
+            ["Detoxyn", "Food supplement in the NutriProfits catalogue · detox range", "assets/products/detoxyn.jpg"],
+            ["Profolan", "Hair supplement for men · NutriProfits catalogue product", ""]
           ]
         }
       ];
@@ -5311,12 +5479,23 @@
         if (activeFilter !== "All" && activeFilter !== "Shopping") return "";
         var cards = AFF_PROGRAMS.map(function (p) {
           var tags = p.tags.map(function (t) { return "<span>" + esc(t) + "</span>"; }).join("");
+          var checkedDate = p.checked || "Dec 8, 2026";
+          var FB = {
+            "The Lost Book of Remedies": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a1 1 0 0 0-1-1H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
+            "Profolan": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.7-9A5.4 5.4 0 0 1 12 6.2 5.4 5.4 0 0 1 21.7 12c-2.2 4.4-9.7 9-9.7 9z"/></svg>'
+          };
           var prods = p.products.map(function (pr) {
-            var nm = pr[2] ? '<a class="aff-prod-link" href="' + esc(pr[2]) + '" target="_blank" rel="sponsored nofollow noopener">' + esc(pr[0]) + '</a>' : esc(pr[0]);
-            var ck = pr[2] ? 'Dec 9, 2026' : 'Dec 8, 2026';
-            return '<li class="aff-prod"><span class="aff-prod-name">' + nm + '</span><span class="aff-prod-note">' + esc(pr[1]) + '</span><span class="aff-prod-price">Price: Check price at the store <span class="aff-checked">· Product checked ' + ck + '</span></span></li>';
+            var media = pr[2] ? '<div class="deal-img"><img src="' + pr[2] + '" alt="' + esc(pr[0]) + '" loading="lazy" /></div>' : '<div class="deal-img mini-fallback" aria-hidden="true">' + (FB[pr[0]] || "") + '</div>';
+            var price = p.live
+              ? (pr[4] ? '<div class="price"><b>$' + pr[4] + '</b>' + (pr[5] ? '<s>$' + pr[5] + '</s>' : '') + '</div>' : '<span class="check-price">Check price on Amazon</span>')
+              : '<span class="check-price">Check price at the store</span>';
+            var btn = pr[3]
+              ? '<a class="deal-btn" href="' + pr[3] + '" target="_blank" rel="sponsored nofollow noopener">Buy on Amazon</a>'
+              : '<span class="soon-btn">Affiliate links coming soon</span>';
+            return '<article class="shop-card mini">' + media + '<div class="cbody"><h4>' + esc(pr[0]) + '</h4><p class="benefit">' + esc(pr[1]) + '</p>' + price + '<span class="aff-checked">Product checked ' + esc(checkedDate) + '</span>' + btn + '</div></article>';
           }).join("");
-          return '<article class="aff-card">' +
+          var statusHtml = p.live ? '<div class="aff-status aff-status-live"><span class="aff-dot" aria-hidden="true"></span>' + esc(p.status) + '</div>' : '<div class="aff-status"><span class="aff-dot" aria-hidden="true"></span>Affiliate links coming soon</div>';
+          return '<article class="aff-block">' +
             '<div class="aff-card-top"><span class="cat">' + esc(p.catLabel) + '</span><span class="aff-region">' + esc(p.region) + '</span></div>' +
             '<h3>' + esc(p.name) + '</h3>' +
             '<p class="aff-desc">' + esc(p.desc) + '</p>' +
@@ -5325,15 +5504,15 @@
               '<div class="aff-meta-row"><span class="aff-meta-lbl">Best for</span><p>' + esc(p.bestFor) + '</p></div>' +
               '<div class="aff-tags" aria-label="Categories">' + tags + '</div>' +
             '</div>' +
-            '<div class="aff-products"><span class="aff-meta-lbl">Real products in this programme</span><ul class="aff-prod-list">' + prods + '</ul></div>' +
-            '<div class="aff-status"><span class="aff-dot" aria-hidden="true"></span>' + (p.live ? 'Live on Amazon — tap a product to shop' : 'Affiliate links coming soon') + '</div>' +
+            '<div class="shop-grid">' + prods + '</div>' +
+            statusHtml +
           '</article>';
         }).join("");
         return '<div class="sec-head"><h2>Affiliate Programmes We Use</h2><span class="idea">Partner Stores</span></div>' +
         '<p class="sec-sub">Five programmes, five different strengths — a general marketplace, two electronics retailers, a digital-products marketplace and a health network. Each card lists real products sold through that programme. We do not print a price we have not verified: where a live price cannot be confirmed at publish time, the product says <b>Check price at the store</b> instead of showing a made-up number.</p>' +
-        '<div class="aff-disclosure-banner" role="note"><svg class="aff-disc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01" stroke-linecap="round"/></svg><p style="margin:0;"><strong>Affiliate Disclosure:</strong> We may earn a commission when you buy through links on this page. It never changes the price you pay. Amazon links below are live — the other programmes are marked \u201CAffiliate links coming soon\u201D until the owner\u2019s account is approved and the real link is added. See our full <a href="#/disclosure" style="color:var(--accent);font-weight:700;">Affiliate Disclosure</a>.</p></div>' +
-        '<section class="aff-grid" aria-label="Affiliate programmes">' + cards + '</section>' +
-        '<p class="disclosure"><b>How to read the prices:</b> \u201CCheck price at the store\u201D means the product is real and listed in that programme, but its price changes too often — sales, stock and region — to print honestly here. Product names and listings were checked on <b>Dec 8, 2026</b>. Amazon\u2019s links are live now, so a purchase through them can earn a commission; the other programmes\u2019 \u201Ccoming soon\u201D labels change to real store links when their accounts are approved.</p>';
+        '<div class="aff-disclosure-banner" role="note"><svg class="aff-disc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01" stroke-linecap="round"/></svg><p style="margin:0;"><strong>Affiliate Disclosure:</strong> We may earn a commission when you buy through links on this page. It never changes the price you pay. Amazon links below are live — the other programmes are marked Affiliate links coming soon until their accounts are approved and the real link is added. See our full <a href="#/disclosure" style="color:var(--accent);font-weight:700;">Affiliate Disclosure</a>.</p></div>' +
+        '<section class="aff-blocks" aria-label="Affiliate programmes">' + cards + '</section>' +
+        '<p class="disclosure"><b>How to read the prices:</b> \u201CCheck price at the store\u201D means the product is real and listed in that programme, but its price changes too often — sales, stock and region — to print honestly here. Product names and listings were checked on <b>Dec 8, 2026</b>. When the affiliate accounts are approved, each \u201Ccoming soon\u201D label is replaced by the real store link for that product, and only then can a commission be earned.</p>';
       }
 
       function digitalProductsHtml() {
@@ -7146,6 +7325,7 @@
         try { initFreelance(); } catch (e) {}
         try { initSavings(); } catch (e) {}
         try { initCompare(); } catch (e) {}
+        try { initGiftFinder(); } catch (e) {}
         try { initFestival(); } catch (e) {}
         try { initQr(); } catch (e) {}
         try { initCv(); } catch (e) {}
@@ -7207,7 +7387,6 @@
             '<span class="cat plain">' + esc(a.category) + '</span>' +
             '<h3>' + esc(a.headline) + '</h3>' +
           '</a>' +
-          '<p>' + esc(a.dek) + '</p>' +
           '<span class="meta"><span class="byline">FindsMart Daily</span> · ' + dateShort(a) + ' · ' + readTime(a) + ' min read' + (a.updated ? ' <span class="badge-updated">Updated</span>' : '') + (a.upcoming ? ' <span class="badge-coming">Coming Up · ' + esc(a.upcoming) + '</span>' : '') + '</span>' +
         '</article>';
       }
@@ -7257,7 +7436,7 @@
           '</div>' : '') +
         '</section>' : '';
 
-        return tickerHtml(filtered ? shown : null) + heroHtml + stripHtml() + storyOfDayHtml() +
+        return tickerHtml(filtered ? shown : null) + heroHtml + dealOfDayHtml() + stripHtml() + storyOfDayHtml() +
         '<div class="filters" role="group" aria-label="Filter stories by section">' +
           '<span class="f-label">Sections</span>' + chips +
         '</div>' +
@@ -7398,6 +7577,7 @@
           ? '<aside class="inarticle-shop"><p><strong>Shop gift finds at FindsMart</strong> — kitchen, beauty and home picks in our own store, while Cyber Week prices last elsewhere.</p>' +
             '<a class="btn" href="' + STORE_URL + '" target="_blank" rel="noopener">Shop FindsMart</a></aside>'
           : "";
+        var storyShop = storyShopHtml(a);
         return '' +
         '<a class="backlink" href="#/">\u2190 Back to top stories</a>' +
         '<div class="article-layout">' +
@@ -7418,6 +7598,7 @@
           '</figure>' +
           '<div class="article-body">' + body + '</div>' +
           shop +
+          storyShop +
           '<aside class="takebox" aria-label="Our take">' +
             '<div class="take-label"><span>Our Take</span><span class="opinion">Analysis · Opinion of FindsMart Daily</span></div>' +
             take +
@@ -7468,7 +7649,7 @@
           '<h1>Affiliate Disclosure</h1>' +
           '<p>This page explains, in plain language, how FindsMart Daily makes money and how links on this site work. We would rather over-explain this than leave it fuzzy.</p>' +
           '<h2>The short version</h2>' +
-          '<p><strong>Right now, this site has no live affiliate links.</strong> Our Today\u2019s Deals section shows sample products and prices for preview while our programme accounts — planned with USA/Europe tech and health programmes including Amazon Associates, Best Buy, Newegg, ClickBank and NutriProfits — are being set up. Until those accounts are connected, we do not earn a commission on anything you buy after visiting FindsMart Daily.</p>' +
+          '<p><strong>Amazon Associates links on this site are live.</strong> If you buy through an Amazon link here, we may earn a commission at no extra cost to you. The other programmes \u2014 Best Buy, Newegg, ClickBank and NutriProfits \u2014 are still marked \u201cAffiliate links coming soon\u201d until the owner\u2019s account is approved and the real link is added, and we do not earn a commission through those programmes yet.</p>' +
           '<h2>Links to FindsMart</h2>' +
           '<p>Some articles and boxes on this site link to <a href="' + STORE_URL + '" target="_blank" rel="noopener">FindsMart</a>. FindsMart is our own store, run by the same team as this site. Those links are not affiliate links and earn no commission — they simply lead to our own shop, and we label them as ours wherever they appear.</p>' +
           '<h2>What may change in future</h2>' +
@@ -7495,7 +7676,8 @@
           '</ul>' +
           '<h2>Reader Tools</h2>' +
           '<ul class="sitemap-list">' +
-            '<li><a href="#/tools">All Reader Tools</a><span class="meta">Thirty-six free tools, each on its own real page</span></li>' +
+            '<li><a href="#/tools">All Reader Tools</a><span class="meta">Thirty-seven free tools, each on its own real page</span></li>' +
+            '<li><a href="#/shop">Shop — All Products</a><span class="meta">Every affiliate product pick in one place — Amazon live, other programmes coming soon</span></li>' +
             TOOLS.map(function (t) { return '<li><a href="' + toolPageUrl(t.slug) + '">' + esc(t.name) + '</a><span class="meta">' + esc(t.group) + ' · Free tool · Standalone page</span></li>'; }).join("") +
           '</ul>' +
           '<h2>Stories — ' + SITE_DATE + '</h2>' +
@@ -7583,6 +7765,7 @@
         inToolPage = false;
         if (typeof toolsTimer !== "undefined" && toolsTimer) { clearInterval(toolsTimer); toolsTimer = null; }
         if (typeof myCdTimer !== "undefined" && myCdTimer) { clearInterval(myCdTimer); myCdTimer = null; }
+        if (typeof dotdTimer !== "undefined" && dotdTimer) { clearInterval(dotdTimer); dotdTimer = null; }
         setKeywords(null);
 
         if (view === "article" && parts[1]) {
@@ -7628,10 +7811,18 @@
           setJsonLd(orgLd());
           return;
         }
+        if (view === "shop") {
+          app.innerHTML = shopPageHtml();
+          bindNewsletter();
+          initReveal();
+          setMeta("Shop — All Products | FindsMart Daily", "All FindsMart Daily product picks in one place: the 10 trending Amazon products with live Buy on Amazon buttons, plus Best Buy, Newegg, ClickBank and NutriProfits picks — prices only where verified.");
+          setJsonLd(orgLd());
+          return;
+        }
         if (view === "tools") {
           if (!parts[1]) {
             app.innerHTML = toolsIndexHtml();
-            setMeta("Reader Tools — 36 Free Online Tools | FindsMart Daily", "Thirty-six free reader tools, each on its own real page: currency converter, gold price calculator, Qibla direction, prayer times, sleep calculator, festival countdown, QR code generator, CV maker, zakat calculator, EMI calculator and more.");
+            setMeta("Reader Tools — 37 Free Online Tools | FindsMart Daily", "Thirty-seven free reader tools, each on its own real page: currency converter, gold price calculator, Qibla direction, prayer times, sleep calculator, festival countdown, QR code generator, CV maker, zakat calculator, EMI calculator and more.");
             var kwEl = document.getElementById("meta-keywords");
             if (kwEl) kwEl.setAttribute("content", TOOLS.map(function (t) { return t.keywords[0]; }).join(", "));
             setJsonLd({
@@ -8248,6 +8439,7 @@
           })(pics[i]);
         }
         initTools();
+        try { initDealOfDay(); } catch (e) {}
         initPrayer();
       }
       (function () {
