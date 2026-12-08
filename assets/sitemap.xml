@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- FindsMart Daily sitemap. Base URL follows the owner's GitHub Pages
+     pattern (same account as ahmed-sumon-portfolio and findsmart-store);
+     if the repo is named differently, update the base in one pass. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/index.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/index.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/today.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/emergency-numbers.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/daily-quiz.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/prayer-times.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/qibla-direction.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/festival-countdown.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/sleep-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/currency-converter.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/gold-price-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/subscription-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/freelance-income-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/savings-goal-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/product-compare.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/price-drops.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/jobs.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/qr-code-generator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/cv-maker.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/zakat-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/rent-vs-buy-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/take-home-pay-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/ielts-cgpa-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/study-abroad-budget-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/calorie-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/due-date-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/fact-check.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/time-zone-converter.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/remittance-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/loan-emi-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/visa-free-countries.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/age-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/discount-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/bmi-calculator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/unit-converter.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/password-generator.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/my-countdown.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/word-of-the-day.html</loc></url>
+</urlset>
