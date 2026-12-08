@@ -825,17 +825,17 @@
       .theme-btn:hover { border-color:var(--accent); }
       .theme-btn svg { width:18px; height:18px; flex:none; }
 
-      /* weather + market strip */
-      .strip { border:1px solid var(--rule); background:var(--glass-bg); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-radius:10px; margin-top:20px; overflow:hidden; box-shadow:var(--glass-shadow); }
-      .strip-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(128px,1fr)); }
-      .tick2 { padding:10px 12px; border-left:1px solid var(--rule); }
-      .tick2:first-child { border-left:none; }
-      .tick2 .lbl { font-size:11px; letter-spacing:.1em; font-weight:700; color:var(--muted); text-transform:uppercase; }
-      .tick2 .val { font-size:16px; font-weight:700; font-variant-numeric:tabular-nums; margin-top:2px; font-family:var(--sans); }
-      .tick2 .chg { font-size:12px; font-weight:700; font-variant-numeric:tabular-nums; }
+      /* weather + market ticker — one slim row */
+      .strip { border:1px solid var(--rule); background:var(--glass-bg); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-radius:10px; margin-top:16px; overflow:hidden; box-shadow:var(--glass-shadow); }
+      .strip-grid { display:flex; flex-wrap:wrap; align-items:center; }
+      .tick2 { display:flex; align-items:baseline; gap:6px; padding:7px 12px; border-left:1px solid var(--rule); white-space:nowrap; }
+      .tick2:first-child { border-left:none; padding-left:12px; }
+      .tick2 .lbl { font-size:10.5px; letter-spacing:.08em; font-weight:700; color:var(--muted); text-transform:uppercase; }
+      .tick2 .val { font-size:14px; font-weight:700; font-variant-numeric:tabular-nums; font-family:var(--sans); }
+      .tick2 .chg { font-size:11.5px; font-weight:700; font-variant-numeric:tabular-nums; }
       .up { color:#177245; } .down { color:var(--accent); } html[data-theme="dark"] .up{ color:#3ecf8e; }
-      .strip-note { font-size:12px; color:var(--muted); padding:8px 12px 10px; border-top:1px solid var(--rule); line-height:1.5; }
-      @media (max-width:560px){ .tick2{ border-left:none; border-top:1px solid var(--rule); } .tick2:first-child{ border-top:none; } }
+      .strip-note { font-size:11.5px; color:var(--muted); padding:5px 12px 7px; border-top:1px solid var(--rule); line-height:1.45; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+      @media (max-width:560px){ .strip-note{ white-space:normal; } .tick2{ padding:6px 10px; } }
 
       /* cinematic hero */
       .hero.hero-cine { padding:0; animation:none; }
@@ -939,7 +939,7 @@
       .lightbox p { color:#e9e7df; margin:14px 0 0; font-size:15px; text-align:center; max-width:44em; }
       .lb-close { position:absolute; top:14px; right:14px; background:rgba(255,255,255,.12); color:#fff; border:1px solid rgba(255,255,255,.3); border-radius:999px; width:44px; height:44px; font-size:19px; cursor:pointer; }
 
-      /* Affiliate deals grid + digital store */
+      /* Deals grid + digital store */
       .deal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
       .deal-card { background:var(--glass-bg); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border:1px solid var(--glass-border); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; box-shadow:var(--glass-shadow); }
       .deal-img { position:relative; }
@@ -961,7 +961,7 @@
       .digi-card h3 { font-family:var(--serif); font-size:18px; line-height:1.25; margin:0; font-weight:700; }
       .digi-title { color:var(--muted); font-style:italic; font-size:14px; margin:0; font-family:var(--serif); }
       .buy-btn { margin-top:auto; display:inline-flex; justify-content:center; align-items:center; min-height:2.75rem; background:var(--chip-bg); color:var(--muted); border:1px solid var(--rule); border-radius:8px; font-weight:700; font-size:14px; cursor:not-allowed; width:100%; }
-      /* Affiliate programs — partner stores we will link to once approved */
+      /* Store programme blocks */
       .aff-disclosure-banner { display:flex; gap:12px; align-items:flex-start; background:var(--take); border:1px solid #e7ddc8; border-radius:10px; padding:14px 18px; margin:0 0 18px; font-size:14px; line-height:1.6; color:var(--ink-soft); }
       html[data-theme="dark"] .aff-disclosure-banner, html[data-theme="grey"] .aff-disclosure-banner { background:var(--take); border-color:var(--rule); color:var(--ink-soft); }
       .aff-disclosure-banner strong { color:var(--ink); }
@@ -995,7 +995,7 @@
       html[data-theme="dark"] .aff-status.aff-status-live, html[data-theme="grey"] .aff-status.aff-status-live { background:rgba(29,111,66,.22); color:#7be2a8; border-color:#3ecf8e; }
       .aff-status.aff-status-live .aff-dot { background:#1d6f42; }
       html[data-theme="dark"] .aff-status.aff-status-live .aff-dot, html[data-theme="grey"] .aff-status.aff-status-live .aff-dot { background:#3ecf8e; }
-      /* Shop-style product cards — Today's Deals + Affiliate Programmes */
+      /* Shop-style product cards */
       .shop-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:16px; }
       @media (max-width:1020px){ .shop-grid{ grid-template-columns:repeat(4,1fr); } }
       @media (max-width:820px){ .shop-grid{ grid-template-columns:repeat(3,1fr); } }
@@ -1025,10 +1025,13 @@
       .aff-block .aff-status { margin-top:14px; }
       @media (max-width:600px){ .shop-card .deal-img img{ height:120px; } .shop-card.mini .deal-img img, .mini-fallback{ height:100px; } .aff-block{ padding:16px 14px; } }
       @media (prefers-reduced-motion: reduce){ .shop-card .deal-img img{ transition:none; } .shop-card:hover .deal-img img{ transform:none; } }
-      /* Deal of the day + Shop this story + Gift Finder results */
-      .dotd { display:grid; grid-template-columns:minmax(0,460px) 1fr; gap:26px; align-items:center; margin:26px 0 0; background:linear-gradient(150deg, rgba(158,27,27,.06), rgba(169,123,18,.09)), var(--glass-bg); border:1px solid var(--glass-border); border-radius:14px; padding:22px; box-shadow:var(--glass-shadow); }
+      /* Deal of the day product slider + Shop this story + Gift Finder results */
+      .dotd-slider { position:relative; margin:26px 0 0; background:linear-gradient(150deg, rgba(158,27,27,.06), rgba(169,123,18,.09)), var(--glass-bg); border:1px solid var(--glass-border); border-radius:14px; box-shadow:var(--glass-shadow); overflow:hidden; }
+      .dotd-viewport { overflow:hidden; }
+      .dotd-track { display:flex; transition:transform .65s cubic-bezier(.22,.8,.24,1); will-change:transform; }
+      .dotd { flex:0 0 100%; min-width:0; display:grid; grid-template-columns:minmax(0,460px) 1fr; gap:26px; align-items:center; padding:22px; }
       .dotd-img { position:relative; border-radius:10px; overflow:hidden; }
-      .dotd-img img { width:100%; height:300px; object-fit:cover; }
+      .dotd-img img { width:100%; height:300px; object-fit:cover; display:block; }
       .dotd-off { font-size:13px; padding:6px 12px; }
       .dotd-body h2 { font-family:var(--serif); font-size:clamp(24px,3.4vw,34px); margin:6px 0 8px; line-height:1.15; }
       .dotd-body .benefit { font-size:15px; color:var(--ink-soft); line-height:1.55; margin:0; }
@@ -1037,12 +1040,22 @@
       .dotd-price s { font-size:18px; }
       .dotd-save { font-weight:800; color:#1d6f42; font-size:14px; }
       html[data-theme="dark"] .dotd-save, html[data-theme="grey"] .dotd-save { color:#3ecf8e; }
+      .dotd-check { display:inline-block; margin-top:14px; font-size:17px; font-weight:800; color:var(--accent); }
       .dotd-timer { margin-top:14px; }
       .dotd-lbl { display:block; font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:8px; }
       .dotd-cells { justify-content:flex-start; margin:0; }
       .dotd-btn { font-size:16px; padding:13px 26px; min-height:3.25rem; }
       .dotd-note { display:block; margin-top:10px; font-size:12.5px; color:var(--muted); }
-      @media (max-width:760px){ .dotd{ grid-template-columns:1fr; padding:16px; } .dotd-img img{ height:220px; } }
+      .dotd-arrow { position:absolute; top:50%; transform:translateY(-50%); z-index:5; width:42px; height:42px; min-width:42px; border-radius:50%; border:1px solid var(--glass-border); background:var(--glass-bg-strong); color:var(--ink); font-size:24px; line-height:1; cursor:pointer; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 14px rgba(25,23,19,.18); transition:background .2s ease, color .2s ease, border-color .2s ease; padding:0 0 3px; }
+      .dotd-arrow:hover { background:var(--accent); color:#fff; border-color:var(--accent); }
+      .dotd-arrow.prev { left:10px; }
+      .dotd-arrow.next { right:10px; }
+      .dotd-dots { display:flex; gap:7px; justify-content:center; align-items:center; padding:2px 0 14px; }
+      .dotd-dot { width:9px; height:9px; min-width:9px; border-radius:50%; border:none; padding:0; background:var(--muted); opacity:.35; cursor:pointer; transition:opacity .2s ease, transform .2s ease, background .2s ease; }
+      .dotd-dot:hover { opacity:.7; }
+      .dotd-dot.is-active { opacity:1; background:var(--accent); transform:scale(1.3); }
+      @media (max-width:760px){ .dotd{ grid-template-columns:1fr; padding:16px; } .dotd-img img{ height:220px; } .dotd-arrow{ width:38px; height:38px; min-width:38px; font-size:21px; } }
+      @media (prefers-reduced-motion: reduce){ .dotd-track{ transition:none; } .dotd-arrow, .dotd-dot{ transition:none; } }
       .story-shop { margin:26px 0; border:1px solid var(--glass-border); background:var(--glass-bg); border-radius:12px; padding:18px 20px; box-shadow:var(--glass-shadow); }
       .story-shop h3 { font-family:var(--serif); font-size:20px; margin:6px 0 6px; }
       .ss-row { display:flex; gap:14px; align-items:center; padding:12px 0; border-top:1px solid var(--rule); }
@@ -4574,8 +4587,7 @@
           return '<article class="deal-card rv"><div class="deal-img"><img src="' + it[0] + '" alt="' + esc(it[1]) + '" loading="lazy" /><span class="off">' + it[2] + '</span></div><div class="cbody"><span class="cat">' + it[3] + '</span><h3>' + it[4] + '</h3><ul class="specs">' + it[5].map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + '</ul><div class="price"><b>' + it[6] + '</b><s>' + it[7] + '</s></div><span class="badge-drop">\u25BC Price drop ' + it[2] + ' \u2014 checked Dec 8, 2026</span><a class="deal-btn" href="#/disclosure">View Deal</a></div></article>';
         }).join("");
         return '<section class="deal-grid" aria-label="Tracked deals with price drops">' + cards + '</section>' +
-        '<p style="margin-top:16px;"><a class="btn" href="#/tools/product-compare">Compare these products side by side \u2192</a></p>' +
-        '<p class="disclosure"><b>How this earns:</b> when the affiliate accounts are connected, tapping a deal takes you to the store\u2019s own product page with full details and checkout. If you buy through our link, the store pays FindsMart Daily a small commission \u2014 <b>you pay exactly the same price</b>. <i>Sample products &amp; prices are shown for preview until the USA/Europe program links are connected \u2014 see our <a href="#/disclosure">Affiliate Disclosure</a>.</i></p>';
+        '<p style="margin-top:16px;"><a class="btn" href="#/tools/product-compare">Compare these products side by side \u2192</a></p>' ;
       }
 
       /* ---- homepage hub: cards only, grouped the way readers look for them ---- */
@@ -4698,21 +4710,99 @@
         if (btn) btn.addEventListener("click", go);
         go();
       }
+      function dotdSlideHtml(p, first) {
+        var off = (p[4] && p[5]) ? '<span class="off dotd-off">−' + Math.round((1 - p[4] / p[5]) * 100) + '% TODAY</span>' : '';
+        var price;
+        if (p[4]) {
+          price = '<div class="price dotd-price"><b>$' + p[4] + '</b>' + (p[5] ? '<s>$' + p[5] + '</s><span class="dotd-save">You save $' + (p[5] - p[4]) + ' (' + Math.round((1 - p[4] / p[5]) * 100) + '%)</span>' : '') + '</div>';
+        } else {
+          price = '<span class="dotd-check">Check price on Amazon</span>';
+        }
+        var timer = first ? '<div class="dotd-timer"><span class="dotd-lbl">Ends at midnight</span><div class="cd-cells dotd-cells"><span class="cd-cell"><b id="dotdH">--</b><span>Hours</span></span><span class="cd-cell"><b id="dotdM">--</b><span>Mins</span></span><span class="cd-cell"><b id="dotdS">--</b><span>Secs</span></span></div></div>' : '';
+        var note = first
+          ? '<span class="dotd-note">Price verified Dec 9, 2026. Amazon prices move fast — confirm the final price at checkout.</span>'
+          : '<span class="dotd-note">Checked on Amazon, Dec 9, 2026 — tap through for today\u2019s price.</span>';
+        return '<div class="dotd' + (first ? ' is-active' : '') + '" role="group" aria-label="' + (first ? 'Deal of the day' : 'Today\u2019s pick') + ': ' + esc(p[0]) + '"' + (first ? '' : ' aria-hidden="true"') + '>' +
+          '<div class="dotd-img"><img src="' + p[2] + '" alt="' + esc(p[0]) + '" loading="lazy" />' + off + '</div>' +
+          '<div class="dotd-body">' +
+            '<span class="cat">' + (first ? 'Deal of the Day' : 'Today\u2019s Pick') + '</span>' +
+            '<h2>' + esc(p[0]) + '</h2>' +
+            '<p class="benefit">' + esc(p[1]) + (first ? ' Today it sits at the lowest verified price we have tracked for it.' : '') + '</p>' +
+            price + timer +
+            '<p style="margin:16px 0 0;"><a class="btn dotd-btn" href="' + p[3] + '" target="_blank" rel="sponsored nofollow noopener"' + (first ? '' : ' tabindex="-1"') + '>' + (first ? 'Get this deal on Amazon' : 'View on Amazon') + '</a></p>' +
+            note +
+          '</div>' +
+        '</div>';
+      }
       function dealOfDayHtml() {
         if (activeFilter !== "All" && activeFilter !== "Shopping") return "";
-        var p = AMAZON_DEALS[2];
-        return '<section class="dotd" aria-label="Deal of the day">' +
-          '<div class="dotd-img"><img src="' + p[2] + '" alt="' + esc(p[0]) + '" loading="lazy" /><span class="off dotd-off">−20% TODAY</span></div>' +
-          '<div class="dotd-body">' +
-            '<span class="cat">Deal of the Day</span>' +
-            '<h2>' + esc(p[0]) + '</h2>' +
-            '<p class="benefit">' + esc(p[1]) + ' Today it sits at the lowest verified price we have tracked for it.</p>' +
-            '<div class="price dotd-price"><b>$199</b><s>$249</s><span class="dotd-save">You save $50 (20%)</span></div>' +
-            '<div class="dotd-timer"><span class="dotd-lbl">Ends at midnight</span><div class="cd-cells dotd-cells"><span class="cd-cell"><b id="dotdH">--</b><span>Hours</span></span><span class="cd-cell"><b id="dotdM">--</b><span>Mins</span></span><span class="cd-cell"><b id="dotdS">--</b><span>Secs</span></span></div></div>' +
-            '<p style="margin:16px 0 0;"><a class="btn dotd-btn" href="' + p[3] + '" target="_blank" rel="sponsored nofollow noopener">Get this deal on Amazon</a></p>' +
-            '<span class="dotd-note">Price verified Dec 9, 2026. Amazon prices move fast — confirm the final price at checkout.</span>' +
-          '</div>' +
+        /* Slide order: Watch first (Deal of the Day), then the other nine picks. */
+        var order = [2, 0, 1, 3, 4, 5, 6, 7, 8, 9];
+        var slides = order.map(function (ix, i) { return dotdSlideHtml(AMAZON_DEALS[ix], i === 0); }).join("");
+        var dots = order.map(function (ix, i) { return '<button type="button" class="dotd-dot' + (i === 0 ? ' is-active' : '') + '" data-slide="' + i + '" aria-label="Show ' + esc(AMAZON_DEALS[ix][0]) + '"></button>'; }).join("");
+        return '<section class="dotd-slider" aria-label="Deal of the day and today\u2019s picks">' +
+          '<div class="dotd-viewport"><div class="dotd-track" id="dotdTrack">' + slides + '</div></div>' +
+          '<button type="button" class="dotd-arrow prev" id="dotdPrev" aria-label="Previous product">&#8249;</button>' +
+          '<button type="button" class="dotd-arrow next" id="dotdNext" aria-label="Next product">&#8250;</button>' +
+          '<div class="dotd-dots">' + dots + '</div>' +
         '</section>';
+      }
+      function initDotdSlider() {
+        var track = document.getElementById("dotdTrack");
+        if (!track) return;
+        var slider = track.parentNode && track.parentNode.parentNode ? track.parentNode.parentNode : null;
+        if (!slider) return;
+        var count = track.children.length;
+        if (count < 2) return;
+        var dots = slider.querySelectorAll(".dotd-dot");
+        var idx = 0, timer = null;
+        var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        function go(n) {
+          idx = ((n % count) + count) % count;
+          track.style.transform = "translateX(-" + (idx * 100) + "%)";
+          for (var i = 0; i < dots.length; i++) dots[i].classList.toggle("is-active", i === idx);
+          /* Same pattern as the hero slider: off-screen slides are
+             aria-hidden with unfocusable links, so only the visible
+             slide's button can be reached or operated. */
+          for (var s = 0; s < count; s++) {
+            var sl = track.children[s], on = s === idx;
+            sl.classList.toggle("is-active", on);
+            if (on) { sl.removeAttribute("aria-hidden"); } else { sl.setAttribute("aria-hidden", "true"); }
+            var links = sl.querySelectorAll("a");
+            for (var l = 0; l < links.length; l++) { if (on) { links[l].removeAttribute("tabindex"); } else { links[l].setAttribute("tabindex", "-1"); } }
+          }
+        }
+        function stop() { if (timer) { clearInterval(timer); timer = null; } }
+        function start() {
+          stop();
+          if (reduce) return;
+          timer = setInterval(function () {
+            if (!document.body.contains(track)) { stop(); return; }
+            go(idx + 1);
+          }, 5000);
+        }
+        var prev = document.getElementById("dotdPrev"), next = document.getElementById("dotdNext");
+        if (prev) prev.addEventListener("click", function () { go(idx - 1); start(); });
+        if (next) next.addEventListener("click", function () { go(idx + 1); start(); });
+        for (var d = 0; d < dots.length; d++) {
+          (function (el, n) { el.addEventListener("click", function () { go(n); start(); }); })(dots[d], d);
+        }
+        slider.addEventListener("mouseenter", stop);
+        slider.addEventListener("mouseleave", start);
+        slider.addEventListener("focusin", stop);
+        slider.addEventListener("focusout", start);
+        var sx = null;
+        slider.addEventListener("touchstart", function (e) { sx = e.touches[0].clientX; stop(); }, { passive: true });
+        slider.addEventListener("touchend", function (e) {
+          if (sx !== null && e.changedTouches.length) {
+            var dx = e.changedTouches[0].clientX - sx;
+            if (Math.abs(dx) > 42) go(idx + (dx < 0 ? 1 : -1));
+          }
+          sx = null;
+          start();
+        }, { passive: true });
+        go(0);
+        start();
       }
       function initDealOfDay() {
         var h = document.getElementById("dotdH");
@@ -4746,7 +4836,7 @@
           var price = p[4] ? '<span class="ss-price">$' + p[4] + (p[5] ? ' <s>$' + p[5] + '</s>' : '') + '</span>' : '<span class="ss-price">Check price on Amazon</span>';
           return '<div class="ss-row"><img src="' + p[2] + '" alt="' + esc(p[0]) + '" loading="lazy" /><div class="ss-info"><span class="ss-name">' + esc(p[0]) + '</span><span class="ss-why">' + esc(pk[1]) + '</span>' + price + '</div><a class="deal-btn ss-btn" href="' + p[3] + '" target="_blank" rel="sponsored nofollow noopener">Buy on Amazon</a></div>';
         }).join("");
-        return '<aside class="story-shop" aria-label="Shop this story"><span class="cat">Shop This Story</span><h3>Shop this story</h3>' + rows + '<p class="ss-note">We may earn a small commission if you buy through these links — you pay exactly the same price. See our <a href="#/disclosure">Affiliate Disclosure</a>.</p></aside>';
+        return '<aside class="story-shop" aria-label="Shop this story"><span class="cat">Shop This Story</span><h3>Shop this story</h3>' + rows + '</aside>';
       }
       function shopPageHtml() {
         var FB = {
@@ -4760,19 +4850,17 @@
         }
         function prodCard(pr) {
           var media = pr[2] ? '<div class="deal-img"><img src="' + pr[2] + '" alt="' + esc(pr[0]) + '" loading="lazy" /></div>' : '<div class="deal-img mini-fallback" aria-hidden="true">' + (FB[pr[0]] || "") + '</div>';
-          return '<article class="shop-card mini">' + media + '<div class="cbody"><h4>' + esc(pr[0]) + '</h4><p class="benefit">' + esc(pr[1]) + '</p><span class="check-price">Check price at the store</span><span class="soon-btn">Affiliate links coming soon</span></div></article>';
+          return '<article class="shop-card mini">' + media + '<div class="cbody"><h4>' + esc(pr[0]) + '</h4><p class="benefit">' + esc(pr[1]) + '</p><span class="check-price">Check price at the store</span><span class="soon-btn">Coming soon</span></div></article>';
         }
         var groups = AFF_PROGRAMS.slice(1).map(function (p) {
-          return '<h3 class="tools-group">' + esc(p.name) + '</h3><p class="tools-group-sub">' + esc(p.catLabel) + ' · ' + esc(p.region) + ' — affiliate links coming soon.</p><div class="shop-grid">' + p.products.map(prodCard).join("") + '</div>';
+          return '<h3 class="tools-group">' + esc(p.name) + '</h3><p class="tools-group-sub">' + esc(p.catLabel) + ' · ' + esc(p.region) + '</p><div class="shop-grid">' + p.products.map(prodCard).join("") + '</div>';
         }).join("");
         return '<a class="backlink" href="#/">\u2190 Back to top stories</a>' +
         '<div class="sec-head"><h2>Shop — All Products</h2><span class="idea">FindsMart Picks</span></div>' +
-        '<p class="sec-sub">Every product we recommend, in one place. The Amazon picks are live — tap through to buy. The other programmes are listed for browsing while their affiliate links are being connected. We never print a price we have not verified.</p>' +
-        '<div class="aff-disclosure-banner" role="note"><svg class="aff-disc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01" stroke-linecap="round"/></svg><p style="margin:0;"><strong>Affiliate Disclosure:</strong> We may earn a commission when you buy through links on this page. It never changes the price you pay. Amazon links are live — the other programmes are marked Affiliate links coming soon. See our full <a href="#/disclosure" style="color:var(--accent);font-weight:700;">Affiliate Disclosure</a>.</p></div>' +
+        '<p class="sec-sub">Every product we recommend, in one place. We never print a price we have not verified.</p>' +
         '<h3 class="tools-group">Amazon — Trending Now</h3><p class="tools-group-sub">Live on Amazon — products checked Dec 9, 2026.</p>' +
         '<div class="shop-grid">' + AMAZON_DEALS.map(dealCard).join("") + '</div>' +
-        groups +
-        '<p class="disclosure"><b>How this earns:</b> when you buy through a live link on this page, the store pays FindsMart Daily a small commission — <b>you pay exactly the same price</b>. Programmes marked coming soon earn nothing yet; their buttons are labels, not links.</p>';
+        groups;
       }
 
       /* ---- working 3D: pointer tilt with real depth on hub cards & the Qibla dial ---- */
@@ -5263,18 +5351,18 @@
       /* ---------- personal & feature blocks (homepage, All filter only) ---------- */
       function stripHtml() {
         if (activeFilter !== "All") return "";
-        return '<div class="strip" aria-label="Weather and markets snapshot">' +
+        return '<div class="strip" aria-label="Weather and markets ticker">' +
           '<div class="strip-grid">' +
-            '<div class="tick2" data-tz="America/New_York"><div class="lbl">New York</div><div class="val">6°C</div><div class="chg flat">Clear · feels 3°C</div></div>' +
-            '<div class="tick2" data-tz="Europe/London"><div class="lbl">London</div><div class="val">8°C</div><div class="chg flat">Cloudy · rain later</div></div>' +
-            '<div class="tick2" data-tz="Asia/Dhaka"><div class="lbl">Dhaka</div><div class="val">24°C</div><div class="chg flat">Haze · AQI unhealthy</div></div>' +
-            '<div class="tick2"><div class="lbl">S&amp;P 500</div><div class="val">7,222.54</div><div class="chg down">▼ 1.02%</div></div>' +
-            '<div class="tick2"><div class="lbl">Nasdaq</div><div class="val">23,826.04</div><div class="chg down">▼ 1.49%</div></div>' +
-            '<div class="tick2" data-sym="BTC"><div class="lbl">Bitcoin</div><div class="val">$47,505</div><div class="chg down">▼ 0.30%</div></div>' +
-            '<div class="tick2"><div class="lbl">Gold / oz</div><div class="val">$3,781</div><div class="chg flat">— steady</div></div>' +
-            '<div class="tick2"><div class="lbl">Oil (Brent)</div><div class="val">$89.89</div><div class="chg down">▼ 1.90%</div></div>' +
+            '<div class="tick2" data-tz="America/New_York"><span class="lbl">New York</span><span class="val">6°C</span><span class="chg flat">Clear · feels 3°C</span></div>' +
+            '<div class="tick2" data-tz="Europe/London"><span class="lbl">London</span><span class="val">8°C</span><span class="chg flat">Cloudy · rain later</span></div>' +
+            '<div class="tick2" data-tz="Asia/Dhaka"><span class="lbl">Dhaka</span><span class="val">24°C</span><span class="chg flat">Haze · AQI unhealthy</span></div>' +
+            '<div class="tick2"><span class="lbl">S&amp;P 500</span><span class="val">7,222.54</span><span class="chg down">▼ 1.02%</span></div>' +
+            '<div class="tick2"><span class="lbl">Nasdaq</span><span class="val">23,826.04</span><span class="chg down">▼ 1.49%</span></div>' +
+            '<div class="tick2" data-sym="BTC"><span class="lbl">Bitcoin</span><span class="val">$47,505</span><span class="chg down">▼ 0.30%</span></div>' +
+            '<div class="tick2"><span class="lbl">Gold / oz</span><span class="val">$3,781</span><span class="chg flat">— steady</span></div>' +
+            '<div class="tick2"><span class="lbl">Oil (Brent)</span><span class="val">$89.89</span><span class="chg down">▼ 1.90%</span></div>' +
           '</div>' +
-          '<div class="strip-note">Figures checked Tue 8 Dec 2026, 5:59 AM (New York). <span id="stripWxState">Weather: dated snapshot from weather.com.</span> <span id="stripBtcState">Bitcoin: spot snapshot, 8 Dec 10:56 UTC.</span> US stocks, gold &amp; oil are the Mon 7 Dec close (Dow Jones Market Data) — a dated snapshot, not live. Weather and Bitcoin go live from free public feeds when the page opens; anything that cannot load stays a labelled snapshot.</div>' +
+          '<div class="strip-note">Checked Tue 8 Dec 2026 · <span id="stripWxState">Weather: dated snapshot — goes live from Open-Meteo.</span> <span id="stripBtcState">Bitcoin: spot snapshot — goes live from Kraken/Binance.</span> Stocks, gold &amp; oil: Mon 7 Dec close — dated snapshot, not live.</div>' +
         '</div>';
       }
 
@@ -5390,11 +5478,6 @@
           name: "Amazon Associates",
           region: "USA · Global",
           catLabel: "Marketplace · Everything",
-          desc: "The affiliate programme for Amazon. Almost anything can be linked here, which makes it the most flexible programme — and the one readers already trust for everyday shopping.",
-          whatYouFind: "Electronics, home and kitchen, books, toys, gift items and everyday essentials — all sold and shipped by Amazon or its sellers.",
-          bestFor: "Gift guides, home finds and general tech round-ups where range matters more than specialist advice.",
-          tags: ["Electronics", "Home & Kitchen", "Books", "Gifts"],
-          status: "Live on Amazon — tap a product to shop",
           live: true,
           checked: "Dec 9, 2026",
           products: AMAZON_DEALS
@@ -5403,10 +5486,6 @@
           name: "Best Buy",
           region: "USA",
           catLabel: "Retailer · Electronics",
-          desc: "The affiliate route into Best Buy, the US electronics chain. Strongest where a reader wants a big-ticket item with a real store, pickup and warranty behind it.",
-          whatYouFind: "Laptops, TVs, phones, headphones, smartwatches, gaming gear and home appliances from major brands.",
-          bestFor: "Laptops, TVs and appliances — purchases where store pickup, installation and after-sales support matter.",
-          tags: ["Laptops", "TVs", "Audio", "Appliances"],
           products: [
             ["Apple MacBook Air 13-inch with M3 Chip", "Lightweight laptop sold at Best Buy · 256 GB SSD configuration", "assets/products/macbook-air-m3.jpg"],
             ["Sony WH-1000XM5 Wireless Noise-Cancelling Headphones", "Over-ear headphones · industry-leading noise cancelling", "assets/products/sony-wh1000xm5.jpg"],
@@ -5418,10 +5497,6 @@
           name: "Newegg",
           region: "USA · Global",
           catLabel: "Retailer · PC & Tech",
-          desc: "The tech specialist. Newegg is where PC builders shop, so its programme fits component-level recommendations far better than a general marketplace.",
-          whatYouFind: "PC components, graphics cards, processors, SSDs, motherboards, laptops, gaming peripherals and full builds.",
-          bestFor: "PC building, gaming hardware and upgrades — readers who compare specs before they buy.",
-          tags: ["PC Parts", "Gaming", "Components", "Upgrades"],
           products: [
             ["AMD Ryzen 7 7800X3D Processor", "8-core gaming CPU · 3D V-Cache · AM5 socket", "assets/products/ryzen-7800x3d.jpg"],
             ["Samsung 990 PRO 2TB PCIe 4.0 NVMe SSD", "High-speed internal SSD for gaming and creator PC builds", "assets/products/samsung-990-pro.jpg"],
@@ -5433,10 +5508,6 @@
           name: "ClickBank",
           region: "Global · Digital",
           catLabel: "Marketplace · Digital Products",
-          desc: "A marketplace for digital products only — ebooks, courses and software sold by independent creators. Quality varies by seller, so we list only long-running, well-known titles.",
-          whatYouFind: "Downloadable ebooks, video and audio courses, plans and software — delivered instantly, no shipping.",
-          bestFor: "Learning and DIY topics: skills courses, plans and guides where a download is the product.",
-          tags: ["Ebooks", "Courses", "Software", "Downloads"],
           products: [
             ["Teds Woodworking", "Digital pack of woodworking plans and projects · instant download", "assets/products/teds-woodworking.jpg"],
             ["Pianoforall", "Online piano course · ebooks with embedded audio and video lessons", "assets/products/pianoforall.jpg"],
@@ -5448,10 +5519,6 @@
           name: "NutriProfits",
           region: "Europe · Global",
           catLabel: "Network · Health & Wellness",
-          desc: "An affiliate network focused on health and wellness supplements made in the EU. We describe what each product is — we do not repeat medical claims we cannot verify.",
-          whatYouFind: "Food supplements in capsule, coffee and drink formats — weight-management, hair, detox and general wellness ranges.",
-          bestFor: "Health and wellness round-ups, with a clear note to check ingredients and consult a professional before use.",
-          tags: ["Supplements", "Wellness", "Nutrition", "Beauty"],
           products: [
             ["Green Barley Plus", "Green barley extract capsules · NutriProfits catalogue supplement", "assets/products/green-barley-plus.jpg"],
             ["Cappuccino MCT", "Coffee with MCT oil · from the weight-management range", "assets/products/cappuccino-mct.jpg"],
@@ -5464,7 +5531,6 @@
       function affiliateProgramsHtml() {
         if (activeFilter !== "All" && activeFilter !== "Shopping") return "";
         var cards = AFF_PROGRAMS.map(function (p) {
-          var tags = p.tags.map(function (t) { return "<span>" + esc(t) + "</span>"; }).join("");
           var checkedDate = p.checked || "Dec 8, 2026";
           var FB = {
             "The Lost Book of Remedies": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a1 1 0 0 0-1-1H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
@@ -5477,28 +5543,16 @@
               : '<span class="check-price">Check price at the store</span>';
             var btn = pr[3]
               ? '<a class="deal-btn" href="' + pr[3] + '" target="_blank" rel="sponsored nofollow noopener">Buy on Amazon</a>'
-              : '<span class="soon-btn">Affiliate links coming soon</span>';
+              : '<span class="soon-btn">Coming soon</span>';
             return '<article class="shop-card mini">' + media + '<div class="cbody"><h4>' + esc(pr[0]) + '</h4><p class="benefit">' + esc(pr[1]) + '</p>' + price + '<span class="aff-checked">Product checked ' + esc(checkedDate) + '</span>' + btn + '</div></article>';
           }).join("");
-          var statusHtml = p.live ? '<div class="aff-status aff-status-live"><span class="aff-dot" aria-hidden="true"></span>' + esc(p.status) + '</div>' : '<div class="aff-status"><span class="aff-dot" aria-hidden="true"></span>Affiliate links coming soon</div>';
           return '<article class="aff-block">' +
-            '<div class="aff-card-top"><span class="cat">' + esc(p.catLabel) + '</span><span class="aff-region">' + esc(p.region) + '</span></div>' +
             '<h3>' + esc(p.name) + '</h3>' +
-            '<p class="aff-desc">' + esc(p.desc) + '</p>' +
-            '<div class="aff-meta">' +
-              '<div class="aff-meta-row"><span class="aff-meta-lbl">What you will find</span><p>' + esc(p.whatYouFind) + '</p></div>' +
-              '<div class="aff-meta-row"><span class="aff-meta-lbl">Best for</span><p>' + esc(p.bestFor) + '</p></div>' +
-              '<div class="aff-tags" aria-label="Categories">' + tags + '</div>' +
-            '</div>' +
             '<div class="shop-grid">' + prods + '</div>' +
-            statusHtml +
           '</article>';
         }).join("");
-        return '<div class="sec-head"><h2>Affiliate Programmes We Use</h2><span class="idea">Partner Stores</span></div>' +
-        '<p class="sec-sub">Five programmes, five different strengths — a general marketplace, two electronics retailers, a digital-products marketplace and a health network. Each card lists real products sold through that programme. We do not print a price we have not verified: where a live price cannot be confirmed at publish time, the product says <b>Check price at the store</b> instead of showing a made-up number.</p>' +
-        '<div class="aff-disclosure-banner" role="note"><svg class="aff-disc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01" stroke-linecap="round"/></svg><p style="margin:0;"><strong>Affiliate Disclosure:</strong> We may earn a commission when you buy through links on this page. It never changes the price you pay. Amazon links below are live — the other programmes are marked Affiliate links coming soon until their accounts are approved and the real link is added. See our full <a href="#/disclosure" style="color:var(--accent);font-weight:700;">Affiliate Disclosure</a>.</p></div>' +
-        '<section class="aff-blocks" aria-label="Affiliate programmes">' + cards + '</section>' +
-        '<p class="disclosure"><b>How to read the prices:</b> \u201CCheck price at the store\u201D means the product is real and listed in that programme, but its price changes too often — sales, stock and region — to print honestly here. Product names and listings were checked on <b>Dec 8, 2026</b>. When the affiliate accounts are approved, each \u201Ccoming soon\u201D label is replaced by the real store link for that product, and only then can a commission be earned.</p>';
+        return '<div class="sec-head"><h2>Shop</h2></div>' +
+        '<section class="aff-blocks" aria-label="Shop">' + cards + '</section>' ;
       }
 
       function digitalProductsHtml() {
@@ -7661,7 +7715,7 @@
           '<h2>Reader Tools</h2>' +
           '<ul class="sitemap-list">' +
             '<li><a href="#/tools">All Reader Tools</a><span class="meta">Thirty-seven free tools, each on its own real page</span></li>' +
-            '<li><a href="#/shop">Shop — All Products</a><span class="meta">Every affiliate product pick in one place — Amazon live, other programmes coming soon</span></li>' +
+            '<li><a href="#/shop">Shop — All Products</a><span class="meta">Every product pick in one place</span></li>' +
             TOOLS.map(function (t) { return '<li><a href="' + toolPageUrl(t.slug) + '">' + esc(t.name) + '</a><span class="meta">' + esc(t.group) + ' · Free tool · Standalone page</span></li>'; }).join("") +
           '</ul>' +
           '<h2>Stories — ' + SITE_DATE + '</h2>' +
@@ -8424,6 +8478,7 @@
         }
         initTools();
         try { initDealOfDay(); } catch (e) {}
+        try { initDotdSlider(); } catch (e) {}
         initPrayer();
       }
       (function () {
