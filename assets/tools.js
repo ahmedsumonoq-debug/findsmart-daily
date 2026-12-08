@@ -1977,8 +1977,80 @@ function initPrayer() {
       }
 function defaultPlace() { return visitorTz === "Asia/Dhaka" ? PLACE_DHAKA : PLACE_NY; }
 
+/* Gift Finder data — mirrors AMAZON_DEALS in index.html.
+   Tuple: [name, benefit, image, amazonUrl, priceNow?, priceWas?].
+   Prices printed ONLY where verified (Dec 9, 2026). */
+var GF_PRODUCTS = [
+  ["Apple AirPods Pro 3", "Active Noise Cancelling, live translation and heart-rate sensing in Apple's best everyday earbuds.", "assets/products/airpods-pro-3.jpg", "https://www.amazon.com/dp/B0FQFB8FMG?tag=findsmart0f-20"],
+  ["Apple AirTag (2nd Generation)", "Clip it to keys, bags or a bike and track it from your iPhone with Precision Finding.", "assets/products/airtag.jpg", "https://www.amazon.com/dp/B0GJTFXNRX?tag=findsmart0f-20"],
+  ["Apple Watch SE 3 (GPS, 40mm)", "Health, sleep and fitness tracking in Apple's best-value smartwatch.", "assets/products/apple-watch-se-3.jpg", "https://www.amazon.com/dp/B0HJ9ZNRKT?tag=findsmart0f-20", 199, 249],
+  ["Oura Ring 5 (Silver)", "Sleep, fitness and readiness tracking from a smart ring you forget you are wearing.", "assets/products/oura-ring.jpg", "https://www.amazon.com/dp/B0GRK1N94H?tag=findsmart0f-20"],
+  ["Kindle Paperwhite (16 GB, 2024)", "A 7-inch glare-free display, a waterproof body and a battery that lasts for weeks.", "assets/products/kindle-paperwhite.jpg", "https://www.amazon.com/dp/B0CFPJYX7P?tag=findsmart0f-20"],
+  ["JBL Flip 7", "Portable, waterproof and loud — with 16 hours of playtime from one charge.", "assets/products/jbl-flip-7.jpg", "https://www.amazon.com/dp/B0DMV3BMGP?tag=findsmart0f-20"],
+  ["Owala FreeSip Water Bottle (24 oz)", "Insulated stainless steel with a leakproof lid — sip through the straw or swig.", "assets/products/owala-freesip.jpg", "https://www.amazon.com/dp/B0BZYCJK89?tag=findsmart0f-20"],
+  ["Stanley Quencher H2.0 Tumbler (40 oz)", "The 40 oz favourite with handle and straw — and it still fits a car cup holder.", "assets/products/stanley-quencher.jpg", "https://www.amazon.com/dp/B0CJZW65R3?tag=findsmart0f-20"],
+  ["LANEIGE Lip Sleeping Mask (Berry)", "The overnight lip treatment with Vitamin C and shea butter — wake up to softer lips.", "assets/products/laneige-lip-mask.jpg", "https://www.amazon.com/dp/B07XXPHQZK?tag=findsmart0f-20", 24],
+  ["GODONLIF Candle Warmer Lamp", "Flameless candle glow and scent — with a timer, dimmer and two bulbs included.", "assets/products/candle-warmer-lamp.jpg", "https://www.amazon.com/dp/B0CTJGJL2T?tag=findsmart0f-20"]
+];
+var GF_META = [
+  { who: ["her", "him", "teen", "anyone"], need: ["tech", "music", "travel"] },
+  { who: ["him", "teen", "anyone"], need: ["tech", "travel"] },
+  { who: ["her", "him", "teen", "anyone"], need: ["tech", "fitness"] },
+  { who: ["her", "him", "anyone"], need: ["fitness", "tech"] },
+  { who: ["her", "him", "anyone"], need: ["home", "tech"] },
+  { who: ["him", "teen", "anyone"], need: ["music", "travel", "home"] },
+  { who: ["her", "him", "teen", "anyone"], need: ["fitness", "travel"] },
+  { who: ["her", "teen", "anyone"], need: ["home", "travel", "fitness"] },
+  { who: ["her", "anyone"], need: ["beauty", "home"] },
+  { who: ["her", "anyone"], need: ["home", "beauty"] }
+];
+function giftCardHtml(p) {
+  var price = p[4] ? '<div class="price"><b>$' + p[4] + '</b>' + (p[5] ? '<s>$' + p[5] + '</s>' : '') + '</div>' : '<span class="check-price">Check price on Amazon</span>';
+  return '<article class="shop-card"><div class="deal-img"><img src="' + p[2] + '" alt="' + esc(p[0]) + '" loading="lazy" /></div><div class="cbody"><h4>' + esc(p[0]) + '</h4><p class="benefit">' + esc(p[1]) + '</p>' + price + '<a class="deal-btn" href="' + p[3] + '" target="_blank" rel="sponsored nofollow noopener">Buy on Amazon</a></div></article>';
+}
+function giftFinderHtml() {
+  return '<div class="tool" aria-label="Gift finder">' +
+    '<span class="cat">Gift Finder</span>' +
+    '<h3 style="margin-top:6px;">Three questions. Three perfect gifts.</h3>' +
+    '<p class="t-sub">Tell us who you are buying for and what they need — we match you with three picks from our verified Amazon product list. A price is shown only where it was verified; everything else honestly says Check price on Amazon.</p>' +
+    '<div class="tool-grid c3">' +
+      '<div><label class="t-label" for="gfWho">Who is it for?</label><select class="t-select" id="gfWho"><option value="anyone">Anyone</option><option value="her">For her</option><option value="him">For him</option><option value="teen">For a teen</option></select></div>' +
+      '<div><label class="t-label" for="gfBudget">Budget?</label><select class="t-select" id="gfBudget"><option value="any">No limit</option><option value="25">Under $25</option><option value="100">Up to $100</option><option value="250">Up to $250</option></select></div>' +
+      '<div><label class="t-label" for="gfNeed">What do they need?</label><select class="t-select" id="gfNeed"><option value="any">Surprise me</option><option value="beauty">Beauty &amp; self-care</option><option value="tech">Tech &amp; gadgets</option><option value="fitness">Health &amp; fitness</option><option value="home">Home &amp; cosy</option><option value="music">Music &amp; fun</option><option value="travel">Travel &amp; on the go</option></select></div>' +
+    '</div>' +
+    '<p style="margin:14px 0 0;"><button class="t-btn red" type="button" id="gfGo">Find my gifts</button></p>' +
+    '<div class="shop-grid gf-grid" id="gfOut" style="margin-top:16px;"></div>' +
+  '</div>';
+}
+function giftPicks(who, budget, need) {
+  var scored = GF_PRODUCTS.map(function (p, i) {
+    var m = GF_META[i], s = 0, over = false;
+    if (need !== "any") s += (m.need.indexOf(need) !== -1 ? 3 : -2);
+    if (who !== "anyone") s += (m.who.indexOf(who) !== -1 ? 2 : -1);
+    if (budget !== "any" && p[4]) { if (p[4] <= +budget) { s += 2; } else { over = true; } }
+    if (budget === "25" && !p[4]) s -= 2;
+    return { p: p, s: s, over: over, i: i };
+  });
+  scored.sort(function (a, b) { return (b.s - a.s) || (a.i - b.i); });
+  var picks = scored.filter(function (x) { return !x.over; }).slice(0, 3);
+  if (picks.length < 3) picks = picks.concat(scored.filter(function (x) { return x.over; }).slice(0, 3 - picks.length));
+  return picks.map(function (x) { return x.p; });
+}
+function initGiftFinder() {
+  var out = document.getElementById("gfOut");
+  if (!out) return;
+  function go() {
+    out.innerHTML = giftPicks(document.getElementById("gfWho").value, document.getElementById("gfBudget").value, document.getElementById("gfNeed").value).map(giftCardHtml).join("");
+  }
+  ["gfWho", "gfBudget", "gfNeed"].forEach(function (id) { var e = document.getElementById(id); if (e) e.addEventListener("change", go); });
+  var btn = document.getElementById("gfGo");
+  if (btn) btn.addEventListener("click", go);
+  go();
+}
+
 /* deal images live one level up from these pages */
 try { DEAL_ITEMS.forEach(function (it) { it[0] = "../../" + it[0]; }); } catch (e) {}
+try { GF_PRODUCTS.forEach(function (p) { p[2] = "../../" + p[2]; }); } catch (e) {}
 var GENMAP = {
  "today": todayOnlyHtml, "emergency-numbers": emergencyOnlyHtml, "daily-quiz": quizHtml,
  "prayer-times": prayerOnlyHtml, "qibla-direction": qiblaOnlyHtml, "festival-countdown": festivalHtml,
@@ -1992,7 +2064,8 @@ var GENMAP = {
  "time-zone-converter": tzHtml, "remittance-calculator": remitHtml, "loan-emi-calculator": emiHtml,
  "visa-free-countries": visaHtml, "age-calculator": ageHtml, "discount-calculator": discountHtml,
  "bmi-calculator": bmiHtml, "unit-converter": unitHtml, "password-generator": passwordHtml,
- "my-countdown": myCountdownHtml, "word-of-the-day": wordHtml
+ "my-countdown": myCountdownHtml, "word-of-the-day": wordHtml,
+ "gift-finder": giftFinderHtml
 };
 var INITMAP = {
  "today": "initToday", "emergency-numbers": "initEmergency", "daily-quiz": "initQuiz",
@@ -2007,7 +2080,8 @@ var INITMAP = {
  "remittance-calculator": "initRemit", "loan-emi-calculator": "initEmi", "visa-free-countries": "initVisa",
  "age-calculator": "initAge", "discount-calculator": "initDiscount", "bmi-calculator": "initBmi",
  "unit-converter": "initUnit", "password-generator": "initPassword", "my-countdown": "initMyCountdown",
- "word-of-the-day": "initWord"
+ "word-of-the-day": "initWord",
+ "gift-finder": "initGiftFinder"
 };
 /* ---- 3D demo scenes: each one acts out what its tool does ----
    Same scenes as the in-app hub (index.html). {medal} becomes the
