@@ -3,7 +3,7 @@
      pattern (same account as ahmed-sumon-portfolio and findsmart-store);
      if the repo is named differently, update the base in one pass. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/</loc></url>
+<url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/</loc></url>
 <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/index.html</loc></url>
 <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/index.html</loc></url>
 <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/today.html</loc></url>
@@ -43,6 +43,7 @@
 <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/password-generator.html</loc></url>
 <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/my-countdown.html</loc></url>
 <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/tools/word-of-the-day.html</loc></url>
+  <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/joshua-beats-fury-cardiff-majority-decision.html</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/openai-gpt-63-astra-persistent-mode-launch.html</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/milwaukee-mosque-targeted-attack-one-killed.html</loc><lastmod>2026-12-12</lastmod></url>
