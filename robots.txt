@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ahmedsumonoq-debug.github.io/findsmart-daily/sitemap.xml
+Sitemap: https://ahmedsumonoq-debug.github.io/findsmart-daily/sitemap-news.xml
