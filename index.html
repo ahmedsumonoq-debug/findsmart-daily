@@ -224,6 +224,20 @@
       .btn.light { background: #fff; color: var(--ink); }
       .btn.light:hover { background: #eee7d8; }
 
+      /* ---------- homepage light: latest + sections + archive ---------- */
+      .home-more { text-align:center; padding:26px 18px 30px; margin:10px 0 26px; background:var(--box); border:1px solid var(--rule); border-radius:8px; }
+      .home-more h2 { font-family:var(--serif); font-size:28px; margin:0 0 8px; }
+      .home-more p { color:var(--muted); margin:0 auto 18px; max-width:560px; }
+      .home-more .btn { min-width:min(320px,100%); font-size:16px; padding:14px 26px; }
+      .section-browse { margin:6px 0 26px; }
+      .section-browse-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; padding-top:18px; }
+      .section-card { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:16px 18px; border:1px solid var(--rule); border-radius:8px; background:#fff; text-decoration:none; color:var(--ink); }
+      .section-card:hover { border-color:var(--accent); }
+      .section-card strong { font-family:var(--serif); font-size:19px; }
+      .section-card span { color:var(--muted); font-size:13px; white-space:nowrap; }
+      @media (max-width:760px){ .section-browse-grid{grid-template-columns:1fr 1fr;} .home-more h2{font-size:24px;} }
+      @media (max-width:460px){ .section-browse-grid{grid-template-columns:1fr;} }
+
       /* ---------- article view ---------- */
       .backlink {
         display: inline-flex; align-items: center; gap: 6px;
@@ -14266,9 +14280,27 @@
         var chips = cats.map(function (c) {
           return '<button type="button" class="chip" data-filter="' + c + '" aria-pressed="' + (activeFilter === c ? "true" : "false") + '">' + c + '</button>';
         }).join("");
-        var cards = shown.length
-          ? shown.map(cardHtml).join("")
+        var HOME_LIMIT = 18;
+        var SECTION_LIMIT = 12;
+        var visible = shown.slice(0, filtered ? SECTION_LIMIT : HOME_LIMIT);
+        var cards = visible.length
+          ? visible.map(cardHtml).join("")
           : '<p class="no-results">No stories in this section today.</p>';
+        var browseCats = ["World", "Business", "Tech", "Sports", "Entertainment", "USA", "Documentary", "Media", "Shopping", "Science", "Human Interest"];
+        var sectionBrowseHtml = filtered ? "" :
+          '<section class="section-browse" aria-label="Browse news by section">' +
+            '<div class="grid-head"><h2>Browse by Section</h2><span class="meta">' + ARTICLES.length + ' stories in the archive</span></div>' +
+            '<div class="section-browse-grid">' + browseCats.map(function (c) {
+              var n = ARTICLES.filter(function (a) { return a.category === c; }).length;
+              return n ? '<a class="section-card" href="#/" data-navcat="' + c + '"><strong>' + c + '</strong><span>' + n + ' stories \u2192</span></a>' : "";
+            }).join("") + '</div>' +
+          '</section>';
+        var homeMoreHtml =
+          '<section class="home-more" aria-label="All stories archive">' +
+            '<h2>' + (filtered ? 'More ' + esc(activeFilter) + ' stories' : 'Looking for older news?') + '</h2>' +
+            '<p>Showing the latest ' + visible.length + ' of ' + shown.length + (filtered ? ' ' + esc(activeFilter) : '') + ' stories here. Every FindsMart Daily story is kept in one clean archive, newest first.</p>' +
+            '<a class="btn" href="articles/">View All ' + ARTICLES.length + ' Stories \u2192</a>' +
+          '</section>';
         var also = ALSO_TRENDING.map(function (t) {
           return '<li>' + esc(t.line) + '<span class="src">Source: <a href="' + t.sourceUrl + '" target="_blank" rel="noopener">' + esc(t.sourceName) + '</a></span></li>';
         }).join("");
@@ -14368,8 +14400,9 @@
           '<div class="ent-tags">' + SECTION_SEO[activeFilter].tags.map(function (t) { return '<span>' + esc(t) + '</span>'; }).join("") + '</div>' +
         '</section>' : '') +
 
-        '<div class="grid-head"><h2>' + (filtered ? esc(activeFilter) : 'Latest Stories') + '</h2><span class="meta">' + (filtered ? 'Showing ' + esc(activeFilter) + ' \u2014 ' + shown.length + (shown.length === 1 ? ' story' : ' stories') : shown.length + ' of ' + ARTICLES.length + ' stories') + '</span></div>' +
+        '<div class="grid-head"><h2>' + (filtered ? esc(activeFilter) : 'Latest Stories') + '</h2><span class="meta">Showing ' + visible.length + ' of ' + shown.length + ' stories</span></div>' +
         '<section class="grid" aria-label="Latest stories">' + cards + '</section>' +
+        sectionBrowseHtml + homeMoreHtml +
 
         /* Reader Tools live BELOW the latest news, as the owner asked. */
         (filtered ? "" : toolsHubHtml()) +
