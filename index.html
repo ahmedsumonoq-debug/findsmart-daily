@@ -1797,7 +1797,56 @@
         .wx-title::before { animation: none; }
         .wx-slot { transition: none; }
       }
-    </style>
+
+      /* ============ PREMIUM LUXURY LAYER (Dec 21, step-by-step) ============
+         Inspired by the 5 tools Boss shared, implemented natively (no CDN,
+         no extra request, no speed cost):
+         Anime.js -> staggered reveal | Motion.dev -> spring-like easing
+         Kokonut UI -> gradient-border / shine cards | Bklit/Manus -> not used
+         (dashboard/generator, does not fit a news front page). */
+      :root{ --gold:#c9a227; --gold-soft:rgba(201,162,39,.45); --spring:cubic-bezier(.22,1.36,.36,1); }
+      .masthead .brand{ letter-spacing:-.02em; }
+      .mast-rule{ border-top:1px solid var(--gold-soft); box-shadow:0 3px 0 -2px var(--rule-dark); }
+      .grid-head{ border-bottom:1px solid var(--rule); position:relative; padding-bottom:10px; }
+      .grid-head::after{ content:""; position:absolute; left:0; bottom:-1px; width:72px; height:3px; border-radius:3px; background:linear-gradient(90deg,var(--accent),var(--gold)); }
+      .grid-head h2{ letter-spacing:-.01em; }
+      .ticker .t-label{ color:#e9c766; letter-spacing:.16em; }
+      .card{ position:relative; overflow:hidden; transition:transform .45s var(--spring),box-shadow .45s ease,border-color .3s ease; }
+      .card::before{ content:""; position:absolute; inset:0 0 auto 0; height:3px; background:linear-gradient(90deg,var(--accent),var(--gold),transparent); opacity:0; transition:opacity .35s ease; pointer-events:none; }
+      .card figure{ overflow:hidden; }
+      .card figure img{ transition:transform .8s cubic-bezier(.22,.61,.21,1); }
+      .section-card{ position:relative; overflow:hidden; background:var(--glass-bg); transition:transform .45s var(--spring),border-color .3s ease,box-shadow .45s ease; }
+      .section-card::after{ content:""; position:absolute; inset:auto 0 0 0; height:2px; background:linear-gradient(90deg,var(--gold),transparent); opacity:.55; }
+      .btn{ position:relative; overflow:hidden; transition:transform .35s var(--spring),background .25s ease,box-shadow .35s ease; box-shadow:0 8px 22px rgba(158,27,27,.22); }
+      .chip{ transition:transform .35s var(--spring),background .25s ease,color .25s ease,border-color .25s ease; }
+      @media (hover:hover){
+        .card:hover{ transform:translateY(-5px); border-color:var(--gold-soft); box-shadow:0 22px 44px rgba(25,23,19,.14); }
+        .card:hover::before{ opacity:1; }
+        .card:hover figure img{ transform:scale(1.045); }
+        .section-card:hover{ transform:translateY(-3px); border-color:var(--gold-soft); box-shadow:0 16px 34px rgba(25,23,19,.12); }
+        .btn:hover{ transform:translateY(-2px); box-shadow:0 14px 30px rgba(158,27,27,.28); }
+        .chip:hover{ transform:translateY(-1px); }
+      }
+      /* Reveal state is added by JS only: no-JS / old browser = fully visible. */
+      .lux-reveal{ opacity:0; transform:translateY(16px); }
+      .lux-reveal.lux-in{ opacity:1; transform:none; transition:opacity .65s ease,transform .65s var(--spring); }
+      @media (prefers-reduced-motion:reduce){
+        .card,.section-card,.btn,.chip,.card figure img{ transition:none; }
+        .card:hover,.section-card:hover,.btn:hover,.chip:hover{ transform:none; }
+        .card:hover figure img{ transform:none; }
+        .lux-reveal{ opacity:1; transform:none; }
+      }
+    
+/* Polish-2 (Dec21): Kokonut/Motion idea native, 0 CDN */
+::selection{background:#c9a227;color:#111}
+:focus-visible{outline:3px solid #c9a227;outline-offset:3px;border-radius:4px}
+.card img,.hero img{aspect-ratio:16/10;object-fit:cover}
+.ticker:hover .ticker-track,.ticker:focus-within .ticker-track{animation-play-state:paused}
+#to-top{position:fixed;right:16px;bottom:16px;z-index:60;width:48px;height:48px;border-radius:50%;border:1px solid #c9a227;background:#111;color:#f5d76e;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .3s,transform .3s cubic-bezier(.22,1.36,.36,1);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+#to-top.show{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:640px){#to-top{right:12px;bottom:12px;width:52px;height:52px} a,button{min-height:44px}}
+@media(prefers-reduced-motion:reduce){#to-top{transition:none}}
+</style>
     <link rel="alternate" type="application/rss+xml" title="FindsMart Daily RSS" href="https://ahmedsumonoq-debug.github.io/findsmart-daily/feed.xml">
   <!-- seo-ayan-dec19 -->
 <link rel="canonical" href="https://ahmedsumonoq-debug.github.io/findsmart-daily/">
@@ -11075,11 +11124,7 @@
         document.getElementById("og-title").setAttribute("content", title);
         document.getElementById("og-desc").setAttribute("content", desc);
       }
-      function setKeywords(a) {
-
-        if (!el) return;
-        el.setAttribute("content", (a && a.keywords && a.keywords.length) ? a.keywords.join(", ") : "trending news today, latest news headlines, world news, sports news, tech news, AI news, most searched 2026, Google Year in Search 2026, Abu Dhabi Grand Prix, IPL 2027 auction, CES 2027, Avengers Doomsday, Dune Part Three, Bollywood upcoming movies, January 2027 events");
-      }
+      function setKeywords(a) { /* meta keywords removed (SEO): no-op, kept for callers */ }
       function setJsonLd(obj) {
         document.getElementById("jsonld").textContent = JSON.stringify(obj, null, 2);
       }
@@ -15396,6 +15441,25 @@
         }
       })();
     </script>
+    <script>
+      /* Premium staggered reveal (Anime.js-style, native). Transform/opacity
+         only, capped stagger, respects reduced-motion, never hides content
+         if IntersectionObserver is missing. */
+      (function(){
+        if(!('IntersectionObserver' in window)) return;
+        if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var io=new IntersectionObserver(function(es){
+          es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('lux-in'); io.unobserve(e.target); } });
+        },{rootMargin:'0px 0px -6% 0px',threshold:.08});
+        function arm(root){
+          var els=(root||document).querySelectorAll('.card:not(.lux-reveal),.section-card:not(.lux-reveal),.grid-head:not(.lux-reveal)');
+          els.forEach(function(el,i){ el.classList.add('lux-reveal'); el.style.transitionDelay=(Math.min(i%6,5)*55)+'ms'; io.observe(el); });
+        }
+        arm(document);
+        var app=document.getElementById('app')||document.body;
+        new MutationObserver(function(){ arm(app); }).observe(app,{childList:true,subtree:false});
+      })();
+    </script>
   <!-- seo-static-latest:start -->
 <nav id="seo-static-latest" aria-label="Latest stories" style="max-width:1100px;margin:0 auto;padding:28px 20px 40px;font-family:Georgia,serif">
   <h2 style="font-size:22px;margin:0 0 12px">Latest stories</h2>
@@ -15428,5 +15492,7 @@
   <p style="margin:16px 0 0"><a href="articles/">All 275 stories</a></p>
 </nav>
 <!-- seo-static-latest:end -->
+<button id="to-top" type="button" aria-label="Back to top">↑</button>
+<script>(function(){var b=document.getElementById('to-top');if(!b)return;addEventListener('scroll',function(){b.classList.toggle('show',scrollY>700)},{passive:true});b.onclick=function(){scrollTo({top:0,behavior:'smooth'})};})();</script>
 </body>
 </html>
