@@ -2,6 +2,158 @@
 var ARTICLES = [
 {
   "body": [
+    "A Sheikh Hasina return between December 25 and 27 is now being prepared for on the ground, after several senior Awami League leaders booked flights from Kolkata to Dhaka, the Telegraph India reported on Tuesday, December 22. Copies of 10 flight tickets accessed by PTI show former ministers Asaduzzaman Khan and Jahangir Kabir Nanak among those booked on IndiGo flight 6E1105, scheduled to leave Kolkata at 11.55 a.m. and reach Dhaka at 1.45 p.m. on December 27.",
+    "Other former lawmakers named in the booking documents include AFM Bahauddin Nasim and SM Kamal Hossain. One Awami League leader told PTI the bookings followed Hasina's announcement, saying the party's leader had said she was going back and they had made preparations to return by flight. Another said the deteriorating situation in Bangladesh made it imperative to stand by their countrymen and party leadership. Asked how they could book when Dhaka had reportedly cancelled several leaders' passports, a leader said there was no bar on booking because they still held their passports and numbers.",
+    "Hasina, 79, was ousted on August 5, 2024, after a student-led uprising ended her 15-year rule and forced her to flee to India. In November 2025 a special tribunal in Bangladesh sentenced her to death in absentia over the crackdown on protesters. She first planned to return on December 16, Victory Day, then deferred to an unspecified date between December 16 and 31, before the Awami League's official X account announced the December 25 to 27 window.",
+    "The announcement lands amid renewed violence, security deployments and a crackdown on Awami League supporters. The party has called a five-day nationwide lockdown from December 20 to 24 over deaths of supporters in recent clashes, interim authorities have deployed 135 platoons of Border Guard Bangladesh personnel across 11 districts, and Dhaka has sought Hasina's extradition from India, with New Delhi saying the request is being examined through the legal process. India on Tuesday urged all parties to eschew violence and preserve democratic space. Whether the December 27 flight actually lands with those leaders aboard is now the test of how real this return is."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. Senior Awami League leaders have booked a December 27 Kolkata to Dhaka flight.",
+  "category": "World",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "Sheikh Hasina return window is December 25 to 27, and senior Awami League leaders have booked a December 27 Kolkata to Dhaka flight, PTI documents show.",
+  "headline": "Sheikh Hasina return: Awami League leaders book December 27 Dhaka flight",
+  "img": "assets/hero-sheikh-hasina-return-awami-league-flights.webp",
+  "imgAlt": "Travellers with suitcases in an airport departure hall watching a plane take off at dawn",
+  "keywords": [
+    "Sheikh Hasina return December 25 27 2026",
+    "Awami League leaders book Kolkata Dhaka flight December 27",
+    "Asaduzzaman Khan Jahangir Kabir Nanak IndiGo 6E1105",
+    "Bangladesh 135 BGB platoons Hasina return security"
+  ],
+  "mainKeyword": "Sheikh Hasina return",
+  "slug": "sheikh-hasina-return-awami-league-leaders-book-dhaka-flights",
+  "sourceName": "Telegraph India — Hasina's return announcement prompts senior Awami League leaders to book Kolkata-Dhaka flights, December 22, 2026",
+  "sourceUrl": "https://www.telegraphindia.com/west-bengal/kolkata/hasinas-return-announcement-prompts-senior-awami-league-leaders-to-book-kolkata-dhaka-flights/cid/2195627",
+  "sourceNote": "Telegraph India Dec 22 2026 17:37 IST: senior Awami League leaders incl Asaduzzaman Khan, Jahangir Kabir Nanak booked Kolkata-Dhaka; 10 tickets accessed by PTI, IndiGo 6E1105 Dec 27 11:55-13:45; AFM Bahauddin Nasim, SM Kamal Hossain also booked; leaders fled after Aug 5 2024 uprising; quotes on return preparations, passport numbers; Hasina 79, 15-year rule, Nov 2025 death sentence in absentia; return Dec 25-27 via party X, first planned Dec 16 Victory Day then Dec 16-31; party lockdown Dec 20-24; 135 BGB platoons 11 districts; extradition sought, India examining; India urges eschew violence, Randhir Jaiswal, Gopalganj/Madaripur firing deaths.",
+  "tags": [
+    "SheikhHasina",
+    "Bangladesh",
+    "AwamiLeague",
+    "WorldNews"
+  ],
+  "take": [
+    "The return talk now has flight tickets attached: a named December 27 Kolkata to Dhaka booking for senior exiled leaders.",
+    "Watch December 25 to 27 closely: whether Hasina travels, whether the leaders board, and how Dhaka's security deployment responds."
+  ]
+},
+{
+  "body": [
+    "OpenAI GPT-Ada is the first model in Voyager, a new program OpenAI introduced to give select companies and research organisations early access to advanced AI capabilities and help them develop new ones, The Daily Star reported on Tuesday, December 22. Voyager starts with a small group of partners rather than the general public, and how OpenAI works with each partner depends on the specific problem: some partners use the models directly, while in other cases OpenAI researchers run experiments on their behalf.",
+    "GPT-Ada is named after 19th-century mathematician Ada Lovelace. OpenAI says it will also be available more broadly through Codex, the OpenAI API and partner platforms, and that it has already proved useful internally, including a JavaScript engine a single engineer used it to build in two days, now in internal use and being prepared for production. In a separate software test, a fleet of around 70 GPT-Ada agents wrote more than 375,000 lines of code for a custom JavaScript engine in two days from minimal guidance.",
+    "The headline results are in hardware. OpenAI says GPT-Ada designed a complex 64-bit RISC-V CPU core from scratch, with 90% of its designs outperforming a reference core on every tested workload. In GPU optimisation, a team using it raised processing speed for one of OpenAI's own models by more than 30%, and in a test on a rival model the optimisations could cut a $100 million hardware bill to as little as $28 million, a figure OpenAI says SemiAnalysis validated. The model also built a fully editable 3D driving scene, outperformed earlier models at controlling robots across 50 real and simulated tasks, helped Mazda cut simulated car drag by 9.3%, and reduced forecasting error by 14.5% across 824 test questions.",
+    "The capability comes with the highest warning labels OpenAI uses. GPT-Ada meets the critical threshold for cybersecurity risk and the high thresholds for biological, chemical and AI self-improvement capabilities under OpenAI's Preparedness Framework, after full safety and alignment testing including independent third parties. OpenAI says robotics work in particular will need higher safety standards as it moves into the physical world, and plans to expand Voyager with new models over time before bringing many capabilities to the public."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. GPT-Ada designed a 64-bit RISC-V CPU core from scratch in OpenAI tests.",
+  "category": "Tech",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "OpenAI GPT-Ada leads the new Voyager partner program, designing a 64-bit RISC-V core and cutting a $100 million hardware bill to $28 million in tests.",
+  "headline": "OpenAI GPT-Ada launches in Voyager after designing its own RISC-V chip",
+  "img": "assets/hero-openai-gpt-ada-voyager-chip-design.webp",
+  "imgAlt": "A glowing processor chip on a circuit board in a dark AI research lab",
+  "keywords": [
+    "OpenAI GPT-Ada Voyager December 22 2026",
+    "GPT-Ada RISC-V CPU core 90 percent reference",
+    "OpenAI Voyager partner program Codex API",
+    "GPT-Ada critical cybersecurity threshold Preparedness"
+  ],
+  "mainKeyword": "OpenAI GPT-Ada",
+  "slug": "openai-gpt-ada-voyager-chip-design-risc-v",
+  "sourceName": "The Daily Star — OpenAI launches Voyager, an AI program for select partners, December 22, 2026",
+  "sourceUrl": "https://www.thedailystar.net/news/technology/news/openai-launches-voyager-ai-program-select-partners-4366931",
+  "sourceNote": "Daily Star Dec 22 2026 updated 14:43: Voyager select companies/research orgs early access, small group, partners direct or OpenAI researchers run experiments; GPT-Ada named Ada Lovelace, broader via Codex/API/partner platforms, single engineer JavaScript engine two days internal/production prep; 64-bit RISC-V core from scratch 90% designs beat reference every workload; GPU speed +30% own model, rival model $100m to $28m SemiAnalysis validated; 3D driving scene physics camera audio, animated film to playable game; robotics 50 tasks unseen objects; Mazda drag -9.3%, circuit board benchmark highest; forecasting 824 questions error -14.5%; 70 agents 375,000 lines JavaScript engine two days; safety full testing third parties, critical cybersecurity, high biological/chemical/self-improvement, robotics higher standards; expand Voyager, public later.",
+  "tags": [
+    "OpenAI",
+    "GPTAda",
+    "ArtificialIntelligence",
+    "TechNews"
+  ],
+  "take": [
+    "GPT-Ada is being sold on engineering proof, not chat: a working chip design, cheaper GPU runs and a 375,000-line engine built in two days.",
+    "Watch who gets Voyager access and how the critical cybersecurity rating shapes what partners are allowed to build."
+  ]
+},
+{
+  "body": [
+    "Neymar Santos contract talks are over: the Brazilian club announced on Monday, December 21, that Neymar has extended his deal through December 2027, keeping the forward at his boyhood team for their return to the Copa Libertadores, Channel NewsAsia reported. His previous deal was due to expire at the end of this year, so the extension settles the 34-year-old's future for another full season.",
+    "Neymar rejoined Santos in January 2025 after spells with Barcelona, Paris St Germain and Saudi Arabian side Al-Hilal. Brazil's all-time leading scorer has found the net 162 times in 291 appearances across his two spells with Santos, making him the ninth-highest scorer in the club's history, Santos said. He also recorded 22 goal contributions in 33 matches in 2026, numbers that show he remains the centre of the team rather than a ceremonial signing.",
+    "Santos secured their Copa Libertadores place by finishing seventh in the Brazilian Serie A season. South America's top club competition is the prize the extension is built around: Santos face Chile's Everton in the second qualifying round in February, with a place in the group stage at stake. Keeping Neymar through December 2027 means he leads that campaign from the qualifiers onward instead of leaving mid-project.",
+    "For Santos, the deal turns a homecoming into a plan. A seventh-place league finish becomes a continental campaign with the club's most famous modern player still wearing the shirt, and every Libertadores night now carries his name. The February qualifier against Everton is the first test of whether this second spell can add a trophy chapter to the scoring record."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. Neymar stays at Santos through December 2027 for the Libertadores return.",
+  "category": "Sports",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "Neymar Santos contract extended through December 2027, keeping the 34-year-old at his boyhood club for the Copa Libertadores return in February.",
+  "headline": "Neymar Santos contract extended through 2027 for Libertadores return",
+  "img": "assets/hero-neymar-santos-contract-extension-2027.webp",
+  "imgAlt": "A footballer in a plain white kit celebrating with arms raised in a packed Brazilian stadium",
+  "keywords": [
+    "Neymar Santos contract extension December 2027",
+    "Neymar stays Santos Copa Libertadores 2027",
+    "Neymar 162 goals 291 Santos appearances",
+    "Santos Everton Libertadores qualifying February"
+  ],
+  "mainKeyword": "Neymar Santos contract",
+  "slug": "neymar-santos-contract-extension-2027-libertadores",
+  "sourceName": "Channel NewsAsia — Neymar extends Santos contract through 2027, December 22, 2026",
+  "sourceUrl": "https://www.channelnewsasia.com/sport/neymar-extends-santos-contract-through-2027-6730916",
+  "sourceNote": "CNA published Dec 22 2026 08:38 SGT, dateline Dec 21: Neymar extended Santos through Dec 2027, club said Monday, boyhood team, Copa Libertadores return; age 34, rejoined Jan 2025 after Barcelona/PSG/Al-Hilal, previous deal expiring end of year; Brazil all-time leading scorer, 162 goals 291 appearances two spells, ninth-highest Santos scorer, 22 goal contributions 33 matches 2026; Santos seventh Serie A, Libertadores place, face Chile Everton second qualifying round February, group stage at stake.",
+  "tags": [
+    "Neymar",
+    "Santos",
+    "Football",
+    "SportsNews"
+  ],
+  "take": [
+    "Santos have locked their icon in for the whole Libertadores project, not just the homecoming season.",
+    "Watch the February qualifier against Chile's Everton: group stage or an early exit decides how big 2027 can be."
+  ]
+},
+{
+  "body": [
+    "SpaceX shares worth roughly $2.8 billion began landing in the investment accounts of 9.2 million American children on Monday, December 21, as Elon Musk and SpaceX started depositing stock into Trump Accounts and President Donald Trump urged more families to claim them, Channel NewsAsia reported. SpaceX pledged last month to donate one share to every Trump Account, with Musk personally matching it, and the two shares together were worth about $304 in Monday midday trading.",
+    "At that price, the pledge could exceed $20 billion if all eligible accounts are claimed. The tax-advantaged accounts are designed to help American children under 18 build wealth through stock market investments: children born between 2025 and 2028 qualify for a one-time $1,000 federal contribution, while families can contribute up to $5,000 a year. In a regulatory filing on Monday, Musk disclosed he had gifted 10 million SpaceX shares worth about $1.5 billion at the December 18 closing price, and he said additional shares will be distributed monthly as more parents activate accounts.",
+    "The catch is take-up. Nearly six months after launch, most of the more than 70 million accounts remain unclaimed, White House figures show, with some parents unaware of the program, others worried about losing government benefits, and some reluctant to sign up for an initiative bearing Trump's name. Unlike Michael and Susan Dell's $6.25 billion contribution, which is invested whether or not parents activate accounts, the Musk and SpaceX donations only arrive once families claim them. More than $13 billion has been deposited into the accounts to date, IRS CEO Frank Bisignano said.",
+    "Trump made the pitch at a Mar-a-Lago roundtable with Treasury Secretary Scott Bessent and Senator Ted Cruz, urging every parent to claim their child's account. Uber, Fannie Mae and Freddie Mac announced plans to match the government's $1,000 contribution for eligible children, and Robinhood chief executive Vlad Tenev said parents could claim in under five minutes with no paperwork or fees. The next number to watch is simple: how fast the 9.2 million claimed accounts climb toward 70 million."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. Two SpaceX shares, worth about $304, landed in 9.2 million Trump Accounts.",
+  "category": "Business",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "SpaceX shares worth $2.8 billion landed in 9.2 million Trump Accounts on Monday, about $304 per child, while most of 70 million accounts stay unclaimed.",
+  "headline": "SpaceX shares land in 9.2 million Trump Accounts worth $304 per child",
+  "img": "assets/hero-spacex-shares-trump-accounts-children.webp",
+  "imgAlt": "Families with children watching a white rocket launch from a coastal pad at sunset",
+  "keywords": [
+    "SpaceX shares Trump Accounts 9.2 million children",
+    "Elon Musk SpaceX stock donation $2.8 billion December 21 2026",
+    "Trump Accounts $1000 children born 2025 2028",
+    "70 million Trump Accounts unclaimed White House"
+  ],
+  "mainKeyword": "SpaceX shares",
+  "slug": "spacex-shares-trump-accounts-92-million-children",
+  "sourceName": "Channel NewsAsia — Musk, SpaceX begin distributing shares to millions of children in US, December 22, 2026",
+  "sourceUrl": "https://www.channelnewsasia.com/business/musk-spacex-begin-distributing-shares-millions-children-in-us-6730706",
+  "sourceNote": "CNA Dec 22 2026, Palm Beach Dec 21: Musk/SpaceX depositing shares ~$2.8bn into 9.2m American children Monday, Trump urged claim; SpaceX one share every Trump Account, Musk matching, two shares ~$304 midday Monday, pledge could exceed $20bn if all claimed; tax-advantaged under-18, born 2025-2028 one-time $1,000 federal, families up to $5,000/year; most of 70m+ accounts unclaimed, unaware/benefits/name reluctance; Mar-a-Lago roundtable Bessent/Cruz; Bisignano $13bn+ deposited; Musk filing gifted 10m shares ~$1.5bn Dec 18 close, monthly distributions as activate; Dells $6.25bn $250 x 25m, 90% unclaimed late last month, Dell invested regardless, Musk/SpaceX contingent on claim; Uber/Fannie/Freddie match $1,000, Robinhood Tenev claim under five minutes no paperwork/fees.",
+  "tags": [
+    "SpaceX",
+    "ElonMusk",
+    "TrumpAccounts",
+    "BusinessNews"
+  ],
+  "take": [
+    "Millions of American children just became SpaceX shareholders, but the bigger story is the tens of millions of accounts nobody has claimed.",
+    "Watch the monthly distributions: each new claimed account triggers more shares, and the $20 billion pledge only lands if families sign up."
+  ]
+},
+{
+  "body": [
     "A Kuwait missile attack early on Tuesday, December 22, put the Gulf state on alert after its army said air defences were responding to hostile missile and drone threats, while Iran's Revolutionary Guards claimed they had struck a United States Patriot missile defence system at Ali Al Salem Air Base. Sirens sounded across the country, and Kuwait's army did not identify the source of the threats or give details on damage or casualties.",
     "The Islamic Revolutionary Guard Corps said its aerospace force used surface-to-surface missiles against the Patriot system after identifying what it called the source of the aggression. Tehran said the strike was a response to a violation of Iranian airspace and a failed American military operation against sites in the Jask region of southern Iran. Those claims have not been independently confirmed in the reports published on Tuesday morning.",
     "Kuwait hosts several US military bases and has been pulled repeatedly into the wider conflict that began with US-Israeli strikes on Iran in late February. Kuwait called previous Iranian attacks a dangerous escalation after strikes on Kuwait and Bahrain increased in November, and a drone attack in late November killed two Italian nationals in the country. Kuwait blamed Iran for that attack and summoned its ambassador, while Tehran denied involvement.",
