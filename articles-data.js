@@ -2,6 +2,158 @@
 var ARTICLES = [
 {
   "body": [
+    "A Kuwait missile attack early on Tuesday, December 22, put the Gulf state on alert after its army said air defences were responding to hostile missile and drone threats, while Iran's Revolutionary Guards claimed they had struck a United States Patriot missile defence system at Ali Al Salem Air Base. Sirens sounded across the country, and Kuwait's army did not identify the source of the threats or give details on damage or casualties.",
+    "The Islamic Revolutionary Guard Corps said its aerospace force used surface-to-surface missiles against the Patriot system after identifying what it called the source of the aggression. Tehran said the strike was a response to a violation of Iranian airspace and a failed American military operation against sites in the Jask region of southern Iran. Those claims have not been independently confirmed in the reports published on Tuesday morning.",
+    "Kuwait hosts several US military bases and has been pulled repeatedly into the wider conflict that began with US-Israeli strikes on Iran in late February. Kuwait called previous Iranian attacks a dangerous escalation after strikes on Kuwait and Bahrain increased in November, and a drone attack in late November killed two Italian nationals in the country. Kuwait blamed Iran for that attack and summoned its ambassador, while Tehran denied involvement.",
+    "Tuesday's exchange matters because it again targets air defence itself, not only the bases it protects. If a Patriot battery was hit, the risk to US facilities and to Kuwaiti cities rises; if it intercepted the incoming fire, Iran has still shown it is willing to strike inside a Gulf state hosting American forces. The next confirmed detail on damage, casualties and any US response will decide whether this stays a single retaliatory salvo or opens a wider round."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. Kuwait said its air defences responded early on Tuesday, December 22.",
+  "category": "World",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "Kuwait missile attack alert: Iran's Guards say they struck a US Patriot system at Ali Al Salem, while Kuwait reports hostile missile and drone threats.",
+  "headline": "Kuwait missile attack: Iran says it struck US Patriot system at Ali Al Salem",
+  "img": "assets/hero-kuwait-missile-attack-iran-patriot.webp",
+  "imgAlt": "Air defence radar and missile launchers at dawn with interceptor trails over a Gulf skyline",
+  "keywords": [
+    "Kuwait missile attack December 22 2026 Iran",
+    "Iran strikes US Patriot Ali Al Salem Kuwait",
+    "Kuwait air defences hostile missile drone threats",
+    "IRGC Jask retaliation Kuwait base"
+  ],
+  "mainKeyword": "Kuwait missile attack",
+  "slug": "kuwait-missile-attack-iran-patriot-ali-al-salem",
+  "sourceName": "The Hindu — Kuwait intercepts missile attack as Iran's Guards say targeted U.S. Patriot system, December 22, 2026",
+  "sourceNote": "The Hindu Dec 22 2026 08:55 IST: Kuwait targeted by missile and drone attack Tuesday; army on X said air defences responding to hostile missile and drone threats; IRGC said it targeted Patriot at Ali Al-Salem with surface-to-surface missiles, response to violation of Iranian airspace and failed US aggression near Jask; Kuwait previously called Iranian attacks dangerous escalation, November strikes on Kuwait/Bahrain, late-November drone killed two Italians, Kuwait blamed Iran and summoned ambassador, Tehran denied; conflict began US-Israeli strikes late February. Times of Israel Dec 22 adds sirens nationwide, army gave no source/damage/casualty details.",
+  "sourceUrl": "https://www.thehindu.com/news/international/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-system/article71843746.ece",
+  "tags": [
+    "Kuwait",
+    "Iran",
+    "Patriot",
+    "WorldNews"
+  ],
+  "take": [
+    "Iran says it aimed at the shield itself, a US Patriot battery in Kuwait, which raises the stakes for every American base in the Gulf.",
+    "Watch for confirmed damage and casualty details and any US response; neither Kuwait nor Washington had given them in Tuesday morning reports."
+  ]
+},
+{
+  "body": [
+    "Claude Opus 5.6 arrived on Monday, December 21, alongside Claude Sonnet 5.6, as Anthropic rolled out its latest models for coding, analysis and design on all platforms. The headline addition is Claude 3D Builds, a new artifact type that lets users describe an object and have Claude build a 3D model they can refine and export.",
+    "Anthropic calls Opus 5.6 a substantial improvement over Opus 5.5, saying it is more conscientious and more intelligent, with better vision and spatial awareness. The company lists gains in coding, checking work, building simulations and visualisations, front-end web work, reading dense charts and documents, creating 3D models, creating images and videos by writing software, and computer use. Sonnet 5.6 is described as offering greatly improved intelligence over Sonnet 5.5 and becomes the new default model for free users, while both models are available on all paid plans and rolling out on Claude Duet.",
+    "Prices did not move. For developers, Opus 5.6 costs $4 per million input tokens and $20 per million output tokens, and Sonnet 5.6 costs $2 input and $10 output, the same rates as their predecessors. Anthropic is also increasing usage limits by up to two times through the holidays, from December 21 to January 3, for eligible Pro, Max, Ultra, Team and seat-based Enterprise plans, with extra guest passes for Max and Ultra subscribers.",
+    "The launch comes with unusually strict guardrails. Both models carry conservative safeguards against misuse in biology, cybersecurity and cryptography, and Opus 5.6 adds safeguards against research into pretraining large language models, so some queries may be redirected to older models. Anthropic says it knows valuable work may be affected and would rather start too strict and narrow the safeguards over time than risk harm from misuse — a trade-off researchers in those fields will feel immediately."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. Claude 3D Builds turns a description into a refinable 3D model.",
+  "category": "Tech",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "Claude Opus 5.6 and Sonnet 5.6 are live at unchanged prices, with a new 3D Builds tool, free-plan default switch and stricter safeguards.",
+  "headline": "Claude Opus 5.6 and Sonnet 5.6 launch with 3D design tool at same price",
+  "img": "assets/hero-claude-opus-5-6-sonnet-5-6-3d-builds.webp",
+  "imgAlt": "A laptop showing a glowing abstract 3D model being designed beside blurred code",
+  "keywords": [
+    "Claude Opus 5.6 Sonnet 5.6 release December 21 2026",
+    "Anthropic Claude 3D Builds artifact",
+    "Claude Opus 5.6 price 4 20 Sonnet 2 10",
+    "Claude safeguards biology cybersecurity cryptography pretraining"
+  ],
+  "mainKeyword": "Claude Opus 5.6",
+  "slug": "claude-opus-5-6-sonnet-5-6-anthropic-3d-builds",
+  "sourceName": "MacRumors — Anthropic's New Claude Models Can Design 3D Objects, December 21, 2026",
+  "sourceNote": "MacRumors Dec 21 2026 12:34pm PST: Anthropic announced Opus 5.6 and Sonnet 5.6 for coding/analysis/design; Opus substantial improvement over 5.5, more conscientious/intelligent, vision/spatial; gains coding, checking, simulations, front-end, dense charts/documents, 3D models, images/videos via software, computer use, biological research; Sonnet greatly improved; conservative safeguards biology/cybersecurity/cryptography, Opus also LLM pretraining, redirects to older models, start too strict; Claude 3D Builds describe/refine/export; all platforms, rolling out Duet, paid plans, Sonnet free default; prices unchanged Opus $4/$20, Sonnet $2/$10 per million tokens; usage limits up to 2x Dec 21-Jan 3 eligible Pro/Max/Ultra/Team/seat Enterprise, Max/Ultra guest passes.",
+  "sourceUrl": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "ArtificialIntelligence",
+    "TechNews"
+  ],
+  "take": [
+    "Same price, stronger models and a 3D design tool make this an easy upgrade for most users, especially with Sonnet 5.6 now free by default.",
+    "Watch how often the conservative safeguards redirect legitimate biology, security and cryptography work, and how fast Anthropic narrows them."
+  ]
+},
+{
+  "body": [
+    "Roberto Martinez USA coach is official: U.S. Soccer announced on Monday, December 21, that the former Belgium and Portugal manager will lead the United States men's national team through the 2030 FIFA World Cup. Martinez, 53, plans to move to Atlanta next year and work from U.S. Soccer's Arthur M. Blank National Training Center, succeeding Mauricio Pochettino, who stepped down in November.",
+    "His record is the reason for the hire. Martinez led Belgium to the No. 1 FIFA ranking and third place at the 2018 World Cup, Belgium's best-ever result, and stayed at No. 1 for three straight years as the winningest coach in the programme's history. He then took Portugal in January 2023, won all 10 Euro 2024 qualifiers, and guided them to the 2025 UEFA Nations League title, beating second-ranked Spain in the final. At club level he won the 2013 FA Cup with Wigan Athletic against Manchester City and set a club-record 72 Premier League points in his first Everton season.",
+    "U.S. Soccer is buying more than a match-day coach. Martinez will work with Olympic coach Steve Cherundolo and other national team staff ahead of the 2027 Concacaf Nations League, the 2027 Gold Cup, the 2027 Under-20 World Cup and the 2028 Los Angeles Olympics, and alongside women's coach Emma Hayes on growing the game and building pathways from grassroots to senior team. In Belgium he combined the head coach job with technical director duties from 2018, oversaw the Tubize training centre renovation and launched a coaching education programme for players.",
+    "Martinez said he was incredibly excited and grateful, called the player pool already incredible, and said his family looked forward to moving to Atlanta and making the United States home. Chief executive JT Batson said the ambition is to win major tournaments and that Martinez knows what it takes to compete and win at that level. His first test is expected in March, a Concacaf Nations League semi-final against rivals Mexico, and that match will show quickly whether his attacking, possession-based style fits this squad."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. Martinez will be based at the national training centre near Atlanta.",
+  "category": "Sports",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "Roberto Martinez USA coach through the 2030 World Cup: the Belgium and Portugal boss succeeds Pochettino and will move to Atlanta next year.",
+  "headline": "Roberto Martinez USA coach through 2030 World Cup as Pochettino successor",
+  "img": "assets/hero-roberto-martinez-usa-coach-2030.webp",
+  "imgAlt": "A football coach seen from behind watching players train in a packed American stadium at dusk",
+  "keywords": [
+    "Roberto Martinez USA coach December 21 2026",
+    "USMNT head coach 2030 World Cup Martinez",
+    "Martinez succeeds Pochettino US Soccer Atlanta",
+    "Roberto Martinez Belgium Portugal Nations League record"
+  ],
+  "mainKeyword": "Roberto Martinez USA",
+  "slug": "roberto-martinez-usa-coach-2030-world-cup",
+  "sourceName": "U.S. Soccer — U.S. Soccer Names Roberto Martinez Head Coach of U.S. Men's National Team, December 21, 2026",
+  "sourceNote": "U.S. Soccer Dec 21 2026 Atlanta: Martinez appointed USMNT head coach through 2030 World Cup, move Atlanta next year, Arthur M. Blank National Training Center, age 53; Belgium No.1 ranking, third 2018 World Cup, No.1 three years, winningest coach, Euro 2020 quarterfinal; Portugal Jan 2023, won all 10 Euro 2024 qualifiers, 2025 Nations League beat Spain; Wigan 2013 FA Cup vs Man City, Everton record 72 points first season; work with Cherundolo, 2027 Nations League/Gold Cup/U20 World Cup, 2028 LA Olympics, Emma Hayes pathways; Belgium technical director from 2018, Tubize renovation, coaching education; quotes Martinez and JT Batson. FIFA Dec 21 adds succeeds Pochettino who stepped down November, first match expected March 25 vs Mexico Nations League semi-final.",
+  "sourceUrl": "https://ussoccer.com/stories/2026/12/usmnt/roberto-martinez-named-head-coach-mens-national-team",
+  "tags": [
+    "RobertoMartinez",
+    "USMNT",
+    "Football",
+    "SportsNews"
+  ],
+  "take": [
+    "The United States has hired a World Cup semi-finalist and Nations League winner, and asked him to rebuild the pathway as well as coach the team.",
+    "Watch the March Nations League semi-final against Mexico, his expected first match, for the first sign of his style in this squad."
+  ]
+},
+{
+  "body": [
+    "The King album is out in full, and its guest list is the story: Shah Rukh Khan's Christmas release brings Arijit Singh, Shreya Ghoshal, Sonu Nigam, Diljit Dosanjh, Ed Sheeran and Boney M. into one soundtrack, two days before the film reaches cinemas worldwide on December 24. India TV reported the complete album is now available on the Zee Music and T-Series channels.",
+    "Sachin-Jigar composed the album, Anirudh Ravichander contributed a special theme, and Kumaar and Priya Saraiya penned the songs. The singer list runs well beyond the headline names to Shilpa Rao, Rajakumari, Emiway Bantai, Rashmeet Kaur, Jyoti Nooran, Madhubanti Bagchi, Divya Kumar and Shahzad Ali, mixing Bollywood melodies, Punjabi music, hip-hop and international sounds across generations.",
+    "That spread is deliberate positioning. Arijit Singh, Shreya Ghoshal and Sonu Nigam anchor the album for Indian playback listeners, Diljit Dosanjh and Emiway Bantai bring their own musical identities, and Ed Sheeran and Boney M. widen its reach outside India. Releasing the full album before the film gives each song time to find its own audience instead of competing with opening-weekend noise.",
+    "King is directed by Siddharth Anand and produced by Red Chillies Entertainment and Marflix Pictures, and it is set for a worldwide theatrical release on December 24 as one of the major Christmas releases of the year. With the music already streaming, the next test is simple: whether the album's star power converts into packed first shows on Christmas Eve."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. The full King album is streaming ahead of the December 24 release.",
+  "category": "Entertainment",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "King album out in full: Ed Sheeran, Arijit Singh, Diljit Dosanjh, Sonu Nigam and Boney M. join Sachin-Jigar before the December 24 release.",
+  "headline": "King album brings Ed Sheeran, Arijit Singh and Diljit Dosanjh together",
+  "img": "assets/hero-king-album-ed-sheeran-arijit-singh.webp",
+  "imgAlt": "A vintage studio microphone and mixing console in a golden red Bollywood recording studio",
+  "keywords": [
+    "King album Ed Sheeran Arijit Singh December 22 2026",
+    "Shah Rukh Khan King full album out T-Series",
+    "King film release December 24 2026 Siddharth Anand",
+    "Sachin-Jigar Anirudh Ravichander King theme Diljit Dosanjh"
+  ],
+  "mainKeyword": "King album",
+  "slug": "king-album-ed-sheeran-arijit-singh-shah-rukh-khan",
+  "sourceName": "India TV — Ed Sheeran, Arijit Singh to Diljit Dosanjh: Shah Rukh Khan's King album assembles star-studded musical line-up, December 22, 2026",
+  "sourceUrl": "https://www.indiatvnews.com/entertainment/news/ed-sheeran-arijit-singh-to-diljit-dosanjh-shah-rukh-khan-s-king-album-assembles-star-studded-musical-line-up-2026-12-22-1062517",
+  "sourceNote": "India TV published Dec 22 2026 11:04 IST: King album artists Arijit Singh, Shreya Ghoshal, Sonu Nigam, Diljit Dosanjh, Ed Sheeran, Boney M.; film worldwide Dec 24 major Christmas release; director Siddharth Anand; composed Sachin-Jigar, Anirudh Ravichander special theme, lyrics Kumaar and Priya Saraiya; also Shilpa Rao, Rajakumari, Emiway Bantai, Rashmeet Kaur, Jyoti Nooran, Madhubanti Bagchi, Divya Kumar, Shahzad Ali; Bollywood/Punjabi/hip-hop/international mix; complete album available Zee Music and T-Series channels; produced Red Chillies Entertainment and Marflix Pictures.",
+  "tags": [
+    "ShahRukhKhan",
+    "King",
+    "Bollywood",
+    "EntertainmentNews"
+  ],
+  "take": [
+    "King is selling its soundtrack like a second cast, with Ed Sheeran and Boney M. beside Arijit Singh and Sonu Nigam.",
+    "Watch which songs trend before December 24, and whether that music buzz turns into Christmas Eve opening shows."
+  ]
+},
+{
+  "body": [
     "North Korea nuclear forces will keep expanding under new measures adopted by the ruling Workers' Party, leader Kim Jong Un said as a four-day year-end plenum closed in Pyongyang, state media KCNA reported on Tuesday, December 22. Kim called the country's nuclear response readiness very satisfactory, but argued that shifting geopolitics makes a stronger arsenal more necessary, not less.",
     "The meeting, held from Friday to Monday, is the party's regular end-of-year gathering to review the year's work and set priorities for the next. Kim said military and foreign policy will not change from the direction set at the party's ninth congress in February, and the report made no specific mention of the United States or South Korea. He also said new military units equipped with advanced weapons systems are ready to counter emerging threats, without giving details of the new nuclear measures.",
     "Pyongyang has repeatedly justified its buildup as a response to what it calls growing military threats from the United States, South Korea and Japan. Kim's sister earlier this month dismissed renewed American and South Korean calls for denuclearisation as unrealistic and one-sided, insisting the North's status as a nuclear-armed state is permanent. That status was written into the constitution in 2023, after talks with US President Donald Trump collapsed in Hanoi in 2019.",
