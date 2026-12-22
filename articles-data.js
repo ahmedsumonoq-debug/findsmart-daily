@@ -1,6 +1,234 @@
 /* FindsMart Daily article data - extracted Dec 21 for homepage speed. Load before main script. */
 var ARTICLES = [
 {
+  "body": [
+    "North Korea nuclear forces will keep expanding under new measures adopted by the ruling Workers' Party, leader Kim Jong Un said as a four-day year-end plenum closed in Pyongyang, state media KCNA reported on Tuesday, December 22. Kim called the country's nuclear response readiness very satisfactory, but argued that shifting geopolitics makes a stronger arsenal more necessary, not less.",
+    "The meeting, held from Friday to Monday, is the party's regular end-of-year gathering to review the year's work and set priorities for the next. Kim said military and foreign policy will not change from the direction set at the party's ninth congress in February, and the report made no specific mention of the United States or South Korea. He also said new military units equipped with advanced weapons systems are ready to counter emerging threats, without giving details of the new nuclear measures.",
+    "Pyongyang has repeatedly justified its buildup as a response to what it calls growing military threats from the United States, South Korea and Japan. Kim's sister earlier this month dismissed renewed American and South Korean calls for denuclearisation as unrealistic and one-sided, insisting the North's status as a nuclear-armed state is permanent. That status was written into the constitution in 2023, after talks with US President Donald Trump collapsed in Hanoi in 2019.",
+    "The size of the arsenal remains contested. IAEA chief Rafael Grossi said this month it is estimated to be approaching 100 warheads, an assessment Pyongyang has previously disputed without disclosing its own stockpile. With Kim publicly locking in expansion again, the message to Washington and Seoul is blunt: negotiations, if they ever restart, will not begin with giving the weapons up."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. The year-end plenum ran from December 18 to 21 in Pyongyang.",
+  "category": "World",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "North Korea nuclear expansion will continue with new decisive measures, Kim Jong Un told a four-day party plenum, calling readiness very satisfactory.",
+  "headline": "North Korea nuclear forces to expand as Kim vows no policy change",
+  "img": "assets/hero-north-korea-nuclear-forces-kim-plenum.webp",
+  "imgAlt": "Grand party congress hall in Pyongyang at dusk with flags and an honour guard",
+  "keywords": [
+    "North Korea nuclear forces Kim Jong Un December 2026",
+    "North Korea party plenum nuclear measures",
+    "Kim Jong Un nuclear posture irreversible",
+    "North Korea 100 warheads IAEA estimate"
+  ],
+  "mainKeyword": "North Korea nuclear",
+  "slug": "north-korea-nuclear-forces-kim-plenum-2026",
+  "sourceName": "Reuters — North Korea adopts new measures to bolster nuclear forces, Kim says, December 21, 2026",
+  "sourceNote": "Reuters Dec 21 2026 via KCNA: Workers Party adopted new measures to strengthen nuclear posture; Kim called readiness very satisfactory; no change from February ninth congress line; meeting Friday to Monday; nuclear status in constitution since 2023; IAEA chief Grossi estimated arsenal approaching 100 warheads this month, Pyongyang disputes it.",
+  "sourceUrl": "https://www.reuters.com/world/asia-pacific/north-korea-adopts-new-measures-bolster-nuclear-forces-kim-says-2026-12-21/",
+  "tags": [
+    "NorthKorea",
+    "KimJongUn",
+    "Nuclear",
+    "WorldNews"
+  ],
+  "take": [
+    "Kim used the year-end plenum to close the door again on denuclearisation, pairing very satisfactory readiness with fresh expansion measures.",
+    "Watch whether the undisclosed measures surface as new missile or warhead activity, and how Washington and Seoul answer a no-change line."
+  ]
+},
+{
+  "body": [
+    "AI chip exports from the United States face their toughest controls yet after the House of Representatives voted 331-0 on Monday, December 21, to stop advanced American chips being diverted to China. The Export Controls Modernization Act had already passed the Senate unanimously early on Sunday, and now heads to President Donald Trump for his signature after weeks of scrutiny of Nvidia, the world's leading AI chipmaker, and its chief executive Jensen Huang.",
+    "The package bundles three bills. The Chip Security Act would require companies to make certain chips trackable and report to authorities if they cannot verify the chips were not illegally diverted. The AI Overwatch Act would give Congress more oversight, requiring licences to sell advanced chips to China and other countries of concern including Iran, North Korea and Russia, with the Commerce Department giving Congress at least 15 days' notice before approving them. The MATCH Act targets chipmaking itself, blocking sale and servicing of equipment to companies in countries of concern and pushing Washington to win matching limits from allies.",
+    "The push follows weeks of Republican and Democratic questions about how some of Nvidia's most advanced chips allegedly reached China despite restrictions already in place. Lawmakers had hoped to attach the measures to an annual defence policy bill; when that fell through, senators moved them separately in an overnight session before wrapping up for the year. Republican Congressman Michael McCaul told the debate it took an Nvidia scandal to wake up the American people.",
+    "China's foreign ministry urged Washington before the vote to cease politicising and weaponising economic and trade issues, opposing what it called abuse of export controls. The final decision now sits with Trump, a defender of Huang who has long argued for loosening chip sales to China. Signing makes the curbs law; refusing would put the president against a unanimous Congress."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. The package now waits on President Donald Trump's signature.",
+  "category": "USA",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "AI chip exports to China face licences, tracking and tougher penalties after the House voted 331-0, following a unanimous Senate vote on Sunday.",
+  "headline": "AI chip exports curbs pass House 331-0, head to Trump for signature",
+  "img": "assets/hero-ai-chip-export-controls-house-vote.webp",
+  "imgAlt": "US Capitol building at dusk beneath a glowing computer chip circuit pattern in the sky",
+  "keywords": [
+    "AI chip exports House 331-0 December 2026",
+    "Export Controls Modernization Act Trump signature",
+    "Nvidia chips China diversion Congress",
+    "Chip Security Act AI Overwatch MATCH Act"
+  ],
+  "mainKeyword": "AI chip exports",
+  "slug": "ai-chip-exports-house-vote-331-0-china",
+  "sourceName": "Al Jazeera — US House votes to tighten AI chip exports to China amid Nvidia scandal, December 21, 2026",
+  "sourceNote": "Al Jazeera Dec 21 2026: Export Controls Modernization Act passed House 331-0 Monday after Senate unanimous early Sunday; heads to Trump; Chip Security Act tracking/reporting, AI Overwatch licences plus 15 days notice to Congress, MATCH Act chipmaking equipment limits with allies; China foreign ministry opposed; Nvidia/Megaspeed scrutiny background.",
+  "sourceUrl": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+  "tags": [
+    "AIChips",
+    "Nvidia",
+    "Congress",
+    "USANews"
+  ],
+  "take": [
+    "A 331-0 House vote after a unanimous Senate shows chip controls are now bipartisan law-in-waiting, not a party fight.",
+    "Watch Trump's signature decision, and whether tracking and licence rules change how Nvidia and rivals sell into Asia."
+  ]
+},
+{
+  "body": [
+    "Ben Stokes KKR captaincy is official: Kolkata Knight Riders named the former England all-rounder as their leader for the 2027 Indian Premier League on Monday, December 21. The three-time champions had signed Stokes for 14 crore rupees, about $1.51 million, at the IPL auction in Goa on December 16, and moved quickly to hand him the armband.",
+    "Stokes, who has retired from international cricket and last played in the IPL in 2023, replaces Ajinkya Rahane, who retired at the end of last season. It will be the first time Stokes captains an IPL franchise. In the club's announcement he called KKR a fantastic franchise with great history and some of the most passionate fans in the game, saying expectations are high and that is exactly how you want it as a player and captain.",
+    "Knight Riders Sports chief executive Venky Mysore said the club was delighted to welcome Stokes, praising his experience, competitive spirit and ability to inspire those around him. The bet is clear: KKR are buying leadership and big-match temperament as much as runs and wickets, and Stokes, available for the full season after his international retirement, gives them a captain who can plan the whole campaign around one voice.",
+    "The 2027 IPL season begins on March 27. For Kolkata fans, the target Stokes named is the one that matters: together, he said, we can bring that fourth trophy to Kolkata. Whether a returning star who has not played the league since 2023 can deliver it is now the biggest storyline of KKR's season before a ball is bowled."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. Stokes succeeds Ajinkya Rahane as Kolkata Knight Riders captain.",
+  "category": "Sports",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "Ben Stokes KKR captaincy is confirmed for IPL 2027 after a 14 crore rupee auction deal, with the season starting on March 27 next year.",
+  "headline": "Ben Stokes KKR captain for IPL 2027 as Knight Riders chase fourth title",
+  "img": "assets/hero-ben-stokes-kkr-captain-ipl-2027.webp",
+  "imgAlt": "Cricketer silhouette walking out under floodlights at a packed Kolkata stadium in purple and gold",
+  "keywords": [
+    "Ben Stokes KKR captain IPL 2027",
+    "Kolkata Knight Riders Ben Stokes 14 crore",
+    "Ben Stokes IPL auction Goa December 16",
+    "IPL 2027 starts March 27"
+  ],
+  "mainKeyword": "Ben Stokes KKR",
+  "slug": "ben-stokes-kkr-captain-ipl-2027",
+  "sourceName": "Kolkata Knight Riders — Ben Stokes to captain Kolkata Knight Riders in TATA IPL 2027, December 21, 2026",
+  "sourceNote": "KKR Dec 21 2026: Stokes named captain for 2027, signed INR 14 crore at Goa auction Dec 16, three-time champions, quotes from Stokes and CEO Venky Mysore. Reuters/CNA add: retired from international cricket, last IPL 2023, replaces Ajinkya Rahane who retired after last season, first IPL captaincy, season begins March 27.",
+  "sourceUrl": "https://www.kkr.in/news/ben-stokes-to-captain-kolkata-knight-riders-in-tata-ipl-2027",
+  "tags": [
+    "BenStokes",
+    "KKR",
+    "IPL2027",
+    "Cricket"
+  ],
+  "take": [
+    "KKR paid 14 crore rupees for a captain, not just an all-rounder, and Stokes has set the fourth-title target himself.",
+    "Watch how KKR build the XI around him before March 27, especially his bowling workload after international retirement."
+  ]
+},
+{
+  "body": [
+    "South Korea exports smashed records in the first 20 days of December, jumping 83.5% from a year earlier to $78.9 billion as the global chip boom kept roaring, Korea Customs Service data showed on Monday, December 21. It is the highest figure ever for the first 20 days of any month, beating the previous record of $77.4 billion set only last month, and far above the $42.9 billion shipped in the same period a year ago.",
+    "Semiconductors did the heavy lifting. Chip exports soared 237.3% to $39.27 billion and accounted for 49.8% of everything South Korea sold abroad, up 22.7 percentage points from a year earlier. In plain terms, one product category now earns nearly half the country's export income, a concentration that shows both the strength of AI-driven demand and the risk if that demand ever cools.",
+    "The boom was broader than chips alone. Computer accessories surged 382.2% to $5.8 billion, petroleum products rose 36.1% to $3.52 billion, and car exports gained 7.6% to $3.49 billion. By destination, shipments to China shot up 129% to $19.65 billion and to the United States jumped 109% to $16.44 billion, with Vietnam and the European Union also posting gains of 69% and 60.2%.",
+    "Imports rose 27.8% to $50.1 billion, leaving a trade surplus of $28.8 billion for the 20 days. Cumulative exports this year through Sunday reached $1.1 trillion, up 65.6%, with a total surplus of $372 billion. December's full-month figure is still to come, but the direction is unmistakable: South Korea ends the year riding a chip wave with few precedents in its trading history."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. Chip exports reached $39.27 billion in the first 20 days of December.",
+  "category": "Business",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "South Korea exports jumped 83.5% to a record $78.9 billion in 20 days, with semiconductors alone accounting for 49.8% of shipments.",
+  "headline": "South Korea exports hit record $78.9 billion as chips take half",
+  "img": "assets/hero-south-korea-exports-record-chips.webp",
+  "imgAlt": "Stacked shipping containers and cranes at Busan port at dawn beside a semiconductor wafer",
+  "keywords": [
+    "South Korea exports record 78.9 billion December 2026",
+    "Korea chip exports 39.27 billion 237.3 percent",
+    "Korea Customs Service December 1-20 exports",
+    "semiconductors 49.8 percent Korea exports"
+  ],
+  "mainKeyword": "South Korea exports",
+  "slug": "south-korea-exports-record-789-billion-chips",
+  "sourceName": "The Korea Herald (Yonhap) — Exports up 83.5% in first 20 days of Dec. on strong chip demand, December 21, 2026",
+  "sourceNote": "Korea Herald/Yonhap Dec 21 2026, Korea Customs Service: Dec 1-20 exports $78.9bn up 83.5% from $42.9bn, record for first 20 days beating November $77.4bn; imports $50.1bn up 27.8%, surplus $28.8bn; chips $39.27bn up 237.3%, 49.8% share up 22.7 points; computer accessories $5.8bn up 382.2%; China $19.65bn, US $16.44bn; cumulative $1.1 trillion up 65.6%.",
+  "sourceUrl": "https://m.koreaherald.com/article/10975513",
+  "tags": [
+    "SouthKorea",
+    "Exports",
+    "Semiconductors",
+    "BusinessNews"
+  ],
+  "take": [
+    "Chips at 49.8% of exports means South Korea's trade story is now an AI story, with record income and record concentration.",
+    "Watch the full December total in January, and whether chip prices or volumes are driving the next leg of growth."
+  ]
+},
+{
+  "body": [
+    "Mohamed Mounir dies at 72, Egypt's Ministry of Culture announced on Monday, December 21, closing a career of more than four decades that carried Nubian music from the banks of the Nile to stages around the world. The ministry called him one of the most important figures in Egyptian and Arabic singing, whose exceptional career enriched the lives of several generations, and said his passing represents a great loss to the arts.",
+    "Of Nubian heritage, Mounir infused traditional melodies from his native southern Egypt with rock, jazz, reggae and contemporary Arabic music, crafting a genre-blending style that stood apart. His curly hair and emphatic, conductor-like gestures made him instantly recognisable on stage, and his film roles built a devoted following at home and abroad. He appeared in 12 films, four television series and three plays, including The King is the King, from which his nickname The King was drawn.",
+    "Born on October 10, 1954 in Manshiyat al-Nuba near Aswan, Mounir's family was among the tens of thousands of Nubians displaced when the Aswan High Dam submerged ancestral villages in the 1960s. He became a champion of Egypt's Nubians, bringing their music, culture and language into the mainstream. Last year he said he was working on a project to archive and present the entire body of Nubian song, adding that perhaps he was the last of his generation who still speaks Nubian.",
+    "His voice also carried protest. During Egypt's 2011 revolution against President Hosni Mubarak's 30-year rule, Mounir's songs blared through the streets as anthems of both protest and celebration. He once said he fell in love with Nubian music and sought freedom through his songs. Egypt now mourns an artist who made a displaced people's heritage impossible for a nation to ignore."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. Egypt's Culture Ministry announced Mounir's death on Monday.",
+  "category": "Entertainment",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "Mohamed Mounir dies aged 72 after a career of more than four decades blending Nubian melodies with jazz, reggae and rock for generations.",
+  "headline": "Mohamed Mounir dies at 72, Egypt mourns the King of Nubian song",
+  "img": "assets/hero-mohamed-mounir-dies-72-egypt.webp",
+  "imgAlt": "Lone microphone stand in warm spotlight on a Cairo stage with Nubian patterns and audience lights",
+  "keywords": [
+    "Mohamed Mounir dies 72 December 2026",
+    "Egyptian singer Mohamed Mounir The King",
+    "Mohamed Mounir Nubian music Aswan",
+    "Egypt Culture Ministry Mounir death"
+  ],
+  "mainKeyword": "Mohamed Mounir dies",
+  "slug": "mohamed-mounir-dies-72-egyptian-singer",
+  "sourceName": "Al Jazeera — Egypt's iconic singer Mohamed Mounir dies aged 72, December 21, 2026",
+  "sourceNote": "Al Jazeera Dec 21 2026: Culture Ministry announced death aged 72 Monday; career over four decades, Nubian heritage, jazz/reggae/rock; born Oct 10 1954 Manshiyat al-Nuba near Aswan, family displaced by Aswan High Dam in 1960s; 12 films, four TV series, three plays, nickname The King from The King is the King; songs anthems in 2011 revolution.",
+  "sourceUrl": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72",
+  "tags": [
+    "MohamedMounir",
+    "Egypt",
+    "Music",
+    "Entertainment"
+  ],
+  "take": [
+    "Mounir turned Nubian heritage into Egypt's mainstream sound, and his songs served as both celebration and protest anthems.",
+    "Watch tributes and whether his Nubian archive project is completed and released for the generations he sang for."
+  ]
+},
+{
+  "body": [
+    "SpaceX Starship booster recovery reached a new milestone on Monday, December 21, when the Super Heavy booster B23 was caught by the mechanical arms of its launch tower at Starbase, Texas, about 6.5 minutes after liftoff on Starship Flight 16. The more than 400-foot-tall rocket left Pad 2 at 3:13 p.m. Central time, and the catch made this the first recovery of a third-generation, Version 3 booster.",
+    "Above it, the upper stage Ship 43 fired one of its sea-level Raptor engines to enter orbit and began deploying 24 Starlink Version 3 satellites about 35 minutes after liftoff. The two dozen spacecraft left the rocket's so-called Pez dispenser without issue, on a mission also known as the Starlink 31-3 flight. Several satellites carry cameras to image the ship's heat shield, helping engineers judge whether Ship 43 is safe to return for its own tower catch.",
+    "Monday's launch came a day later than planned after a significant leak in the propellant loading system stopped Sunday's countdown in its final 21 minutes. SpaceX founder Elon Musk wrote after the catch that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species. The company had caught a Starship upper stage for the first time on Flight 15 in November, and hopes to repeat that feat on Tuesday after a nearly daylong coast in orbit.",
+    "Flight 16 is also testing whether a Starship upper stage can stay in orbit for long periods while keeping its cryogenic propellant at the right temperature and volume, a skill needed for ship-to-ship refuelling expected in 2027 and for SpaceX's role as a lander in NASA's Artemis program. Catching both stages on one flight would move Starship from spectacular test vehicle toward a reusable system that can fly again and again."
+  ],
+  "caption": "Photo: FindsMart Daily original — created for this story. The catch happened at Pad 2 at Starbase, Texas, on Monday.",
+  "category": "Tech",
+  "dateFull": "Tuesday, December 22, 2026",
+  "dateLine": "December 22, 2026",
+  "dateShort": "Dec 22, 2026",
+  "dek": "SpaceX Starship booster B23 was caught by tower arms 6.5 minutes after liftoff, while Ship 43 deployed 24 Starlink satellites in orbit.",
+  "headline": "SpaceX Starship booster caught on Flight 16 in first Version 3 recovery",
+  "img": "assets/hero-spacex-starship-flight-16-booster-catch.webp",
+  "imgAlt": "Giant stainless steel rocket booster held by launch tower mechanical arms in Texas at golden hour",
+  "keywords": [
+    "SpaceX Starship booster catch Flight 16",
+    "Starship Flight 16 Booster 23 Ship 43",
+    "SpaceX Starlink 24 satellites deployed",
+    "Starbase Texas booster caught December 21 2026"
+  ],
+  "mainKeyword": "SpaceX Starship booster",
+  "slug": "spacex-starship-booster-catch-flight-16",
+  "sourceName": "Spaceflight Now — SpaceX catches first Version 3 Super Heavy booster amid Starship Flight 16 mission, December 21, 2026",
+  "sourceNote": "Spaceflight Now Dec 21 2026: liftoff Pad 2 Starbase 3:13pm CST, booster B23 caught about 6.5 minutes later by mechanical arms, first third-generation booster recovery, fourth V3 launch; Ship 43 orbital burn, deployed 24 Starlink V3 from about 35 minutes, Pez dispenser, no issue; Sunday scrub for propellant leak; ship catch attempt Tuesday; Artemis lander context.",
+  "sourceUrl": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+  "tags": [
+    "SpaceX",
+    "Starship",
+    "Starlink",
+    "TechNews"
+  ],
+  "take": [
+    "First Version 3 booster caught, 24 Starlinks deployed: Flight 16 is halfway to a full double recovery.",
+    "Watch Tuesday's Ship 43 catch attempt and whether SpaceX says either stage will be refurbished and flown again."
+  ]
+},
+{
   "dateFull": "Monday, December 21, 2026",
   "dateLine": "December 21, 2026",
   "dateShort": "Dec 21, 2026",
