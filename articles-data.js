@@ -1,5 +1,195 @@
 /* FindsMart Daily article data - extracted Dec 21 for homepage speed. Load before main script. */
 var ARTICLES = [
+{
+  "dateFull": "Wednesday, December 23, 2026",
+  "dateLine": "December 23, 2026",
+  "dateShort": "Dec 23, 2026",
+  "category": "Entertainment",
+  "mainKeyword": "Clint Eastwood dies",
+  "headline": "Clint Eastwood dies at 96, Dirty Harry and Unforgiven legend remembered",
+  "dek": "Clint Eastwood dies at 96 of natural causes at his Carmel ranch, closing a seven-decade career from Dirty Harry to Oscar-winning director.",
+  "slug": "clint-eastwood-dies-96-dirty-harry-unforgiven-carmel",
+  "img": "assets/hero-clint-eastwood-dies-96-carmel.webp",
+  "imgAlt": "An empty director chair with a western hat on a film set at dusk, projector light and California hills behind",
+  "caption": "Photo: FindsMart Daily original — created for this story. Eastwood kept directing into his 90s, with Juror #2 released when he was 94.",
+  "keywords": [
+    "Clint Eastwood dies 96 Carmel December 2026",
+    "Clint Eastwood natural causes Susie Arons",
+    "Dirty Harry Man with No Name Eastwood legacy",
+    "Unforgiven Million Dollar Baby four Academy Awards"
+  ],
+  "tags": [
+    "ClintEastwood",
+    "Hollywood",
+    "DirtyHarry",
+    "EntertainmentNews"
+  ],
+  "take": [
+    "Few careers split so cleanly in two: the laconic gunslinger and cop of the 1960s and 1970s, then the economical director who won four Academy Awards.",
+    "He was still working at 94, directing Juror #2 in 2024, after last acting in Cry Macho in 2021."
+  ],
+  "sourceName": "CNN — Clint Eastwood, icon of machismo and masterful storyteller, dead at 96, December 22, 2026",
+  "sourceUrl": "https://www.cnn.com/2026/12/22/entertainment/clint-eastwood-death?cid=external-feeds_iluminar_meta",
+  "sourceNote": "CNN Dec 22 2026: died peacefully natural causes ranch Carmel, spokesperson Susie Arons; seven decades; Man with No Name; Unforgiven script waited decade, 1992; four Academy Awards two directing two producing, films into 90s; born May 31 1930 San Francisco; Rawhide 1959 Rowdy Yates; Leone trilogy; Dirty Harry lines, four sequels through 1988; Play Misty for Me 1971; Million Dollar Baby, Flags/Letters, Bridges, Gran Torino; 40+ films, Mystic River, American Sniper, under budget; Cry Macho 2021 last acting; Juror #2 2024 age 94; mayor Carmel-by-the-Sea 1986; eight children.",
+  "body": [
+    "Clint Eastwood dies at the age of 96, ending one of the longest and most influential careers in American film. Family spokesperson Susie Arons said the actor and director died peacefully of natural causes at his ranch in Carmel, California, calling him a towering, singular figure in the entertainment industry as an actor, director, producer and composer.",
+    "In an onscreen career spanning seven decades, Eastwood became the least hurried and most decisive of action heroes. After playing Rowdy Yates on the television series Rawhide from 1959, he went to Italy during a break and made the westerns with Sergio Leone that created the Man with No Name, including The Good, the Bad and the Ugly in 1966. He then defined a different kind of justice as Harry Callahan in the Dirty Harry films, playing the character in four sequels through 1988.",
+    "Directing came early and lasted longer. His debut, Play Misty for Me, arrived in 1971, the same year as Dirty Harry. He won four Academy Awards, two for directing and two for producing, for Unforgiven in 1992 and Million Dollar Baby, and directed more than 40 films including Mystic River and American Sniper, famous in Hollywood for finishing on schedule and under budget. He waited about a decade before making Unforgiven, saying he wanted to grow into the role.",
+    "Born on May 31, 1930 in San Francisco, Eastwood also served a term as mayor of Carmel-by-the-Sea after winning the office in 1986, and raised eight children. He last acted in Cry Macho in 2021 and directed Juror #2 in 2024 at the age of 94. The scowl, the squint and the patience were the brand; the films behind the camera are the legacy that will outlast them."
+  ]
+},
+{
+  "dateFull": "Wednesday, December 23, 2026",
+  "dateLine": "December 23, 2026",
+  "dateShort": "Dec 23, 2026",
+  "category": "World",
+  "mainKeyword": "Peru landslide kills",
+  "headline": "Peru landslide kills at least 23 as mudslide sweeps vehicles into river",
+  "dek": "Peru landslide kills at least 23 people in San Gaban, Puno, with about 100 injured after a mudslide swept a highway into a riverbed.",
+  "slug": "peru-landslide-kills-23-san-gaban-puno-el-nino",
+  "img": "assets/hero-peru-landslide-kills-23-san-gaban.webp",
+  "imgAlt": "Rescue workers in orange vests walking through mud and rocks covering a mountain highway above a river in the Andes",
+  "caption": "Photo: FindsMart Daily original — created for this story. The slide hit more than 200 metres of the highway linking Peru and Brazil.",
+  "keywords": [
+    "Peru landslide kills 23 San Gaban Puno",
+    "Peru mudslide 100 injured El Nino December 2026",
+    "San Gaban highway Brazil Andes landslide",
+    "Huancavelica landslide 25 killed Peru emergency"
+  ],
+  "tags": [
+    "Peru",
+    "Landslide",
+    "ElNino",
+    "WorldNews"
+  ],
+  "take": [
+    "This is the second major landslide in Peru in two weeks, after at least 25 people died in Huancavelica last week.",
+    "Authorities link the heavy rains to El Nino, have declared a nationwide state of emergency, and warn the phenomenon could persist well into next year."
+  ],
+  "sourceName": "Al Jazeera — At least 23 killed after a landslide in Peru sweeps vehicles into a river, December 22, 2026",
+  "sourceUrl": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
+  "sourceNote": "Al Jazeera Dec 22 2026 19:57 UTC: at least 23 killed San Gaban southern Puno; approx 100 injured; mudslide swept 200m+ highway Peru-Brazil Andes Monday, vehicles into riverbed; transport minister about five dead children, 100 injured; Marco Vinelli Ruiz still searching Tuesday; mayor Antonio Escopa survivors smashed bus windows, others swept by river; second in two weeks, heavy rains El Nino; nationwide emergency; last week Huancavelica at least 25 incl eight children; WMO El Nino persist into next year; Finance Minister Elmer Cuba impact up to 1.5% GDP next year.",
+  "body": [
+    "Peru landslide kills at least 23 people after a mudslide swept vehicles off a highway in San Gaban, in the southern Puno department, and pushed them into a riverbed. Approximately 100 other people were injured when the torrent of mud and rocks took out more than 200 metres of the road connecting Peru and Brazil across the Andes on Monday.",
+    "Peru transport minister confirmed that about five of the dead were children. Minister of Agrarian Development Marco Vinelli Ruiz told a news conference on Tuesday that 23 people had lost their lives and rescuers were still searching for more. San Gaban mayor Antonio Escopa told local media some survivors escaped by smashing the windows of the buses they were travelling in, while others were swept away by the river current.",
+    "Monday disaster is the second major landslide to strike the country in as many weeks, following heavy rains that authorities have linked to the El Nino ocean warming phenomenon. Much of Peru, including the arid northern coast, has been battered by flooding and unusually high temperatures, and authorities have declared a nationwide state of emergency.",
+    "Last week heavy rains triggered a landslide that killed at least 25 people, including eight children, in the Andean region of Huancavelica. The World Meteorological Organization has said El Nino is expected to persist well into next year, raising the prospect of worsening droughts, floods and extreme heat, and Finance Minister Elmer Cuba has warned the economic impact could reach up to 1.5 percent of GDP next year."
+  ]
+},
+{
+  "dateFull": "Wednesday, December 23, 2026",
+  "dateLine": "December 23, 2026",
+  "dateShort": "Dec 23, 2026",
+  "category": "Tech",
+  "mainKeyword": "Intel China AI chips",
+  "headline": "Intel China AI chips win 2 million commitments worth over $20 billion",
+  "dek": "Intel China AI chips have won commitments for more than 2 million Crescent Island units from ByteDance, Alibaba and Tencent, worth over $20 billion.",
+  "slug": "intel-china-ai-chips-2-million-crescent-island-commitments",
+  "img": "assets/hero-intel-china-ai-chips-crescent-island.webp",
+  "imgAlt": "Gloved hands holding a large AI accelerator circuit board inside a blue-lit data centre",
+  "caption": "Photo: FindsMart Daily original — created for this story. Crescent Island is pitched as the alternative while Nvidia shipments to China are suspended.",
+  "keywords": [
+    "Intel China AI chips 2 million Crescent Island",
+    "ByteDance Alibaba Tencent Intel $20 billion chips",
+    "Nvidia RTX Pro 5500 shipments suspended China",
+    "Intel Crescent Island price 8000 11000 production 2027"
+  ],
+  "tags": [
+    "Intel",
+    "AIChips",
+    "Nvidia",
+    "TechNews"
+  ],
+  "take": [
+    "The commitments are not firm orders yet, and the same US export crackdown that hobbled Nvidia could still derail Intel in China.",
+    "Pricing is the weapon: $8,000 to $11,000 a chip against about $11,400 for Nvidia RTX Pro 5500, with mass production due in the second quarter of 2027."
+  ],
+  "sourceName": "Business Standard / Reuters — Intel secures major AI chip commitments in China as Nvidia falters, December 22, 2026",
+  "sourceUrl": "https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html",
+  "sourceNote": "Business Standard/Reuters Dec 22 2026: three people familiar; ByteDance Alibaba Tencent committed 2m+ Crescent Island potentially $20bn+, no firm orders; pitching vs Nvidia RTX Pro 5500 shipments suspended export scrutiny; Intel declined discuss unnamed customers, strict laws; US govt 9.9% stake, Lip-Bu Tan; China AI chip market $50bn/yr Huang; cloud providers placed orders; three giants ordered 3m+ RTX Pro 5500 $35bn+ Oct; price $8-11k vs $11.4k, commitments $16-22bn; supply 500k+/yr target 1m, mass production Q2 2027; unveiled Oct 2025 sampling, now GPU D-Series; Tan $2.2bn one customer; China 20%+ Intel revenue; server CPU share 60% 2025 vs 90%+ 2019 UBS.",
+  "body": [
+    "Intel China AI chips have secured purchase commitments for more than 2 million Crescent Island units from customers including ByteDance, Alibaba and Tencent, potentially worth over $20 billion, according to three people familiar with the matter. No firm orders have been placed yet, but the push could mark a breakthrough for the once-dominant US chipmaker after years of struggling to challenge Nvidia in AI.",
+    "Intel salespeople are meeting Chinese clients privately and pitching Crescent Island as an alternative to Nvidia RTX Pro 5500, an export-compliant product whose shipments to China have been suspended amid scrutiny of Nvidia adherence to US export controls. Major Chinese cloud providers have already placed orders, the sources said, in a market Nvidia chief executive Jensen Huang has estimated at about $50 billion a year.",
+    "Price is central to the pitch. Intel is charging $8,000 to $11,000 a chip, below the roughly $11,400 reported for the Nvidia card, valuing the Chinese commitments at $16 billion to $22 billion. Intel has told customers it can supply more than 500,000 Crescent Island chips a year and is targeting output of 1 million, with mass production expected to begin in the second quarter of 2027.",
+    "The opening comes with risk. The same US crackdown that hobbled Nvidia could derail Intel ambitions, and Intel declined to discuss customers who had not agreed to be identified, saying only that it serves customers worldwide while strictly adhering to applicable laws. China accounts for more than 20 percent of Intel revenue, so whether commitments become firm orders will decide if this is a comeback or a headline."
+  ]
+},
+{
+  "dateFull": "Wednesday, December 23, 2026",
+  "dateLine": "December 23, 2026",
+  "dateShort": "Dec 23, 2026",
+  "category": "Sports",
+  "mainKeyword": "Lazio beat Inter",
+  "headline": "Lazio beat Inter 2-1 to win Italian Super Cup as Isaksen scores twice",
+  "dek": "Lazio beat Inter 2-1 at San Siro to win the Italian Super Cup, with Gustav Isaksen scoring twice and Christos Mandas making stunning late saves.",
+  "slug": "lazio-beat-inter-2-1-italian-super-cup-isaksen-double",
+  "img": "assets/hero-lazio-beat-inter-italian-super-cup.webp",
+  "imgAlt": "A footballer in light blue and white stripes curling a shot past a diving goalkeeper in a packed stadium at night",
+  "caption": "Photo: FindsMart Daily original — created for this story. Isaksen struck in the 29th and 56th minutes before a frantic Inter comeback.",
+  "keywords": [
+    "Lazio beat Inter 2-1 Italian Super Cup",
+    "Gustav Isaksen double Lazio San Siro December 22 2026",
+    "Christos Mandas saves Lazio first silverware since 2019",
+    "Djed Spence first Inter goal Super Cup final"
+  ],
+  "tags": [
+    "Lazio",
+    "InterMilan",
+    "SuperCup",
+    "SportsNews"
+  ],
+  "take": [
+    "Serie A leaders Lazio now have silverware to match their league form, their first trophy since lifting this same Super Cup in 2019.",
+    "Inter pressure was relentless after Djed Spence pulled one back, but Mandas denied Esposito on the goal line and then Curtis Jones."
+  ],
+  "sourceName": "Reuters — Isaksen double earns Lazio victory over Inter in Italian Super Cup final, December 22, 2026",
+  "sourceUrl": "https://www.reuters.com/sports/soccer/isaksen-double-earns-lazio-victory-over-inter-italian-super-cup-final-2026-12-22/",
+  "sourceNote": "Reuters Dec 22 2026: Serie A leaders Lazio 2-1 Inter Super Cup San Siro Tuesday, Isaksen double, Mandas stunning saves; Inter domestic double last season, Lazio Coppa runners-up lost May final; one-off match Italy after three four-team Saudi editions; Isaksen 29 chip Provedel after Frattesi passes, VAR confirmed; Inter woodwork before break; Isaksen 56 low drive bottom corner; Provedel point-blank save prevented third; Spence 76 first Inter goal; Mandas goal-line save Esposito, thwarted Curtis Jones; first silverware since Super Cup 2019.",
+  "body": [
+    "Lazio beat Inter 2-1 in the Italian Super Cup final at San Siro on Tuesday, surviving a late onslaught to claim their first silverware since lifting the same trophy in 2019. Gustav Isaksen scored both goals for the Serie A leaders, and goalkeeper Christos Mandas produced a string of stunning saves when Inter threw everything forward.",
+    "Isaksen broke the deadlock in the 29th minute, exchanging passes with Davide Frattesi and chipping onrushing goalkeeper Ivan Provedel from a tight angle, with a VAR check confirming the goal a minute later. Inter hit the woodwork just before the break, then paid for their wastefulness in the 56th minute when Isaksen low drive from distance nestled in the bottom corner.",
+    "Inter nearly unravelled, and only a superb reflex save from Provedel at point-blank range stopped Lazio adding a third. Djed Spence then pulled one back with a stunning drive in the 76th minute, his first goal for Inter, setting up a frantic finale as cracks appeared in the Lazio defence.",
+    "Mandas settled it. He made an extraordinary save on the goal line to deny Francesco Pio Esposito, then thwarted Curtis Jones as Lazio held on. The Super Cup had reverted to a one-off match in Italy after three successive four-team editions in Saudi Arabia, and Lazio, who qualified as Coppa Italia runners-up, made the return to San Siro count."
+  ]
+},
+{
+  "dateFull": "Wednesday, December 23, 2026",
+  "dateLine": "December 23, 2026",
+  "dateShort": "Dec 23, 2026",
+  "category": "Business",
+  "mainKeyword": "Senegal IMF loan",
+  "headline": "Senegal IMF loan of $2 billion approved as Olympic workers await pay",
+  "dek": "Senegal IMF loan approval releases $365.6 million immediately, while more than 800 Youth Olympics workers still wait for unpaid wages.",
+  "slug": "senegal-imf-loan-2-billion-olympic-workers-unpaid",
+  "img": "assets/hero-senegal-imf-loan-dakar.webp",
+  "imgAlt": "Dakar at golden hour with a stadium, railway and Atlantic coast beneath an orange sky",
+  "caption": "Photo: FindsMart Daily original — created for this story. The money went to the treasury; the government decides which bills are paid first.",
+  "keywords": [
+    "Senegal IMF loan $2 billion approved December 2026",
+    "Senegal $365.6 million immediate disbursement IMF",
+    "Senegal unreported debt $11 billion IMF",
+    "Youth Olympics workers unpaid Senegal 800 staff"
+  ],
+  "tags": [
+    "Senegal",
+    "IMF",
+    "Debt",
+    "BusinessNews"
+  ],
+  "take": [
+    "Approval restores confidence and may attract other lenders, but interest alone already consumes more than a quarter of tax revenues.",
+    "The IMF and World Bank estimate Senegal still needs $6.55 billion in debt relief between 2026 and 2029, so this loan is a bridge, not a fix."
+  ],
+  "sourceName": "Al Jazeera — IMF approves $2bn loan for Senegal as Olympic workers await pay, December 23, 2026",
+  "sourceUrl": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay",
+  "sourceNote": "Al Jazeera Dec 23 2026 00:33 UTC: Youth Olympics five weeks after medals, hundreds unpaid; IMF approved $2bn Monday, released $365.6m same day, Majdi Debbich Tuesday; 800+ staff owed November wages/end-contract; unreported debt $11bn+ end 2023, lending frozen after Faye govt uncovered 2024; comfort letters; 2026 budget banned, publish new loans monthly; interest quarter+ tax revenues; $6.55bn debt relief needed 2026-2029; Dec 18 20 countries China France renegotiate; parliament rejected budgets, Faye decree; cash transfer minimums, family grants 1m+ households 2027; money treasury govt decides bills; minister promised workers paid no date.",
+  "body": [
+    "Senegal IMF loan approval has ended the government wait for money from Washington, with the International Monetary Fund approving a $2 billion programme on Monday and releasing $365.6 million in initial financing the same day. Resident representative Majdi Debbich confirmed the release on Tuesday, calling the agreement very good news for the country as a whole.",
+    "The human queue behind the headline is long. More than five weeks after the Youth Olympics medals were handed out, the workers collective says more than 800 staff are owed November wages or end-of-contract payments, and some cannot pay rent or feed themselves. Organisers said they were waiting for government funds; the IMF money went to the treasury, and the government will decide which bills to pay first.",
+    "The crisis began with hidden borrowing. The IMF estimated unreported debt exceeded $11 billion by the end of 2023, after finance ministers borrowed without parliamentary approval, sometimes through comfort letters promising repayment from future budgets. Lending was frozen after President Bassirou Diomaye Faye government uncovered the borrowing in 2024, and the 2026 budget law has banned the practice, with a pledge to publish new loans every month.",
+    "Debbich said the programme should restore confidence, attract other lenders and help settle overdue bills, while protecting cash transfers as energy subsidies are cut. But interest payments alone consume more than a quarter of tax revenues, and the IMF and World Bank estimate Senegal needs $6.55 billion in debt relief between 2026 and 2029. On December 18, 20 countries led by China and France committed to renegotiate repayment terms, a pledge that helped secure approval."
+  ]
+},
   {
     "dateFull": "Wednesday, December 23, 2026",
     "dateLine": "December 23, 2026",
