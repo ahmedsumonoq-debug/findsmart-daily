@@ -4,6 +4,158 @@ var ARTICLES = [
   "dateFull": "Wednesday, December 23, 2026",
   "dateLine": "December 23, 2026",
   "dateShort": "Dec 23, 2026",
+  "category": "World",
+  "mainKeyword": "Russian attacks kill",
+  "headline": "Russian attacks kill at least 10 in Ukraine hours before Christmas truce",
+  "dek": "Russian attacks kill at least 10 people in Kyiv, Zaporizhzhia and Dnipropetrovsk, hours before a Christmas truce was set to begin.",
+  "slug": "russian-attacks-kill-10-ukraine-christmas-truce-kyiv-zaporizhzhia",
+  "img": "assets/hero-russian-attacks-kill-10-ukraine-truce.webp",
+  "imgAlt": "Firefighters hosing a smoke-blackened apartment block in snow at dawn, fire engine lights reflecting on wet pavement",
+  "caption": "Photo: FindsMart Daily original — created for this story. Kyiv reported power, heating and water disruptions after the night strikes.",
+  "keywords": [
+    "Russian attacks kill 10 Ukraine Christmas truce",
+    "Kyiv ballistic missiles 2 dead 18 wounded December 23 2026",
+    "Zaporizhzhia seven killed Red Cross building damaged",
+    "Ukraine Russia ceasefire December 24 26 Orthodox Christmas"
+  ],
+  "tags": [
+    "Ukraine",
+    "Russia",
+    "Kyiv",
+    "WorldNews"
+  ],
+  "take": [
+    "The strikes landed the night before the first of three holiday ceasefires agreed after US mediation, for Christmas, New Year and Orthodox Christmas.",
+    "Zaporizhzhia took the heaviest toll again: seven dead there, after attacks on two buses killed 25 people in the city earlier this month."
+  ],
+  "sourceName": "Channel News Asia — Russian attacks kill 10 in Ukraine hours before Christmas truce, December 23, 2026",
+  "sourceUrl": "https://www.channelnewsasia.com/world/russian-attacks-ukraine-hours-christmas-truce-6733061",
+  "sourceNote": "CNA Dec 23 2026 updated 16:32 SGT: ballistic missiles, at least 10 killed Ukrainian authorities Wed, hours before Christmas truce; Kyiv 2 dead separate night strikes houses ablaze, 18 wounded, mayor infrastructure power heating disrupted above freezing; Zaporizhzhia 7 killed at least 5 wounded governor Semikin, child among dead, attacked nearly 3 hours Tue evening, 2 residential buildings Red Cross building 5 cars store damaged; Dnipropetrovsk 58yo woman killed 79yo man wounded Ganzha; Russia defence ministry claimed 850+ Ukrainian drones shot down; ceasefires Dec 24-26 Christmas, New Year, Jan 6-8 Orthodox Christmas, US mediation; Zaporizhzhia pre-war 700,000 Dnipro near front; Zelenskyy split city in two, take out bridges; buses earlier Dec 25 killed one day; Gerasimov briefed Putin storm plans coming months; emergency outages, trolleybuses halted.",
+  "body": [
+    "Russian attacks kill at least 10 people across Ukraine, Ukrainian authorities said on Wednesday, hours before a Christmas truce was set to take effect. Ballistic missiles struck the capital Kyiv overnight, while the southern city of Zaporizhzhia was attacked for nearly three hours on Tuesday evening, in one of the heaviest nights of the month.",
+    "In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, and 18 people were wounded. Mayor Vitali Klitschko said several infrastructure facilities were damaged, with disruptions to electricity, heating and water on the left bank and in some other districts as temperatures hovered above freezing. Emergency power outages were imposed and trolleybuses ground to a halt.",
+    "Zaporizhzhia bore the worst of it. Seven people were killed there, including a child, and at least five were wounded, according to regional governor Mykhailo Semikin. Two residential buildings, a Red Cross building, five cars and a store were damaged. A further strike in Dnipropetrovsk killed a 58-year-old woman and wounded a 79-year-old man, its governor said, while Russia defence ministry said it had shot down more than 850 Ukrainian drones.",
+    "The attacks came the night before the first of three ceasefires agreed following US mediation: December 24 to 26 for Christmas, a New Year pause, and January 6 to 8 for Orthodox Christmas. President Volodymyr Zelenskyy warned that Russia wants to split Zaporizhzhia in two by taking out all its bridges, calling the situation there very difficult. The city, which had a pre-war population of 700,000, lost 25 people in attacks on two buses earlier this month."
+  ]
+},
+{
+  "dateFull": "Wednesday, December 23, 2026",
+  "dateLine": "December 23, 2026",
+  "dateShort": "Dec 23, 2026",
+  "category": "Tech",
+  "mainKeyword": "FTC sues Roblox",
+  "headline": "FTC sues Roblox over child safety, alleging empty promises to parents",
+  "dek": "FTC sues Roblox and its CEO with Pennsylvania and Utah, alleging the gaming platform misled parents about protecting children.",
+  "slug": "ftc-sues-roblox-child-safety-empty-promises-parents",
+  "img": "assets/hero-ftc-sues-roblox-child-safety.webp",
+  "imgAlt": "A hand holding a smartphone showing a colourful blocky game world, tablet and controller on a kitchen table at evening",
+  "caption": "Photo: FindsMart Daily original — created for this story. Roblox says it was among the first to require a real age check before chat.",
+  "keywords": [
+    "FTC sues Roblox child safety December 2026",
+    "Roblox 151.5 million daily active users lawsuit",
+    "David Baszucki FTC Pennsylvania Utah complaint",
+    "Roblox age check facial scan parental controls"
+  ],
+  "tags": [
+    "Roblox",
+    "FTC",
+    "ChildSafety",
+    "TechNews"
+  ],
+  "take": [
+    "The platform has about 151.5 million daily active users and already faces more than 200 pending US lawsuits over child safety.",
+    "Roblox disputes the claims, saying it was one of the first in the industry to require a real age check before users can chat."
+  ],
+  "sourceName": "USA TODAY — Roblox promised parents a safe place for kids. Now the FTC is suing, December 22, 2026",
+  "sourceUrl": "https://www.usatoday.com/story/life/health-wellness/mental-health/2026/12/22/ftc-sues-roblox-allegedly-misleading-parents-child-safety/93347527007/",
+  "sourceNote": "USA TODAY Dec 22 2026: FTC + Pennsylvania + Utah AGs sued Roblox Dec 21, alleging misled parents; kids 5+ account, ~151.5m daily active users, 200+ pending US lawsuits; Roblox disagrees flawed claims, one of first real age check before chat, keep adding protections; 122-page complaint Roblox + CEO David Baszucki deliberate design choices prioritised interaction revenue over child safety, empty promises; alleged sexual propositions exploitation grooming kidnapping rape; Jan 2026 AI age-estimator facial scan rollout for chat, bypass reports avatars facial hair markers, adults estimated as kids; April age-gated tiers 5-8 chat disabled default, 9-15 content-rated games; FTC updates do not go far enough foreseeable severe; seeks permanent injunction, COPPA civil penalties, restitution.",
+  "body": [
+    "FTC sues Roblox alongside the attorneys general of Pennsylvania and Utah, alleging the gaming platform misled parents about how safe it is for children. The suit, filed on December 21, targets both the company and its co-founder and chief executive David Baszucki, and Roblox says it disagrees with what it calls flawed claims.",
+    "The scale is why regulators moved. Children aged five and up can create an account, the platform has roughly 151.5 million daily active users, and it already faces more than 200 pending lawsuits in the United States. In its 122-page complaint, the Federal Trade Commission alleges deliberate design choices that prioritised user interaction and revenue over child safety, calling the advertised layers of protection empty promises.",
+    "The complaint alleges child and teen users have been subjected to sexual propositions, exploitation, grooming, kidnapping and rape. Roblox rolled out an AI-powered age-estimator facial scan in January 2026 that users must complete to access chat, then added age-gated account tiers in April: chat disabled by default for ages five to eight, and content-rated games only for ages nine to 15. The FTC alleges those updates do not go far enough, calling the consequences of the design both foreseeable and severe.",
+    "The lawsuit seeks a permanent injunction barring the alleged violations, civil penalties under the Children Online Privacy Protection Act, and restitution for consumers who suffered financial losses. Roblox responded that it was one of the first in the industry to require a real age check before users can chat, will keep adding protections for younger users, and welcomed work with policymakers on a clear safety standard. The court, not the press release, will decide whose account holds."
+  ]
+},
+{
+  "dateFull": "Wednesday, December 23, 2026",
+  "dateLine": "December 23, 2026",
+  "dateShort": "Dec 23, 2026",
+  "category": "Sports",
+  "mainKeyword": "Axar Patel four wickets",
+  "headline": "Axar Patel four wickets power India to five-wicket win over Sri Lanka",
+  "dek": "Axar Patel four wickets for 26 restrict Sri Lanka to 168-8 as India chase 169 in 16.3 overs to lead the T20 series 1-0.",
+  "slug": "axar-patel-four-wickets-india-sri-lanka-rajkot-t20",
+  "img": "assets/hero-axar-patel-four-wickets-india.webp",
+  "imgAlt": "A spin bowler in blue celebrating a wicket under floodlights in a packed stadium, teammates running in behind him",
+  "caption": "Photo: FindsMart Daily original — created for this story. Patel struck twice in his first over, removing both Sri Lanka openers early.",
+  "keywords": [
+    "Axar Patel four wickets India Sri Lanka Rajkot",
+    "India beat Sri Lanka five wickets 169 16.3 overs",
+    "Abhishek Sharma 48 Ishan Kishan 41 Rajkot T20",
+    "Kamindu Mendis 58 Lahiru Udara 45 Sri Lanka 168-8"
+  ],
+  "tags": [
+    "Cricket",
+    "India",
+    "SriLanka",
+    "SportsNews"
+  ],
+  "take": [
+    "Patel removed Pathum Nissanka and captain Kusal Mendis in his first over, leaving Sri Lanka 9 for 2 before they recovered to 168-8.",
+    "India wobbled from 115 for 1 to 121 for 4, but Tilak Varma and Naman Dhir steadied the chase with 21 balls to spare."
+  ],
+  "sourceName": "Dawn — Patel-inspired India outgun Sri Lanka in opening T20, December 23, 2026",
+  "sourceUrl": "https://www.dawn.com/news/2053104",
+  "sourceNote": "Dawn Dec 23 2026 Rajkot: Axar Patel 4 wickets, India five-wicket win opening T20I Tue, 1-0 three-match series; 4-26 restrict Sri Lanka 168-8, chase 16.3 overs middle wobble; Vaibhav Sooryavanshi 23 off 9 home T20I debut, Abhishek + Kishan added 58; Kishan 41 off 22, Abhishek 48 off 19, Shanaka removed captain Shreyas Iyer 2; Tilak Varma 21, Naman Dhir 28 not out, Dube joined; Patel twice first over Nissanka + Kusal Mendis duck after two ODI centuries; Udara 45 Kamindu 85-run stand, Dhir bowled Kamindu 58 top score; second T20I Cuttack Thursday; India 169-5, man of match Patel.",
+  "body": [
+    "Axar Patel four wickets for 26 runs set up India five-wicket victory over Sri Lanka in the opening Twenty20 International in Rajkot on Tuesday, giving the hosts a 1-0 lead in the three-match series. Sri Lanka were restricted to 168 for 8, and India chased the target down in 16.3 overs despite a brief middle-order wobble.",
+    "Patel struck twice in his first over after captain Shreyas Iyer elected to bowl first, dismissing opener Pathum Nissanka and Sri Lanka captain Kusal Mendis, who fell for a duck after scoring two centuries in the preceding one-day series. At 9 for 2 the visitors were reeling, until Lahiru Udara, with 45, and Kamindu Mendis revived the innings with an 85-run partnership. Naman Dhir bowled Kamindu for a top score of 58, and wickets then fell at regular intervals.",
+    "The chase began at full speed. Teenage sensation Vaibhav Sooryavanshi smashed 23 off nine balls on his home T20 International debut, before Abhishek Sharma, 48 off 19, and Ishan Kishan, 41 off 22, added 58 runs. Their dismissals in quick succession after the powerplay gave Sri Lanka an opening, and Dasun Shanaka further dented the chase by removing Iyer cheaply for two.",
+    "Tilak Varma and Dhir steadied India before Shivam Dube joined Dhir, unbeaten on 28, to seal the win after Varma late dismissal for 21. India finished on 169 for 5, Patel was named man of the match, and the second T20 International will be played in Cuttack on Thursday, where Sri Lanka must win to keep the series alive."
+  ]
+},
+{
+  "dateFull": "Wednesday, December 23, 2026",
+  "dateLine": "December 23, 2026",
+  "dateShort": "Dec 23, 2026",
+  "category": "Entertainment",
+  "mainKeyword": "Dunesday box office",
+  "headline": "Dunesday box office lifts US cinemas past $10 billion for first time since 2019",
+  "dek": "Dunesday box office weekend of $465 million has lifted US and Canada ticket sales past $10 billion this year, first time since 2019.",
+  "slug": "dunesday-box-office-10-billion-avengers-doomsday-dune",
+  "img": "assets/hero-dunesday-box-office-10-billion.webp",
+  "imgAlt": "A packed cinema audience watching a desert planet and caped silhouette on a huge screen, popcorn in silhouetted hands",
+  "caption": "Photo: FindsMart Daily original — created for this story. Avengers: Doomsday took $365 million and Dune: Part Three $78 million on opening weekend.",
+  "keywords": [
+    "Dunesday box office $465 million record weekend",
+    "Avengers Doomsday $365 million Dune Part Three $78 million",
+    "US Canada box office $10 billion first time since 2019",
+    "Rentrak Paul Dergarabedian domestic ticket sales 2026"
+  ],
+  "tags": [
+    "BoxOffice",
+    "AvengersDoomsday",
+    "Dune",
+    "EntertainmentNews"
+  ],
+  "take": [
+    "Domestic sales crossed $10 billion on Tuesday, still short of the nearly $11.9 billion record year of 2018.",
+    "Premium screens helped: Imax-style spectacle releases were promoted as must-see big-screen events all year."
+  ],
+  "sourceName": "BBC via Finwire — Dunesday lifts US box office past $10bn for first time since 2019, December 23, 2026",
+  "sourceUrl": "https://finwire.io/news/business-news/dunesday-lifts-us-box-office-past-10bn-for-first-time-since-2019",
+  "sourceNote": "Finwire/BBC Dec 23 2026: Dunesday lifted US Canada ticket sales past $10bn (£7.8bn) this year first time since Covid pandemic; Avengers Doomsday + Dune Part Three opened together 18 Dec, combined weekend $465m biggest theatrical opening weekend ever (pair 365+78=443, weekend total 465); other billion films Odyssey Toy Story 5 Spider-Man Brand New Day top earner; recovery since pandemic streaming; Dunesday echo Barbenheimer 2023; Doomsday $365m Dune $78m opening; premium Imax boosted, Odyssey Project Hail Mary Dune Part Three; domestic hit $10bn Tuesday first since 2019 Rentrak Paul Dergarabedian; Q3 record; indie horror Obsession Backrooms, Obsession $500k+ global under $1m budget; pandemic plunge 2020 struggle surpass $5bn; short of nearly $11.9bn 2018 Box Office Mojo, Infinity War Black Panther Incredibles 2.",
+  "body": [
+    "Dunesday box office weekend has lifted movie ticket sales in the United States and Canada past $10 billion this year for the first time since the Covid-19 pandemic. Avengers: Doomsday and Dune: Part Three opened together on December 18, fuelling a $465 million weekend, the biggest theatrical opening weekend ever recorded.",
+    "The split tells the story of two different kinds of blockbuster. The Avengers sequel, with an ensemble cast of actors from earlier Marvel movies, raked in $365 million on its opening weekend, while Dune: Part Three took $78 million. Fans dubbed the clash Dunesday, echoing the Barbenheimer frenzy around Barbie and Oppenheimer in 2023, and this time both films arrived as premium big-screen spectacles, with Imax-style experiences boosting takings.",
+    "Domestic ticket sales hit the $10 billion mark on Tuesday for the first time since 2019, according to figures shared by Paul Dergarabedian, head of marketplace trends at entertainment analytics firm Rentrak, which also posted record third-quarter takings. The year had already produced several billion-dollar films, including Christopher Nolan The Odyssey, Toy Story 5 and the top earner so far, Spider-Man: Brand New Day.",
+    "The recovery is real but not complete. Ticket sales plunged in 2020 and the domestic box office struggled to surpass $5 billion in the years after, as streaming became mainstream, and even now earnings remain short of the nearly $11.9 billion made in 2018, the highest-grossing year on record. Smaller films helped too: indie horror titles Obsession and Backrooms were surprise hits, with Obsession taking more than $500,000 globally on a reported budget under $1 million. Cinemas are not back to their peak, but for the first time since 2019, they are back above ten billion."
+  ]
+},
+{
+  "dateFull": "Wednesday, December 23, 2026",
+  "dateLine": "December 23, 2026",
+  "dateShort": "Dec 23, 2026",
   "category": "Entertainment",
   "mainKeyword": "Clint Eastwood dies",
   "headline": "Clint Eastwood dies at 96, Dirty Harry and Unforgiven legend remembered",
