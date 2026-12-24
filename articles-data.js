@@ -1,6 +1,234 @@
 /* FindsMart Daily article data - extracted Dec 21 for homepage speed. Load before main script. */
 var ARTICLES = [
 {
+  "dateFull": "Thursday, December 24, 2026",
+  "dateLine": "December 24, 2026",
+  "dateShort": "Dec 24, 2026",
+  "category": "World",
+  "mainKeyword": "Afghanistan strikes Pakistan",
+  "headline": "Afghanistan strikes Pakistan facility in retaliation for Paktika airstrikes",
+  "dek": "Afghanistan strikes Pakistan in North Waziristan, saying it hit a facility used by intelligence personnel and Islamic State militants.",
+  "slug": "afghanistan-strikes-pakistan-north-waziristan-paktika-retaliation",
+  "img": "assets/hero-afghanistan-strikes-pakistan-north-waziristan.webp",
+  "imgAlt": "Dawn over arid border mountains and a dusty valley road, a thin plume of smoke rising in the far distance",
+  "caption": "Photo: FindsMart Daily original — created for this story. Kabul said the strike answered Pakistani airstrikes on Paktika province.",
+  "keywords": [
+    "Afghanistan strikes Pakistan North Waziristan December 2026",
+    "Datta Khel Datoi airstrike Afghan defence ministry",
+    "Pakistan airstrikes Paktika retaliation",
+    "Afghanistan Pakistan border escalation 2026"
+  ],
+  "tags": [
+    "Afghanistan",
+    "Pakistan",
+    "NorthWaziristan",
+    "WorldNews"
+  ],
+  "take": [
+    "Kabul said around 60 intelligence personnel, Islamic State militants and members of other groups were at the facility, most believed killed or wounded — a claim Reuters reported without independent confirmation.",
+    "The exchange marks a direct cross-border escalation: a strike inside Pakistan answered, in Kabul’s account, by a strike inside Afghanistan."
+  ],
+  "sourceName": "Reuters — Afghanistan says it carried out airstrikes in northern Pakistan, December 23, 2026",
+  "sourceUrl": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-carried-out-airstrikes-northern-pakistan-2026-12-23/",
+  "sourceNote": "Reuters Dec 23 2026: Afghan defence ministry said Wed forces carried out airstrikes on facility in Pakistan North Waziristan alleged used by Pakistani intelligence personnel and Islamic State militants; targeted facility Datoi area Datta Khel district Khyber Pakhtunkhwa, response to what it described as Pakistani airstrikes on Afghanistan Paktika province; around 60 Pakistani intelligence personnel, IS militants and members other groups present, most believed killed or wounded. No Pakistan confirmation in source read.",
+  "body": [
+    "Afghanistan strikes Pakistan in what Kabul described on Wednesday as retaliation for Pakistani airstrikes on its Paktika province, sharply raising the risk of a wider cross-border confrontation between the two neighbours.",
+    "The Afghan defence ministry said its forces hit a facility in the Datoi area of Datta Khel district, in Pakistan’s North Waziristan area of Khyber Pakhtunkhwa province. Kabul alleged the site was used by Pakistani intelligence personnel and Islamic State militants.",
+    "According to the ministry, around 60 Pakistani intelligence personnel, Islamic State militants and members of other groups were present at the facility, and most of them were believed to have been killed or wounded. That casualty claim could not be independently verified from the reporting available, and it should be read as Kabul’s account rather than a confirmed toll.",
+    "What is clear is the sequence Kabul is presenting: Pakistani strikes inside Afghanistan, followed by an Afghan strike inside Pakistan. Each side accusing the other of sheltering or using armed groups is the familiar fuel for this border dispute, but open airstrikes in both directions move it from accusation to direct military exchange. Whether Islamabad confirms, denies or answers the strike will decide whether this stays a single retaliation or becomes a cycle."
+  ]
+},
+{
+  "dateFull": "Thursday, December 24, 2026",
+  "dateLine": "December 24, 2026",
+  "dateShort": "Dec 24, 2026",
+  "category": "Tech",
+  "mainKeyword": "Nvidia chips found",
+  "headline": "Nvidia chips found in Iranian drones used against US forces, officials say",
+  "dek": "Nvidia chips found inside intercepted Iranian drones were Jetson Orin and Thor processors moved through Southeast Asia and China, officials say.",
+  "slug": "nvidia-chips-found-iranian-drones-jetson-us-forces",
+  "img": "assets/hero-nvidia-chips-found-iranian-drones.webp",
+  "imgAlt": "Broken fixed-wing drone fuselage on a workbench exposing a green circuit board and processor module inside",
+  "caption": "Photo: FindsMart Daily original — created for this story. US chip sales to Iran have been banned since 1995, officials noted.",
+  "keywords": [
+    "Nvidia chips found Iranian drones Jetson Thor",
+    "Jetson Orin Iran drones US forces Middle East",
+    "chip smuggling Southeast Asia China Malaysia 2026",
+    "Nvidia export controls House 331-0 December 2026"
+  ],
+  "tags": [
+    "Nvidia",
+    "Iran",
+    "Drones",
+    "TechNews"
+  ],
+  "take": [
+    "The chips were Jetson Orin and Jetson Thor modules, built for robotics and autonomous machines, traced to middleman networks through Southeast Asia and China.",
+    "Nvidia said it opposes use of its products by any adverse military and supports efforts to combat diversion and misuse."
+  ],
+  "sourceName": "The Straits Times / New York Times — US chips powered Iranian drones that attacked American forces, December 2026",
+  "sourceUrl": "https://www.straitstimes.com/world/united-states/us-chips-powered-iranian-drones-that-attacked-american-forces",
+  "sourceNote": "Straits Times/NYT read Dec 24: US intelligence examined Iranian drones intercepted Middle East found Nvidia chips; US banned chip sales Iran 1995; middlemen moved chips through Southeast Asia and China in 2026; Jetson Orin 2022 and Jetson Thor 2025 robotics/autonomous; Russia China also obtained AMD chips via Southeast Asia; Iran used chips in drone attacks US sites Middle East 2026, some modelled Russia Molniya AI-guided; House Dec 21 voted 331-0 tightening export controls; Nvidia spokesman John Rizzo oppose adverse military use; AMD condemns unauthorised use; ODNI CIA declined, Iran foreign ministry no response; Strider Dec report China military sought restricted Nvidia chips 300+ projects since 2023; Horvitz quote autonomous targeting swarm.",
+  "body": [
+    "Nvidia chips found inside Iranian-made drones intercepted in the Middle East have exposed how far American artificial intelligence hardware is travelling despite export bans, US defence officials said. Sales of US chips to Iran have been banned since 1995.",
+    "Officials said Iran acquired Nvidia’s Jetson Orin and Jetson Thor chips, introduced in 2022 and 2025 to power robotics and autonomous machines, through networks of middlemen who moved them through Southeast Asia and China during 2026. Russia and China also obtained chips made by US chipmaker AMD through Southeast Asia and other regions, the officials said.",
+    "Iran then turned the technology on American forces and their allies in drone attacks on US military sites across the Middle East this year, according to the officials, with some drones modelled on Russia’s Molniya, an AI-guided fixed-wing design. The finding lands as Congress tightens the rules: on December 21 the House voted 331-0 for legislation aimed at strengthening US semiconductor export controls.",
+    "Nvidia spokesman John Rizzo said the company opposes use of its products by any adverse military and supports efforts to combat diversion and misuse, while AMD said any unauthorised shipment to Iran directly violates its policies. The Office of the Director of National Intelligence and the CIA declined to comment, and Iran’s foreign ministry did not respond. Former Israeli military intelligence officer Or Horvitz warned such chips can let drones identify and target a person without operator approval, or launch swarm attacks able to breach air defences — the capability that makes a smuggled processor a weapon, not just a component."
+  ]
+},
+{
+  "dateFull": "Thursday, December 24, 2026",
+  "dateLine": "December 24, 2026",
+  "dateShort": "Dec 24, 2026",
+  "category": "Business",
+  "mainKeyword": "Wall Street stocks gain",
+  "headline": "Wall Street stocks gain as Dow closes above 50,000 before Christmas",
+  "dek": "Wall Street stocks gain in the last full session before Christmas, with the Dow at 50,106.46 and the S&P 500 at its highest close in nearly three weeks.",
+  "slug": "wall-street-stocks-gain-dow-50000-chip-rebound",
+  "img": "assets/hero-wall-street-stocks-gain-dow-50000.webp",
+  "imgAlt": "Trading floor before Christmas with rows of monitors showing green rising charts and festive garlands overhead",
+  "caption": "Photo: FindsMart Daily original — created for this story. Nvidia rebounded 4.36 percent after Tuesday’s chip selloff.",
+  "keywords": [
+    "Wall Street stocks gain Dow 50106 December 23 2026",
+    "S&P 500 7378.44 Nasdaq 25028.96 close",
+    "Nvidia rebound 4.36 percent oil falls 3 percent",
+    "PCE inflation 3.8 percent November core 3.4"
+  ],
+  "tags": [
+    "WallStreet",
+    "DowJones",
+    "Nvidia",
+    "BusinessNews"
+  ],
+  "take": [
+    "The Dow rose 325.23 points to 50,106.46, the S&P 500 added 0.82 percent to 7,378.44 and the Nasdaq climbed 1.14 percent to 25,028.96.",
+    "Oil fell more than 3 percent after President Trump said there was no immediate plan for further military action against Iran."
+  ],
+  "sourceName": "Xinhua — U.S. stocks gain as chipmakers rebound despite sticky inflation, December 23, 2026",
+  "sourceUrl": "https://english.news.cn/20261224/33bf2be9c30b4333874538a5da31dfaf/c.html",
+  "sourceNote": "Xinhua Dec 23: US stocks higher Wed last full session holiday week, chipmakers rebound Tuesday selloff oil fell outweighing hotter inflation; SP highest close nearly 3 weeks Dow above 50000; Dow +325.23 0.65% 50106.46 SP +60.37 0.82% 7378.44 Nasdaq +282.98 1.14% 25028.96; tech industrials real estate biggest boosts; oil -3%+ Trump no immediate Iran action, surprise crude build, WTI Feb 81.29 -3.62 Brent 90.65 -3.46; Nvidia +4.36 Broadcom +2.75 after Congress tighter AI chip restrictions SP downgrade Nvidia AA- negative, Trump questioned, decision Jan 1; Anthropic +nearly 11 Disney 52wk high; PCE Nov +3.8 yoy core 3.4 highest 3yrs, spending +0.4 income +0.3, Q3 GDP 4.3, claims 181k week Dec19, new home sales lowest since Sep2022, markets price quarter point Fed hike Jan; close early Thu shut Fri Christmas.",
+  "body": [
+    "Wall Street stocks gain on Wednesday in the last full session of the holiday-shortened week, as chipmakers rebounded from Tuesday’s selloff and oil prices fell sharply, outweighing a hotter-than-expected inflation reading.",
+    "The Dow Jones Industrial Average rose 325.23 points, or 0.65 percent, to close above 50,000 at 50,106.46. The S&P 500 added 60.37 points, or 0.82 percent, to 7,378.44, its highest close in nearly three weeks, and the Nasdaq Composite climbed 282.98 points, or 1.14 percent, to 25,028.96. Technology, industrials and real estate provided the biggest boosts among S&P 500 sectors.",
+    "Oil did much of the calming. Prices fell more than 3 percent after President Donald Trump said there was no immediate plan for further military action against Iran, with a surprise build in US crude inventories adding pressure: West Texas Intermediate settled at 81.29 dollars a barrel, down 3.62 percent, and Brent at 90.65 dollars, down 3.46 percent. Nvidia rose 4.36 percent and Broadcom gained 2.75 percent a day after Congress passed tighter AI chip export restrictions and S&P Global Ratings downgraded Nvidia to AA- with a negative outlook, while Anthropic jumped nearly 11 percent and Disney reached a 52-week high.",
+    "The data underneath was less festive. The personal consumption expenditures price index rose 3.8 percent year on year in November, above expectations, and core inflation accelerated to 3.4 percent, its highest annual rate in three years, even as third-quarter GDP growth was confirmed at 4.3 percent and initial jobless claims held at 181,000. Markets still largely price in a quarter-point Federal Reserve rate hike in January. US markets close early on Thursday and stay shut on Friday for Christmas, leaving the rally to be tested when full trading returns."
+  ]
+},
+{
+  "dateFull": "Thursday, December 24, 2026",
+  "dateLine": "December 24, 2026",
+  "dateShort": "Dec 24, 2026",
+  "category": "Sports",
+  "mainKeyword": "Maradona medical team convicted",
+  "headline": "Maradona medical team convicted as personal doctor gets 10 years in Argentina",
+  "dek": "Maradona medical team convicted in San Isidro: all six professionals were found criminally responsible for his 2020 death, with sentences up to 10 years.",
+  "slug": "maradona-medical-team-convicted-doctor-10-years-argentina",
+  "img": "assets/hero-maradona-medical-team-convicted.webp",
+  "imgAlt": "Football fans from behind holding a sky-blue and white striped banner outside a courthouse, flowers and a framed portrait nearby",
+  "caption": "Photo: FindsMart Daily original — created for this story. Fans outside the San Isidro court wept and applauded as verdicts were read.",
+  "keywords": [
+    "Maradona medical team convicted Leopoldo Luque 10 years",
+    "Agustina Cosachov nine years Nancy Forlini eight",
+    "Diego Maradona death trial San Isidro verdict",
+    "Maradona died November 25 2020 age 60"
+  ],
+  "tags": [
+    "Maradona",
+    "Argentina",
+    "Football",
+    "SportsNews"
+  ],
+  "take": [
+    "Leopoldo Luque got 10 years, psychiatrist Agustina Cosachov nine and coordinator Nancy Forlini eight, each banned from medicine for the same period.",
+    "All six defendants plan to appeal, and the four with custodial sentences will not be imprisoned until appeals are exhausted."
+  ],
+  "sourceName": "Channel News Asia / AFP — Maradona medical team convicted over football icon’s death, December 23, 2026",
+  "sourceUrl": "https://www.channelnewsasia.com/world/diego-maradona-argentina-court-medical-team-guilty-6732716",
+  "sourceNote": "CNA/AFP Dec 23: Argentine court Tue Dec22 held medical team criminally responsible 2020 death, up to 10yrs; died age60 Nov25 2020 heart attack pulmonary edema convalescing home after minor brain surgery, discharged 2 weeks earlier blood clot surgery; all six convicted, fans rejoicing family tears, Dalma rest in peace, Veronica Ojeda; all appeal; prosecutors six-month trial ignored deteriorating signs, sentences slightly below sought; Luque45 Cosachov41 Forlini57 homicide conditional intent, 10/9/8 yrs banned medicine equivalent; Diaz psychologist 4yrs involuntary manslaughter, Perroni Almiron 3yr suspended, barred 5yrs; five children tears San Isidro near house found dead; custodial not imprisoned until appeals exhausted; reckless care rented house, promised staff ambulance equipment never happened Dalma; first trial annulled 2025 judge documentary; seventh Di Spagna acquitted, eighth nurse separate jury.",
+  "body": [
+    "Maradona medical team convicted: an Argentine court on Tuesday held all six professionals on trial criminally responsible for Diego Maradona’s death in 2020, handing down sentences of up to 10 years and triggering rejoicing among fans outside the San Isidro courthouse and tears from his family.",
+    "Maradona died aged 60 on November 25, 2020, from a heart attack and pulmonary edema while convalescing at home, two weeks after being discharged from hospital following successful surgery for a blood clot. Prosecutors argued through the six-month trial that his team ignored signs his health was rapidly deteriorating. His daughter Dalma told the court doctors had promised therapeutic support staff, an ambulance and medical equipment, but none of that ever happened.",
+    "Personal physician Leopoldo Luque, 45, was sentenced to 10 years, psychiatrist Agustina Cosachov, 41, to nine, and medical coordinator Nancy Forlini, 57, to eight. All three were convicted of homicide with conditional intent — acting or failing to act despite knowing their decisions could lead to his death — and banned from exercising medicine for periods equal to their sentences. Psychologist Carlos Diaz received four years for involuntary manslaughter, while nursing supervisor Mariano Perroni and night nurse Ricardo Almiron were given three-year suspended terms; all three were barred from their professions for five years.",
+    "Dalma Maradona said the sentences allowed her father to rest in peace and the family to live without the burden of seeking justice. All six defendants announced plans to appeal, and the four given custodial sentences will not be imprisoned until the appeals process is exhausted. A first trial was annulled in 2025 after a judge took part in an unauthorised documentary, a seventh defendant was acquitted, and an eighth, a nurse, still faces a separate jury trial — so even this verdict is not yet the final word on Maradona’s last days."
+  ]
+},
+{
+  "dateFull": "Thursday, December 24, 2026",
+  "dateLine": "December 24, 2026",
+  "dateShort": "Dec 24, 2026",
+  "category": "Entertainment",
+  "mainKeyword": "50 Cent pardoned",
+  "headline": "50 Cent pardoned by New York governor for 1994 drug convictions",
+  "dek": "50 Cent pardoned by Governor Kathy Hochul for drug convictions from 1994, when Curtis Jackson was 19, as one of 12 people pardoned on December 22.",
+  "slug": "50-cent-pardoned-new-york-hochul-1994-drug-convictions",
+  "img": "assets/hero-50-cent-pardoned-new-york.webp",
+  "imgAlt": "Rapper in silhouette performing on a dark stage under spotlights and confetti, crowd hands raised in the foreground",
+  "caption": "Photo: FindsMart Daily original — created for this story. Jackson said the convictions had blocked travel, business and philanthropy.",
+  "keywords": [
+    "50 Cent pardoned Kathy Hochul Curtis Jackson",
+    "50 Cent 1994 drug convictions age 19 pardon",
+    "Shyne Barrow pardoned New York December 22 2026",
+    "Hochul clemency 12 pardons rolling basis"
+  ],
+  "tags": [
+    "50Cent",
+    "HipHop",
+    "NewYork",
+    "EntertainmentNews"
+  ],
+  "take": [
+    "Jackson, 51, was convicted in 1994 of criminal possession of a controlled substance and attempted criminal sale, 32 years ago.",
+    "Also pardoned was Moses “Shyne” Barrow, the former rap protege turned Belize politician, over a 2001 nightclub shooting conviction."
+  ],
+  "sourceName": "The Straits Times / AP — 50 Cent pardoned by New York Governor Kathy Hochul, December 2026",
+  "sourceUrl": "https://www.straitstimes.com/world/united-states/50-cent-is-pardoned-by-new-york-governor-kathy-hochul-for-old-drug-convictions",
+  "sourceNote": "Straits Times/AP: Hochul pardoned Curtis 50 Cent Jackson Dec22 drug convictions more than 3 decades ago; Jackson convictions age19 barriers international travel business philanthropy, deeply grateful mistakes 3 decades ago do not define person today; governor office Jackson51 convicted criminal possession controlled substance and attempted criminal sale 32yrs ago 1994, since well-known music artiste entrepreneur actor film TV executive; Hochul X Merry Christmas Curtis; burst rap early 2000s hits business acting Power; one of dozen pardoned Dec22 rolling clemency; also Moses Shyne Barrow former Diddy protege 2001 nightclub shooting, 47 politician native Belize, grateful whole life servant leader 26yrs community Belize abroad disadvantaged youth.",
+  "body": [
+    "50 Cent pardoned: New York Governor Kathy Hochul has pardoned rapper and actor Curtis “50 Cent” Jackson for drug convictions dating back more than three decades, clearing a record he said still followed him around the world.",
+    "Jackson, 51, was convicted in 1994, at 19, of criminal possession of a controlled substance and attempted criminal sale of a controlled substance. In his statement he said those convictions had continued to present very real barriers to his international travel, business endeavours and philanthropic efforts, adding that he was deeply grateful to Hochul for recognising that mistakes made more than three decades ago do not define the person he is today.",
+    "The governor’s office noted Jackson had since become a well-known music artiste, entrepreneur, actor, and film and TV executive — a rise that began with a string of rap hits in the early 2000s and expanded into business ventures and an acting career that included the series Power. Hochul marked the decision on X with a short message: “Merry Christmas, Curtis!”",
+    "Jackson was one of a dozen people pardoned on December 22 as part of Hochul’s rolling clemency effort. Also pardoned was Moses “Shyne” Barrow, 47, the former rap protege of Sean “Diddy” Combs who became a politician in his native Belize, over a 2001 conviction related to a nightclub shooting. Barrow thanked the governor for looking at the whole of his life, including his work building community in Belize and abroad. Two rappers, two old convictions, one Christmas-week act of clemency."
+  ]
+},
+{
+  "dateFull": "Thursday, December 24, 2026",
+  "dateLine": "December 24, 2026",
+  "dateShort": "Dec 24, 2026",
+  "category": "USA",
+  "mainKeyword": "Christmas week storm",
+  "headline": "Christmas week storm kills four in Texas and threatens travel in 35 states",
+  "dek": "Christmas week storm has killed four people in Texas, flooded parts of Alabama and forced a New Jersey emergency as holiday travel peaks across America.",
+  "slug": "christmas-week-storm-texas-tornado-new-jersey-emergency",
+  "img": "assets/hero-christmas-week-storm-texas.webp",
+  "imgAlt": "Flooded small-town main street at dusk with Christmas lights reflecting in the water as a car splashes through",
+  "caption": "Photo: FindsMart Daily original — created for this story. New Jersey urged people to travel before the heaviest rain or wait until Christmas Day.",
+  "keywords": [
+    "Christmas week storm Texas tornado EF3 Evadale",
+    "New Jersey state of emergency Mikie Sherrill December 23",
+    "Houston County Alabama flash flood emergency 92000",
+    "Christmas travel storm blizzard Iowa flood I-95"
+  ],
+  "tags": [
+    "ChristmasStorm",
+    "Texas",
+    "NewJersey",
+    "USANews"
+  ],
+  "take": [
+    "An EF3 tornado with winds up to 140 mph killed one person near an Evadale paper mill and damaged an estimated 100 to 150 homes in Jasper County.",
+    "More than a foot of rain in 24 hours triggered a Flash Flood Emergency for over 92,000 people in Houston County, Alabama, closing all county roads."
+  ],
+  "sourceName": "FOX Weather — Millions impacted as deadly Christmas week storm targets 35+ states, December 2026",
+  "sourceUrl": "https://www.foxweather.com/weather-news/deadly-christmas-week-storm-targets-35-states-snow-severe-storms-tornado-flooding",
+  "sourceNote": "FOX Weather read Dec24: Christmas week storm deadly 4 deaths Texas; Wed severe Gulf Coast Midwest, snow blizzard Plains Upper Midwest N Kansas E Nebraska Iowa Minnesota Wisconsin; Christmas Eve rain east flash flood I-95 Florida Maine; Christmas Day cold temps tumble 15deg east; tornado East Texas Tue evening 1 killed 100+ homes; NJ Gov Mikie Sherrill statewide emergency 10pm Wed, outages flooding closures, travel today or Christmas Day; foot+ rain 24h southern Alabama Flash Flood Emergency 92000+ Houston County Wed evening all county roads closed Dothan catastrophic; warehouse collapse near Laredo 3 dead 3 injured KRIV gusts 25-30 cause unknown; EF3 Jasper County before 7pm Tue 1 killed paper mill Evadale catastrophic, another critical stable, 100-150 homes, NWS EF3 winds 140mph, 95000+ without power Wed morning; blizzard Iowa, foot+ snow central Iowa S Minnesota possible, gusts 35-45, warnings 850mi Kansas Canada border; NE rain 2-3in NYC Boston Philadelphia up to 3, flood risk 40m+ Philadelphia NYC Boston.",
+  "body": [
+    "Christmas week storm has turned deadly in Texas and is now threatening holiday travel across more than 35 states, with tornado damage in the South, blizzard conditions in the Midwest and a flash flood threat stretching up the East Coast toward Christmas Eve.",
+    "Four deaths were reported in Texas. An EF3 tornado carved through southern Jasper County just before 7 p.m. on Tuesday, killing one person near a paper mill in Evadale, leaving another in critical but stable condition and damaging an estimated 100 to 150 homes, the sheriff’s office said. The National Weather Service put the twister’s winds at up to 140 mph, and more than 95,000 residents were without power on Wednesday morning. Near Laredo, a warehouse collapse left three people dead and three injured, with the cause still unknown.",
+    "Water is the wider danger. More than a foot of rain fell in 24 hours in southern Alabama, triggering a Flash Flood Emergency for more than 92,000 people in Houston County, where officials closed all county roads and flooding in Dothan was described as catastrophic. New Jersey Governor Mikie Sherrill declared a statewide state of emergency from 10 p.m. Wednesday, warning of outages, flash flooding and road closures, and urged people to travel that day or wait until Christmas Day. Rain of 2 to 3 inches is expected along the Interstate 95 corridor, with New York, Boston and Philadelphia among the cities at risk.",
+    "On the cold side of the same system, heavy snow and blizzard conditions hit northern Kansas, eastern Nebraska, Iowa, Minnesota and Wisconsin, with over a foot of snow possible in central Iowa into southern Minnesota and winter storm warnings stretching more than 850 miles from Kansas to the Canadian border. Forecasters expect the storm to move offshore around Christmas Day, followed by temperatures tumbling at least 15 degrees across the eastern half of the country — a hard landing after a warm, wet and dangerous run-up to the holiday."
+  ]
+},
+{
   "dateFull": "Wednesday, December 23, 2026",
   "dateLine": "December 23, 2026",
   "dateShort": "Dec 23, 2026",
