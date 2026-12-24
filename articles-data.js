@@ -1,575 +1,765 @@
 /* FindsMart Daily article data - extracted Dec 21 for homepage speed. Load before main script. */
 var ARTICLES = [
-{
-  "dateFull": "Thursday, December 24, 2026",
-  "dateLine": "December 24, 2026",
-  "dateShort": "Dec 24, 2026",
-  "category": "World",
-  "mainKeyword": "Afghanistan strikes Pakistan",
-  "headline": "Afghanistan strikes Pakistan facility in retaliation for Paktika airstrikes",
-  "dek": "Afghanistan strikes Pakistan in North Waziristan, saying it hit a facility used by intelligence personnel and Islamic State militants.",
-  "slug": "afghanistan-strikes-pakistan-north-waziristan-paktika-retaliation",
-  "img": "assets/hero-afghanistan-strikes-pakistan-north-waziristan.webp",
-  "imgAlt": "Dawn over arid border mountains and a dusty valley road, a thin plume of smoke rising in the far distance",
-  "caption": "Photo: FindsMart Daily original — created for this story. Kabul said the strike answered Pakistani airstrikes on Paktika province.",
-  "keywords": [
-    "Afghanistan strikes Pakistan North Waziristan December 2026",
-    "Datta Khel Datoi airstrike Afghan defence ministry",
-    "Pakistan airstrikes Paktika retaliation",
-    "Afghanistan Pakistan border escalation 2026"
-  ],
-  "tags": [
-    "Afghanistan",
-    "Pakistan",
-    "NorthWaziristan",
-    "WorldNews"
-  ],
-  "take": [
-    "Kabul said around 60 intelligence personnel, Islamic State militants and members of other groups were at the facility, most believed killed or wounded — a claim Reuters reported without independent confirmation.",
-    "The exchange marks a direct cross-border escalation: a strike inside Pakistan answered, in Kabul’s account, by a strike inside Afghanistan."
-  ],
-  "sourceName": "Reuters — Afghanistan says it carried out airstrikes in northern Pakistan, December 23, 2026",
-  "sourceUrl": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-carried-out-airstrikes-northern-pakistan-2026-12-23/",
-  "sourceNote": "Reuters Dec 23 2026: Afghan defence ministry said Wed forces carried out airstrikes on facility in Pakistan North Waziristan alleged used by Pakistani intelligence personnel and Islamic State militants; targeted facility Datoi area Datta Khel district Khyber Pakhtunkhwa, response to what it described as Pakistani airstrikes on Afghanistan Paktika province; around 60 Pakistani intelligence personnel, IS militants and members other groups present, most believed killed or wounded. No Pakistan confirmation in source read.",
-  "body": [
-    "Afghanistan strikes Pakistan in what Kabul described on Wednesday as retaliation for Pakistani airstrikes on its Paktika province, sharply raising the risk of a wider cross-border confrontation between the two neighbours.",
-    "The Afghan defence ministry said its forces hit a facility in the Datoi area of Datta Khel district, in Pakistan’s North Waziristan area of Khyber Pakhtunkhwa province. Kabul alleged the site was used by Pakistani intelligence personnel and Islamic State militants.",
-    "According to the ministry, around 60 Pakistani intelligence personnel, Islamic State militants and members of other groups were present at the facility, and most of them were believed to have been killed or wounded. That casualty claim could not be independently verified from the reporting available, and it should be read as Kabul’s account rather than a confirmed toll.",
-    "What is clear is the sequence Kabul is presenting: Pakistani strikes inside Afghanistan, followed by an Afghan strike inside Pakistan. Each side accusing the other of sheltering or using armed groups is the familiar fuel for this border dispute, but open airstrikes in both directions move it from accusation to direct military exchange. Whether Islamabad confirms, denies or answers the strike will decide whether this stays a single retaliation or becomes a cycle."
-  ]
-},
-{
-  "dateFull": "Thursday, December 24, 2026",
-  "dateLine": "December 24, 2026",
-  "dateShort": "Dec 24, 2026",
-  "category": "Tech",
-  "mainKeyword": "Nvidia chips found",
-  "headline": "Nvidia chips found in Iranian drones used against US forces, officials say",
-  "dek": "Nvidia chips found inside intercepted Iranian drones were Jetson Orin and Thor processors moved through Southeast Asia and China, officials say.",
-  "slug": "nvidia-chips-found-iranian-drones-jetson-us-forces",
-  "img": "assets/hero-nvidia-chips-found-iranian-drones.webp",
-  "imgAlt": "Broken fixed-wing drone fuselage on a workbench exposing a green circuit board and processor module inside",
-  "caption": "Photo: FindsMart Daily original — created for this story. US chip sales to Iran have been banned since 1995, officials noted.",
-  "keywords": [
-    "Nvidia chips found Iranian drones Jetson Thor",
-    "Jetson Orin Iran drones US forces Middle East",
-    "chip smuggling Southeast Asia China Malaysia 2026",
-    "Nvidia export controls House 331-0 December 2026"
-  ],
-  "tags": [
-    "Nvidia",
-    "Iran",
-    "Drones",
-    "TechNews"
-  ],
-  "take": [
-    "The chips were Jetson Orin and Jetson Thor modules, built for robotics and autonomous machines, traced to middleman networks through Southeast Asia and China.",
-    "Nvidia said it opposes use of its products by any adverse military and supports efforts to combat diversion and misuse."
-  ],
-  "sourceName": "The Straits Times / New York Times — US chips powered Iranian drones that attacked American forces, December 2026",
-  "sourceUrl": "https://www.straitstimes.com/world/united-states/us-chips-powered-iranian-drones-that-attacked-american-forces",
-  "sourceNote": "Straits Times/NYT read Dec 24: US intelligence examined Iranian drones intercepted Middle East found Nvidia chips; US banned chip sales Iran 1995; middlemen moved chips through Southeast Asia and China in 2026; Jetson Orin 2022 and Jetson Thor 2025 robotics/autonomous; Russia China also obtained AMD chips via Southeast Asia; Iran used chips in drone attacks US sites Middle East 2026, some modelled Russia Molniya AI-guided; House Dec 21 voted 331-0 tightening export controls; Nvidia spokesman John Rizzo oppose adverse military use; AMD condemns unauthorised use; ODNI CIA declined, Iran foreign ministry no response; Strider Dec report China military sought restricted Nvidia chips 300+ projects since 2023; Horvitz quote autonomous targeting swarm.",
-  "body": [
-    "Nvidia chips found inside Iranian-made drones intercepted in the Middle East have exposed how far American artificial intelligence hardware is travelling despite export bans, US defence officials said. Sales of US chips to Iran have been banned since 1995.",
-    "Officials said Iran acquired Nvidia’s Jetson Orin and Jetson Thor chips, introduced in 2022 and 2025 to power robotics and autonomous machines, through networks of middlemen who moved them through Southeast Asia and China during 2026. Russia and China also obtained chips made by US chipmaker AMD through Southeast Asia and other regions, the officials said.",
-    "Iran then turned the technology on American forces and their allies in drone attacks on US military sites across the Middle East this year, according to the officials, with some drones modelled on Russia’s Molniya, an AI-guided fixed-wing design. The finding lands as Congress tightens the rules: on December 21 the House voted 331-0 for legislation aimed at strengthening US semiconductor export controls.",
-    "Nvidia spokesman John Rizzo said the company opposes use of its products by any adverse military and supports efforts to combat diversion and misuse, while AMD said any unauthorised shipment to Iran directly violates its policies. The Office of the Director of National Intelligence and the CIA declined to comment, and Iran’s foreign ministry did not respond. Former Israeli military intelligence officer Or Horvitz warned such chips can let drones identify and target a person without operator approval, or launch swarm attacks able to breach air defences — the capability that makes a smuggled processor a weapon, not just a component."
-  ]
-},
-{
-  "dateFull": "Thursday, December 24, 2026",
-  "dateLine": "December 24, 2026",
-  "dateShort": "Dec 24, 2026",
-  "category": "Business",
-  "mainKeyword": "Wall Street stocks gain",
-  "headline": "Wall Street stocks gain as Dow closes above 50,000 before Christmas",
-  "dek": "Wall Street stocks gain in the last full session before Christmas, with the Dow at 50,106.46 and the S&P 500 at its highest close in nearly three weeks.",
-  "slug": "wall-street-stocks-gain-dow-50000-chip-rebound",
-  "img": "assets/hero-wall-street-stocks-gain-dow-50000.webp",
-  "imgAlt": "Trading floor before Christmas with rows of monitors showing green rising charts and festive garlands overhead",
-  "caption": "Photo: FindsMart Daily original — created for this story. Nvidia rebounded 4.36 percent after Tuesday’s chip selloff.",
-  "keywords": [
-    "Wall Street stocks gain Dow 50106 December 23 2026",
-    "S&P 500 7378.44 Nasdaq 25028.96 close",
-    "Nvidia rebound 4.36 percent oil falls 3 percent",
-    "PCE inflation 3.8 percent November core 3.4"
-  ],
-  "tags": [
-    "WallStreet",
-    "DowJones",
-    "Nvidia",
-    "BusinessNews"
-  ],
-  "take": [
-    "The Dow rose 325.23 points to 50,106.46, the S&P 500 added 0.82 percent to 7,378.44 and the Nasdaq climbed 1.14 percent to 25,028.96.",
-    "Oil fell more than 3 percent after President Trump said there was no immediate plan for further military action against Iran."
-  ],
-  "sourceName": "Xinhua — U.S. stocks gain as chipmakers rebound despite sticky inflation, December 23, 2026",
-  "sourceUrl": "https://english.news.cn/20261224/33bf2be9c30b4333874538a5da31dfaf/c.html",
-  "sourceNote": "Xinhua Dec 23: US stocks higher Wed last full session holiday week, chipmakers rebound Tuesday selloff oil fell outweighing hotter inflation; SP highest close nearly 3 weeks Dow above 50000; Dow +325.23 0.65% 50106.46 SP +60.37 0.82% 7378.44 Nasdaq +282.98 1.14% 25028.96; tech industrials real estate biggest boosts; oil -3%+ Trump no immediate Iran action, surprise crude build, WTI Feb 81.29 -3.62 Brent 90.65 -3.46; Nvidia +4.36 Broadcom +2.75 after Congress tighter AI chip restrictions SP downgrade Nvidia AA- negative, Trump questioned, decision Jan 1; Anthropic +nearly 11 Disney 52wk high; PCE Nov +3.8 yoy core 3.4 highest 3yrs, spending +0.4 income +0.3, Q3 GDP 4.3, claims 181k week Dec19, new home sales lowest since Sep2022, markets price quarter point Fed hike Jan; close early Thu shut Fri Christmas.",
-  "body": [
-    "Wall Street stocks gain on Wednesday in the last full session of the holiday-shortened week, as chipmakers rebounded from Tuesday’s selloff and oil prices fell sharply, outweighing a hotter-than-expected inflation reading.",
-    "The Dow Jones Industrial Average rose 325.23 points, or 0.65 percent, to close above 50,000 at 50,106.46. The S&P 500 added 60.37 points, or 0.82 percent, to 7,378.44, its highest close in nearly three weeks, and the Nasdaq Composite climbed 282.98 points, or 1.14 percent, to 25,028.96. Technology, industrials and real estate provided the biggest boosts among S&P 500 sectors.",
-    "Oil did much of the calming. Prices fell more than 3 percent after President Donald Trump said there was no immediate plan for further military action against Iran, with a surprise build in US crude inventories adding pressure: West Texas Intermediate settled at 81.29 dollars a barrel, down 3.62 percent, and Brent at 90.65 dollars, down 3.46 percent. Nvidia rose 4.36 percent and Broadcom gained 2.75 percent a day after Congress passed tighter AI chip export restrictions and S&P Global Ratings downgraded Nvidia to AA- with a negative outlook, while Anthropic jumped nearly 11 percent and Disney reached a 52-week high.",
-    "The data underneath was less festive. The personal consumption expenditures price index rose 3.8 percent year on year in November, above expectations, and core inflation accelerated to 3.4 percent, its highest annual rate in three years, even as third-quarter GDP growth was confirmed at 4.3 percent and initial jobless claims held at 181,000. Markets still largely price in a quarter-point Federal Reserve rate hike in January. US markets close early on Thursday and stay shut on Friday for Christmas, leaving the rally to be tested when full trading returns."
-  ]
-},
-{
-  "dateFull": "Thursday, December 24, 2026",
-  "dateLine": "December 24, 2026",
-  "dateShort": "Dec 24, 2026",
-  "category": "Sports",
-  "mainKeyword": "Maradona medical team convicted",
-  "headline": "Maradona medical team convicted as personal doctor gets 10 years in Argentina",
-  "dek": "Maradona medical team convicted in San Isidro: all six professionals were found criminally responsible for his 2020 death, with sentences up to 10 years.",
-  "slug": "maradona-medical-team-convicted-doctor-10-years-argentina",
-  "img": "assets/hero-maradona-medical-team-convicted.webp",
-  "imgAlt": "Football fans from behind holding a sky-blue and white striped banner outside a courthouse, flowers and a framed portrait nearby",
-  "caption": "Photo: FindsMart Daily original — created for this story. Fans outside the San Isidro court wept and applauded as verdicts were read.",
-  "keywords": [
-    "Maradona medical team convicted Leopoldo Luque 10 years",
-    "Agustina Cosachov nine years Nancy Forlini eight",
-    "Diego Maradona death trial San Isidro verdict",
-    "Maradona died November 25 2020 age 60"
-  ],
-  "tags": [
-    "Maradona",
-    "Argentina",
-    "Football",
-    "SportsNews"
-  ],
-  "take": [
-    "Leopoldo Luque got 10 years, psychiatrist Agustina Cosachov nine and coordinator Nancy Forlini eight, each banned from medicine for the same period.",
-    "All six defendants plan to appeal, and the four with custodial sentences will not be imprisoned until appeals are exhausted."
-  ],
-  "sourceName": "Channel News Asia / AFP — Maradona medical team convicted over football icon’s death, December 23, 2026",
-  "sourceUrl": "https://www.channelnewsasia.com/world/diego-maradona-argentina-court-medical-team-guilty-6732716",
-  "sourceNote": "CNA/AFP Dec 23: Argentine court Tue Dec22 held medical team criminally responsible 2020 death, up to 10yrs; died age60 Nov25 2020 heart attack pulmonary edema convalescing home after minor brain surgery, discharged 2 weeks earlier blood clot surgery; all six convicted, fans rejoicing family tears, Dalma rest in peace, Veronica Ojeda; all appeal; prosecutors six-month trial ignored deteriorating signs, sentences slightly below sought; Luque45 Cosachov41 Forlini57 homicide conditional intent, 10/9/8 yrs banned medicine equivalent; Diaz psychologist 4yrs involuntary manslaughter, Perroni Almiron 3yr suspended, barred 5yrs; five children tears San Isidro near house found dead; custodial not imprisoned until appeals exhausted; reckless care rented house, promised staff ambulance equipment never happened Dalma; first trial annulled 2025 judge documentary; seventh Di Spagna acquitted, eighth nurse separate jury.",
-  "body": [
-    "Maradona medical team convicted: an Argentine court on Tuesday held all six professionals on trial criminally responsible for Diego Maradona’s death in 2020, handing down sentences of up to 10 years and triggering rejoicing among fans outside the San Isidro courthouse and tears from his family.",
-    "Maradona died aged 60 on November 25, 2020, from a heart attack and pulmonary edema while convalescing at home, two weeks after being discharged from hospital following successful surgery for a blood clot. Prosecutors argued through the six-month trial that his team ignored signs his health was rapidly deteriorating. His daughter Dalma told the court doctors had promised therapeutic support staff, an ambulance and medical equipment, but none of that ever happened.",
-    "Personal physician Leopoldo Luque, 45, was sentenced to 10 years, psychiatrist Agustina Cosachov, 41, to nine, and medical coordinator Nancy Forlini, 57, to eight. All three were convicted of homicide with conditional intent — acting or failing to act despite knowing their decisions could lead to his death — and banned from exercising medicine for periods equal to their sentences. Psychologist Carlos Diaz received four years for involuntary manslaughter, while nursing supervisor Mariano Perroni and night nurse Ricardo Almiron were given three-year suspended terms; all three were barred from their professions for five years.",
-    "Dalma Maradona said the sentences allowed her father to rest in peace and the family to live without the burden of seeking justice. All six defendants announced plans to appeal, and the four given custodial sentences will not be imprisoned until the appeals process is exhausted. A first trial was annulled in 2025 after a judge took part in an unauthorised documentary, a seventh defendant was acquitted, and an eighth, a nurse, still faces a separate jury trial — so even this verdict is not yet the final word on Maradona’s last days."
-  ]
-},
-{
-  "dateFull": "Thursday, December 24, 2026",
-  "dateLine": "December 24, 2026",
-  "dateShort": "Dec 24, 2026",
-  "category": "Entertainment",
-  "mainKeyword": "50 Cent pardoned",
-  "headline": "50 Cent pardoned by New York governor for 1994 drug convictions",
-  "dek": "50 Cent pardoned by Governor Kathy Hochul for drug convictions from 1994, when Curtis Jackson was 19, as one of 12 people pardoned on December 22.",
-  "slug": "50-cent-pardoned-new-york-hochul-1994-drug-convictions",
-  "img": "assets/hero-50-cent-pardoned-new-york.webp",
-  "imgAlt": "Rapper in silhouette performing on a dark stage under spotlights and confetti, crowd hands raised in the foreground",
-  "caption": "Photo: FindsMart Daily original — created for this story. Jackson said the convictions had blocked travel, business and philanthropy.",
-  "keywords": [
-    "50 Cent pardoned Kathy Hochul Curtis Jackson",
-    "50 Cent 1994 drug convictions age 19 pardon",
-    "Shyne Barrow pardoned New York December 22 2026",
-    "Hochul clemency 12 pardons rolling basis"
-  ],
-  "tags": [
-    "50Cent",
-    "HipHop",
-    "NewYork",
-    "EntertainmentNews"
-  ],
-  "take": [
-    "Jackson, 51, was convicted in 1994 of criminal possession of a controlled substance and attempted criminal sale, 32 years ago.",
-    "Also pardoned was Moses “Shyne” Barrow, the former rap protege turned Belize politician, over a 2001 nightclub shooting conviction."
-  ],
-  "sourceName": "The Straits Times / AP — 50 Cent pardoned by New York Governor Kathy Hochul, December 2026",
-  "sourceUrl": "https://www.straitstimes.com/world/united-states/50-cent-is-pardoned-by-new-york-governor-kathy-hochul-for-old-drug-convictions",
-  "sourceNote": "Straits Times/AP: Hochul pardoned Curtis 50 Cent Jackson Dec22 drug convictions more than 3 decades ago; Jackson convictions age19 barriers international travel business philanthropy, deeply grateful mistakes 3 decades ago do not define person today; governor office Jackson51 convicted criminal possession controlled substance and attempted criminal sale 32yrs ago 1994, since well-known music artiste entrepreneur actor film TV executive; Hochul X Merry Christmas Curtis; burst rap early 2000s hits business acting Power; one of dozen pardoned Dec22 rolling clemency; also Moses Shyne Barrow former Diddy protege 2001 nightclub shooting, 47 politician native Belize, grateful whole life servant leader 26yrs community Belize abroad disadvantaged youth.",
-  "body": [
-    "50 Cent pardoned: New York Governor Kathy Hochul has pardoned rapper and actor Curtis “50 Cent” Jackson for drug convictions dating back more than three decades, clearing a record he said still followed him around the world.",
-    "Jackson, 51, was convicted in 1994, at 19, of criminal possession of a controlled substance and attempted criminal sale of a controlled substance. In his statement he said those convictions had continued to present very real barriers to his international travel, business endeavours and philanthropic efforts, adding that he was deeply grateful to Hochul for recognising that mistakes made more than three decades ago do not define the person he is today.",
-    "The governor’s office noted Jackson had since become a well-known music artiste, entrepreneur, actor, and film and TV executive — a rise that began with a string of rap hits in the early 2000s and expanded into business ventures and an acting career that included the series Power. Hochul marked the decision on X with a short message: “Merry Christmas, Curtis!”",
-    "Jackson was one of a dozen people pardoned on December 22 as part of Hochul’s rolling clemency effort. Also pardoned was Moses “Shyne” Barrow, 47, the former rap protege of Sean “Diddy” Combs who became a politician in his native Belize, over a 2001 conviction related to a nightclub shooting. Barrow thanked the governor for looking at the whole of his life, including his work building community in Belize and abroad. Two rappers, two old convictions, one Christmas-week act of clemency."
-  ]
-},
-{
-  "dateFull": "Thursday, December 24, 2026",
-  "dateLine": "December 24, 2026",
-  "dateShort": "Dec 24, 2026",
-  "category": "USA",
-  "mainKeyword": "Christmas week storm",
-  "headline": "Christmas week storm kills four in Texas and threatens travel in 35 states",
-  "dek": "Christmas week storm has killed four people in Texas, flooded parts of Alabama and forced a New Jersey emergency as holiday travel peaks across America.",
-  "slug": "christmas-week-storm-texas-tornado-new-jersey-emergency",
-  "img": "assets/hero-christmas-week-storm-texas.webp",
-  "imgAlt": "Flooded small-town main street at dusk with Christmas lights reflecting in the water as a car splashes through",
-  "caption": "Photo: FindsMart Daily original — created for this story. New Jersey urged people to travel before the heaviest rain or wait until Christmas Day.",
-  "keywords": [
-    "Christmas week storm Texas tornado EF3 Evadale",
-    "New Jersey state of emergency Mikie Sherrill December 23",
-    "Houston County Alabama flash flood emergency 92000",
-    "Christmas travel storm blizzard Iowa flood I-95"
-  ],
-  "tags": [
-    "ChristmasStorm",
-    "Texas",
-    "NewJersey",
-    "USANews"
-  ],
-  "take": [
-    "An EF3 tornado with winds up to 140 mph killed one person near an Evadale paper mill and damaged an estimated 100 to 150 homes in Jasper County.",
-    "More than a foot of rain in 24 hours triggered a Flash Flood Emergency for over 92,000 people in Houston County, Alabama, closing all county roads."
-  ],
-  "sourceName": "FOX Weather — Millions impacted as deadly Christmas week storm targets 35+ states, December 2026",
-  "sourceUrl": "https://www.foxweather.com/weather-news/deadly-christmas-week-storm-targets-35-states-snow-severe-storms-tornado-flooding",
-  "sourceNote": "FOX Weather read Dec24: Christmas week storm deadly 4 deaths Texas; Wed severe Gulf Coast Midwest, snow blizzard Plains Upper Midwest N Kansas E Nebraska Iowa Minnesota Wisconsin; Christmas Eve rain east flash flood I-95 Florida Maine; Christmas Day cold temps tumble 15deg east; tornado East Texas Tue evening 1 killed 100+ homes; NJ Gov Mikie Sherrill statewide emergency 10pm Wed, outages flooding closures, travel today or Christmas Day; foot+ rain 24h southern Alabama Flash Flood Emergency 92000+ Houston County Wed evening all county roads closed Dothan catastrophic; warehouse collapse near Laredo 3 dead 3 injured KRIV gusts 25-30 cause unknown; EF3 Jasper County before 7pm Tue 1 killed paper mill Evadale catastrophic, another critical stable, 100-150 homes, NWS EF3 winds 140mph, 95000+ without power Wed morning; blizzard Iowa, foot+ snow central Iowa S Minnesota possible, gusts 35-45, warnings 850mi Kansas Canada border; NE rain 2-3in NYC Boston Philadelphia up to 3, flood risk 40m+ Philadelphia NYC Boston.",
-  "body": [
-    "Christmas week storm has turned deadly in Texas and is now threatening holiday travel across more than 35 states, with tornado damage in the South, blizzard conditions in the Midwest and a flash flood threat stretching up the East Coast toward Christmas Eve.",
-    "Four deaths were reported in Texas. An EF3 tornado carved through southern Jasper County just before 7 p.m. on Tuesday, killing one person near a paper mill in Evadale, leaving another in critical but stable condition and damaging an estimated 100 to 150 homes, the sheriff’s office said. The National Weather Service put the twister’s winds at up to 140 mph, and more than 95,000 residents were without power on Wednesday morning. Near Laredo, a warehouse collapse left three people dead and three injured, with the cause still unknown.",
-    "Water is the wider danger. More than a foot of rain fell in 24 hours in southern Alabama, triggering a Flash Flood Emergency for more than 92,000 people in Houston County, where officials closed all county roads and flooding in Dothan was described as catastrophic. New Jersey Governor Mikie Sherrill declared a statewide state of emergency from 10 p.m. Wednesday, warning of outages, flash flooding and road closures, and urged people to travel that day or wait until Christmas Day. Rain of 2 to 3 inches is expected along the Interstate 95 corridor, with New York, Boston and Philadelphia among the cities at risk.",
-    "On the cold side of the same system, heavy snow and blizzard conditions hit northern Kansas, eastern Nebraska, Iowa, Minnesota and Wisconsin, with over a foot of snow possible in central Iowa into southern Minnesota and winter storm warnings stretching more than 850 miles from Kansas to the Canadian border. Forecasters expect the storm to move offshore around Christmas Day, followed by temperatures tumbling at least 15 degrees across the eastern half of the country — a hard landing after a warm, wet and dangerous run-up to the holiday."
-  ]
-},
-{
-  "dateFull": "Wednesday, December 23, 2026",
-  "dateLine": "December 23, 2026",
-  "dateShort": "Dec 23, 2026",
-  "category": "World",
-  "mainKeyword": "Russian attacks kill",
-  "headline": "Russian attacks kill at least 10 in Ukraine hours before Christmas truce",
-  "dek": "Russian attacks kill at least 10 people in Kyiv, Zaporizhzhia and Dnipropetrovsk, hours before a Christmas truce was set to begin.",
-  "slug": "russian-attacks-kill-10-ukraine-christmas-truce-kyiv-zaporizhzhia",
-  "img": "assets/hero-russian-attacks-kill-10-ukraine-truce.webp",
-  "imgAlt": "Firefighters hosing a smoke-blackened apartment block in snow at dawn, fire engine lights reflecting on wet pavement",
-  "caption": "Photo: FindsMart Daily original — created for this story. Kyiv reported power, heating and water disruptions after the night strikes.",
-  "keywords": [
-    "Russian attacks kill 10 Ukraine Christmas truce",
-    "Kyiv ballistic missiles 2 dead 18 wounded December 23 2026",
-    "Zaporizhzhia seven killed Red Cross building damaged",
-    "Ukraine Russia ceasefire December 24 26 Orthodox Christmas"
-  ],
-  "tags": [
-    "Ukraine",
-    "Russia",
-    "Kyiv",
-    "WorldNews"
-  ],
-  "take": [
-    "The strikes landed the night before the first of three holiday ceasefires agreed after US mediation, for Christmas, New Year and Orthodox Christmas.",
-    "Zaporizhzhia took the heaviest toll again: seven dead there, after attacks on two buses killed 25 people in the city earlier this month."
-  ],
-  "sourceName": "Channel News Asia — Russian attacks kill 10 in Ukraine hours before Christmas truce, December 23, 2026",
-  "sourceUrl": "https://www.channelnewsasia.com/world/russian-attacks-ukraine-hours-christmas-truce-6733061",
-  "sourceNote": "CNA Dec 23 2026 updated 16:32 SGT: ballistic missiles, at least 10 killed Ukrainian authorities Wed, hours before Christmas truce; Kyiv 2 dead separate night strikes houses ablaze, 18 wounded, mayor infrastructure power heating disrupted above freezing; Zaporizhzhia 7 killed at least 5 wounded governor Semikin, child among dead, attacked nearly 3 hours Tue evening, 2 residential buildings Red Cross building 5 cars store damaged; Dnipropetrovsk 58yo woman killed 79yo man wounded Ganzha; Russia defence ministry claimed 850+ Ukrainian drones shot down; ceasefires Dec 24-26 Christmas, New Year, Jan 6-8 Orthodox Christmas, US mediation; Zaporizhzhia pre-war 700,000 Dnipro near front; Zelenskyy split city in two, take out bridges; buses earlier Dec 25 killed one day; Gerasimov briefed Putin storm plans coming months; emergency outages, trolleybuses halted.",
-  "body": [
-    "Russian attacks kill at least 10 people across Ukraine, Ukrainian authorities said on Wednesday, hours before a Christmas truce was set to take effect. Ballistic missiles struck the capital Kyiv overnight, while the southern city of Zaporizhzhia was attacked for nearly three hours on Tuesday evening, in one of the heaviest nights of the month.",
-    "In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, and 18 people were wounded. Mayor Vitali Klitschko said several infrastructure facilities were damaged, with disruptions to electricity, heating and water on the left bank and in some other districts as temperatures hovered above freezing. Emergency power outages were imposed and trolleybuses ground to a halt.",
-    "Zaporizhzhia bore the worst of it. Seven people were killed there, including a child, and at least five were wounded, according to regional governor Mykhailo Semikin. Two residential buildings, a Red Cross building, five cars and a store were damaged. A further strike in Dnipropetrovsk killed a 58-year-old woman and wounded a 79-year-old man, its governor said, while Russia defence ministry said it had shot down more than 850 Ukrainian drones.",
-    "The attacks came the night before the first of three ceasefires agreed following US mediation: December 24 to 26 for Christmas, a New Year pause, and January 6 to 8 for Orthodox Christmas. President Volodymyr Zelenskyy warned that Russia wants to split Zaporizhzhia in two by taking out all its bridges, calling the situation there very difficult. The city, which had a pre-war population of 700,000, lost 25 people in attacks on two buses earlier this month."
-  ]
-},
-{
-  "dateFull": "Wednesday, December 23, 2026",
-  "dateLine": "December 23, 2026",
-  "dateShort": "Dec 23, 2026",
-  "category": "Tech",
-  "mainKeyword": "FTC sues Roblox",
-  "headline": "FTC sues Roblox over child safety, alleging empty promises to parents",
-  "dek": "FTC sues Roblox and its CEO with Pennsylvania and Utah, alleging the gaming platform misled parents about protecting children.",
-  "slug": "ftc-sues-roblox-child-safety-empty-promises-parents",
-  "img": "assets/hero-ftc-sues-roblox-child-safety.webp",
-  "imgAlt": "A hand holding a smartphone showing a colourful blocky game world, tablet and controller on a kitchen table at evening",
-  "caption": "Photo: FindsMart Daily original — created for this story. Roblox says it was among the first to require a real age check before chat.",
-  "keywords": [
-    "FTC sues Roblox child safety December 2026",
-    "Roblox 151.5 million daily active users lawsuit",
-    "David Baszucki FTC Pennsylvania Utah complaint",
-    "Roblox age check facial scan parental controls"
-  ],
-  "tags": [
-    "Roblox",
-    "FTC",
-    "ChildSafety",
-    "TechNews"
-  ],
-  "take": [
-    "The platform has about 151.5 million daily active users and already faces more than 200 pending US lawsuits over child safety.",
-    "Roblox disputes the claims, saying it was one of the first in the industry to require a real age check before users can chat."
-  ],
-  "sourceName": "USA TODAY — Roblox promised parents a safe place for kids. Now the FTC is suing, December 22, 2026",
-  "sourceUrl": "https://www.usatoday.com/story/life/health-wellness/mental-health/2026/12/22/ftc-sues-roblox-allegedly-misleading-parents-child-safety/93347527007/",
-  "sourceNote": "USA TODAY Dec 22 2026: FTC + Pennsylvania + Utah AGs sued Roblox Dec 21, alleging misled parents; kids 5+ account, ~151.5m daily active users, 200+ pending US lawsuits; Roblox disagrees flawed claims, one of first real age check before chat, keep adding protections; 122-page complaint Roblox + CEO David Baszucki deliberate design choices prioritised interaction revenue over child safety, empty promises; alleged sexual propositions exploitation grooming kidnapping rape; Jan 2026 AI age-estimator facial scan rollout for chat, bypass reports avatars facial hair markers, adults estimated as kids; April age-gated tiers 5-8 chat disabled default, 9-15 content-rated games; FTC updates do not go far enough foreseeable severe; seeks permanent injunction, COPPA civil penalties, restitution.",
-  "body": [
-    "FTC sues Roblox alongside the attorneys general of Pennsylvania and Utah, alleging the gaming platform misled parents about how safe it is for children. The suit, filed on December 21, targets both the company and its co-founder and chief executive David Baszucki, and Roblox says it disagrees with what it calls flawed claims.",
-    "The scale is why regulators moved. Children aged five and up can create an account, the platform has roughly 151.5 million daily active users, and it already faces more than 200 pending lawsuits in the United States. In its 122-page complaint, the Federal Trade Commission alleges deliberate design choices that prioritised user interaction and revenue over child safety, calling the advertised layers of protection empty promises.",
-    "The complaint alleges child and teen users have been subjected to sexual propositions, exploitation, grooming, kidnapping and rape. Roblox rolled out an AI-powered age-estimator facial scan in January 2026 that users must complete to access chat, then added age-gated account tiers in April: chat disabled by default for ages five to eight, and content-rated games only for ages nine to 15. The FTC alleges those updates do not go far enough, calling the consequences of the design both foreseeable and severe.",
-    "The lawsuit seeks a permanent injunction barring the alleged violations, civil penalties under the Children Online Privacy Protection Act, and restitution for consumers who suffered financial losses. Roblox responded that it was one of the first in the industry to require a real age check before users can chat, will keep adding protections for younger users, and welcomed work with policymakers on a clear safety standard. The court, not the press release, will decide whose account holds."
-  ]
-},
-{
-  "dateFull": "Wednesday, December 23, 2026",
-  "dateLine": "December 23, 2026",
-  "dateShort": "Dec 23, 2026",
-  "category": "Sports",
-  "mainKeyword": "Axar Patel four wickets",
-  "headline": "Axar Patel four wickets power India to five-wicket win over Sri Lanka",
-  "dek": "Axar Patel four wickets for 26 restrict Sri Lanka to 168-8 as India chase 169 in 16.3 overs to lead the T20 series 1-0.",
-  "slug": "axar-patel-four-wickets-india-sri-lanka-rajkot-t20",
-  "img": "assets/hero-axar-patel-four-wickets-india.webp",
-  "imgAlt": "A spin bowler in blue celebrating a wicket under floodlights in a packed stadium, teammates running in behind him",
-  "caption": "Photo: FindsMart Daily original — created for this story. Patel struck twice in his first over, removing both Sri Lanka openers early.",
-  "keywords": [
-    "Axar Patel four wickets India Sri Lanka Rajkot",
-    "India beat Sri Lanka five wickets 169 16.3 overs",
-    "Abhishek Sharma 48 Ishan Kishan 41 Rajkot T20",
-    "Kamindu Mendis 58 Lahiru Udara 45 Sri Lanka 168-8"
-  ],
-  "tags": [
-    "Cricket",
-    "India",
-    "SriLanka",
-    "SportsNews"
-  ],
-  "take": [
-    "Patel removed Pathum Nissanka and captain Kusal Mendis in his first over, leaving Sri Lanka 9 for 2 before they recovered to 168-8.",
-    "India wobbled from 115 for 1 to 121 for 4, but Tilak Varma and Naman Dhir steadied the chase with 21 balls to spare."
-  ],
-  "sourceName": "Dawn — Patel-inspired India outgun Sri Lanka in opening T20, December 23, 2026",
-  "sourceUrl": "https://www.dawn.com/news/2053104",
-  "sourceNote": "Dawn Dec 23 2026 Rajkot: Axar Patel 4 wickets, India five-wicket win opening T20I Tue, 1-0 three-match series; 4-26 restrict Sri Lanka 168-8, chase 16.3 overs middle wobble; Vaibhav Sooryavanshi 23 off 9 home T20I debut, Abhishek + Kishan added 58; Kishan 41 off 22, Abhishek 48 off 19, Shanaka removed captain Shreyas Iyer 2; Tilak Varma 21, Naman Dhir 28 not out, Dube joined; Patel twice first over Nissanka + Kusal Mendis duck after two ODI centuries; Udara 45 Kamindu 85-run stand, Dhir bowled Kamindu 58 top score; second T20I Cuttack Thursday; India 169-5, man of match Patel.",
-  "body": [
-    "Axar Patel four wickets for 26 runs set up India five-wicket victory over Sri Lanka in the opening Twenty20 International in Rajkot on Tuesday, giving the hosts a 1-0 lead in the three-match series. Sri Lanka were restricted to 168 for 8, and India chased the target down in 16.3 overs despite a brief middle-order wobble.",
-    "Patel struck twice in his first over after captain Shreyas Iyer elected to bowl first, dismissing opener Pathum Nissanka and Sri Lanka captain Kusal Mendis, who fell for a duck after scoring two centuries in the preceding one-day series. At 9 for 2 the visitors were reeling, until Lahiru Udara, with 45, and Kamindu Mendis revived the innings with an 85-run partnership. Naman Dhir bowled Kamindu for a top score of 58, and wickets then fell at regular intervals.",
-    "The chase began at full speed. Teenage sensation Vaibhav Sooryavanshi smashed 23 off nine balls on his home T20 International debut, before Abhishek Sharma, 48 off 19, and Ishan Kishan, 41 off 22, added 58 runs. Their dismissals in quick succession after the powerplay gave Sri Lanka an opening, and Dasun Shanaka further dented the chase by removing Iyer cheaply for two.",
-    "Tilak Varma and Dhir steadied India before Shivam Dube joined Dhir, unbeaten on 28, to seal the win after Varma late dismissal for 21. India finished on 169 for 5, Patel was named man of the match, and the second T20 International will be played in Cuttack on Thursday, where Sri Lanka must win to keep the series alive."
-  ]
-},
-{
-  "dateFull": "Wednesday, December 23, 2026",
-  "dateLine": "December 23, 2026",
-  "dateShort": "Dec 23, 2026",
-  "category": "Entertainment",
-  "mainKeyword": "Dunesday box office",
-  "headline": "Dunesday box office lifts US cinemas past $10 billion for first time since 2019",
-  "dek": "Dunesday box office weekend of $465 million has lifted US and Canada ticket sales past $10 billion this year, first time since 2019.",
-  "slug": "dunesday-box-office-10-billion-avengers-doomsday-dune",
-  "img": "assets/hero-dunesday-box-office-10-billion.webp",
-  "imgAlt": "A packed cinema audience watching a desert planet and caped silhouette on a huge screen, popcorn in silhouetted hands",
-  "caption": "Photo: FindsMart Daily original — created for this story. Avengers: Doomsday took $365 million and Dune: Part Three $78 million on opening weekend.",
-  "keywords": [
-    "Dunesday box office $465 million record weekend",
-    "Avengers Doomsday $365 million Dune Part Three $78 million",
-    "US Canada box office $10 billion first time since 2019",
-    "Rentrak Paul Dergarabedian domestic ticket sales 2026"
-  ],
-  "tags": [
-    "BoxOffice",
-    "AvengersDoomsday",
-    "Dune",
-    "EntertainmentNews"
-  ],
-  "take": [
-    "Domestic sales crossed $10 billion on Tuesday, still short of the nearly $11.9 billion record year of 2018.",
-    "Premium screens helped: Imax-style spectacle releases were promoted as must-see big-screen events all year."
-  ],
-  "sourceName": "BBC via Finwire — Dunesday lifts US box office past $10bn for first time since 2019, December 23, 2026",
-  "sourceUrl": "https://finwire.io/news/business-news/dunesday-lifts-us-box-office-past-10bn-for-first-time-since-2019",
-  "sourceNote": "Finwire/BBC Dec 23 2026: Dunesday lifted US Canada ticket sales past $10bn (£7.8bn) this year first time since Covid pandemic; Avengers Doomsday + Dune Part Three opened together 18 Dec, combined weekend $465m biggest theatrical opening weekend ever (pair 365+78=443, weekend total 465); other billion films Odyssey Toy Story 5 Spider-Man Brand New Day top earner; recovery since pandemic streaming; Dunesday echo Barbenheimer 2023; Doomsday $365m Dune $78m opening; premium Imax boosted, Odyssey Project Hail Mary Dune Part Three; domestic hit $10bn Tuesday first since 2019 Rentrak Paul Dergarabedian; Q3 record; indie horror Obsession Backrooms, Obsession $500k+ global under $1m budget; pandemic plunge 2020 struggle surpass $5bn; short of nearly $11.9bn 2018 Box Office Mojo, Infinity War Black Panther Incredibles 2.",
-  "body": [
-    "Dunesday box office weekend has lifted movie ticket sales in the United States and Canada past $10 billion this year for the first time since the Covid-19 pandemic. Avengers: Doomsday and Dune: Part Three opened together on December 18, fuelling a $465 million weekend, the biggest theatrical opening weekend ever recorded.",
-    "The split tells the story of two different kinds of blockbuster. The Avengers sequel, with an ensemble cast of actors from earlier Marvel movies, raked in $365 million on its opening weekend, while Dune: Part Three took $78 million. Fans dubbed the clash Dunesday, echoing the Barbenheimer frenzy around Barbie and Oppenheimer in 2023, and this time both films arrived as premium big-screen spectacles, with Imax-style experiences boosting takings.",
-    "Domestic ticket sales hit the $10 billion mark on Tuesday for the first time since 2019, according to figures shared by Paul Dergarabedian, head of marketplace trends at entertainment analytics firm Rentrak, which also posted record third-quarter takings. The year had already produced several billion-dollar films, including Christopher Nolan The Odyssey, Toy Story 5 and the top earner so far, Spider-Man: Brand New Day.",
-    "The recovery is real but not complete. Ticket sales plunged in 2020 and the domestic box office struggled to surpass $5 billion in the years after, as streaming became mainstream, and even now earnings remain short of the nearly $11.9 billion made in 2018, the highest-grossing year on record. Smaller films helped too: indie horror titles Obsession and Backrooms were surprise hits, with Obsession taking more than $500,000 globally on a reported budget under $1 million. Cinemas are not back to their peak, but for the first time since 2019, they are back above ten billion."
-  ]
-},
-{
-  "dateFull": "Wednesday, December 23, 2026",
-  "dateLine": "December 23, 2026",
-  "dateShort": "Dec 23, 2026",
-  "category": "Entertainment",
-  "mainKeyword": "Clint Eastwood dies",
-  "headline": "Clint Eastwood dies at 96, Dirty Harry and Unforgiven legend remembered",
-  "dek": "Clint Eastwood dies at 96 of natural causes at his Carmel ranch, closing a seven-decade career from Dirty Harry to Oscar-winning director.",
-  "slug": "clint-eastwood-dies-96-dirty-harry-unforgiven-carmel",
-  "img": "assets/hero-clint-eastwood-dies-96-carmel.webp",
-  "imgAlt": "An empty director chair with a western hat on a film set at dusk, projector light and California hills behind",
-  "caption": "Photo: FindsMart Daily original — created for this story. Eastwood kept directing into his 90s, with Juror #2 released when he was 94.",
-  "keywords": [
-    "Clint Eastwood dies 96 Carmel December 2026",
-    "Clint Eastwood natural causes Susie Arons",
-    "Dirty Harry Man with No Name Eastwood legacy",
-    "Unforgiven Million Dollar Baby four Academy Awards"
-  ],
-  "tags": [
-    "ClintEastwood",
-    "Hollywood",
-    "DirtyHarry",
-    "EntertainmentNews"
-  ],
-  "take": [
-    "Few careers split so cleanly in two: the laconic gunslinger and cop of the 1960s and 1970s, then the economical director who won four Academy Awards.",
-    "He was still working at 94, directing Juror #2 in 2024, after last acting in Cry Macho in 2021."
-  ],
-  "sourceName": "CNN — Clint Eastwood, icon of machismo and masterful storyteller, dead at 96, December 22, 2026",
-  "sourceUrl": "https://www.cnn.com/2026/12/22/entertainment/clint-eastwood-death?cid=external-feeds_iluminar_meta",
-  "sourceNote": "CNN Dec 22 2026: died peacefully natural causes ranch Carmel, spokesperson Susie Arons; seven decades; Man with No Name; Unforgiven script waited decade, 1992; four Academy Awards two directing two producing, films into 90s; born May 31 1930 San Francisco; Rawhide 1959 Rowdy Yates; Leone trilogy; Dirty Harry lines, four sequels through 1988; Play Misty for Me 1971; Million Dollar Baby, Flags/Letters, Bridges, Gran Torino; 40+ films, Mystic River, American Sniper, under budget; Cry Macho 2021 last acting; Juror #2 2024 age 94; mayor Carmel-by-the-Sea 1986; eight children.",
-  "body": [
-    "Clint Eastwood dies at the age of 96, ending one of the longest and most influential careers in American film. Family spokesperson Susie Arons said the actor and director died peacefully of natural causes at his ranch in Carmel, California, calling him a towering, singular figure in the entertainment industry as an actor, director, producer and composer.",
-    "In an onscreen career spanning seven decades, Eastwood became the least hurried and most decisive of action heroes. After playing Rowdy Yates on the television series Rawhide from 1959, he went to Italy during a break and made the westerns with Sergio Leone that created the Man with No Name, including The Good, the Bad and the Ugly in 1966. He then defined a different kind of justice as Harry Callahan in the Dirty Harry films, playing the character in four sequels through 1988.",
-    "Directing came early and lasted longer. His debut, Play Misty for Me, arrived in 1971, the same year as Dirty Harry. He won four Academy Awards, two for directing and two for producing, for Unforgiven in 1992 and Million Dollar Baby, and directed more than 40 films including Mystic River and American Sniper, famous in Hollywood for finishing on schedule and under budget. He waited about a decade before making Unforgiven, saying he wanted to grow into the role.",
-    "Born on May 31, 1930 in San Francisco, Eastwood also served a term as mayor of Carmel-by-the-Sea after winning the office in 1986, and raised eight children. He last acted in Cry Macho in 2021 and directed Juror #2 in 2024 at the age of 94. The scowl, the squint and the patience were the brand; the films behind the camera are the legacy that will outlast them."
-  ]
-},
-{
-  "dateFull": "Wednesday, December 23, 2026",
-  "dateLine": "December 23, 2026",
-  "dateShort": "Dec 23, 2026",
-  "category": "World",
-  "mainKeyword": "Peru landslide kills",
-  "headline": "Peru landslide kills at least 23 as mudslide sweeps vehicles into river",
-  "dek": "Peru landslide kills at least 23 people in San Gaban, Puno, with about 100 injured after a mudslide swept a highway into a riverbed.",
-  "slug": "peru-landslide-kills-23-san-gaban-puno-el-nino",
-  "img": "assets/hero-peru-landslide-kills-23-san-gaban.webp",
-  "imgAlt": "Rescue workers in orange vests walking through mud and rocks covering a mountain highway above a river in the Andes",
-  "caption": "Photo: FindsMart Daily original — created for this story. The slide hit more than 200 metres of the highway linking Peru and Brazil.",
-  "keywords": [
-    "Peru landslide kills 23 San Gaban Puno",
-    "Peru mudslide 100 injured El Nino December 2026",
-    "San Gaban highway Brazil Andes landslide",
-    "Huancavelica landslide 25 killed Peru emergency"
-  ],
-  "tags": [
-    "Peru",
-    "Landslide",
-    "ElNino",
-    "WorldNews"
-  ],
-  "take": [
-    "This is the second major landslide in Peru in two weeks, after at least 25 people died in Huancavelica last week.",
-    "Authorities link the heavy rains to El Nino, have declared a nationwide state of emergency, and warn the phenomenon could persist well into next year."
-  ],
-  "sourceName": "Al Jazeera — At least 23 killed after a landslide in Peru sweeps vehicles into a river, December 22, 2026",
-  "sourceUrl": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
-  "sourceNote": "Al Jazeera Dec 22 2026 19:57 UTC: at least 23 killed San Gaban southern Puno; approx 100 injured; mudslide swept 200m+ highway Peru-Brazil Andes Monday, vehicles into riverbed; transport minister about five dead children, 100 injured; Marco Vinelli Ruiz still searching Tuesday; mayor Antonio Escopa survivors smashed bus windows, others swept by river; second in two weeks, heavy rains El Nino; nationwide emergency; last week Huancavelica at least 25 incl eight children; WMO El Nino persist into next year; Finance Minister Elmer Cuba impact up to 1.5% GDP next year.",
-  "body": [
-    "Peru landslide kills at least 23 people after a mudslide swept vehicles off a highway in San Gaban, in the southern Puno department, and pushed them into a riverbed. Approximately 100 other people were injured when the torrent of mud and rocks took out more than 200 metres of the road connecting Peru and Brazil across the Andes on Monday.",
-    "Peru transport minister confirmed that about five of the dead were children. Minister of Agrarian Development Marco Vinelli Ruiz told a news conference on Tuesday that 23 people had lost their lives and rescuers were still searching for more. San Gaban mayor Antonio Escopa told local media some survivors escaped by smashing the windows of the buses they were travelling in, while others were swept away by the river current.",
-    "Monday disaster is the second major landslide to strike the country in as many weeks, following heavy rains that authorities have linked to the El Nino ocean warming phenomenon. Much of Peru, including the arid northern coast, has been battered by flooding and unusually high temperatures, and authorities have declared a nationwide state of emergency.",
-    "Last week heavy rains triggered a landslide that killed at least 25 people, including eight children, in the Andean region of Huancavelica. The World Meteorological Organization has said El Nino is expected to persist well into next year, raising the prospect of worsening droughts, floods and extreme heat, and Finance Minister Elmer Cuba has warned the economic impact could reach up to 1.5 percent of GDP next year."
-  ]
-},
-{
-  "dateFull": "Wednesday, December 23, 2026",
-  "dateLine": "December 23, 2026",
-  "dateShort": "Dec 23, 2026",
-  "category": "Tech",
-  "mainKeyword": "Intel China AI chips",
-  "headline": "Intel China AI chips win 2 million commitments worth over $20 billion",
-  "dek": "Intel China AI chips have won commitments for more than 2 million Crescent Island units from ByteDance, Alibaba and Tencent, worth over $20 billion.",
-  "slug": "intel-china-ai-chips-2-million-crescent-island-commitments",
-  "img": "assets/hero-intel-china-ai-chips-crescent-island.webp",
-  "imgAlt": "Gloved hands holding a large AI accelerator circuit board inside a blue-lit data centre",
-  "caption": "Photo: FindsMart Daily original — created for this story. Crescent Island is pitched as the alternative while Nvidia shipments to China are suspended.",
-  "keywords": [
-    "Intel China AI chips 2 million Crescent Island",
-    "ByteDance Alibaba Tencent Intel $20 billion chips",
-    "Nvidia RTX Pro 5500 shipments suspended China",
-    "Intel Crescent Island price 8000 11000 production 2027"
-  ],
-  "tags": [
-    "Intel",
-    "AIChips",
-    "Nvidia",
-    "TechNews"
-  ],
-  "take": [
-    "The commitments are not firm orders yet, and the same US export crackdown that hobbled Nvidia could still derail Intel in China.",
-    "Pricing is the weapon: $8,000 to $11,000 a chip against about $11,400 for Nvidia RTX Pro 5500, with mass production due in the second quarter of 2027."
-  ],
-  "sourceName": "Business Standard / Reuters — Intel secures major AI chip commitments in China as Nvidia falters, December 22, 2026",
-  "sourceUrl": "https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html",
-  "sourceNote": "Business Standard/Reuters Dec 22 2026: three people familiar; ByteDance Alibaba Tencent committed 2m+ Crescent Island potentially $20bn+, no firm orders; pitching vs Nvidia RTX Pro 5500 shipments suspended export scrutiny; Intel declined discuss unnamed customers, strict laws; US govt 9.9% stake, Lip-Bu Tan; China AI chip market $50bn/yr Huang; cloud providers placed orders; three giants ordered 3m+ RTX Pro 5500 $35bn+ Oct; price $8-11k vs $11.4k, commitments $16-22bn; supply 500k+/yr target 1m, mass production Q2 2027; unveiled Oct 2025 sampling, now GPU D-Series; Tan $2.2bn one customer; China 20%+ Intel revenue; server CPU share 60% 2025 vs 90%+ 2019 UBS.",
-  "body": [
-    "Intel China AI chips have secured purchase commitments for more than 2 million Crescent Island units from customers including ByteDance, Alibaba and Tencent, potentially worth over $20 billion, according to three people familiar with the matter. No firm orders have been placed yet, but the push could mark a breakthrough for the once-dominant US chipmaker after years of struggling to challenge Nvidia in AI.",
-    "Intel salespeople are meeting Chinese clients privately and pitching Crescent Island as an alternative to Nvidia RTX Pro 5500, an export-compliant product whose shipments to China have been suspended amid scrutiny of Nvidia adherence to US export controls. Major Chinese cloud providers have already placed orders, the sources said, in a market Nvidia chief executive Jensen Huang has estimated at about $50 billion a year.",
-    "Price is central to the pitch. Intel is charging $8,000 to $11,000 a chip, below the roughly $11,400 reported for the Nvidia card, valuing the Chinese commitments at $16 billion to $22 billion. Intel has told customers it can supply more than 500,000 Crescent Island chips a year and is targeting output of 1 million, with mass production expected to begin in the second quarter of 2027.",
-    "The opening comes with risk. The same US crackdown that hobbled Nvidia could derail Intel ambitions, and Intel declined to discuss customers who had not agreed to be identified, saying only that it serves customers worldwide while strictly adhering to applicable laws. China accounts for more than 20 percent of Intel revenue, so whether commitments become firm orders will decide if this is a comeback or a headline."
-  ]
-},
-{
-  "dateFull": "Wednesday, December 23, 2026",
-  "dateLine": "December 23, 2026",
-  "dateShort": "Dec 23, 2026",
-  "category": "Sports",
-  "mainKeyword": "Lazio beat Inter",
-  "headline": "Lazio beat Inter 2-1 to win Italian Super Cup as Isaksen scores twice",
-  "dek": "Lazio beat Inter 2-1 at San Siro to win the Italian Super Cup, with Gustav Isaksen scoring twice and Christos Mandas making stunning late saves.",
-  "slug": "lazio-beat-inter-2-1-italian-super-cup-isaksen-double",
-  "img": "assets/hero-lazio-beat-inter-italian-super-cup.webp",
-  "imgAlt": "A footballer in light blue and white stripes curling a shot past a diving goalkeeper in a packed stadium at night",
-  "caption": "Photo: FindsMart Daily original — created for this story. Isaksen struck in the 29th and 56th minutes before a frantic Inter comeback.",
-  "keywords": [
-    "Lazio beat Inter 2-1 Italian Super Cup",
-    "Gustav Isaksen double Lazio San Siro December 22 2026",
-    "Christos Mandas saves Lazio first silverware since 2019",
-    "Djed Spence first Inter goal Super Cup final"
-  ],
-  "tags": [
-    "Lazio",
-    "InterMilan",
-    "SuperCup",
-    "SportsNews"
-  ],
-  "take": [
-    "Serie A leaders Lazio now have silverware to match their league form, their first trophy since lifting this same Super Cup in 2019.",
-    "Inter pressure was relentless after Djed Spence pulled one back, but Mandas denied Esposito on the goal line and then Curtis Jones."
-  ],
-  "sourceName": "Reuters — Isaksen double earns Lazio victory over Inter in Italian Super Cup final, December 22, 2026",
-  "sourceUrl": "https://www.reuters.com/sports/soccer/isaksen-double-earns-lazio-victory-over-inter-italian-super-cup-final-2026-12-22/",
-  "sourceNote": "Reuters Dec 22 2026: Serie A leaders Lazio 2-1 Inter Super Cup San Siro Tuesday, Isaksen double, Mandas stunning saves; Inter domestic double last season, Lazio Coppa runners-up lost May final; one-off match Italy after three four-team Saudi editions; Isaksen 29 chip Provedel after Frattesi passes, VAR confirmed; Inter woodwork before break; Isaksen 56 low drive bottom corner; Provedel point-blank save prevented third; Spence 76 first Inter goal; Mandas goal-line save Esposito, thwarted Curtis Jones; first silverware since Super Cup 2019.",
-  "body": [
-    "Lazio beat Inter 2-1 in the Italian Super Cup final at San Siro on Tuesday, surviving a late onslaught to claim their first silverware since lifting the same trophy in 2019. Gustav Isaksen scored both goals for the Serie A leaders, and goalkeeper Christos Mandas produced a string of stunning saves when Inter threw everything forward.",
-    "Isaksen broke the deadlock in the 29th minute, exchanging passes with Davide Frattesi and chipping onrushing goalkeeper Ivan Provedel from a tight angle, with a VAR check confirming the goal a minute later. Inter hit the woodwork just before the break, then paid for their wastefulness in the 56th minute when Isaksen low drive from distance nestled in the bottom corner.",
-    "Inter nearly unravelled, and only a superb reflex save from Provedel at point-blank range stopped Lazio adding a third. Djed Spence then pulled one back with a stunning drive in the 76th minute, his first goal for Inter, setting up a frantic finale as cracks appeared in the Lazio defence.",
-    "Mandas settled it. He made an extraordinary save on the goal line to deny Francesco Pio Esposito, then thwarted Curtis Jones as Lazio held on. The Super Cup had reverted to a one-off match in Italy after three successive four-team editions in Saudi Arabia, and Lazio, who qualified as Coppa Italia runners-up, made the return to San Siro count."
-  ]
-},
-{
-  "dateFull": "Wednesday, December 23, 2026",
-  "dateLine": "December 23, 2026",
-  "dateShort": "Dec 23, 2026",
-  "category": "Business",
-  "mainKeyword": "Senegal IMF loan",
-  "headline": "Senegal IMF loan of $2 billion approved as Olympic workers await pay",
-  "dek": "Senegal IMF loan approval releases $365.6 million immediately, while more than 800 Youth Olympics workers still wait for unpaid wages.",
-  "slug": "senegal-imf-loan-2-billion-olympic-workers-unpaid",
-  "img": "assets/hero-senegal-imf-loan-dakar.webp",
-  "imgAlt": "Dakar at golden hour with a stadium, railway and Atlantic coast beneath an orange sky",
-  "caption": "Photo: FindsMart Daily original — created for this story. The money went to the treasury; the government decides which bills are paid first.",
-  "keywords": [
-    "Senegal IMF loan $2 billion approved December 2026",
-    "Senegal $365.6 million immediate disbursement IMF",
-    "Senegal unreported debt $11 billion IMF",
-    "Youth Olympics workers unpaid Senegal 800 staff"
-  ],
-  "tags": [
-    "Senegal",
-    "IMF",
-    "Debt",
-    "BusinessNews"
-  ],
-  "take": [
-    "Approval restores confidence and may attract other lenders, but interest alone already consumes more than a quarter of tax revenues.",
-    "The IMF and World Bank estimate Senegal still needs $6.55 billion in debt relief between 2026 and 2029, so this loan is a bridge, not a fix."
-  ],
-  "sourceName": "Al Jazeera — IMF approves $2bn loan for Senegal as Olympic workers await pay, December 23, 2026",
-  "sourceUrl": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay",
-  "sourceNote": "Al Jazeera Dec 23 2026 00:33 UTC: Youth Olympics five weeks after medals, hundreds unpaid; IMF approved $2bn Monday, released $365.6m same day, Majdi Debbich Tuesday; 800+ staff owed November wages/end-contract; unreported debt $11bn+ end 2023, lending frozen after Faye govt uncovered 2024; comfort letters; 2026 budget banned, publish new loans monthly; interest quarter+ tax revenues; $6.55bn debt relief needed 2026-2029; Dec 18 20 countries China France renegotiate; parliament rejected budgets, Faye decree; cash transfer minimums, family grants 1m+ households 2027; money treasury govt decides bills; minister promised workers paid no date.",
-  "body": [
-    "Senegal IMF loan approval has ended the government wait for money from Washington, with the International Monetary Fund approving a $2 billion programme on Monday and releasing $365.6 million in initial financing the same day. Resident representative Majdi Debbich confirmed the release on Tuesday, calling the agreement very good news for the country as a whole.",
-    "The human queue behind the headline is long. More than five weeks after the Youth Olympics medals were handed out, the workers collective says more than 800 staff are owed November wages or end-of-contract payments, and some cannot pay rent or feed themselves. Organisers said they were waiting for government funds; the IMF money went to the treasury, and the government will decide which bills to pay first.",
-    "The crisis began with hidden borrowing. The IMF estimated unreported debt exceeded $11 billion by the end of 2023, after finance ministers borrowed without parliamentary approval, sometimes through comfort letters promising repayment from future budgets. Lending was frozen after President Bassirou Diomaye Faye government uncovered the borrowing in 2024, and the 2026 budget law has banned the practice, with a pledge to publish new loans every month.",
-    "Debbich said the programme should restore confidence, attract other lenders and help settle overdue bills, while protecting cash transfers as energy subsidies are cut. But interest payments alone consume more than a quarter of tax revenues, and the IMF and World Bank estimate Senegal needs $6.55 billion in debt relief between 2026 and 2029. On December 18, 20 countries led by China and France committed to renegotiate repayment terms, a pledge that helped secure approval."
-  ]
-},
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "Business",
+    "mainKeyword": "US China trade truce",
+    "headline": "US China trade truce extended six months to July 10, lifting Asian stocks",
+    "dek": "The US China trade truce has been extended by six months to July 10, giving markets a Christmas Eve lift while rare earth and chip tensions remain unresolved.",
+    "slug": "us-china-trade-truce-extended-six-months-july-10",
+    "img": "assets/hero-us-china-trade-truce-extended.webp",
+    "imgAlt": "Container ship and stacked shipping containers at a port at dawn, cranes and a distant city skyline across the water",
+    "caption": "Photo: FindsMart Daily original — created for this story. Washington and Beijing have pushed their tariff-capping agreement out to July 10.",
+    "keywords": [
+      "US China trade truce extended July 10 2026",
+      "Busan trade agreement Scott Bessent",
+      "China yuan rare earth restrictions",
+      "Asian stocks Christmas Eve 2026"
+    ],
+    "tags": [
+      "USChina",
+      "TradeTruce",
+      "Tariffs",
+      "Markets"
+    ],
+    "take": [
+      "The extension buys six months, but Reuters reports China is weighing broad new rare earth restrictions in retaliation for US chip legislation — the part that could still overwhelm the deal.",
+      "Markets took the news calmly: Taiwan shares rose 2%, the offshore yuan posted its sharpest daily gain in eight months, and rare earths miner Lynas fell 3.4%."
+    ],
+    "sourceName": "Reuters — US, China trade truce lends Christmas lift to stocks, December 24, 2026",
+    "sourceUrl": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
+    "sourceNote": "Reuters Dec 24 2026: US and China agreed six-month extension of tariff-capping Busan trade agreement to July 10, Treasury Secretary Scott Bessent said Wednesday; Taiwan +2%, KOSPI and Nikkei about +0.5% each; offshore yuan +0.3% sharpest daily gain in eight months; Lynas Rare Earths -3.4% Thursday; Nvidia +4.4% overnight, S&P 500 +0.8%, Nasdaq +1.1%; initial agreement included Beijing waiving export controls on critical minerals, unclear if that stays; China weighing broad new rare earth restrictions in retaliation for US legislation curbing access to top chips; US core inflation 3.4% year-on-year in November, three-year high.",
+    "body": [
+      "The US China trade truce will run for another six months, after Washington and Beijing agreed to extend their tariff-capping Busan agreement to July 10, US Treasury Secretary Scott Bessent said on Wednesday.",
+      "Stocks inched up on Christmas Eve and China's currency jumped on the news. Taiwan shares rose 2%, while South Korea's KOSPI and Japan's Nikkei each gained about 0.5% — the three are the world's best-performing major indexes this year, riding AI-driven demand for computer chips and chipmaking stocks. A roughly 0.3% rise in the offshore yuan was its sharpest daily gain in eight months, and US futures rose slightly in the Asia session after Nvidia's 4.4% overnight gain led the S&P 500 up 0.8% and the Nasdaq up 1.1%.",
+      "The relief comes with a clear warning attached. Part of the initial agreement included Beijing waiving export controls on critical minerals used in high-tech manufacturing, but it is unclear whether that will stay in the extended truce. Reuters has reported that China is weighing broad new rare earth restrictions in retaliation for US legislation aimed at curbing China's access to top chips and chipmaking technology. Shares in Australia-listed Lynas Rare Earths, the biggest rare-earths producer outside China, fell 3.4% on Thursday on the truce news after rallying in anticipation of Chinese restrictions.",
+      "For businesses that ship between the two economies, the extension removes the immediate risk of a fresh tariff escalation, but it does not settle the deeper fight over chips and critical minerals. The same session also underlined why markets remain jumpy: the final US economic release of the year showed core inflation at a three-year high of 3.4% in November, locking in bets on interest rate hikes. The truce now has a date — July 10 — and the rare earth question will decide whether it holds."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "World",
+    "mainKeyword": "Nepal flood death toll",
+    "headline": "Nepal flood death toll rises to 4,568 after missing are declared dead",
+    "dek": "The Nepal flood death toll has risen to 4,568 after hundreds of people missing since August were formally declared dead, clearing the way for family claims.",
+    "slug": "nepal-flood-death-toll-4568-missing-declared-dead",
+    "img": "assets/hero-nepal-flood-death-toll-4568.webp",
+    "imgAlt": "Muddy flood torrent through a Himalayan valley in Nepal, debris and rocks on the banks, damaged bridge and hillside houses under grey cloud",
+    "caption": "Photo: FindsMart Daily original — created for this story. The August flood was triggered by a glacial collapse near Nepal's border with China.",
+    "keywords": [
+      "Nepal flood death toll 4568 December 2026",
+      "Nepal missing declared dead NDRRMA",
+      "glacial collapse flood August 26 Nepal",
+      "Nepal reconstruction cost 5 billion"
+    ],
+    "tags": [
+      "Nepal",
+      "Flood",
+      "Himalayas",
+      "WorldNews"
+    ],
+    "take": [
+      "At least 541 people, including 38 foreigners, were declared dead after legal processes, on top of 3,915 others declared dead earlier this month.",
+      "The declarations matter beyond the count: families need death certificates to claim government assistance, insurance settlements and property claims."
+    ],
+    "sourceName": "Reuters — Nepal flood death toll reaches 4,568 as hundreds missing declared dead, December 24, 2026",
+    "sourceUrl": "https://www.reuters.com/business/environment/nepal-flood-death-toll-reaches-4568-hundreds-missing-declared-dead-2026-12-24/",
+    "sourceNote": "Reuters Dec 24 2026: Nepal declared dead hundreds missing since August floods along China border, toll 4,568, worst disaster since 2015 earthquake; at least 541 including 38 foreigners declared dead after legal processes per NDRRMA; 3,915 other missing declared dead earlier in December; NDRRMA head Dharam Raj Uprety said claims verified and repeated names removed; declarations essential for death certificates for assistance, insurance, property; flood triggered by glacial collapse August 26; China at least 43 killed, 519 missing including many foreigners; dozen hydroelectric plants destroyed, roads bridges farms settlements swept away; reconstruction about $5 billion, expects non-refundable grants not loans.",
+    "body": [
+      "The Nepal flood death toll has risen to 4,568, after the country formally declared dead hundreds of people who had been missing since devastating floods along its border with China in August, the chief of its disaster authority said on Thursday.",
+      "At least 541 people, including 38 foreigners, are among those declared dead after due legal processes were completed, according to the latest data from the National Disaster Risk Reduction and Management Authority. A total of 3,915 other missing people were similarly declared dead earlier this month. The authority's head, Dharam Raj Uprety, told Reuters that claims regarding the missing had been verified and repeated names removed. The disaster is the Himalayan nation's worst since the 2015 earthquake.",
+      "The declarations are not only a statistical update. They are essential for families to obtain the death certificates required to claim financial assistance from the government, to settle insurance and to file other property claims — paperwork that has kept many households in limbo for months while relatives remained officially missing.",
+      "Thousands of people near the border were caught when the flood, triggered by a glacial collapse on August 26, sent a torrent of mud and water onto the communities below, with many believed buried beneath the debris. In China, at least 43 people were killed and 519 remain missing. The flood destroyed a dozen hydroelectric plants in Nepal and swept away roads, bridges, farms and settlements. The government puts the reconstruction cost at about $5 billion and says it expects non-refundable grants from donors rather than loans for rebuilding."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "Tech",
+    "mainKeyword": "Cold Supermoon Christmas Eve",
+    "headline": "Cold Supermoon Christmas Eve peak is the closest full moon since 2018",
+    "dek": "The Cold Supermoon Christmas Eve peak arrived at 1:28 a.m. UTC on December 24, about 221,667 miles away — the closest full moon to Earth since January 2018.",
+    "slug": "cold-supermoon-christmas-eve-closest-full-moon-2018",
+    "img": "assets/hero-cold-supermoon-christmas-eve.webp",
+    "imgAlt": "Close view of the full moon showing dark lunar seas and bright crater rays against a black sky",
+    "caption": "Photo: FindsMart Daily archive image of the full moon. December's Cold Moon is the closest full moon since January 2018.",
+    "keywords": [
+      "Cold Supermoon Christmas Eve 2026",
+      "closest full moon since 2018",
+      "December full moon 221667 miles",
+      "supermoon December 24 2026 time"
+    ],
+    "tags": [
+      "Supermoon",
+      "ColdMoon",
+      "Space",
+      "ChristmasEve"
+    ],
+    "take": [
+      "At about 221,667 miles away at full phase, this moon is 2,503 miles closer than November's supermoon — and no full moon will come closer until February 2028.",
+      "It is the second of four consecutive supermoons, with the next ones following on January 22 and February 20."
+    ],
+    "sourceName": "The Weather Company — Christmas Eve supermoon is the closest full moon since 2018, December 18, 2026",
+    "sourceUrl": "https://weather.com/2026/12/18/science/space/christmas-eve-supermoon-closest-since-2018",
+    "sourceNote": "Weather.com Dec 18 2026, read Dec 24: December Cold Moon is a supermoon, closest full moon since January 2018, days after Dec 21 winter solstice; reaches 100% illumination 1:28 a.m. UTC Dec 24 / 8:28 p.m. EST Dec 23; about 221,667 miles from Earth at full, 2,503 miles closer than November supermoon; average supermoon about 226,000 miles; next closest full moon not until February 2028; second of four consecutive supermoons, next Jan 22 and Feb 20; moon illusion makes it look bigger low on horizon; Cold Moon name from Native American, colonial and European traditions, Long Night Moon in Europe; supermoon when perigee aligns with full moon; at closest can appear up to 14% bigger and 30% brighter than faintest moon of year per NASA; higher king tides.",
+    "body": [
+      "The Cold Supermoon Christmas Eve peak reached 100% illumination at 1:28 a.m. UTC on Thursday, December 24 — 8:28 p.m. Eastern on December 23 — making December's full moon the closest one to Earth since January 2018.",
+      "This full moon was about 221,667 miles from Earth when it became full, some 2,503 miles closer than November's supermoon and well inside the roughly 226,000-mile distance of an average supermoon. That puts it close to some of the closest supermoons in recorded history, and the next full moon to come nearer will not arrive until February 2028. A supermoon happens when the moon's closest approach to Earth, its perigee, lines up with the full moon phase; at that point it can appear up to 14% bigger and 30% brighter than the faintest moon of the year, according to NASA.",
+      "The timing made it a holiday show: the peak fell in the same week as the December 21 winter solstice and Christmas. Because of the moon illusion, it looks biggest low on the horizon, but it stays striking for the days around the peak, so Christmas Eve night is still a fine time to look up. The Cold Moon is the second of four consecutive supermoons, with the next following on January 22 and the last of the run on February 20.",
+      "December's full moon takes the Cold Moon name from Native American, colonial and European traditions marking the deepening winter; in Europe it was also called the Long Night Moon. The close approach has a practical side too: when the moon is nearest, it produces higher tides than usual, known as king tides. No telescope is needed — just a clear patch of sky and a few minutes outside."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "Sports",
+    "mainKeyword": "LeBron James Nike deal",
+    "headline": "LeBron James Nike deal stays as he sells Futures Basketball League stake",
+    "dek": "The LeBron James Nike deal is staying intact after the Sixers star said he will sell his Futures Basketball League stake to end Nike's concerns about the rival league.",
+    "slug": "lebron-james-nike-deal-sell-futures-basketball-league-stake",
+    "img": "assets/hero-lebron-james-nike-deal.webp",
+    "imgAlt": "Basketball player seen from behind in a plain dark jersey holding a ball, walking into a brightly lit packed indoor arena",
+    "caption": "Photo: FindsMart Daily original — created for this story. James first signed with Nike in 2003 and secured a lifetime deal in 2015.",
+    "keywords": [
+      "LeBron James Nike deal Futures Basketball League",
+      "LeBron sells league stake Nike",
+      "Nike Kevin Durant partnership ended",
+      "Philadelphia 76ers LeBron James"
+    ],
+    "tags": [
+      "LeBronJames",
+      "Nike",
+      "NBA",
+      "Basketball"
+    ],
+    "take": [
+      "Bloomberg reported Nike had discussed dropping James as a lifetime endorser if he kept the investment, because the league competes with Nike's own youth organization.",
+      "The move comes days after Nike ended its nearly two-decade partnership with Kevin Durant, who had also invested in a youth basketball league."
+    ],
+    "sourceName": "Reuters — Sixers' LeBron James moves to save Nike deal with basketball league exit, December 24, 2026",
+    "sourceUrl": "https://www.reuters.com/sports/sixers-lebron-james-moves-save-nike-deal-with-basketball-league-exit-2026-12-24/",
+    "sourceNote": "Reuters Dec 24 2026: LeBron James said he would sell stake in Futures Basketball League to preserve Nike partnership, insisting nothing is changing; Bloomberg reported Tuesday Nike discussed dropping James as lifetime endorser if he kept investment, league is competitor to Nike youth organization; days after Nike ended nearly two-decade partnership with Kevin Durant who also invested in youth league; James social post said partners invested in new league, Nike raised concerns, told team he needed to sell equity, Nike with him since day one; plays for Philadelphia 76ers; first signed Nike 2003, renewed 2010, lifetime deal 2015.",
+    "body": [
+      "The LeBron James Nike deal is not going anywhere: the Philadelphia 76ers star said he will sell his stake in the Futures Basketball League to preserve his partnership with the sportswear giant, insisting that nothing is changing between him and Nike.",
+      "The announcement followed a Bloomberg News report on Tuesday that Nike had discussed dropping James as a lifetime endorser if he kept his investment in the league, which competes with Nike's own youth organization. The report landed just days after Nike ended its nearly two-decade partnership with fellow NBA star Kevin Durant, who had also invested in a youth basketball league — a sequence that made James's position look suddenly exposed.",
+      "James addressed it directly in a social media post. He said he and partners had invested in a new league, that Nike raised concerns about it, and that he told his team he needed to sell his equity. He added that Nike has been with him since day one and that they will keep making products, telling stories and inspiring the next generation of kids.",
+      "The history explains why both sides moved quickly. James first signed with Nike in 2003, renewed the deal in 2010 and secured a lifetime agreement in 2015, making him one of the company's defining athletes for more than two decades. By exiting the league investment instead of testing Nike's patience, he has chosen the certain value of that lifetime partnership over a stake in a rival youth competition."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Bono Edge Christmas Homecoming",
+    "headline": "Bono Edge Christmas Homecoming with Letterman premieres on YouTube tonight",
+    "dek": "Bono Edge Christmas Homecoming with David Letterman premieres on YouTube on Christmas Eve, honouring Glen Hansard and supporting Dublin Simon Community.",
+    "slug": "bono-edge-christmas-homecoming-letterman-youtube-christmas-eve",
+    "img": "assets/hero-bono-edge-christmas-homecoming.webp",
+    "imgAlt": "Musicians playing acoustic guitar and fiddle around a wooden table in a warm Dublin pub decorated with Christmas garland and fairy lights",
+    "caption": "Photo: FindsMart Daily original — created for this story. The special is set on a winter's night in a Dublin pub.",
+    "keywords": [
+      "Bono Edge Christmas Homecoming Letterman",
+      "U2 Christmas Eve YouTube special 2026",
+      "Glen Hansard tribute Dublin Simon Community",
+      "Sort of Christmas Homecoming premiere time"
+    ],
+    "tags": [
+      "U2",
+      "Bono",
+      "TheEdge",
+      "ChristmasEve"
+    ],
+    "take": [
+      "The special premieres Thursday, December 24 on YouTube at 11:30 a.m. PT, 2:30 p.m. ET and 7:30 p.m. GMT, announced with a one-minute trailer.",
+      "It is dedicated to the memory of Irish singer Glen Hansard, who died earlier this year, and supports the Dublin Simon Community."
+    ],
+    "sourceName": "ANI via Asianet Newsable — U2 stars Bono and The Edge announce special Christmas Eve YouTube show, December 24, 2026",
+    "sourceUrl": "https://newsable.asianetnews.com/amp/entertainment/u2-stars-bono-and-the-edge-announce-special-christmas-eve-youtube-show-articleshow-rdtu1y2",
+    "sourceNote": "ANI Dec 24 2026: U2 announced Bono & The Edge: A Sort Of Christmas Homecoming with David Letterman premiering Thursday Dec 24 on YouTube 11:30AM PT / 2:30PM ET / 7:30PM GMT, one-minute trailer; winter night in Dublin pub, music friends songs stories; in memory of Glen Hansard (1970-2026), support Dublin Simon Community; trailer shows artists and Letterman entering pub then musical session; Hansard died earlier this year, Dublin-born, began busking, formed The Frames 1990, half of The Swell Season with Marketa Irglova, Once co-star; previous feature documentary Bono & The Edge: A Sort of Homecoming with Dave Letterman; Forty Foot Man song written on whim over audio memo, finished studio version revealed near end, per Variety.",
+    "body": [
+      "The Bono Edge Christmas Homecoming special arrives on Christmas Eve: U2 have announced that Bono and The Edge will join David Letterman for a Dublin pub session premiering Thursday, December 24 on YouTube at 11:30 a.m. PT, 2:30 p.m. ET and 7:30 p.m. GMT.",
+      "The band revealed the surprise with a one-minute trailer showing the artists and Letterman entering a pub before settling into a musical session, described as a winter's night of music and friends, songs and stories. The full title is Bono & The Edge: A Sort Of Christmas Homecoming with David Letterman, and it carries a dedication: in memory of Glen Hansard (1970–2026), and in support of the Dublin Simon Community.",
+      "Hansard, who died earlier this year, was born and raised in Dublin and began his career busking on the city's streets before forming The Frames in 1990. He was also one half of the duo The Swell Season alongside his Once co-star Marketa Irglova. Framing the Christmas Eve premiere as a tribute to him, in a pub setting, ties the special to the Dublin street-music tradition he came from.",
+      "It is not the first time Letterman has worked with the pair. They previously made the feature-length documentary Bono & The Edge: A Sort of Homecoming, with Dave Letterman, in which the singer and guitarist began writing a tune about Letterman, Forty Foot Man, over an audio memo on The Edge's phone — then revealed a finished studio version near the film's end. Fans get the new session free on YouTube tonight."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "World",
+    "mainKeyword": "Afghanistan strikes Pakistan",
+    "headline": "Afghanistan strikes Pakistan facility in retaliation for Paktika airstrikes",
+    "dek": "Afghanistan strikes Pakistan in North Waziristan, saying it hit a facility used by intelligence personnel and Islamic State militants.",
+    "slug": "afghanistan-strikes-pakistan-north-waziristan-paktika-retaliation",
+    "img": "assets/hero-afghanistan-strikes-pakistan-north-waziristan.webp",
+    "imgAlt": "Dawn over arid border mountains and a dusty valley road, a thin plume of smoke rising in the far distance",
+    "caption": "Photo: FindsMart Daily original — created for this story. Kabul said the strike answered Pakistani airstrikes on Paktika province.",
+    "keywords": [
+      "Afghanistan strikes Pakistan North Waziristan December 2026",
+      "Datta Khel Datoi airstrike Afghan defence ministry",
+      "Pakistan airstrikes Paktika retaliation",
+      "Afghanistan Pakistan border escalation 2026"
+    ],
+    "tags": [
+      "Afghanistan",
+      "Pakistan",
+      "NorthWaziristan",
+      "WorldNews"
+    ],
+    "take": [
+      "Kabul said around 60 intelligence personnel, Islamic State militants and members of other groups were at the facility, most believed killed or wounded — a claim Reuters reported without independent confirmation.",
+      "The exchange marks a direct cross-border escalation: a strike inside Pakistan answered, in Kabul’s account, by a strike inside Afghanistan."
+    ],
+    "sourceName": "Reuters — Afghanistan says it carried out airstrikes in northern Pakistan, December 23, 2026",
+    "sourceUrl": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-carried-out-airstrikes-northern-pakistan-2026-12-23/",
+    "sourceNote": "Reuters Dec 23 2026: Afghan defence ministry said Wed forces carried out airstrikes on facility in Pakistan North Waziristan alleged used by Pakistani intelligence personnel and Islamic State militants; targeted facility Datoi area Datta Khel district Khyber Pakhtunkhwa, response to what it described as Pakistani airstrikes on Afghanistan Paktika province; around 60 Pakistani intelligence personnel, IS militants and members other groups present, most believed killed or wounded. No Pakistan confirmation in source read.",
+    "body": [
+      "Afghanistan strikes Pakistan in what Kabul described on Wednesday as retaliation for Pakistani airstrikes on its Paktika province, sharply raising the risk of a wider cross-border confrontation between the two neighbours.",
+      "The Afghan defence ministry said its forces hit a facility in the Datoi area of Datta Khel district, in Pakistan’s North Waziristan area of Khyber Pakhtunkhwa province. Kabul alleged the site was used by Pakistani intelligence personnel and Islamic State militants.",
+      "According to the ministry, around 60 Pakistani intelligence personnel, Islamic State militants and members of other groups were present at the facility, and most of them were believed to have been killed or wounded. That casualty claim could not be independently verified from the reporting available, and it should be read as Kabul’s account rather than a confirmed toll.",
+      "What is clear is the sequence Kabul is presenting: Pakistani strikes inside Afghanistan, followed by an Afghan strike inside Pakistan. Each side accusing the other of sheltering or using armed groups is the familiar fuel for this border dispute, but open airstrikes in both directions move it from accusation to direct military exchange. Whether Islamabad confirms, denies or answers the strike will decide whether this stays a single retaliation or becomes a cycle."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "Tech",
+    "mainKeyword": "Nvidia chips found",
+    "headline": "Nvidia chips found in Iranian drones used against US forces, officials say",
+    "dek": "Nvidia chips found inside intercepted Iranian drones were Jetson Orin and Thor processors moved through Southeast Asia and China, officials say.",
+    "slug": "nvidia-chips-found-iranian-drones-jetson-us-forces",
+    "img": "assets/hero-nvidia-chips-found-iranian-drones.webp",
+    "imgAlt": "Broken fixed-wing drone fuselage on a workbench exposing a green circuit board and processor module inside",
+    "caption": "Photo: FindsMart Daily original — created for this story. US chip sales to Iran have been banned since 1995, officials noted.",
+    "keywords": [
+      "Nvidia chips found Iranian drones Jetson Thor",
+      "Jetson Orin Iran drones US forces Middle East",
+      "chip smuggling Southeast Asia China Malaysia 2026",
+      "Nvidia export controls House 331-0 December 2026"
+    ],
+    "tags": [
+      "Nvidia",
+      "Iran",
+      "Drones",
+      "TechNews"
+    ],
+    "take": [
+      "The chips were Jetson Orin and Jetson Thor modules, built for robotics and autonomous machines, traced to middleman networks through Southeast Asia and China.",
+      "Nvidia said it opposes use of its products by any adverse military and supports efforts to combat diversion and misuse."
+    ],
+    "sourceName": "The Straits Times / New York Times — US chips powered Iranian drones that attacked American forces, December 2026",
+    "sourceUrl": "https://www.straitstimes.com/world/united-states/us-chips-powered-iranian-drones-that-attacked-american-forces",
+    "sourceNote": "Straits Times/NYT read Dec 24: US intelligence examined Iranian drones intercepted Middle East found Nvidia chips; US banned chip sales Iran 1995; middlemen moved chips through Southeast Asia and China in 2026; Jetson Orin 2022 and Jetson Thor 2025 robotics/autonomous; Russia China also obtained AMD chips via Southeast Asia; Iran used chips in drone attacks US sites Middle East 2026, some modelled Russia Molniya AI-guided; House Dec 21 voted 331-0 tightening export controls; Nvidia spokesman John Rizzo oppose adverse military use; AMD condemns unauthorised use; ODNI CIA declined, Iran foreign ministry no response; Strider Dec report China military sought restricted Nvidia chips 300+ projects since 2023; Horvitz quote autonomous targeting swarm.",
+    "body": [
+      "Nvidia chips found inside Iranian-made drones intercepted in the Middle East have exposed how far American artificial intelligence hardware is travelling despite export bans, US defence officials said. Sales of US chips to Iran have been banned since 1995.",
+      "Officials said Iran acquired Nvidia’s Jetson Orin and Jetson Thor chips, introduced in 2022 and 2025 to power robotics and autonomous machines, through networks of middlemen who moved them through Southeast Asia and China during 2026. Russia and China also obtained chips made by US chipmaker AMD through Southeast Asia and other regions, the officials said.",
+      "Iran then turned the technology on American forces and their allies in drone attacks on US military sites across the Middle East this year, according to the officials, with some drones modelled on Russia’s Molniya, an AI-guided fixed-wing design. The finding lands as Congress tightens the rules: on December 21 the House voted 331-0 for legislation aimed at strengthening US semiconductor export controls.",
+      "Nvidia spokesman John Rizzo said the company opposes use of its products by any adverse military and supports efforts to combat diversion and misuse, while AMD said any unauthorised shipment to Iran directly violates its policies. The Office of the Director of National Intelligence and the CIA declined to comment, and Iran’s foreign ministry did not respond. Former Israeli military intelligence officer Or Horvitz warned such chips can let drones identify and target a person without operator approval, or launch swarm attacks able to breach air defences — the capability that makes a smuggled processor a weapon, not just a component."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "Business",
+    "mainKeyword": "Wall Street stocks gain",
+    "headline": "Wall Street stocks gain as Dow closes above 50,000 before Christmas",
+    "dek": "Wall Street stocks gain in the last full session before Christmas, with the Dow at 50,106.46 and the S&P 500 at its highest close in nearly three weeks.",
+    "slug": "wall-street-stocks-gain-dow-50000-chip-rebound",
+    "img": "assets/hero-wall-street-stocks-gain-dow-50000.webp",
+    "imgAlt": "Trading floor before Christmas with rows of monitors showing green rising charts and festive garlands overhead",
+    "caption": "Photo: FindsMart Daily original — created for this story. Nvidia rebounded 4.36 percent after Tuesday’s chip selloff.",
+    "keywords": [
+      "Wall Street stocks gain Dow 50106 December 23 2026",
+      "S&P 500 7378.44 Nasdaq 25028.96 close",
+      "Nvidia rebound 4.36 percent oil falls 3 percent",
+      "PCE inflation 3.8 percent November core 3.4"
+    ],
+    "tags": [
+      "WallStreet",
+      "DowJones",
+      "Nvidia",
+      "BusinessNews"
+    ],
+    "take": [
+      "The Dow rose 325.23 points to 50,106.46, the S&P 500 added 0.82 percent to 7,378.44 and the Nasdaq climbed 1.14 percent to 25,028.96.",
+      "Oil fell more than 3 percent after President Trump said there was no immediate plan for further military action against Iran."
+    ],
+    "sourceName": "Xinhua — U.S. stocks gain as chipmakers rebound despite sticky inflation, December 23, 2026",
+    "sourceUrl": "https://english.news.cn/20261224/33bf2be9c30b4333874538a5da31dfaf/c.html",
+    "sourceNote": "Xinhua Dec 23: US stocks higher Wed last full session holiday week, chipmakers rebound Tuesday selloff oil fell outweighing hotter inflation; SP highest close nearly 3 weeks Dow above 50000; Dow +325.23 0.65% 50106.46 SP +60.37 0.82% 7378.44 Nasdaq +282.98 1.14% 25028.96; tech industrials real estate biggest boosts; oil -3%+ Trump no immediate Iran action, surprise crude build, WTI Feb 81.29 -3.62 Brent 90.65 -3.46; Nvidia +4.36 Broadcom +2.75 after Congress tighter AI chip restrictions SP downgrade Nvidia AA- negative, Trump questioned, decision Jan 1; Anthropic +nearly 11 Disney 52wk high; PCE Nov +3.8 yoy core 3.4 highest 3yrs, spending +0.4 income +0.3, Q3 GDP 4.3, claims 181k week Dec19, new home sales lowest since Sep2022, markets price quarter point Fed hike Jan; close early Thu shut Fri Christmas.",
+    "body": [
+      "Wall Street stocks gain on Wednesday in the last full session of the holiday-shortened week, as chipmakers rebounded from Tuesday’s selloff and oil prices fell sharply, outweighing a hotter-than-expected inflation reading.",
+      "The Dow Jones Industrial Average rose 325.23 points, or 0.65 percent, to close above 50,000 at 50,106.46. The S&P 500 added 60.37 points, or 0.82 percent, to 7,378.44, its highest close in nearly three weeks, and the Nasdaq Composite climbed 282.98 points, or 1.14 percent, to 25,028.96. Technology, industrials and real estate provided the biggest boosts among S&P 500 sectors.",
+      "Oil did much of the calming. Prices fell more than 3 percent after President Donald Trump said there was no immediate plan for further military action against Iran, with a surprise build in US crude inventories adding pressure: West Texas Intermediate settled at 81.29 dollars a barrel, down 3.62 percent, and Brent at 90.65 dollars, down 3.46 percent. Nvidia rose 4.36 percent and Broadcom gained 2.75 percent a day after Congress passed tighter AI chip export restrictions and S&P Global Ratings downgraded Nvidia to AA- with a negative outlook, while Anthropic jumped nearly 11 percent and Disney reached a 52-week high.",
+      "The data underneath was less festive. The personal consumption expenditures price index rose 3.8 percent year on year in November, above expectations, and core inflation accelerated to 3.4 percent, its highest annual rate in three years, even as third-quarter GDP growth was confirmed at 4.3 percent and initial jobless claims held at 181,000. Markets still largely price in a quarter-point Federal Reserve rate hike in January. US markets close early on Thursday and stay shut on Friday for Christmas, leaving the rally to be tested when full trading returns."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "Sports",
+    "mainKeyword": "Maradona medical team convicted",
+    "headline": "Maradona medical team convicted as personal doctor gets 10 years in Argentina",
+    "dek": "Maradona medical team convicted in San Isidro: all six professionals were found criminally responsible for his 2020 death, with sentences up to 10 years.",
+    "slug": "maradona-medical-team-convicted-doctor-10-years-argentina",
+    "img": "assets/hero-maradona-medical-team-convicted.webp",
+    "imgAlt": "Football fans from behind holding a sky-blue and white striped banner outside a courthouse, flowers and a framed portrait nearby",
+    "caption": "Photo: FindsMart Daily original — created for this story. Fans outside the San Isidro court wept and applauded as verdicts were read.",
+    "keywords": [
+      "Maradona medical team convicted Leopoldo Luque 10 years",
+      "Agustina Cosachov nine years Nancy Forlini eight",
+      "Diego Maradona death trial San Isidro verdict",
+      "Maradona died November 25 2020 age 60"
+    ],
+    "tags": [
+      "Maradona",
+      "Argentina",
+      "Football",
+      "SportsNews"
+    ],
+    "take": [
+      "Leopoldo Luque got 10 years, psychiatrist Agustina Cosachov nine and coordinator Nancy Forlini eight, each banned from medicine for the same period.",
+      "All six defendants plan to appeal, and the four with custodial sentences will not be imprisoned until appeals are exhausted."
+    ],
+    "sourceName": "Channel News Asia / AFP — Maradona medical team convicted over football icon’s death, December 23, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/world/diego-maradona-argentina-court-medical-team-guilty-6732716",
+    "sourceNote": "CNA/AFP Dec 23: Argentine court Tue Dec22 held medical team criminally responsible 2020 death, up to 10yrs; died age60 Nov25 2020 heart attack pulmonary edema convalescing home after minor brain surgery, discharged 2 weeks earlier blood clot surgery; all six convicted, fans rejoicing family tears, Dalma rest in peace, Veronica Ojeda; all appeal; prosecutors six-month trial ignored deteriorating signs, sentences slightly below sought; Luque45 Cosachov41 Forlini57 homicide conditional intent, 10/9/8 yrs banned medicine equivalent; Diaz psychologist 4yrs involuntary manslaughter, Perroni Almiron 3yr suspended, barred 5yrs; five children tears San Isidro near house found dead; custodial not imprisoned until appeals exhausted; reckless care rented house, promised staff ambulance equipment never happened Dalma; first trial annulled 2025 judge documentary; seventh Di Spagna acquitted, eighth nurse separate jury.",
+    "body": [
+      "Maradona medical team convicted: an Argentine court on Tuesday held all six professionals on trial criminally responsible for Diego Maradona’s death in 2020, handing down sentences of up to 10 years and triggering rejoicing among fans outside the San Isidro courthouse and tears from his family.",
+      "Maradona died aged 60 on November 25, 2020, from a heart attack and pulmonary edema while convalescing at home, two weeks after being discharged from hospital following successful surgery for a blood clot. Prosecutors argued through the six-month trial that his team ignored signs his health was rapidly deteriorating. His daughter Dalma told the court doctors had promised therapeutic support staff, an ambulance and medical equipment, but none of that ever happened.",
+      "Personal physician Leopoldo Luque, 45, was sentenced to 10 years, psychiatrist Agustina Cosachov, 41, to nine, and medical coordinator Nancy Forlini, 57, to eight. All three were convicted of homicide with conditional intent — acting or failing to act despite knowing their decisions could lead to his death — and banned from exercising medicine for periods equal to their sentences. Psychologist Carlos Diaz received four years for involuntary manslaughter, while nursing supervisor Mariano Perroni and night nurse Ricardo Almiron were given three-year suspended terms; all three were barred from their professions for five years.",
+      "Dalma Maradona said the sentences allowed her father to rest in peace and the family to live without the burden of seeking justice. All six defendants announced plans to appeal, and the four given custodial sentences will not be imprisoned until the appeals process is exhausted. A first trial was annulled in 2025 after a judge took part in an unauthorised documentary, a seventh defendant was acquitted, and an eighth, a nurse, still faces a separate jury trial — so even this verdict is not yet the final word on Maradona’s last days."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "50 Cent pardoned",
+    "headline": "50 Cent pardoned by New York governor for 1994 drug convictions",
+    "dek": "50 Cent pardoned by Governor Kathy Hochul for drug convictions from 1994, when Curtis Jackson was 19, as one of 12 people pardoned on December 22.",
+    "slug": "50-cent-pardoned-new-york-hochul-1994-drug-convictions",
+    "img": "assets/hero-50-cent-pardoned-new-york.webp",
+    "imgAlt": "Rapper in silhouette performing on a dark stage under spotlights and confetti, crowd hands raised in the foreground",
+    "caption": "Photo: FindsMart Daily original — created for this story. Jackson said the convictions had blocked travel, business and philanthropy.",
+    "keywords": [
+      "50 Cent pardoned Kathy Hochul Curtis Jackson",
+      "50 Cent 1994 drug convictions age 19 pardon",
+      "Shyne Barrow pardoned New York December 22 2026",
+      "Hochul clemency 12 pardons rolling basis"
+    ],
+    "tags": [
+      "50Cent",
+      "HipHop",
+      "NewYork",
+      "EntertainmentNews"
+    ],
+    "take": [
+      "Jackson, 51, was convicted in 1994 of criminal possession of a controlled substance and attempted criminal sale, 32 years ago.",
+      "Also pardoned was Moses “Shyne” Barrow, the former rap protege turned Belize politician, over a 2001 nightclub shooting conviction."
+    ],
+    "sourceName": "The Straits Times / AP — 50 Cent pardoned by New York Governor Kathy Hochul, December 2026",
+    "sourceUrl": "https://www.straitstimes.com/world/united-states/50-cent-is-pardoned-by-new-york-governor-kathy-hochul-for-old-drug-convictions",
+    "sourceNote": "Straits Times/AP: Hochul pardoned Curtis 50 Cent Jackson Dec22 drug convictions more than 3 decades ago; Jackson convictions age19 barriers international travel business philanthropy, deeply grateful mistakes 3 decades ago do not define person today; governor office Jackson51 convicted criminal possession controlled substance and attempted criminal sale 32yrs ago 1994, since well-known music artiste entrepreneur actor film TV executive; Hochul X Merry Christmas Curtis; burst rap early 2000s hits business acting Power; one of dozen pardoned Dec22 rolling clemency; also Moses Shyne Barrow former Diddy protege 2001 nightclub shooting, 47 politician native Belize, grateful whole life servant leader 26yrs community Belize abroad disadvantaged youth.",
+    "body": [
+      "50 Cent pardoned: New York Governor Kathy Hochul has pardoned rapper and actor Curtis “50 Cent” Jackson for drug convictions dating back more than three decades, clearing a record he said still followed him around the world.",
+      "Jackson, 51, was convicted in 1994, at 19, of criminal possession of a controlled substance and attempted criminal sale of a controlled substance. In his statement he said those convictions had continued to present very real barriers to his international travel, business endeavours and philanthropic efforts, adding that he was deeply grateful to Hochul for recognising that mistakes made more than three decades ago do not define the person he is today.",
+      "The governor’s office noted Jackson had since become a well-known music artiste, entrepreneur, actor, and film and TV executive — a rise that began with a string of rap hits in the early 2000s and expanded into business ventures and an acting career that included the series Power. Hochul marked the decision on X with a short message: “Merry Christmas, Curtis!”",
+      "Jackson was one of a dozen people pardoned on December 22 as part of Hochul’s rolling clemency effort. Also pardoned was Moses “Shyne” Barrow, 47, the former rap protege of Sean “Diddy” Combs who became a politician in his native Belize, over a 2001 conviction related to a nightclub shooting. Barrow thanked the governor for looking at the whole of his life, including his work building community in Belize and abroad. Two rappers, two old convictions, one Christmas-week act of clemency."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "USA",
+    "mainKeyword": "Christmas week storm",
+    "headline": "Christmas week storm kills four in Texas and threatens travel in 35 states",
+    "dek": "Christmas week storm has killed four people in Texas, flooded parts of Alabama and forced a New Jersey emergency as holiday travel peaks across America.",
+    "slug": "christmas-week-storm-texas-tornado-new-jersey-emergency",
+    "img": "assets/hero-christmas-week-storm-texas.webp",
+    "imgAlt": "Flooded small-town main street at dusk with Christmas lights reflecting in the water as a car splashes through",
+    "caption": "Photo: FindsMart Daily original — created for this story. New Jersey urged people to travel before the heaviest rain or wait until Christmas Day.",
+    "keywords": [
+      "Christmas week storm Texas tornado EF3 Evadale",
+      "New Jersey state of emergency Mikie Sherrill December 23",
+      "Houston County Alabama flash flood emergency 92000",
+      "Christmas travel storm blizzard Iowa flood I-95"
+    ],
+    "tags": [
+      "ChristmasStorm",
+      "Texas",
+      "NewJersey",
+      "USANews"
+    ],
+    "take": [
+      "An EF3 tornado with winds up to 140 mph killed one person near an Evadale paper mill and damaged an estimated 100 to 150 homes in Jasper County.",
+      "More than a foot of rain in 24 hours triggered a Flash Flood Emergency for over 92,000 people in Houston County, Alabama, closing all county roads."
+    ],
+    "sourceName": "FOX Weather — Millions impacted as deadly Christmas week storm targets 35+ states, December 2026",
+    "sourceUrl": "https://www.foxweather.com/weather-news/deadly-christmas-week-storm-targets-35-states-snow-severe-storms-tornado-flooding",
+    "sourceNote": "FOX Weather read Dec24: Christmas week storm deadly 4 deaths Texas; Wed severe Gulf Coast Midwest, snow blizzard Plains Upper Midwest N Kansas E Nebraska Iowa Minnesota Wisconsin; Christmas Eve rain east flash flood I-95 Florida Maine; Christmas Day cold temps tumble 15deg east; tornado East Texas Tue evening 1 killed 100+ homes; NJ Gov Mikie Sherrill statewide emergency 10pm Wed, outages flooding closures, travel today or Christmas Day; foot+ rain 24h southern Alabama Flash Flood Emergency 92000+ Houston County Wed evening all county roads closed Dothan catastrophic; warehouse collapse near Laredo 3 dead 3 injured KRIV gusts 25-30 cause unknown; EF3 Jasper County before 7pm Tue 1 killed paper mill Evadale catastrophic, another critical stable, 100-150 homes, NWS EF3 winds 140mph, 95000+ without power Wed morning; blizzard Iowa, foot+ snow central Iowa S Minnesota possible, gusts 35-45, warnings 850mi Kansas Canada border; NE rain 2-3in NYC Boston Philadelphia up to 3, flood risk 40m+ Philadelphia NYC Boston.",
+    "body": [
+      "Christmas week storm has turned deadly in Texas and is now threatening holiday travel across more than 35 states, with tornado damage in the South, blizzard conditions in the Midwest and a flash flood threat stretching up the East Coast toward Christmas Eve.",
+      "Four deaths were reported in Texas. An EF3 tornado carved through southern Jasper County just before 7 p.m. on Tuesday, killing one person near a paper mill in Evadale, leaving another in critical but stable condition and damaging an estimated 100 to 150 homes, the sheriff’s office said. The National Weather Service put the twister’s winds at up to 140 mph, and more than 95,000 residents were without power on Wednesday morning. Near Laredo, a warehouse collapse left three people dead and three injured, with the cause still unknown.",
+      "Water is the wider danger. More than a foot of rain fell in 24 hours in southern Alabama, triggering a Flash Flood Emergency for more than 92,000 people in Houston County, where officials closed all county roads and flooding in Dothan was described as catastrophic. New Jersey Governor Mikie Sherrill declared a statewide state of emergency from 10 p.m. Wednesday, warning of outages, flash flooding and road closures, and urged people to travel that day or wait until Christmas Day. Rain of 2 to 3 inches is expected along the Interstate 95 corridor, with New York, Boston and Philadelphia among the cities at risk.",
+      "On the cold side of the same system, heavy snow and blizzard conditions hit northern Kansas, eastern Nebraska, Iowa, Minnesota and Wisconsin, with over a foot of snow possible in central Iowa into southern Minnesota and winter storm warnings stretching more than 850 miles from Kansas to the Canadian border. Forecasters expect the storm to move offshore around Christmas Day, followed by temperatures tumbling at least 15 degrees across the eastern half of the country — a hard landing after a warm, wet and dangerous run-up to the holiday."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 23, 2026",
+    "dateLine": "December 23, 2026",
+    "dateShort": "Dec 23, 2026",
+    "category": "World",
+    "mainKeyword": "Russian attacks kill",
+    "headline": "Russian attacks kill at least 10 in Ukraine hours before Christmas truce",
+    "dek": "Russian attacks kill at least 10 people in Kyiv, Zaporizhzhia and Dnipropetrovsk, hours before a Christmas truce was set to begin.",
+    "slug": "russian-attacks-kill-10-ukraine-christmas-truce-kyiv-zaporizhzhia",
+    "img": "assets/hero-russian-attacks-kill-10-ukraine-truce.webp",
+    "imgAlt": "Firefighters hosing a smoke-blackened apartment block in snow at dawn, fire engine lights reflecting on wet pavement",
+    "caption": "Photo: FindsMart Daily original — created for this story. Kyiv reported power, heating and water disruptions after the night strikes.",
+    "keywords": [
+      "Russian attacks kill 10 Ukraine Christmas truce",
+      "Kyiv ballistic missiles 2 dead 18 wounded December 23 2026",
+      "Zaporizhzhia seven killed Red Cross building damaged",
+      "Ukraine Russia ceasefire December 24 26 Orthodox Christmas"
+    ],
+    "tags": [
+      "Ukraine",
+      "Russia",
+      "Kyiv",
+      "WorldNews"
+    ],
+    "take": [
+      "The strikes landed the night before the first of three holiday ceasefires agreed after US mediation, for Christmas, New Year and Orthodox Christmas.",
+      "Zaporizhzhia took the heaviest toll again: seven dead there, after attacks on two buses killed 25 people in the city earlier this month."
+    ],
+    "sourceName": "Channel News Asia — Russian attacks kill 10 in Ukraine hours before Christmas truce, December 23, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/world/russian-attacks-ukraine-hours-christmas-truce-6733061",
+    "sourceNote": "CNA Dec 23 2026 updated 16:32 SGT: ballistic missiles, at least 10 killed Ukrainian authorities Wed, hours before Christmas truce; Kyiv 2 dead separate night strikes houses ablaze, 18 wounded, mayor infrastructure power heating disrupted above freezing; Zaporizhzhia 7 killed at least 5 wounded governor Semikin, child among dead, attacked nearly 3 hours Tue evening, 2 residential buildings Red Cross building 5 cars store damaged; Dnipropetrovsk 58yo woman killed 79yo man wounded Ganzha; Russia defence ministry claimed 850+ Ukrainian drones shot down; ceasefires Dec 24-26 Christmas, New Year, Jan 6-8 Orthodox Christmas, US mediation; Zaporizhzhia pre-war 700,000 Dnipro near front; Zelenskyy split city in two, take out bridges; buses earlier Dec 25 killed one day; Gerasimov briefed Putin storm plans coming months; emergency outages, trolleybuses halted.",
+    "body": [
+      "Russian attacks kill at least 10 people across Ukraine, Ukrainian authorities said on Wednesday, hours before a Christmas truce was set to take effect. Ballistic missiles struck the capital Kyiv overnight, while the southern city of Zaporizhzhia was attacked for nearly three hours on Tuesday evening, in one of the heaviest nights of the month.",
+      "In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, and 18 people were wounded. Mayor Vitali Klitschko said several infrastructure facilities were damaged, with disruptions to electricity, heating and water on the left bank and in some other districts as temperatures hovered above freezing. Emergency power outages were imposed and trolleybuses ground to a halt.",
+      "Zaporizhzhia bore the worst of it. Seven people were killed there, including a child, and at least five were wounded, according to regional governor Mykhailo Semikin. Two residential buildings, a Red Cross building, five cars and a store were damaged. A further strike in Dnipropetrovsk killed a 58-year-old woman and wounded a 79-year-old man, its governor said, while Russia defence ministry said it had shot down more than 850 Ukrainian drones.",
+      "The attacks came the night before the first of three ceasefires agreed following US mediation: December 24 to 26 for Christmas, a New Year pause, and January 6 to 8 for Orthodox Christmas. President Volodymyr Zelenskyy warned that Russia wants to split Zaporizhzhia in two by taking out all its bridges, calling the situation there very difficult. The city, which had a pre-war population of 700,000, lost 25 people in attacks on two buses earlier this month."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 23, 2026",
+    "dateLine": "December 23, 2026",
+    "dateShort": "Dec 23, 2026",
+    "category": "Tech",
+    "mainKeyword": "FTC sues Roblox",
+    "headline": "FTC sues Roblox over child safety, alleging empty promises to parents",
+    "dek": "FTC sues Roblox and its CEO with Pennsylvania and Utah, alleging the gaming platform misled parents about protecting children.",
+    "slug": "ftc-sues-roblox-child-safety-empty-promises-parents",
+    "img": "assets/hero-ftc-sues-roblox-child-safety.webp",
+    "imgAlt": "A hand holding a smartphone showing a colourful blocky game world, tablet and controller on a kitchen table at evening",
+    "caption": "Photo: FindsMart Daily original — created for this story. Roblox says it was among the first to require a real age check before chat.",
+    "keywords": [
+      "FTC sues Roblox child safety December 2026",
+      "Roblox 151.5 million daily active users lawsuit",
+      "David Baszucki FTC Pennsylvania Utah complaint",
+      "Roblox age check facial scan parental controls"
+    ],
+    "tags": [
+      "Roblox",
+      "FTC",
+      "ChildSafety",
+      "TechNews"
+    ],
+    "take": [
+      "The platform has about 151.5 million daily active users and already faces more than 200 pending US lawsuits over child safety.",
+      "Roblox disputes the claims, saying it was one of the first in the industry to require a real age check before users can chat."
+    ],
+    "sourceName": "USA TODAY — Roblox promised parents a safe place for kids. Now the FTC is suing, December 22, 2026",
+    "sourceUrl": "https://www.usatoday.com/story/life/health-wellness/mental-health/2026/12/22/ftc-sues-roblox-allegedly-misleading-parents-child-safety/93347527007/",
+    "sourceNote": "USA TODAY Dec 22 2026: FTC + Pennsylvania + Utah AGs sued Roblox Dec 21, alleging misled parents; kids 5+ account, ~151.5m daily active users, 200+ pending US lawsuits; Roblox disagrees flawed claims, one of first real age check before chat, keep adding protections; 122-page complaint Roblox + CEO David Baszucki deliberate design choices prioritised interaction revenue over child safety, empty promises; alleged sexual propositions exploitation grooming kidnapping rape; Jan 2026 AI age-estimator facial scan rollout for chat, bypass reports avatars facial hair markers, adults estimated as kids; April age-gated tiers 5-8 chat disabled default, 9-15 content-rated games; FTC updates do not go far enough foreseeable severe; seeks permanent injunction, COPPA civil penalties, restitution.",
+    "body": [
+      "FTC sues Roblox alongside the attorneys general of Pennsylvania and Utah, alleging the gaming platform misled parents about how safe it is for children. The suit, filed on December 21, targets both the company and its co-founder and chief executive David Baszucki, and Roblox says it disagrees with what it calls flawed claims.",
+      "The scale is why regulators moved. Children aged five and up can create an account, the platform has roughly 151.5 million daily active users, and it already faces more than 200 pending lawsuits in the United States. In its 122-page complaint, the Federal Trade Commission alleges deliberate design choices that prioritised user interaction and revenue over child safety, calling the advertised layers of protection empty promises.",
+      "The complaint alleges child and teen users have been subjected to sexual propositions, exploitation, grooming, kidnapping and rape. Roblox rolled out an AI-powered age-estimator facial scan in January 2026 that users must complete to access chat, then added age-gated account tiers in April: chat disabled by default for ages five to eight, and content-rated games only for ages nine to 15. The FTC alleges those updates do not go far enough, calling the consequences of the design both foreseeable and severe.",
+      "The lawsuit seeks a permanent injunction barring the alleged violations, civil penalties under the Children Online Privacy Protection Act, and restitution for consumers who suffered financial losses. Roblox responded that it was one of the first in the industry to require a real age check before users can chat, will keep adding protections for younger users, and welcomed work with policymakers on a clear safety standard. The court, not the press release, will decide whose account holds."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 23, 2026",
+    "dateLine": "December 23, 2026",
+    "dateShort": "Dec 23, 2026",
+    "category": "Sports",
+    "mainKeyword": "Axar Patel four wickets",
+    "headline": "Axar Patel four wickets power India to five-wicket win over Sri Lanka",
+    "dek": "Axar Patel four wickets for 26 restrict Sri Lanka to 168-8 as India chase 169 in 16.3 overs to lead the T20 series 1-0.",
+    "slug": "axar-patel-four-wickets-india-sri-lanka-rajkot-t20",
+    "img": "assets/hero-axar-patel-four-wickets-india.webp",
+    "imgAlt": "A spin bowler in blue celebrating a wicket under floodlights in a packed stadium, teammates running in behind him",
+    "caption": "Photo: FindsMart Daily original — created for this story. Patel struck twice in his first over, removing both Sri Lanka openers early.",
+    "keywords": [
+      "Axar Patel four wickets India Sri Lanka Rajkot",
+      "India beat Sri Lanka five wickets 169 16.3 overs",
+      "Abhishek Sharma 48 Ishan Kishan 41 Rajkot T20",
+      "Kamindu Mendis 58 Lahiru Udara 45 Sri Lanka 168-8"
+    ],
+    "tags": [
+      "Cricket",
+      "India",
+      "SriLanka",
+      "SportsNews"
+    ],
+    "take": [
+      "Patel removed Pathum Nissanka and captain Kusal Mendis in his first over, leaving Sri Lanka 9 for 2 before they recovered to 168-8.",
+      "India wobbled from 115 for 1 to 121 for 4, but Tilak Varma and Naman Dhir steadied the chase with 21 balls to spare."
+    ],
+    "sourceName": "Dawn — Patel-inspired India outgun Sri Lanka in opening T20, December 23, 2026",
+    "sourceUrl": "https://www.dawn.com/news/2053104",
+    "sourceNote": "Dawn Dec 23 2026 Rajkot: Axar Patel 4 wickets, India five-wicket win opening T20I Tue, 1-0 three-match series; 4-26 restrict Sri Lanka 168-8, chase 16.3 overs middle wobble; Vaibhav Sooryavanshi 23 off 9 home T20I debut, Abhishek + Kishan added 58; Kishan 41 off 22, Abhishek 48 off 19, Shanaka removed captain Shreyas Iyer 2; Tilak Varma 21, Naman Dhir 28 not out, Dube joined; Patel twice first over Nissanka + Kusal Mendis duck after two ODI centuries; Udara 45 Kamindu 85-run stand, Dhir bowled Kamindu 58 top score; second T20I Cuttack Thursday; India 169-5, man of match Patel.",
+    "body": [
+      "Axar Patel four wickets for 26 runs set up India five-wicket victory over Sri Lanka in the opening Twenty20 International in Rajkot on Tuesday, giving the hosts a 1-0 lead in the three-match series. Sri Lanka were restricted to 168 for 8, and India chased the target down in 16.3 overs despite a brief middle-order wobble.",
+      "Patel struck twice in his first over after captain Shreyas Iyer elected to bowl first, dismissing opener Pathum Nissanka and Sri Lanka captain Kusal Mendis, who fell for a duck after scoring two centuries in the preceding one-day series. At 9 for 2 the visitors were reeling, until Lahiru Udara, with 45, and Kamindu Mendis revived the innings with an 85-run partnership. Naman Dhir bowled Kamindu for a top score of 58, and wickets then fell at regular intervals.",
+      "The chase began at full speed. Teenage sensation Vaibhav Sooryavanshi smashed 23 off nine balls on his home T20 International debut, before Abhishek Sharma, 48 off 19, and Ishan Kishan, 41 off 22, added 58 runs. Their dismissals in quick succession after the powerplay gave Sri Lanka an opening, and Dasun Shanaka further dented the chase by removing Iyer cheaply for two.",
+      "Tilak Varma and Dhir steadied India before Shivam Dube joined Dhir, unbeaten on 28, to seal the win after Varma late dismissal for 21. India finished on 169 for 5, Patel was named man of the match, and the second T20 International will be played in Cuttack on Thursday, where Sri Lanka must win to keep the series alive."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 23, 2026",
+    "dateLine": "December 23, 2026",
+    "dateShort": "Dec 23, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Dunesday box office",
+    "headline": "Dunesday box office lifts US cinemas past $10 billion for first time since 2019",
+    "dek": "Dunesday box office weekend of $465 million has lifted US and Canada ticket sales past $10 billion this year, first time since 2019.",
+    "slug": "dunesday-box-office-10-billion-avengers-doomsday-dune",
+    "img": "assets/hero-dunesday-box-office-10-billion.webp",
+    "imgAlt": "A packed cinema audience watching a desert planet and caped silhouette on a huge screen, popcorn in silhouetted hands",
+    "caption": "Photo: FindsMart Daily original — created for this story. Avengers: Doomsday took $365 million and Dune: Part Three $78 million on opening weekend.",
+    "keywords": [
+      "Dunesday box office $465 million record weekend",
+      "Avengers Doomsday $365 million Dune Part Three $78 million",
+      "US Canada box office $10 billion first time since 2019",
+      "Rentrak Paul Dergarabedian domestic ticket sales 2026"
+    ],
+    "tags": [
+      "BoxOffice",
+      "AvengersDoomsday",
+      "Dune",
+      "EntertainmentNews"
+    ],
+    "take": [
+      "Domestic sales crossed $10 billion on Tuesday, still short of the nearly $11.9 billion record year of 2018.",
+      "Premium screens helped: Imax-style spectacle releases were promoted as must-see big-screen events all year."
+    ],
+    "sourceName": "BBC via Finwire — Dunesday lifts US box office past $10bn for first time since 2019, December 23, 2026",
+    "sourceUrl": "https://finwire.io/news/business-news/dunesday-lifts-us-box-office-past-10bn-for-first-time-since-2019",
+    "sourceNote": "Finwire/BBC Dec 23 2026: Dunesday lifted US Canada ticket sales past $10bn (£7.8bn) this year first time since Covid pandemic; Avengers Doomsday + Dune Part Three opened together 18 Dec, combined weekend $465m biggest theatrical opening weekend ever (pair 365+78=443, weekend total 465); other billion films Odyssey Toy Story 5 Spider-Man Brand New Day top earner; recovery since pandemic streaming; Dunesday echo Barbenheimer 2023; Doomsday $365m Dune $78m opening; premium Imax boosted, Odyssey Project Hail Mary Dune Part Three; domestic hit $10bn Tuesday first since 2019 Rentrak Paul Dergarabedian; Q3 record; indie horror Obsession Backrooms, Obsession $500k+ global under $1m budget; pandemic plunge 2020 struggle surpass $5bn; short of nearly $11.9bn 2018 Box Office Mojo, Infinity War Black Panther Incredibles 2.",
+    "body": [
+      "Dunesday box office weekend has lifted movie ticket sales in the United States and Canada past $10 billion this year for the first time since the Covid-19 pandemic. Avengers: Doomsday and Dune: Part Three opened together on December 18, fuelling a $465 million weekend, the biggest theatrical opening weekend ever recorded.",
+      "The split tells the story of two different kinds of blockbuster. The Avengers sequel, with an ensemble cast of actors from earlier Marvel movies, raked in $365 million on its opening weekend, while Dune: Part Three took $78 million. Fans dubbed the clash Dunesday, echoing the Barbenheimer frenzy around Barbie and Oppenheimer in 2023, and this time both films arrived as premium big-screen spectacles, with Imax-style experiences boosting takings.",
+      "Domestic ticket sales hit the $10 billion mark on Tuesday for the first time since 2019, according to figures shared by Paul Dergarabedian, head of marketplace trends at entertainment analytics firm Rentrak, which also posted record third-quarter takings. The year had already produced several billion-dollar films, including Christopher Nolan The Odyssey, Toy Story 5 and the top earner so far, Spider-Man: Brand New Day.",
+      "The recovery is real but not complete. Ticket sales plunged in 2020 and the domestic box office struggled to surpass $5 billion in the years after, as streaming became mainstream, and even now earnings remain short of the nearly $11.9 billion made in 2018, the highest-grossing year on record. Smaller films helped too: indie horror titles Obsession and Backrooms were surprise hits, with Obsession taking more than $500,000 globally on a reported budget under $1 million. Cinemas are not back to their peak, but for the first time since 2019, they are back above ten billion."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 23, 2026",
+    "dateLine": "December 23, 2026",
+    "dateShort": "Dec 23, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Clint Eastwood dies",
+    "headline": "Clint Eastwood dies at 96, Dirty Harry and Unforgiven legend remembered",
+    "dek": "Clint Eastwood dies at 96 of natural causes at his Carmel ranch, closing a seven-decade career from Dirty Harry to Oscar-winning director.",
+    "slug": "clint-eastwood-dies-96-dirty-harry-unforgiven-carmel",
+    "img": "assets/hero-clint-eastwood-dies-96-carmel.webp",
+    "imgAlt": "An empty director chair with a western hat on a film set at dusk, projector light and California hills behind",
+    "caption": "Photo: FindsMart Daily original — created for this story. Eastwood kept directing into his 90s, with Juror #2 released when he was 94.",
+    "keywords": [
+      "Clint Eastwood dies 96 Carmel December 2026",
+      "Clint Eastwood natural causes Susie Arons",
+      "Dirty Harry Man with No Name Eastwood legacy",
+      "Unforgiven Million Dollar Baby four Academy Awards"
+    ],
+    "tags": [
+      "ClintEastwood",
+      "Hollywood",
+      "DirtyHarry",
+      "EntertainmentNews"
+    ],
+    "take": [
+      "Few careers split so cleanly in two: the laconic gunslinger and cop of the 1960s and 1970s, then the economical director who won four Academy Awards.",
+      "He was still working at 94, directing Juror #2 in 2024, after last acting in Cry Macho in 2021."
+    ],
+    "sourceName": "CNN — Clint Eastwood, icon of machismo and masterful storyteller, dead at 96, December 22, 2026",
+    "sourceUrl": "https://www.cnn.com/2026/12/22/entertainment/clint-eastwood-death?cid=external-feeds_iluminar_meta",
+    "sourceNote": "CNN Dec 22 2026: died peacefully natural causes ranch Carmel, spokesperson Susie Arons; seven decades; Man with No Name; Unforgiven script waited decade, 1992; four Academy Awards two directing two producing, films into 90s; born May 31 1930 San Francisco; Rawhide 1959 Rowdy Yates; Leone trilogy; Dirty Harry lines, four sequels through 1988; Play Misty for Me 1971; Million Dollar Baby, Flags/Letters, Bridges, Gran Torino; 40+ films, Mystic River, American Sniper, under budget; Cry Macho 2021 last acting; Juror #2 2024 age 94; mayor Carmel-by-the-Sea 1986; eight children.",
+    "body": [
+      "Clint Eastwood dies at the age of 96, ending one of the longest and most influential careers in American film. Family spokesperson Susie Arons said the actor and director died peacefully of natural causes at his ranch in Carmel, California, calling him a towering, singular figure in the entertainment industry as an actor, director, producer and composer.",
+      "In an onscreen career spanning seven decades, Eastwood became the least hurried and most decisive of action heroes. After playing Rowdy Yates on the television series Rawhide from 1959, he went to Italy during a break and made the westerns with Sergio Leone that created the Man with No Name, including The Good, the Bad and the Ugly in 1966. He then defined a different kind of justice as Harry Callahan in the Dirty Harry films, playing the character in four sequels through 1988.",
+      "Directing came early and lasted longer. His debut, Play Misty for Me, arrived in 1971, the same year as Dirty Harry. He won four Academy Awards, two for directing and two for producing, for Unforgiven in 1992 and Million Dollar Baby, and directed more than 40 films including Mystic River and American Sniper, famous in Hollywood for finishing on schedule and under budget. He waited about a decade before making Unforgiven, saying he wanted to grow into the role.",
+      "Born on May 31, 1930 in San Francisco, Eastwood also served a term as mayor of Carmel-by-the-Sea after winning the office in 1986, and raised eight children. He last acted in Cry Macho in 2021 and directed Juror #2 in 2024 at the age of 94. The scowl, the squint and the patience were the brand; the films behind the camera are the legacy that will outlast them."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 23, 2026",
+    "dateLine": "December 23, 2026",
+    "dateShort": "Dec 23, 2026",
+    "category": "World",
+    "mainKeyword": "Peru landslide kills",
+    "headline": "Peru landslide kills at least 23 as mudslide sweeps vehicles into river",
+    "dek": "Peru landslide kills at least 23 people in San Gaban, Puno, with about 100 injured after a mudslide swept a highway into a riverbed.",
+    "slug": "peru-landslide-kills-23-san-gaban-puno-el-nino",
+    "img": "assets/hero-peru-landslide-kills-23-san-gaban.webp",
+    "imgAlt": "Rescue workers in orange vests walking through mud and rocks covering a mountain highway above a river in the Andes",
+    "caption": "Photo: FindsMart Daily original — created for this story. The slide hit more than 200 metres of the highway linking Peru and Brazil.",
+    "keywords": [
+      "Peru landslide kills 23 San Gaban Puno",
+      "Peru mudslide 100 injured El Nino December 2026",
+      "San Gaban highway Brazil Andes landslide",
+      "Huancavelica landslide 25 killed Peru emergency"
+    ],
+    "tags": [
+      "Peru",
+      "Landslide",
+      "ElNino",
+      "WorldNews"
+    ],
+    "take": [
+      "This is the second major landslide in Peru in two weeks, after at least 25 people died in Huancavelica last week.",
+      "Authorities link the heavy rains to El Nino, have declared a nationwide state of emergency, and warn the phenomenon could persist well into next year."
+    ],
+    "sourceName": "Al Jazeera — At least 23 killed after a landslide in Peru sweeps vehicles into a river, December 22, 2026",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
+    "sourceNote": "Al Jazeera Dec 22 2026 19:57 UTC: at least 23 killed San Gaban southern Puno; approx 100 injured; mudslide swept 200m+ highway Peru-Brazil Andes Monday, vehicles into riverbed; transport minister about five dead children, 100 injured; Marco Vinelli Ruiz still searching Tuesday; mayor Antonio Escopa survivors smashed bus windows, others swept by river; second in two weeks, heavy rains El Nino; nationwide emergency; last week Huancavelica at least 25 incl eight children; WMO El Nino persist into next year; Finance Minister Elmer Cuba impact up to 1.5% GDP next year.",
+    "body": [
+      "Peru landslide kills at least 23 people after a mudslide swept vehicles off a highway in San Gaban, in the southern Puno department, and pushed them into a riverbed. Approximately 100 other people were injured when the torrent of mud and rocks took out more than 200 metres of the road connecting Peru and Brazil across the Andes on Monday.",
+      "Peru transport minister confirmed that about five of the dead were children. Minister of Agrarian Development Marco Vinelli Ruiz told a news conference on Tuesday that 23 people had lost their lives and rescuers were still searching for more. San Gaban mayor Antonio Escopa told local media some survivors escaped by smashing the windows of the buses they were travelling in, while others were swept away by the river current.",
+      "Monday disaster is the second major landslide to strike the country in as many weeks, following heavy rains that authorities have linked to the El Nino ocean warming phenomenon. Much of Peru, including the arid northern coast, has been battered by flooding and unusually high temperatures, and authorities have declared a nationwide state of emergency.",
+      "Last week heavy rains triggered a landslide that killed at least 25 people, including eight children, in the Andean region of Huancavelica. The World Meteorological Organization has said El Nino is expected to persist well into next year, raising the prospect of worsening droughts, floods and extreme heat, and Finance Minister Elmer Cuba has warned the economic impact could reach up to 1.5 percent of GDP next year."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 23, 2026",
+    "dateLine": "December 23, 2026",
+    "dateShort": "Dec 23, 2026",
+    "category": "Tech",
+    "mainKeyword": "Intel China AI chips",
+    "headline": "Intel China AI chips win 2 million commitments worth over $20 billion",
+    "dek": "Intel China AI chips have won commitments for more than 2 million Crescent Island units from ByteDance, Alibaba and Tencent, worth over $20 billion.",
+    "slug": "intel-china-ai-chips-2-million-crescent-island-commitments",
+    "img": "assets/hero-intel-china-ai-chips-crescent-island.webp",
+    "imgAlt": "Gloved hands holding a large AI accelerator circuit board inside a blue-lit data centre",
+    "caption": "Photo: FindsMart Daily original — created for this story. Crescent Island is pitched as the alternative while Nvidia shipments to China are suspended.",
+    "keywords": [
+      "Intel China AI chips 2 million Crescent Island",
+      "ByteDance Alibaba Tencent Intel $20 billion chips",
+      "Nvidia RTX Pro 5500 shipments suspended China",
+      "Intel Crescent Island price 8000 11000 production 2027"
+    ],
+    "tags": [
+      "Intel",
+      "AIChips",
+      "Nvidia",
+      "TechNews"
+    ],
+    "take": [
+      "The commitments are not firm orders yet, and the same US export crackdown that hobbled Nvidia could still derail Intel in China.",
+      "Pricing is the weapon: $8,000 to $11,000 a chip against about $11,400 for Nvidia RTX Pro 5500, with mass production due in the second quarter of 2027."
+    ],
+    "sourceName": "Business Standard / Reuters — Intel secures major AI chip commitments in China as Nvidia falters, December 22, 2026",
+    "sourceUrl": "https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html",
+    "sourceNote": "Business Standard/Reuters Dec 22 2026: three people familiar; ByteDance Alibaba Tencent committed 2m+ Crescent Island potentially $20bn+, no firm orders; pitching vs Nvidia RTX Pro 5500 shipments suspended export scrutiny; Intel declined discuss unnamed customers, strict laws; US govt 9.9% stake, Lip-Bu Tan; China AI chip market $50bn/yr Huang; cloud providers placed orders; three giants ordered 3m+ RTX Pro 5500 $35bn+ Oct; price $8-11k vs $11.4k, commitments $16-22bn; supply 500k+/yr target 1m, mass production Q2 2027; unveiled Oct 2025 sampling, now GPU D-Series; Tan $2.2bn one customer; China 20%+ Intel revenue; server CPU share 60% 2025 vs 90%+ 2019 UBS.",
+    "body": [
+      "Intel China AI chips have secured purchase commitments for more than 2 million Crescent Island units from customers including ByteDance, Alibaba and Tencent, potentially worth over $20 billion, according to three people familiar with the matter. No firm orders have been placed yet, but the push could mark a breakthrough for the once-dominant US chipmaker after years of struggling to challenge Nvidia in AI.",
+      "Intel salespeople are meeting Chinese clients privately and pitching Crescent Island as an alternative to Nvidia RTX Pro 5500, an export-compliant product whose shipments to China have been suspended amid scrutiny of Nvidia adherence to US export controls. Major Chinese cloud providers have already placed orders, the sources said, in a market Nvidia chief executive Jensen Huang has estimated at about $50 billion a year.",
+      "Price is central to the pitch. Intel is charging $8,000 to $11,000 a chip, below the roughly $11,400 reported for the Nvidia card, valuing the Chinese commitments at $16 billion to $22 billion. Intel has told customers it can supply more than 500,000 Crescent Island chips a year and is targeting output of 1 million, with mass production expected to begin in the second quarter of 2027.",
+      "The opening comes with risk. The same US crackdown that hobbled Nvidia could derail Intel ambitions, and Intel declined to discuss customers who had not agreed to be identified, saying only that it serves customers worldwide while strictly adhering to applicable laws. China accounts for more than 20 percent of Intel revenue, so whether commitments become firm orders will decide if this is a comeback or a headline."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 23, 2026",
+    "dateLine": "December 23, 2026",
+    "dateShort": "Dec 23, 2026",
+    "category": "Sports",
+    "mainKeyword": "Lazio beat Inter",
+    "headline": "Lazio beat Inter 2-1 to win Italian Super Cup as Isaksen scores twice",
+    "dek": "Lazio beat Inter 2-1 at San Siro to win the Italian Super Cup, with Gustav Isaksen scoring twice and Christos Mandas making stunning late saves.",
+    "slug": "lazio-beat-inter-2-1-italian-super-cup-isaksen-double",
+    "img": "assets/hero-lazio-beat-inter-italian-super-cup.webp",
+    "imgAlt": "A footballer in light blue and white stripes curling a shot past a diving goalkeeper in a packed stadium at night",
+    "caption": "Photo: FindsMart Daily original — created for this story. Isaksen struck in the 29th and 56th minutes before a frantic Inter comeback.",
+    "keywords": [
+      "Lazio beat Inter 2-1 Italian Super Cup",
+      "Gustav Isaksen double Lazio San Siro December 22 2026",
+      "Christos Mandas saves Lazio first silverware since 2019",
+      "Djed Spence first Inter goal Super Cup final"
+    ],
+    "tags": [
+      "Lazio",
+      "InterMilan",
+      "SuperCup",
+      "SportsNews"
+    ],
+    "take": [
+      "Serie A leaders Lazio now have silverware to match their league form, their first trophy since lifting this same Super Cup in 2019.",
+      "Inter pressure was relentless after Djed Spence pulled one back, but Mandas denied Esposito on the goal line and then Curtis Jones."
+    ],
+    "sourceName": "Reuters — Isaksen double earns Lazio victory over Inter in Italian Super Cup final, December 22, 2026",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/isaksen-double-earns-lazio-victory-over-inter-italian-super-cup-final-2026-12-22/",
+    "sourceNote": "Reuters Dec 22 2026: Serie A leaders Lazio 2-1 Inter Super Cup San Siro Tuesday, Isaksen double, Mandas stunning saves; Inter domestic double last season, Lazio Coppa runners-up lost May final; one-off match Italy after three four-team Saudi editions; Isaksen 29 chip Provedel after Frattesi passes, VAR confirmed; Inter woodwork before break; Isaksen 56 low drive bottom corner; Provedel point-blank save prevented third; Spence 76 first Inter goal; Mandas goal-line save Esposito, thwarted Curtis Jones; first silverware since Super Cup 2019.",
+    "body": [
+      "Lazio beat Inter 2-1 in the Italian Super Cup final at San Siro on Tuesday, surviving a late onslaught to claim their first silverware since lifting the same trophy in 2019. Gustav Isaksen scored both goals for the Serie A leaders, and goalkeeper Christos Mandas produced a string of stunning saves when Inter threw everything forward.",
+      "Isaksen broke the deadlock in the 29th minute, exchanging passes with Davide Frattesi and chipping onrushing goalkeeper Ivan Provedel from a tight angle, with a VAR check confirming the goal a minute later. Inter hit the woodwork just before the break, then paid for their wastefulness in the 56th minute when Isaksen low drive from distance nestled in the bottom corner.",
+      "Inter nearly unravelled, and only a superb reflex save from Provedel at point-blank range stopped Lazio adding a third. Djed Spence then pulled one back with a stunning drive in the 76th minute, his first goal for Inter, setting up a frantic finale as cracks appeared in the Lazio defence.",
+      "Mandas settled it. He made an extraordinary save on the goal line to deny Francesco Pio Esposito, then thwarted Curtis Jones as Lazio held on. The Super Cup had reverted to a one-off match in Italy after three successive four-team editions in Saudi Arabia, and Lazio, who qualified as Coppa Italia runners-up, made the return to San Siro count."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 23, 2026",
+    "dateLine": "December 23, 2026",
+    "dateShort": "Dec 23, 2026",
+    "category": "Business",
+    "mainKeyword": "Senegal IMF loan",
+    "headline": "Senegal IMF loan of $2 billion approved as Olympic workers await pay",
+    "dek": "Senegal IMF loan approval releases $365.6 million immediately, while more than 800 Youth Olympics workers still wait for unpaid wages.",
+    "slug": "senegal-imf-loan-2-billion-olympic-workers-unpaid",
+    "img": "assets/hero-senegal-imf-loan-dakar.webp",
+    "imgAlt": "Dakar at golden hour with a stadium, railway and Atlantic coast beneath an orange sky",
+    "caption": "Photo: FindsMart Daily original — created for this story. The money went to the treasury; the government decides which bills are paid first.",
+    "keywords": [
+      "Senegal IMF loan $2 billion approved December 2026",
+      "Senegal $365.6 million immediate disbursement IMF",
+      "Senegal unreported debt $11 billion IMF",
+      "Youth Olympics workers unpaid Senegal 800 staff"
+    ],
+    "tags": [
+      "Senegal",
+      "IMF",
+      "Debt",
+      "BusinessNews"
+    ],
+    "take": [
+      "Approval restores confidence and may attract other lenders, but interest alone already consumes more than a quarter of tax revenues.",
+      "The IMF and World Bank estimate Senegal still needs $6.55 billion in debt relief between 2026 and 2029, so this loan is a bridge, not a fix."
+    ],
+    "sourceName": "Al Jazeera — IMF approves $2bn loan for Senegal as Olympic workers await pay, December 23, 2026",
+    "sourceUrl": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay",
+    "sourceNote": "Al Jazeera Dec 23 2026 00:33 UTC: Youth Olympics five weeks after medals, hundreds unpaid; IMF approved $2bn Monday, released $365.6m same day, Majdi Debbich Tuesday; 800+ staff owed November wages/end-contract; unreported debt $11bn+ end 2023, lending frozen after Faye govt uncovered 2024; comfort letters; 2026 budget banned, publish new loans monthly; interest quarter+ tax revenues; $6.55bn debt relief needed 2026-2029; Dec 18 20 countries China France renegotiate; parliament rejected budgets, Faye decree; cash transfer minimums, family grants 1m+ households 2027; money treasury govt decides bills; minister promised workers paid no date.",
+    "body": [
+      "Senegal IMF loan approval has ended the government wait for money from Washington, with the International Monetary Fund approving a $2 billion programme on Monday and releasing $365.6 million in initial financing the same day. Resident representative Majdi Debbich confirmed the release on Tuesday, calling the agreement very good news for the country as a whole.",
+      "The human queue behind the headline is long. More than five weeks after the Youth Olympics medals were handed out, the workers collective says more than 800 staff are owed November wages or end-of-contract payments, and some cannot pay rent or feed themselves. Organisers said they were waiting for government funds; the IMF money went to the treasury, and the government will decide which bills to pay first.",
+      "The crisis began with hidden borrowing. The IMF estimated unreported debt exceeded $11 billion by the end of 2023, after finance ministers borrowed without parliamentary approval, sometimes through comfort letters promising repayment from future budgets. Lending was frozen after President Bassirou Diomaye Faye government uncovered the borrowing in 2024, and the 2026 budget law has banned the practice, with a pledge to publish new loans every month.",
+      "Debbich said the programme should restore confidence, attract other lenders and help settle overdue bills, while protecting cash transfers as energy subsidies are cut. But interest payments alone consume more than a quarter of tax revenues, and the IMF and World Bank estimate Senegal needs $6.55 billion in debt relief between 2026 and 2029. On December 18, 20 countries led by China and France committed to renegotiate repayment terms, a pledge that helped secure approval."
+    ]
+  },
   {
     "dateFull": "Wednesday, December 23, 2026",
     "dateLine": "December 23, 2026",
