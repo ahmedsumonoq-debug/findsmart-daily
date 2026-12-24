@@ -4,6 +4,196 @@ var ARTICLES = [
     "dateFull": "Thursday, December 24, 2026",
     "dateLine": "December 24, 2026",
     "dateShort": "Dec 24, 2026",
+    "category": "World",
+    "mainKeyword": "Peru mudslide death toll",
+    "headline": "Peru mudslide death toll rises to 61 with 60 still missing in San Gaban",
+    "dek": "The Peru mudslide death toll has risen to 61 with 60 people still missing after El Nino rains sent mud and rock across a highway in San Gaban, Puno.",
+    "slug": "peru-mudslide-death-toll-61-missing-60-san-gaban",
+    "img": "assets/hero-peru-mudslide-death-toll-61.webp",
+    "imgAlt": "Rescue workers in orange vests digging through mud and rocks beside a half-buried bus on a mountain highway in the Peruvian Andes",
+    "caption": "Photo: FindsMart Daily original — created for this story. The avalanche struck vehicles on a road in San Gaban, about 1,400 km southeast of Lima.",
+    "keywords": [
+      "Peru mudslide death toll 61 San Gaban",
+      "Peru landslide 60 missing Puno",
+      "El Nino rains Peru December 2026",
+      "San Gaban state of emergency"
+    ],
+    "tags": [
+      "Peru",
+      "Mudslide",
+      "ElNino",
+      "WorldNews"
+    ],
+    "take": [
+      "Civil defense officials raised the confirmed toll to 61 on Wednesday, up from 54, with 60 people still missing from Monday's disaster.",
+      "Authorities have declared a state of emergency in San Gaban, and President Keiko Fujimori scrapped a December 29 trip to the United States to lead the response."
+    ],
+    "sourceName": "The Hindu / AFP — Death toll rises to 61 in Peru mudslide linked to El Nino, December 24, 2026",
+    "sourceUrl": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
+    "sourceNote": "The Hindu/AFP Dec 24 2026 11:56 IST: toll rose to 61 on Wed Dec 23, 60 missing from Monday Dec 21 mudslide, civil defense report seen by AFP, previous toll 54; crushed vehicles overturned in riverbed, relatives searching with picks and shovels; state of emergency declared in San Gaban over ongoing heavy rains; John Ccama, Puno Regional Emergency Operations Center head, told Canal N bodies swept away by river; two buses with dozens of passengers among vehicles struck per National Institute of Civil Defense; about 1,400 km southeast of Lima, 2 km highway knocked out, 19 homes destroyed; injured with broken limbs in San Gaban hospital; more than 50 military deployed; President Keiko Fujimori scrapping Dec 29 US trip, letter to Trump on X; rainy season Nov-Apr, most intense El Nino on record; five days after Huancavelica landslide killed 25.",
+    "body": [
+      "The Peru mudslide death toll has risen to 61, with 60 people still missing, after a mud-and-rock avalanche triggered by El Nino rains tore across a road in the southeastern district of San Gaban on Monday night.",
+      "Civil defense officials put the confirmed deaths at 61 on Wednesday in a report seen by AFP, up from the previous toll of 54. Two buses carrying dozens of passengers were among the vehicles struck, according to the National Institute of Civil Defense, and crushed vehicles lay overturned in a riverbed filled with rocks and mud while relatives of the missing joined the search with picks and shovels. John Ccama, head of the regional Emergency Operations Center in Puno, told television station Canal N that some bodies had been swept away by the river.",
+      "The disaster, about 1,400 kilometres southeast of Lima, knocked out a two-kilometre stretch of highway and destroyed 19 homes. Some of the injured, covered in mud and suffering broken limbs, remain in hospital in San Gaban, and more than 50 military personnel have been deployed to reinforce the search. Authorities have declared a state of emergency in the district because of the danger from ongoing heavy rains.",
+      "President Keiko Fujimori said she was scrapping a scheduled trip to the United States on December 29 to address the crisis, writing to US President Donald Trump that the emergency required her to remain in Peru and directly lead the response. Parts of the country are in the usual November-to-April rainy season, but others have been battered by the most intense El Nino on record. Monday's disaster came just five days after a landslide buried dozens of homes in the central city of Huancavelica, killing 25 people — a second deadly reminder, in one week, of how exposed Peru's mountain roads and hillside towns are when the rains turn extreme."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "Business",
+    "mainKeyword": "Imperial Brands takeover",
+    "headline": "Imperial Brands takeover: board minded to back 30.2 billion pound Altria offer",
+    "dek": "The Imperial Brands takeover moved closer on Christmas Eve as its board said it is minded to recommend the 30.2 billion pound Altria and Japan Tobacco offer.",
+    "slug": "imperial-brands-takeover-board-backs-302-billion-altria-japan-tobacco",
+    "img": "assets/hero-imperial-brands-takeover-302-billion.webp",
+    "imgAlt": "London financial district at dawn with glass towers, a historic stone building, a glowing green rising chart line and a Christmas tree",
+    "caption": "Photo: FindsMart Daily original — created for this story. Imperial shares rose 5% to their highest level since April 2017 on the news.",
+    "keywords": [
+      "Imperial Brands takeover 30.2 billion",
+      "Altria Japan Tobacco best and final offer",
+      "Imperial board minded to recommend",
+      "FTSE 100 takeover January 15 deadline"
+    ],
+    "tags": [
+      "ImperialBrands",
+      "Altria",
+      "JapanTobacco",
+      "Takeover"
+    ],
+    "take": [
+      "Imperial's board rejected four earlier proposals before saying it would be minded to recommend the fifth, best-and-final 40 pounds per share offer.",
+      "The deadline for a firm offer has been extended to January 15, but Imperial stressed there is still no certainty a deal will be made."
+    ],
+    "sourceName": "Channel News Asia / Reuters — Imperial provisionally backs final $38.5 billion Altria, Japan Tobacco offer, December 24, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/business/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-6735721",
+    "sourceNote": "CNA/Reuters Dec 24 2026: Imperial Brands board minded to recommend 30.2bn pounds ($38.5bn) cash offer from Altria and Japan Tobacco; 40 pounds/share best and final, brands Davidoff Gauloises Kool, Altria Marlboro, JT Camel Benson and Hedges; analyst Chris Beckett Quilter Cheviot reasonable not overly generous, board rejected four previous bids; shares +5% to 38.41 pounds, highest since April 2017; Altria would take vast majority, rival Philip Morris and BAT; JT takes US arm; last large-scale consolidation chance; smoking decline, vape resources; chairman John Rishton, firm offer by new deadline Jan 15, wants assurances on regulatory hurdles employees risk; 32% premium to Nov 25 close; Jefferies 10.9x forward earnings vs post-2020 peak 9.6x, rivals just under 16x LSEG; one top-100 shareholder wanted over 50 pounds; dividends retained before completion through 2028; no certainty offer made; third largest tobacco deal after BAT-Reynolds $60bn 2016, largest UK-listed target M&A since 2018; Altria first international operation in decades; JT offset Russian unit seizure Nov.",
+    "body": [
+      "The Imperial Brands takeover moved a big step closer on Christmas Eve, after the British tobacco group's board said it was minded to recommend a 30.2 billion pound ($38.5 billion) cash offer from Altria and Japan Tobacco.",
+      "Imperial, the more than 125-year-old maker of Davidoff, Gauloises and Kool cigarettes, said it would likely support the 40 pounds per share best-and-final offer from US Marlboro maker Altria and Japan Tobacco, owner of Camel and Benson and Hedges, once it is made official. The board had rejected four previous proposals. Chris Beckett, an analyst at tobacco investor Quilter Cheviot, called the fifth offer reasonable but not overly generous, and said the board had done its job for shareholders by holding out. Imperial's shares rose 5% to 38.41 pounds, their highest level since April 2017.",
+      "If the deal goes ahead, Altria would take on the vast majority of Imperial's business, creating a stronger competitor to sector leaders Philip Morris International and British American Tobacco, while Japan Tobacco would take Imperial's US arm and gain a stronger foothold in one of the largest nicotine markets. Analysts call it the last remaining opportunity for large-scale consolidation in the sector, and a combined group would have more resources for smoking alternatives such as vapes as cigarette smoking declines in large developed markets.",
+      "The offer is a 32% premium to Imperial's closing price on November 25, before Altria's interest became public, and values the company at 10.9 times forward earnings, well above its post-2020 peak of 9.6 times, according to Jefferies. Chairman John Rishton said the board would be minded to recommend a firm offer by the new regulatory deadline of January 15, while seeking assurances on regulatory hurdles, employees and risk allocation. Imperial cautioned there is still no certainty an offer will be made on these terms or at all. It would be the tobacco sector's third-largest deal ever, after BAT's $60 billion takeover of Reynolds American in 2016, and the largest for a UK-listed target since 2018."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "Tech",
+    "mainKeyword": "Sam Altman federal AI agency",
+    "headline": "Sam Altman federal AI agency plan would cap how smart models can get",
+    "dek": "The Sam Altman federal AI agency proposal would regulate only the handful of labs building systems capable of catastrophic harm, with common capability limits.",
+    "slug": "sam-altman-federal-ai-agency-proposal-capability-limits",
+    "img": "assets/hero-sam-altman-federal-ai-agency.webp",
+    "imgAlt": "Glowing blue neural-network sphere floating in front of a columned government building at dusk, officials walking toward the entrance",
+    "caption": "Photo: FindsMart Daily original — created for this story. Altman wants a dual-mandate agency: protect people from harm and keep AI benefits widely accessible.",
+    "keywords": [
+      "Sam Altman federal AI agency proposal",
+      "OpenAI capability limits frontier AI",
+      "AI regulation catastrophic harm",
+      "superintelligence federal regulator"
+    ],
+    "tags": [
+      "SamAltman",
+      "OpenAI",
+      "AIRegulation",
+      "TechNews"
+    ],
+    "take": [
+      "Altman says models are now smarter than people in some important ways, and OpenAI has already slowed its own capability improvements to focus on safety.",
+      "The proposed agency could inspect labs, set common capability limits, and eventually limit how smart AI can be relative to people."
+    ],
+    "sourceName": "Business Standard — Models surpass humans: Sam Altman seeks federal agency to regulate AI, December 24, 2026",
+    "sourceUrl": "https://www.business-standard.com/technology/artificial-intelligence/sam-altman-dual-mandate-federal-ai-agency-models-humans-superintelligence-126122400149_1.html",
+    "sourceNote": "Business Standard Dec 24 2026: OpenAI CEO Sam Altman called for federal agency to regulate advanced AI, models smarter than humans in some areas, dual mandate protect people and ensure wider access; post on X, urgent moment, qualitative shift needs federal attention; clear direction helps prepare for superintelligence; shared safety standards, predictability; commitment to safety does not depend on regulation, OpenAI independently slowed capability improvements for safety and security; regulate only small number of companies, systems reasonably capable of catastrophic harm; common capability limits, safety cases covering overall intelligence, specific capabilities, alignment confidence, data centre security; inspection authority with safeguards for objective neutral accountable evaluation; eventually limits on how intelligent AI can be vs humans to keep people in control; dedicated agency better than fixed legislation as tech evolves; national framework over state rules, will engage California and other states meanwhile respecting federal authority; agency should eventually lead international standards.",
+    "body": [
+      "The Sam Altman federal AI agency proposal is now on the table: the OpenAI chief executive has called on the US government to create a dedicated regulator for the most advanced artificial intelligence systems, warning that models have become smarter than humans in some important areas.",
+      "In a post on X, Altman described the current phase of AI development as an urgent moment and a qualitative shift that requires the attention of the federal government. He proposed an agency with a dual mandate — protecting people from the serious harm AI could cause, while ensuring people everywhere have broad access to the technology and its benefits. Clear government direction, he argued, would help both the public and the industry prepare for superintelligence, systems that could surpass human intelligence across a wide range of tasks.",
+      "The design is deliberately narrow. The agency would regulate only the handful of companies developing the most advanced systems, and only systems reasonably capable of causing catastrophic harm. It would set common capability limits for the most powerful models, and any lab wanting to go beyond them would have to make a safety case covering the model's overall intelligence, its specific capabilities, confidence in its alignment with human intentions, and the security of its data centres. The agency could also inspect development at the companies it regulates, with safeguards to keep evaluations objective, neutral and accountable.",
+      "Altman went further: eventually, he said, the agency may need to limit how intelligent AI systems can become compared with humans, so people stay in control of the future. He stressed that OpenAI's commitment to safety does not depend on regulation, and that the company has already slowed the pace of its capability improvements to focus on safety and security. A national framework, he argued, beats a patchwork of state rules, though OpenAI will keep engaging California and other states in the meantime — and in time, the federal agency should lead the development of international AI standards."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "Sports",
+    "mainKeyword": "Luka Doncic quad injury",
+    "headline": "Luka Doncic quad injury spoils Lakers night as Nuggets win 132-110",
+    "dek": "The Luka Doncic quad injury ended the NBA scoring leader's night early as Denver beat the Lakers 132-110 behind Jamal Murray's 39 points on Wednesday.",
+    "slug": "luka-doncic-quad-injury-lakers-lose-nuggets-132-110",
+    "img": "assets/hero-luka-doncic-quad-injury.webp",
+    "imgAlt": "Basketball player in a plain purple jersey sitting on the court holding his thigh while teammates and staff gather around in a packed arena",
+    "caption": "Photo: FindsMart Daily original — created for this story. Doncic had 24 points and eight assists before leaving in the third quarter.",
+    "keywords": [
+      "Luka Doncic quad injury Lakers Nuggets",
+      "Jamal Murray 39 points Denver win",
+      "Lakers Christmas Day 76ers Doncic status",
+      "Nikola Jokic 14 points 10 assists"
+    ],
+    "tags": [
+      "LukaDoncic",
+      "Lakers",
+      "Nuggets",
+      "NBA"
+    ],
+    "take": [
+      "Doncic, who leads the NBA in scoring, hurt his right thigh driving into Rui Hachimura's knee in the third quarter and did not return.",
+      "Denver made a season-high 22 three-pointers, ended the Lakers' five-game winning streak, and led by as many as 32 points."
+    ],
+    "sourceName": "Field Level Media / Reuters via GMA News — Nuggets pull away from Lakers after Luka Doncic exits with quad injury, December 24, 2026",
+    "sourceUrl": "https://www.gmanetwork.com/news/sports/basketball/1013619/nba-nuggets-pull-away-from-lakers-after-luka-doncic-exits-with-quad-injury/story/",
+    "sourceNote": "GMA/Field Level Media/Reuters Dec 24 2026: Jamal Murray 39 points, Nikola Jokic 14 points 10 assists, Denver beat Lakers 132-110 Wednesday, Doncic right quad contusion; Doncic leads NBA in scoring, hurt third quarter driving, hit right leg on Rui Hachimura knee, down minutes, made two free throws, Lakers fouled to sub him out, locker room, no return; finished 24 points 8 assists 6 turnovers; Murray 8-for-12 from three, Denver season-high 22 threes, matched season-high 47 attempts; Strawther 15, Jones Jr and Hachimura 12 each, Dunn and Johnson 11; Denver swept two LA games after beating Clippers Monday; Reaves 18, Williams 16, Carr 11, Sexton 10, Lakers five-game win streak ended; LA cut 13-point halftime deficit to nine early third; lead 88-72 after Doncic free throws, 107-82 late third, grew to 32 in fourth; first half 23 combined threes, Jokic buzzer three 41-37, 19-6 run to 69-54, halftime 71-58. Edinburg Post: coach JJ Redick had no update beyond quad contusion; Lakers next play Christmas Day at home vs 76ers.",
+    "body": [
+      "The Luka Doncic quad injury turned a heavy Lakers defeat into a Christmas worry, as the NBA's scoring leader left Wednesday night's game against Denver in the third quarter and did not return in a 132-110 loss.",
+      "Doncic was hurt driving to the lane when his right leg hit the knee of Nuggets forward Rui Hachimura. He stayed down for a few minutes, went to the bench during a timeout, then came back to make two free throws before the Lakers fouled immediately to substitute him out. He went straight to the locker room with what the team called a right quad contusion, finishing with 24 points and eight assists. Coach JJ Redick had no further update after the game, with the Lakers due back at home on Christmas Day against the Philadelphia 76ers.",
+      "Denver were already in control, and they pulled away once Doncic left. Jamal Murray scored 39 points on 8-for-12 shooting from long range, Nikola Jokic added 14 points and 10 assists, and the Nuggets made a season-high 22 three-pointers while matching their season high with 47 attempts. Julian Strawther scored 15, Derrick Jones Jr. and Hachimura had 12 each, and Kris Dunn and Cameron Johnson finished with 11 apiece as Denver completed a sweep of its two games in Los Angeles after beating the Clippers on Monday.",
+      "Austin Reaves led the Lakers with 18 points, Ziaire Williams scored 16, Cameron Carr had 11 and Collin Sexton 10, but their five-game winning streak ended tamely. Los Angeles cut a 13-point halftime deficit to nine early in the third quarter, yet Murray answered with a three-pointer, a reverse layup and a four-point play to make it 83-67. The lead was 107-82 by the end of the third and grew to 32 in the fourth — a rout, and now a waiting game over Doncic's thigh."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Harry Potter HBO premiere",
+    "headline": "Harry Potter HBO premiere lands Christmas Day with two episodes",
+    "dek": "The Harry Potter HBO premiere arrives on Christmas Day with two episodes, The Boy Who Lived and The Sorting Hat, opening the eight-episode first season.",
+    "slug": "harry-potter-hbo-premiere-christmas-day-two-episodes",
+    "img": "assets/hero-harry-potter-hbo-christmas-premiere.webp",
+    "imgAlt": "Snowy stone castle school with lit windows above a dark lake at night, a red steam train crossing a viaduct in the foreground",
+    "caption": "Photo: FindsMart Daily original — created for this story. Season 1 adapts Harry Potter and the Philosopher's Stone across eight episodes.",
+    "keywords": [
+      "Harry Potter HBO premiere Christmas Day",
+      "The Boy Who Lived The Sorting Hat episodes",
+      "Dominic McLaughlin Arabella Stanton Alastair Stout",
+      "Harry Potter season 1 episode schedule"
+    ],
+    "tags": [
+      "HarryPotter",
+      "HBO",
+      "ChristmasDay",
+      "TVSeries"
+    ],
+    "take": [
+      "The first two episodes drop Friday, December 25 at 3 a.m. ET on HBO and HBO Max, with episode titles taken from chapters 1 and 7 of the first book.",
+      "After the Christmas launch, new episodes run weekly on Sundays from January 3 to the February 7 finale."
+    ],
+    "sourceName": "Screen Rant — HBO's Harry Potter Season 1 confirms book-accurate titles for first 2 episodes, December 23, 2026",
+    "sourceUrl": "https://screenrant.com/harry-potter-season-1-first-two-episodes-titles-book-accurate/",
+    "sourceNote": "Screen Rant Dec 23 2026: first two episode titles revealed on Instagram, premiere The Boy Who Lived, episode 2 The Sorting Hat, exact titles of chapters 1 and 7 of first book; two-part premiere Christmas Day, cast Dominic McLaughlin, Alastair Stout, Arabella Stanton, faithful adaptation, films left storylines out; creator/showrunner Francesca Gardiner; chapter 1 introduces Dursleys, Dumbledore McGonagall Hagrid leave baby Harry; schedule Dec 25 eps 1-2 3am ET, then Sundays Jan 3,10,17,24,31, finale Feb 7, 8pm ET; episode 3 shows Snape first Potions class per director Mark Mylod; co-stars John Lithgow, Janet McTeer, Nick Frost, Paapa Essiedu, Lox Pratt, Tristan and Gabriel Harland, Rory Wilmot, Leo Earley, Elijah Oshin, Warwick Davis, Daniel Rigby, Bel Powley, Katherine Parkinson; first two directed by Mylod, executive producers Gardiner, JK Rowling, Neil Blair, Ruth Kenley-Letts, David Heyman, Laura Neal, Jon Brown; McLaughlin Harry, Stanton Hermione, Stout Ron, McTeer McGonagall; season 1 The Philosopher's Stone, 8 episodes.",
+    "body": [
+      "The Harry Potter HBO premiere is almost here: the new television adaptation launches on Christmas Day with two episodes at once, and the titles of both have now been revealed.",
+      "Episode 1 is called The Boy Who Lived and episode 2 is The Sorting Hat, unveiled on Instagram days before the premiere. The names are taken directly from chapters 1 and 7 of Harry Potter and the Philosopher's Stone, underlining how closely creator and showrunner Francesca Gardiner's team intends to follow the books — a pointed contrast with the films, where a common complaint was how many storylines never made it to the screen. Both opening episodes drop on Friday, December 25 at 3 a.m. ET on HBO and HBO Max.",
+      "The titles sketch the shape of the launch. The Boy Who Lived opens with the Dursleys and Vernon noticing strange behaviour around him, before Dumbledore, McGonagall and Hagrid leave baby Harry on their doorstep. The Sorting Hat points to Harry's arrival at Hogwarts: the train journey where he meets Ron and Hermione, and the Sorting Ceremony that places him in Gryffindor. Director Mark Mylod, who directed the first two episodes, has already revealed that episode 3 will show Severus Snape's first Potions class.",
+      "Dominic McLaughlin leads the cast as Harry, with Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley, joined by John Lithgow, Janet McTeer as Minerva McGonagall, Nick Frost and Paapa Essiedu among others. J.K. Rowling is among the executive producers. Season 1 runs to eight episodes adapting the first book: after the Christmas Day double launch, new episodes arrive weekly on Sundays from January 3, building to the finale on February 7. For fans, Christmas morning now comes with a return ticket to Hogwarts."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 24, 2026",
+    "dateLine": "December 24, 2026",
+    "dateShort": "Dec 24, 2026",
     "category": "Business",
     "mainKeyword": "US China trade truce",
     "headline": "US China trade truce extended six months to July 10, lifting Asian stocks",
