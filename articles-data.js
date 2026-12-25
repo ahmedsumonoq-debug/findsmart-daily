@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "December 25, 2026",
     "dateShort": "Dec 25, 2026",
     "category": "World",
+    "mainKeyword": "Ukraine Christmas ceasefire",
+    "headline": "Ukraine Christmas ceasefire largely holds as extension push stalls",
+    "dek": "The Ukraine Christmas ceasefire largely held into Friday with no major strikes, but Kyiv and Moscow traded violation claims and an extension to January 7 stalled.",
+    "slug": "ukraine-christmas-ceasefire-largely-holds-extension-push",
+    "img": "assets/hero-ukraine-christmas-ceasefire-kyiv-snow.webp",
+    "imgAlt": "People walking along a snowy Kyiv street with Christmas lights and golden church domes at dawn",
+    "caption": "Photo: FindsMart Daily original — created for this story. The first of three US-brokered holiday truces runs until the end of Friday, December 25.",
+    "keywords": [
+      "Ukraine Christmas ceasefire holds",
+      "Russia Ukraine truce violations December 2026",
+      "Zelenskyy ceasefire extension January 7",
+      "Putin Christmas truce minor violations"
+    ],
+    "tags": [
+      "Ukraine",
+      "Russia",
+      "Ceasefire",
+      "WorldNews"
+    ],
+    "take": [
+      "Both presidents said the truce was broadly being observed, with no missile strikes, aerial bombing or large-scale drone attacks reported on Thursday.",
+      "Kyiv proposed merging the three holiday pauses into one stretch to January 7, but the Kremlin said there had been no talk of an extension."
+    ],
+    "sourceName": "Al Jazeera — Ukraine and Russia accuse each other of violating Christmas ceasefire, December 24, 2026",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+    "sourceNote": "Al Jazeera Dec 24 2026: first of three holiday ceasefires, no major assaults/strikes, both accuse violations; US-brokered, effect Wed 21:01 GMT until end Fri Dec 25; Zelenskyy Thu violations recorded, calm most sectors, no missile/aerial/large drone since start of day, artillery + smaller drones, virtually all front-line communities/line of contact, deaths and injuries; Putin VGTRK Thu largely holding, minor, no deep artillery/missile/air strikes, observed both sides; Ukraine military >100 Russian violations Thu, Russia MoD accused Ukraine attacking positions, claims unverified; second truce New Year, last Orthodox Christmas; Ukraine air force Russian drones Zaporizhzhia, Kramatorsk Donetsk attack critical infrastructure no electricity; Kyiv correspondent holding, people out larger numbers; Zelenskyy proposed extend three truces full two weeks to Jan 7 Telegram; Peskov no talk extension; Russia MoD strictly respected, Ukraine 337 drone launches, 80 munitions drops, 9 artillery/mortar attacks, no immediate Ukraine comment; France Germany Italy Poland UK + EU officials joint declaration uninterrupted ceasefire to Jan 8, ready negotiations US Ukraine Russia; US monitoring via European Command; hours before halt traded strikes, Russian attacks killed at least 17 AP officials; truces after Trump separate calls Zelenskyy/Putin Dec 11, Truth Social step towards peace; US-led negotiations little progress permanent end; hundreds thousands killed since Feb 2022 invasion, millions forced homes.",
+    "body": [
+      "The Ukraine Christmas ceasefire largely held into Friday, the first of three US-brokered holiday truces between Kyiv and Moscow, with no major assaults or strikes reported even as both sides accused the other of breaking it.",
+      "The pause took effect on Wednesday at 21:01 GMT and runs until the end of Friday, December 25. Ukrainian President Volodymyr Zelenskyy said on Thursday that Russian violations were being recorded but the situation remained calm in most sectors of the front line, with no Russian missile strikes, aerial bombing or large-scale drone attacks since the start of the day. He reported artillery fire and smaller drone attacks instead, almost all of them in front-line communities and along the line of contact, and said there had been deaths and injuries. In Kyiv, Al Jazeera's correspondent said the ceasefire appeared to be holding and people had begun going out in larger numbers than in recent weeks.",
+      "Russian President Vladimir Putin, speaking to the VGTRK broadcaster on Thursday, likewise said the ceasefire was largely holding and called the reported violations minor, adding that artillery, missile and air strikes deep into either country were not being carried out. The competing counts could not be independently verified: Ukraine's military said it documented more than 100 Russian violations on Thursday, while Russia's Defence Ministry said its forces had strictly respected the truce and accused Ukraine of 337 drone launches, 80 munitions drops and nine artillery and mortar attacks. Ukraine's air force reported Russian drones over the southeastern Zaporizhzhia region, and officials in Kramatorsk in the eastern Donetsk region said an attack on critical infrastructure had left the city without electricity.",
+      "Whether the calm stretches further is already in dispute. Zelenskyy said Kyiv had proposed extending the three separate truces — Christmas, New Year and Orthodox Christmas — into one uninterrupted two-week period lasting until January 7, but Kremlin spokesman Dmitry Peskov responded that there had so far been no talk of an extension. The leaders of France, Germany, Italy, Poland and the United Kingdom, alongside senior European Union officials, backed a joint call for an uninterrupted ceasefire until January 8 and said they were ready to join negotiations with the US, Ukraine and Russia, while Washington has begun monitoring compliance through US European Command. The truces followed separate calls by US President Donald Trump with Zelenskyy and Putin on December 11, and came hours after traded strikes in which Russian attacks killed at least 17 people, according to officials cited by the Associated Press. US-led negotiations have so far made little progress toward a permanent end to the war, in which hundreds of thousands of people have been killed since Russia invaded in February 2022."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "Tech",
+    "mainKeyword": "Megaspeed Singapore charges",
+    "headline": "Megaspeed Singapore charges set for Monday in Nvidia chip probe",
+    "dek": "The Megaspeed Singapore charges land on Monday: two criminal-proceeds counts against the former Nvidia customer accused of diverting AI chips to China.",
+    "slug": "megaspeed-singapore-charges-monday-nvidia-chip-probe",
+    "img": "assets/hero-megaspeed-singapore-charges-datacentre.webp",
+    "imgAlt": "Server racks in a modern data centre aisle with an advanced AI computer chip on a circuit board in the foreground",
+    "caption": "Photo: FindsMart Daily original — created for this story. Megaspeed has denied diverting Nvidia's advanced AI chips to China.",
+    "keywords": [
+      "Megaspeed Singapore charges Monday",
+      "Nvidia chip smuggling Megaspeed court",
+      "Singapore criminal proceeds charges Megaspeed",
+      "Shuwei Shao 2.5 billion chip scheme"
+    ],
+    "tags": [
+      "Megaspeed",
+      "Nvidia",
+      "Singapore",
+      "AIChips"
+    ],
+    "take": [
+      "Prosecutors will bring two charges under Singapore's serious-crimes confiscation law, covering the transfer or removal of criminal proceeds.",
+      "A conviction could bring a fine of up to S$1 million ($770,000) or twice the value of the proceeds, whichever is higher."
+    ],
+    "sourceName": "CNN — Former Nvidia customer Megaspeed to face criminal charges in Singapore, December 24, 2026",
+    "sourceUrl": "https://www.cnn.com/2026/12/24/business/megaspeed-criminal-charges-singapore-intl",
+    "sourceNote": "CNN Dec 24 2026: Megaspeed International cloud company centre chip smuggling allegations Nvidia, face criminal charges Singapore; prosecutors bring case Monday court records, escalation, investigation Singapore since Feb 2025, also US investigation allegedly diverting Nvidia advanced AI chips China, denied claims, CNN contacted comment; two charges Corruption Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, CNA court system details; transfer/removal criminal proceeds Singapore jurisdiction, convicted fine max S$1m ($770,000) or twice proceeds higher; former cloud partner Nvidia, major buyer; Nvidia no-sell list last year; Singapore widened investigation earlier week include 3 other companies, hinted further action; finance ministry further allegations news/US Congressional hearings, associated companies suspected illicit movement advanced semiconductors network transactions; this month US DOJ indicted Chinese businessman Shuwei Shao allegedly working behalf Megaspeed funnel servers Nvidia advanced AI chips China $2.5bn smuggling scheme; Megaspeed website Shao never employee, not authorized, fully cooperating US government; SPF + Singapore Customs investigating Megaspeed several companies Feb 2025 potential false declarations purchase servers, statement last month; authorities whether servers routed Singapore to Malaysia then another destination contrary customs declarations; former exec Alice Huang investigated, insufficient evidence charge her, barred reentering Feb this year.",
+    "body": [
+      "The Megaspeed Singapore charges will be brought on Monday, when prosecutors open a criminal case against the cloud computing company at the centre of allegations that Nvidia's advanced AI chips were smuggled to China.",
+      "Court records show Megaspeed International faces two charges under Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, according to state-owned Channel News Asia, which cited details in the court system. The charges cover provisions on transferring or removing criminal proceeds from Singapore's jurisdiction. Companies convicted under them face a fine of up to 1 million Singapore dollars ($770,000), or twice the value of the criminal proceeds, whichever is higher. CNN has contacted Megaspeed for comment, and the company has previously denied diverting chips to China.",
+      "The case marks an escalation against a former Nvidia cloud computing partner and major buyer of its chips, which Nvidia placed on a 'no-sell' list last year. Singapore has investigated Megaspeed since February 2025 and widened the probe earlier this week to include three other companies in the city-state, while hinting it could take further action. The finance ministry said further allegations had emerged, including through the news and US Congressional hearings, about Megaspeed and various companies associated with the suspected illicit movement of advanced semiconductors through a network of transactions. Singapore police and customs began their work after suspecting potential false declarations in server purchases, examining whether servers were routed through Singapore to Malaysia and then on to another destination, contrary to customs declarations made in Singapore.",
+      "The Singapore case runs alongside a US investigation into the same alleged diversion. Also this month, the US Justice Department indicted Chinese businessman Shuwei Shao for allegedly working on behalf of Megaspeed to funnel servers equipped with Nvidia's advanced AI chips to China in a $2.5 billion smuggling scheme. Megaspeed said in a statement on its website that Shao had never been an employee and was not authorized to act on its behalf, and that it is fully cooperating with the US government. Singapore authorities earlier concluded there was insufficient evidence to charge former Megaspeed executive Alice Huang over the suspected declaration offences, though she was barred from reentering the country in February this year. Monday's hearing will be the first time the company itself, rather than individuals around it, faces criminal charges in the affair."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "Sports",
+    "mainKeyword": "Jake Paul knockout",
+    "headline": "Jake Paul knockout loss to Cedric Doumbe in sixth round in Dubai",
+    "dek": "The Jake Paul knockout loss came late in the sixth round in Dubai, as Cedric Doumbe's left hand landed on the jaw Anthony Joshua broke a year ago.",
+    "slug": "jake-paul-knockout-loss-cedric-doumbe-dubai-sixth-round",
+    "img": "assets/hero-jake-paul-doumbe-knockout-dubai.webp",
+    "imgAlt": "A boxer down on the canvas in a packed arena ring as the standing boxer and referee move in under spotlights",
+    "caption": "Photo: FindsMart Daily original — created for this story. Doumbe ended the cruiserweight contest just before the bell at the end of the sixth round.",
+    "keywords": [
+      "Jake Paul knockout loss Doumbe",
+      "Cedric Doumbe beats Jake Paul Dubai",
+      "Jake Paul retire after Doumbe loss",
+      "Jake Paul sixth round knockout Christmas"
+    ],
+    "tags": [
+      "JakePaul",
+      "CedricDoumbe",
+      "Boxing",
+      "Dubai"
+    ],
+    "take": [
+      "Doumbe cruised through the fight unscathed before ending it with one left hand just before the bell at the end of the sixth round.",
+      "Paul had said before the bout that he would '100%' retire if he lost to Doumbe, leaving his future in boxing in question."
+    ],
+    "sourceName": "Reuters — Doumbe hands Paul another devastating knockout loss, December 24, 2026; Reuters/Field Level Media, November 10, 2026",
+    "sourceUrl": "https://www.reuters.com/sports/doumbe-hands-paul-another-devastating-knockout-loss-2026-12-24/",
+    "sourceNote": "Reuters Dec 24 2026 (early hours Friday Dubai): Jake Paul stunning knockout loss Cedric Doumbe cruiserweight Coca-Cola Arena Dubai, Cameroon-born French fighter thunderous left hand abrupt end underwhelming fight; Paul first fight since British heavyweight Anthony Joshua broke jaw a year ago, limitations exposed, 34-year-old opponent cruised unscathed, one punch just before bell end sixth round; Doumbe decorated kickboxer/MMA, walk-out pram baby doll representing Paul, first decent punch late second round Paul grappling hung on bell; Paul trouble early fourth clean left, wrestling, boos, referee telling-off, struggled movement; Doumbe probing, Paul open, late sixth pounced perfect punch previously broken jaw, crashing canvas, no chance beating count; Doumbe first competing more than two years, post-fight quote told you knock him out always back it up; Paul said little, responded call-out KSI, brawl camps ended questions; co-main Chantelle Cameron comfortably outpointed Mikaela Mayer retain world super welterweight titles. Reuters/FLM Nov 10 2026: eight-round cruiserweight Christmas Eve, Paul 12-2 7KOs, multiple surgeries jaw broken two places Joshua sixth round Dec 19 2025 Miami; Doumbe kickboxing 75-7-1 45KOs, MMA 6-1, only pro boxing Apr 2015 win Mohamed Fodil; Paul predicted 3rd/4th round KO, confirmed 100% retire if lose Doumbe.",
+    "body": [
+      "The Jake Paul knockout loss to Cedric Doumbe arrived in the early hours of Friday in Dubai, a single thunderous left hand ending their cruiserweight contest at the Coca-Cola Arena just before the bell at the end of the sixth round.",
+      "Paul was fighting for the first time since British heavyweight Anthony Joshua broke his jaw a year ago, an injury that needed multiple surgeries after their December 19, 2025 bout in Miami also ended in the sixth round. Against the 34-year-old Doumbe, a decorated kickboxer and mixed martial artist competing for the first time in more than two years, his limitations were exposed again. Doumbe, who made his walk-out pushing a pram containing a baby doll representing Paul, landed the first decent punch of the fight late in the second round and left Paul grappling as he hung on for the bell. Paul was in trouble again early in the fourth, eating a clean left hand and resorting to wrestling, drawing boos from the crowd and a telling-off from the referee as he struggled with Doumbe's movement.",
+      "The finish, when it came late in the sixth frame of the scheduled eight rounds, was brutal in its precision. With Doumbe constantly probing, Paul left himself open once more and the Cameroon-born French fighter pounced, landing a perfect punch to Paul's previously broken jaw that sent him crashing helplessly to the canvas with no chance of beating the count. Doumbe had cruised through the fight unscathed. 'What did I tell you? I told you I would knock him out and I always back it up,' he bellowed in his post-fight interview. Paul said little afterwards, instead responding to a call-out from fellow influencer KSI before a brawl between the two camps ended any chance of further questions.",
+      "The result leaves Paul's future in the sport hanging on his own words. He entered at 12-2 with seven knockouts, had predicted a third- or fourth-round knockout of his own, and had confirmed during the Paris press tour in November that he would '100%' retire if he lost to Doumbe — a man whose only previous professional boxing appearance was a win over Mohamed Fodil in April 2015, set against a kickboxing record of 75-7-1 with 45 knockouts. Whether Paul honours the retirement pledge or chases the KSI fight instead is now the question his team must answer. In the co-main event, Chantelle Cameron comfortably outpointed Mikaela Mayer to retain her world super welterweight titles."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "USA",
+    "mainKeyword": "US Christmas storm",
+    "headline": "US Christmas storm cancels more than 700 flights nationwide",
+    "dek": "The US Christmas storm cancelled more than 700 flights and delayed over 7,600 on Christmas Eve, forcing evacuations in Connecticut and Georgia.",
+    "slug": "us-christmas-storm-cancels-700-flights-evacuations",
+    "img": "assets/hero-us-christmas-storm-airport-flights.webp",
+    "imgAlt": "Stranded holiday travelers with suitcases in an airport terminal beside rain-streaked windows and a Christmas tree",
+    "caption": "Photo: FindsMart Daily original — created for this story. More than 200,000 electricity customers were without power late on Christmas Eve.",
+    "keywords": [
+      "US Christmas storm flights cancelled",
+      "Christmas Eve storm evacuations Connecticut Georgia",
+      "FlightAware 7600 delays 700 cancelled",
+      "Norwich Yantic River evacuation dam"
+    ],
+    "tags": [
+      "ChristmasStorm",
+      "USA",
+      "Flights",
+      "Flooding"
+    ],
+    "take": [
+      "Over 7,600 flights into, out of or within the US were delayed on Thursday and more than 700 were cancelled, according to FlightAware.",
+      "Mandatory evacuations were ordered near Connecticut's Yantic River, while a partial dam failure prompted evacuation advice in Coffee County, Georgia."
+    ],
+    "sourceName": "CNN — Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide, December 24, 2026 (updated December 25)",
+    "sourceUrl": "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm",
+    "sourceNote": "CNN Dec 24 2026 updated, crawled Dec 25 05:05 UTC: cross-country storm buried Seattle snow, tornado Texas, hundreds crashes Minnesota snow, battering Northeast torrential rain, threatening Christmas plans; >700 Christmas Eve flights canceled, thousands delayed, hundreds thousands lost power; heavy rain Mid-Atlantic/Northeast flooding, cold front rain to snow temperatures tumble; significant flash flooding, locally catastrophic river flooding Thu night Weather Prediction Center, Level 3 of 4 Hartford CT Providence RI Portland ME; Norwich CT mandatory evacuation areas Yantic River major flood stage Thu night NWS New York, potentially at risk dam failure Samuel Wilson emergency mgmt, rescue operations transporting shelter; partial dam failure Georgia, evacuations recommended Bear Creek Mobile Home Community Coffee County, Baymeadows Lake, county EMA Facebook Thu night, Gov Brian Kemp state emergency Christmas Eve flooding; >200,000 US customers no power late Thu PowerOutage.us fluctuated; up to 2 feet snow Buffalo NY by Fri morning, 1-2 inches/hour, gusts 30-45 mph visibility; >7,600 flights delayed Thu FlightAware, >700 cancelled; LaGuardia most cancellations 99 inbound 91 outbound, Boston Logan combined 96, Newark 82 counting; Delta veered taxiway Minneapolis-Saint Paul, delaying flights hub about hour FAA, pilot icing slightly on runway ATC.com audio; forecast cold air east Northeast/Mid-Atlantic overnight Christmas morning, snowflakes Washington Philadelphia NYC Boston before ends Christmas Day; winds south to northwest gusting 40 mph, icy patches near/below freezing Christmas morning north/west major cities; some 30-degree+ drop Thu afternoon to Fri midday.",
+    "body": [
+      "The US Christmas storm turned Christmas Eve travel into chaos on Thursday, cancelling more than 700 flights, delaying over 7,600 more and forcing evacuations from Connecticut to Georgia as it battered the Northeast with torrential rain.",
+      "The cross-country system had already buried the Seattle area in snow, unleashed a tornado in Texas and caused hundreds of crashes in Minnesota snow before reaching the East Coast, according to CNN. FlightAware counted over 7,600 flights into, out of or within the United States delayed on Thursday, with more than 700 cancelled. New York's LaGuardia Airport saw the most cancellations, with 99 inbound and 91 outbound flights nixed, followed by Boston Logan International with a combined 96 cancelled and New Jersey's Newark Liberty International with 82 and counting. In Minneapolis, a Delta Air Lines plane veered off the taxiway at Minneapolis-Saint Paul International Airport — 'We're off the taxiway due to some icing, and we are slightly on the runway,' the pilot said in air traffic control audio — delaying flights to the hub by about an hour, the Federal Aviation Administration said. More than 200,000 homes, businesses and other electricity customers nationwide had no power late on Thursday, according to PowerOutage.us.",
+      "On the ground, the water was the emergency. The city of Norwich, Connecticut, issued a mandatory evacuation for some areas near the Yantic River, expected to reach major flood stage on Thursday night, in an area emergency management director Samuel Wilson said was potentially at risk in the event of a dam failure, with rescue operations under way and people being transported to a shelter. The Weather Prediction Center warned parts of New England could see significant flash flooding and locally catastrophic river flooding, with Hartford, Providence and Portland, Maine, at Level 3 of 4 flood risk. Far to the south, evacuations were recommended for residents of the Bear Creek Mobile Home Community in Coffee County, Georgia, because of a partial dam failure at Baymeadows Lake, and Governor Brian Kemp declared a state of emergency on Christmas Eve over flooding in parts of the state.",
+      "Christmas Day itself brings a sharp turn colder. A powerful cold front follows the rain, changing some of it to snow as temperatures tumble, with snowflakes possible in Washington, Philadelphia, New York City and Boston before the precipitation ends on Christmas Day. Up to 2 feet of snow could smother the Buffalo, New York, area by Friday morning, falling at 1 to 2 inches per hour with wind gusts of 30 to 45 mph blowing it around and cutting visibility. Winds shift to the northwest and keep gusting to 40 mph, places that saw heavy rain could develop icy patches as temperatures fall to near or below freezing on Christmas morning, and some locations face a drop of 30 degrees or more from Thursday afternoon through Friday midday. For travellers rebooked onto Christmas Day flights, the storm's second act — ice, wind and bitter cold — may prove as disruptive as its first."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Emily in Paris final",
+    "headline": "Emily in Paris final season lands on Netflix with 10 episodes",
+    "dek": "The Emily in Paris final season is streaming now: all 10 episodes of season 6 landed on Netflix on Christmas Eve, closing Emily Cooper's story.",
+    "slug": "emily-in-paris-final-season-netflix-10-episodes",
+    "img": "assets/hero-emily-in-paris-final-season.webp",
+    "imgAlt": "A woman in a red coat with a suitcase walking past a Paris cafe toward the Eiffel Tower in golden light",
+    "caption": "Photo: FindsMart Daily original — created for this story. Season 6 takes Emily from Paris to Greece and Monaco for her final adventure.",
+    "keywords": [
+      "Emily in Paris final season Netflix",
+      "Emily in Paris season 6 episodes FIN",
+      "Emily in Paris season 6 cast Lily Collins",
+      "Netflix Christmas Eve Emily in Paris ending"
+    ],
+    "tags": [
+      "EmilyInParis",
+      "Netflix",
+      "LilyCollins",
+      "Streaming"
+    ],
+    "take": [
+      "All 10 episodes arrived at once on Thursday, December 24, running 5 hours 43 minutes in total and ending with the 45-minute finale 'FIN'.",
+      "Creator Darren Star promises 'unexpected – but mainly happy – endings' as Emily chooses between her career, her heart and her Paris life."
+    ],
+    "sourceName": "USA TODAY — Au Revoir 'Emily in Paris.' What time is Season 6 premiering? December 23, 2026; What's on Netflix episode guide, December 22, 2026",
+    "sourceUrl": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/23/emily-in-paris-season-6-release/93346886007/",
+    "sourceNote": "USA TODAY Dec 23 2026: Emily in Paris swan song, ends sixth season, returns Christmas Eve, Paris Monaco Greece; season 5 ended Gabriel Lucas Bravo learns Emily Lily Collins single after Italian fashion mogul Marcello Eugenio Franceschini ended, invites Greece before work billionaire Thomas Heatherton Jonathan Cake yacht; creator/EP Darren Star Tudum bigger experience vicarious armchair travel, satisfied, unexpected mainly happy endings, nice surprises favorite characters return 10-episode; synopsis new era ambition romance, defining choices loyalties, unexpected career conflicts shifting relationships, final choice career heart life built Paris; premiere Netflix Thu Dec 24 3am ET 12am PT, all 10 stream Dec 24, seasons 1-5 Netflix; cast Lily Collins Emily, Philippine Leroy-Beaulieu Sylvie, Ashley Park Mindy, Lucas Bravo Gabriel, Samuel Arnold Julien, Bruno Gouery Luc, William Abadie Antoine, Lucien Laviscount Alfie, Minnie Driver Princess Jane, Paul Forman Nico; no season 7, Netflix May announced end wrap sixth, Collins final chapter Emily adventure lifetime France/Europe. What's on Netflix Dec 22: concludes sixth, Greek rendezvous Mamma Mia inspiration, making-of retrospective announced Collins Star; episodes From Greece With Love 28, Mamma Mia Here We Go Again 35, Le Bal 31, Plus One 32, Two for the Road 33, The Final Runway 35, La Premiere 32, Emily in Paris 36, Grand Prix 36, FIN 45; total 5h43 third longest, FIN second-longest episode series one minute shorter season 4 finale; opens Mykonos bachelorette Mindy wedding Nicolas de Leon, Monaco Grand Prix paddock filmed.",
+    "body": [
+      "The Emily in Paris final season is streaming now, with all 10 episodes of season 6 landing on Netflix on Christmas Eve, Thursday, December 24, at 3 a.m. ET and midnight PT, bringing Emily Cooper's European adventure to its close.",
+      "There will be no season 7: Netflix announced in May that the dramedy would wrap up with its sixth season, and star Lily Collins had said the season would serve as the final chapter in Emily's adventure of a lifetime. The story picks up where season 5 ended, with Gabriel, played by Lucas Bravo, learning that Emily is single again after her relationship with Italian fashion mogul Marcello ended, and inviting her to join him in Greece before he starts work on billionaire Thomas Heatherton's yacht. From there the final run whisks viewers back to Paris and on to Monaco, with Emily, in the series synopsis, stepping into a new era of ambition and romance and facing one final choice between her career, her heart, and the life she has built in Paris.",
+      "Creator and executive producer Darren Star told Netflix's Tudum he wanted fans to feel they were getting an even bigger Emily in Paris experience, especially with all the vicarious armchair travel, and hoped the audience would be really satisfied because all the characters come to some unexpected, but mainly happy, endings. He promised nice surprises as favourite characters return. Alongside Collins and Bravo, the season brings back Philippine Leroy-Beaulieu as Sylvie, Ashley Park as Mindy, Samuel Arnold as Julien, Bruno Gouery as Luc, William Abadie as Antoine and Lucien Laviscount as Alfie, with Minnie Driver as Princess Jane and Paul Forman as Nico. Netflix has also announced a making-of retrospective special featuring Collins and Star to accompany the release.",
+      "For a Christmas binge, the numbers are friendly: the 10 episodes run 5 hours 43 minutes in total, opening with 'From Greece With Love' on Mykonos, where Emily throws a bachelorette party for Mindy ahead of her wedding to Nicolas de Leon, followed by the ABBA-nodding 'Mamma Mia — Here We Go Again'. Later titles chart the home stretch — 'The Final Runway', 'La Premiere', a self-titled 'Emily in Paris', and 'Grand Prix', filmed around the Monaco Grand Prix paddock — before the 45-minute finale, simply titled 'FIN', the second-longest episode in the series' history. Seasons 1 to 5 are also on Netflix, so new viewers can start from Emily's arrival in Paris and watch the whole six-season arc end where it began: with a choice."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "World",
     "mainKeyword": "Pakistan funeral bombing",
     "headline": "Pakistan funeral bombing kills 27 mourners in Khyber Pakhtunkhwa",
     "dek": "The Pakistan funeral bombing killed at least 27 mourners and wounded about 20 in Qambar Khel village, Khyber Pakhtunkhwa, near the Afghan border on Thursday.",
