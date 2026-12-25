@@ -1,6 +1,234 @@
 /* FindsMart Daily article data - extracted Dec 21 for homepage speed. Load before main script. */
 var ARTICLES = [
   {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "World",
+    "mainKeyword": "Pakistan funeral bombing",
+    "headline": "Pakistan funeral bombing kills 27 mourners in Khyber Pakhtunkhwa",
+    "dek": "The Pakistan funeral bombing killed at least 27 mourners and wounded about 20 in Qambar Khel village, Khyber Pakhtunkhwa, near the Afghan border on Thursday.",
+    "slug": "pakistan-funeral-bombing-kills-27-khyber-pakhtunkhwa",
+    "img": "assets/hero-pakistan-funeral-bombing-27.webp",
+    "imgAlt": "Mourners seated on prayer mats in a stone courtyard in a mountain village in northwestern Pakistan at dawn",
+    "caption": "Photo: FindsMart Daily original — created for this story. The attack struck funeral prayers in Qambar Khel village, in the province bordering Afghanistan.",
+    "keywords": [
+      "Pakistan funeral bombing 27 killed",
+      "Qambar Khel suicide attack Khyber Pakhtunkhwa",
+      "Pakistan Taliban denies funeral bombing",
+      "Peshawar funeral blast December 2026"
+    ],
+    "tags": [
+      "Pakistan",
+      "KhyberPakhtunkhwa",
+      "WorldNews",
+      "FuneralBombing"
+    ],
+    "take": [
+      "The death toll rose from an early count of 14 to 27 after a provincial spokesperson visited the hospital, and officials warned it could climb further.",
+      "Provincial police blamed the Pakistani Taliban, known as the TTP, but the group denied involvement and condemned the attack."
+    ],
+    "sourceName": "Associated Press via NPR / WCMU — Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan, December 24, 2026",
+    "sourceUrl": "https://www.wcmu.org/national-world-news/2026-12-24/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan",
+    "sourceNote": "AP Dec 24 2026 06:13 EST: suicide bomber detonated explosive vest among mourners at funeral of local resident in northwestern Pakistan Thursday, at least 27 killed, about 20 wounded, one of deadliest attacks in country in recent years, police/rescue officials; village Qambar Khel, Khyber Pakhtunkhwa bordering Afghanistan, Bilal Faizi emergency services spokesman; toll likely to rise, some wounded critical; earlier 14, Samar Haroon Bilour provincial spokesperson after hospital visit said 27; social footage dozens crying/scrambling, others on ground wounded; provincial police blamed Khawarij, government word for Pakistani Taliban TTP and other militant groups; emergency at health facilities, doctors leave cancelled, Mahmood Jan Babar adviser; President Asif Ali Zardari and PM Shehbaz Sharif condemned, Zardari extreme cowardice and inhumanity, Sharif immediate care, enemies of humanity no leniency; gun/bomb attacks common, funeral mourner attacks rare; no immediate claim; TTP denied, condemned, targets security forces/collaborators, against targeting public places mosques hospitals funerals; surge in violence blamed TTP, separate but allied Afghan Taliban returned 2021; Pakistan accuses Kabul sheltering TTP, Kabul denies, ties strained.",
+    "body": [
+      "The Pakistan funeral bombing killed at least 27 people and wounded about 20 others on Thursday, when a suicide bomber detonated his explosive vest among mourners gathered for the funeral of a local resident in the northwest of the country.",
+      "The blast struck the village of Qambar Khel in Khyber Pakhtunkhwa province, which borders Afghanistan, emergency services spokesman Bilal Faizi told the Associated Press. Authorities first put the death toll at 14, but provincial government spokesperson Samar Haroon Bilour later told reporters after visiting a hospital that it had jumped to 27, and officials warned it could rise further because some of the wounded were in critical condition. Footage shared on social media showed dozens of people crying and scrambling for safety while others lay on the ground with multiple wounds. Police and rescue officials called it one of the deadliest attacks in Pakistan in recent years.",
+      "Provincial police blamed the attack on what they called Khawarij, the government's term for the Pakistani Taliban, known as the TTP, and other militant groups. But no one immediately claimed responsibility, and the TTP denied involvement, condemning the bombing and saying its targets are security forces and their collaborators, not public places such as mosques, hospitals and funeral gatherings. Authorities declared an emergency at health facilities in the area, cancelled leave for doctors and ordered them back to work, provincial adviser Mahmood Jan Babar said.",
+      "President Asif Ali Zardari and Prime Minister Shehbaz Sharif both condemned the attack, with Zardari calling the targeting of mourners at funeral prayers an act of extreme cowardice, and Sharif ordering immediate medical care for the wounded and saying those who target unarmed civilians deserve no leniency. Gun and bomb attacks are common in Pakistan, but attacks on mourners at funerals are rare. The country has seen a surge in violence in recent years, much of it blamed on the TTP, which is separate from but closely allied with the Afghan Taliban. Pakistan frequently accuses Afghanistan's Taliban government of sheltering TTP militants, an allegation Kabul denies, and the rising violence has further strained ties between the two neighbours."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "USA",
+    "mainKeyword": "Trump AI chip bill",
+    "headline": "Trump AI chip bill signing pledged despite China trade war fears",
+    "dek": "The Trump AI chip bill decision is set: the president says he will sign the export restrictions on advanced chips to China and other adversaries, with no veto.",
+    "slug": "trump-ai-chip-bill-signing-china-export-controls",
+    "img": "assets/hero-trump-ai-chip-bill-signing.webp",
+    "imgAlt": "Close-up of an advanced AI computer chip on a dark circuit board with gold pins and glowing blue traces",
+    "caption": "Photo: FindsMart Daily original — created for this story. The bill makes it far harder to export the most advanced US AI chips to China, Cuba, Iran, Russia and North Korea.",
+    "keywords": [
+      "Trump AI chip bill signing no veto",
+      "advanced chip export restrictions China",
+      "Congress unanimous chip bill December 2026",
+      "AI chip smuggling location security"
+    ],
+    "tags": [
+      "Trump",
+      "AIChips",
+      "China",
+      "ExportControls"
+    ],
+    "take": [
+      "Trump said he would read the bill in full on Thursday evening and sign it quickly, ending days of speculation that he might veto it.",
+      "Congress approved the measure unanimously, so a veto risked a second override in a matter of weeks."
+    ],
+    "sourceName": "CNN — Trump says he will sign bill restricting export of advanced chips, December 24, 2026",
+    "sourceUrl": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill?cid=external-feeds_iluminar_meta",
+    "sourceNote": "CNN Dec 24 2026: Trump said Thursday plans to sign bill restricting exports of advanced AI chips despite concerns hurt US-China relations and damage American economy; signaled days could veto measure unanimously approved by Congress, instead sign quickly; good shape, China good relationship, Thursday afternoon Mar-a-Lago Palm Beach; no signing date, read in full Thursday evening, restrictions already effectively in place, package deferred to him many areas; reading shortly before Christmas, sign it, details up to president, guard elite chips, other chips want to sell; ends speculation, veto could mean Congress override second time in weeks after Epstein transparency bill rejection this month; Democrats take control Congress in less than two weeks, said revive in new year if not signed; previously concerned stocks plummeting, rupture with China; Wednesday US-China trade truce extension, relationship not immediately upended; choice signing blowback Beijing risking fragile arrangement Xi, or veto measure approved overwhelmingly own party; concerned China cut critical minerals hampering US industries; weeks grappling AI chip exports, gap China hawks own party grilled Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick over chips reaching China; bipartisan skepticism enforcement, especially Lutnick; new law far more difficult export most advanced AI chips to China Cuba Iran Russia North Korea, restrictions US licenses sales abroad, new location-based security mechanisms detect illegal chip smuggling; told WSJ earlier week could drive stocks down substantially, not good, making chips; Wednesday keep most advanced in US, exporting other very good chips worldwide, Mar-a-Lago farm bill signing event, final days GOP Congress; optimistic working Democrats new Congress, praised Schumer Jeffries Wednesday call; incoming House speaker said discussed health care immigration, possible new year sit-down.",
+    "body": [
+      "The Trump AI chip bill signing is going ahead: President Donald Trump said on Thursday he plans to sign the bill restricting exports of advanced AI chips, despite his own concerns that it could hurt US-China relations and damage the American economy.",
+      "Trump had signalled for days that he could veto the measure, which Congress approved unanimously, but speaking at Mar-a-Lago, his estate in Palm Beach, on Thursday afternoon he said he would sign it quickly instead. He gave no exact date, saying he intended to read it in full on Thursday evening, but argued its export restrictions were already effectively in place and that the package deferred to him in many areas. The United States would guard its elite chips, he said, while still wanting to sell other chips. His support ends speculation over the bipartisan legislation: a veto could have left Congress to override him for a second time in a matter of weeks, after his rejection of a Jeffrey Epstein transparency bill this month, and Democrats, who take control of Congress in less than two weeks, had already said they would revive the chips measure in the new year if he did not sign it.",
+      "The decision was not an easy one for the White House. Trump had warned the bill could send stocks plummeting and cause a rupture with China, telling the Wall Street Journal earlier in the week that it could drive chip stocks down very substantially. He was also concerned Beijing could cut off exports of critical minerals, hampering a wide variety of US industries. But on Wednesday the United States and China announced an extension of their trade truce, a sign the economic relationship was not about to be immediately upended, and Trump said the two countries have a good relationship. A clear gap had also opened with China hawks in his own party, who grilled Nvidia chief executive Jensen Huang and Commerce Secretary Howard Lutnick in recent weeks over advanced chips making their way to China, amid bipartisan scepticism about how aggressively the administration has policed that flow.",
+      "Once signed, the new law makes it far more difficult for US companies to export the most advanced AI chips to foreign adversaries, specifically China, Cuba, Iran, Russia and North Korea. It tightens restrictions on US licences for sales abroad and demands new location-based security mechanisms to help detect illegal chip smuggling. Trump framed the policy on Wednesday as simple: make the chips in America, keep the most advanced ones at home, and export other very good chips all over the world. Whether Beijing answers with the retaliation Trump feared, or the extended trade truce holds the relationship steady, is now the question hanging over the AI race into the new year."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "Tech",
+    "mainKeyword": "Meta smart glasses ban",
+    "headline": "Meta smart glasses ban ordered by Dutch court over covert filming",
+    "dek": "The Meta smart glasses ban in the Netherlands is immediate: a Dutch court ruled the camera glasses pose an unacceptable privacy threat and barred AI training use.",
+    "slug": "meta-smart-glasses-ban-dutch-court-netherlands",
+    "img": "assets/hero-meta-smart-glasses-ban-netherlands.webp",
+    "imgAlt": "Black camera smart glasses with a glowing recording light on a cafe table beside an Amsterdam canal with bicycles and gabled houses",
+    "caption": "Photo: FindsMart Daily original — created for this story. The Amsterdam court said the discreet design and ineffective recording light made covert filming too easy.",
+    "keywords": [
+      "Meta smart glasses ban Netherlands court",
+      "Amsterdam District Court Meta privacy ruling",
+      "smart glasses covert filming Europe",
+      "Meta appeal smart glasses 100000 euro penalty"
+    ],
+    "tags": [
+      "Meta",
+      "SmartGlasses",
+      "Privacy",
+      "Netherlands"
+    ],
+    "take": [
+      "Meta must halt sales immediately and cannot process Dutch recordings or use them to train AI, with penalties of 100,000 euros a day from January 18.",
+      "Meta says it fundamentally disagrees with the ruling and will appeal, arguing its safeguards go beyond what smartphones offer."
+    ],
+    "sourceName": "Channel News Asia / Reuters — Meta ordered to halt sales of smart glasses in the Netherlands, December 24, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/world/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061",
+    "sourceNote": "CNA/Reuters Dec 24 2026 Amsterdam: Dutch court Thursday ordered Meta immediately halt smart glasses sales Netherlands, unacceptable privacy threat enabling widespread covert filming; interim ruling one of world's most far-reaching restrictions camera smart glasses, could encourage tougher European privacy enforcement Meta/rivals mass-market; Meta fundamentally disagreed, incorrect assessment products/privacy protections, will appeal; global backlash French probe covert filming women, scrutiny Texas California, temporary ban Pakistan Punjab, South Korea privacy guidelines, Norway proposed public-space restrictions; case Consumentenbond, Offlimits, The Firewall, important precedent; Firewall chairman Eric Smit surveillance state by stealth quote; Amsterdam District Court barred processing recordings people living Netherlands or training AI, penalties 100,000 euros ($107,000)/day capped 10 million euros non-compliance starting Jan 18; summary discreet design, ineffective recording light easier film without knowledge, rejected users bear responsibility; court quote users responsible/liable unlawful conduct, Meta responsible offering without sufficiently effective safeguards; Meta safeguards beyond smartphone, comply regulations incl Europe data protection; EC spokesperson no comment national ruling, preparing guidance with EDPB transparency EU AI Act GDPR; Meta sells around 18% smart glasses Western Europe Omdia; Europe regulating US tech angered Trump, accused EU unfair targeting, threatened retaliatory tariffs; Consumentenbond duty protect privacy cannot leave wearers/filmed; spokeswoman Mirjam de Witte pervert glasses, app groups men post pictures/movies women bikinis, far too easy; dismissed claims EssilorLuxottica manufactures/distributes Ray-Ban Oakley, allegations unsubstantiated; spokesperson studying ruling implications.",
+    "body": [
+      "The Meta smart glasses ban in the Netherlands took effect immediately on Thursday, after a Dutch court ordered the US tech giant to halt sales of its camera-equipped glasses in the country, ruling they pose an unacceptable threat to privacy by enabling widespread covert filming.",
+      "The interim ruling by the Amsterdam District Court is one of the world's most far-reaching restrictions yet on camera smart glasses, and could encourage tougher enforcement of European privacy rules against Meta and its rivals as they try to turn the technology into a mass-market product. The court also barred Meta from processing recordings of people living in the Netherlands or using them to train artificial intelligence models. If the company does not comply, it faces penalties of 100,000 euros ($107,000) per day, capped at 10 million euros, starting January 18. In a summary of its ruling, the court said the glasses' discreet design and the ineffectiveness of their recording light made it easier to film people without their knowledge, and it rejected Meta's argument that users alone should bear responsibility for misuse: individual users are liable for unlawful conduct, the court said, but Meta remains responsible for offering the glasses without sufficiently effective safeguards.",
+      "The civil case was brought by Dutch consumer association Consumentenbond and rights groups Offlimits and The Firewall, which called the ruling an important precedent. The Firewall's chairman Eric Smit said private companies like Meta cannot be allowed to introduce a surveillance state by stealth, while Consumentenbond spokeswoman Mirjam de Witte said people call them pervert glasses, pointing to app groups where men post pictures and movies of women in bikinis taken far too easily with the devices. The most important part of the ruling, the association said, is that Meta has a duty to protect people's privacy and cannot leave that responsibility entirely to wearers or to the people they film. Claims against Meta's eyewear partner EssilorLuxottica, which manufactures and distributes the Ray-Ban and Oakley smart glasses, were dismissed as unsubstantiated.",
+      "Meta said it fundamentally disagrees with the decision, calling it based on an incorrect assessment of how its products and privacy protections work, and confirmed it will appeal. The company says its glasses carry privacy safeguards that go well beyond what any smartphone offers and comply with applicable regulations, including Europe's main data protection laws. A European Commission spokesperson said it could not comment on a national court ruling but is preparing guidance with the European Data Protection Board on transparency requirements under the EU AI Act and GDPR. The stakes are large: Meta sells around 18% of its smart glasses in Western Europe, according to research firm Omdia, and the backlash is global, from a French probe into covert filming of women to scrutiny in Texas and California, a temporary ban in Pakistan's Punjab province, new South Korean privacy guidelines and proposed public-space restrictions in Norway."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "Business",
+    "mainKeyword": "Wall Street Christmas Eve",
+    "headline": "Wall Street Christmas Eve rally lifts Dow to 50,539 as S&P gains 0.71%",
+    "dek": "The Wall Street Christmas Eve session ended higher in shortened trading, with the Dow up 432.69 points, the S&P 500 up 0.71% and the Nasdaq up 0.63% on trade optimism.",
+    "slug": "wall-street-christmas-eve-dow-50539-sp500-gains",
+    "img": "assets/hero-wall-street-christmas-eve-rally.webp",
+    "imgAlt": "Neoclassical stock exchange facade with columns and a large Christmas wreath in light snow, people in winter coats walking past",
+    "caption": "Photo: FindsMart Daily original — created for this story. US markets closed early on Thursday and stay shut on Friday for Christmas.",
+    "keywords": [
+      "Wall Street Christmas Eve Dow 50539",
+      "S&P 500 7430 Christmas Eve close",
+      "US China trade truce stocks December 2026",
+      "Santa Claus rally 2026 markets"
+    ],
+    "tags": [
+      "WallStreet",
+      "DowJones",
+      "SP500",
+      "StockMarket"
+    ],
+    "take": [
+      "The Dow rose 432.69 points to 50,539.15, the S&P 500 gained 0.71% to 7,430.92 and the Nasdaq added 0.63% to 25,187.15 in the shortened session.",
+      "For the holiday-shortened week the S&P 500 gained 1.78%, the Nasdaq 1.2% and the Dow 1.95%, helped by the extended US-China trade truce."
+    ],
+    "sourceName": "Reuters via Kitco News — Wall Street ends higher on Christmas Eve on trade optimism, megacap gains, December 24, 2026",
+    "sourceUrl": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains",
+    "sourceNote": "Reuters Dec 24 2026 New York: Wall Street ended higher Thursday, main indexes weekly gains shortened Christmas Eve session, boost megacap stocks and US-China trade truce extension; truce extended six months, renewed friction threat Beijing weighed retaliation new US legislation restricting China advanced AI chips; communication services rose 1.2% leading 11 subindexes, Meta Alphabet gaining; megacap gains steadied nerves despite semiconductor volatility; Nvidia up 0.7%, Marvell fell 2.4%, Philadelphia Semiconductor Index shed 4.4% week; Anthropic closed 2.7% higher after post-debut high early, raised $81.3bn November largest listing record; volumes subdued, early close Thursday, shut Friday Christmas; volume 10.42bn shares vs 18.6bn average 20 sessions; VIX briefly lowest more than two months; Santa Claus rally final five trading days December first two January Stock Trader's Almanac; Peter Andersen Andersen Capital truce could support rally, uncertainty Trump sign chip legislation; David Wagner Aptus Corporate America proved in 2025 adapts, extension/chip retaliation more volatility than direction change; Dow rose 432.69 or 0.86% to 50,539.15, S&P gained 52.48 or 0.71% to 7,430.92, Nasdaq gained 158.19 or 0.63% to 25,187.15; Bank of America up 1.2% boosting bank index; S&P gained about 8.6% year to date, energy consumer healthcare, AI trade volatility fragile; week S&P 1.78%, Nasdaq 1.2%, Dow 1.95%; high rates headwind, Wednesday data sticky inflation robust economy; markets pricing quarter-point Fed hike January CME FedWatch; NYSE advancers decliners 3.97-to-1, 74 new highs 77 new lows; Nasdaq 3,144 rose 1,446 fell 2.17-to-1; S&P 14 new 52-week highs no lows, Nasdaq 47 highs 110 lows.",
+    "body": [
+      "The Wall Street Christmas Eve session ended firmly higher on Thursday, with the main indexes posting weekly gains after shortened holiday trading, helped by megacap stocks and the extension of the US-China trade truce.",
+      "The Dow Jones Industrial Average rose 432.69 points, or 0.86%, to 50,539.15, the S&P 500 gained 52.48 points, or 0.71%, to 7,430.92, and the Nasdaq Composite added 158.19 points, or 0.63%, to 25,187.15. For the holiday-shortened week, the S&P 500 gained 1.78%, the Nasdaq rose 1.2% and the Dow climbed 1.95%. The United States and China agreed to extend their trade truce by six months, steadying investor nerves, although the threat of renewed friction persisted as Beijing weighed retaliation against new US legislation restricting China's access to advanced artificial intelligence chips. Communication services rose 1.2%, leading the 11 S&P subindexes, with Meta Platforms and Alphabet among the gainers, and Bank of America shares rose 1.2%, boosting the bank index.",
+      "Semiconductors stayed volatile even as the broader market climbed. Nvidia rose 0.7% while Marvell Technology fell 2.4%, and the Philadelphia Semiconductor Index shed 4.4% over the week. Anthropic closed 2.7% higher after hitting a post-debut high in early trade; the AI company raised $81.3 billion in November in the largest stock-market listing on record. Trading was quiet, as expected: volume on US exchanges was 10.42 billion shares, well below the 18.6 billion average over the previous 20 sessions, with markets closing early on Thursday and remaining shut on Friday for Christmas. The CBOE volatility index briefly fell to its lowest level in more than two months, and advancing issues outnumbered decliners by 3.97 to 1 on the NYSE.",
+      "Investors are now watching for the traditional Santa Claus rally, when the S&P 500 typically rises during the final five trading days of December and the first two sessions of January. Peter Andersen of Andersen Capital Management said the trade truce could support such a rally, though uncertainty remained over the chip legislation, while David Wagner of Aptus Capital Advisors argued that corporate America has proved it adapts, and that the truce extension and any chip-related retaliation are more likely to bring volatility than to change the market's direction. The S&P 500 is up about 8.6% for the year, carried by energy, consumer and healthcare shares even as AI-trade volatility keeps sentiment fragile. High interest rates remain the headwind: Wednesday's data pointed to sticky inflation and a robust economy, and markets are largely pricing in a quarter-point Federal Reserve rate hike in January."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "Sports",
+    "mainKeyword": "NBA NFL Christmas Day",
+    "headline": "NBA NFL Christmas Day feast serves eight games with playoff stakes",
+    "dek": "The NBA NFL Christmas Day schedule packs eight games into Friday, with five NBA matchups and three NFL games carrying playoff weight for fans.",
+    "slug": "nba-nfl-christmas-day-eight-games-playoff-stakes",
+    "img": "assets/hero-nba-nfl-christmas-day-feast.webp",
+    "imgAlt": "Packed basketball arena on Christmas Day with generic players in red and white uniforms, festive lights and a decorated Christmas tree courtside",
+    "caption": "Photo: FindsMart Daily original — created for this story. The NBA has played on Christmas since 1947, but the NFL now brings three games of its own.",
+    "keywords": [
+      "NBA NFL Christmas Day eight games",
+      "Knicks Spurs Christmas Finals rematch",
+      "Bears Packers Christmas Netflix playoff",
+      "LeBron James Lakers 76ers Christmas"
+    ],
+    "tags": [
+      "NBA",
+      "NFL",
+      "ChristmasDay",
+      "Sports"
+    ],
+    "take": [
+      "The NBA opens with a Finals rematch, Victor Wembanyama's Spurs at Jalen Brunson's champion Knicks, and LeBron James returns to Los Angeles as a 76er.",
+      "In the NFL, Chicago can clinch a playoff berth against Green Bay, and the Bills-Broncos winner takes the AFC top seed into the penultimate week."
+    ],
+    "sourceName": "Reuters — NBA and NFL pack Christmas Day with eight-game feast, December 24, 2026",
+    "sourceUrl": "https://www.reuters.com/sports/nba-nfl-pack-christmas-day-with-eight-game-feast-2026-12-24/",
+    "sourceNote": "Reuters Dec 24 2026: US sports fans eight games Friday, NFL muscles further onto NBA traditional Christmas turf, three matchups playoff weight; NBA Christmas fixture since 1947, opens Finals rematch Victor Wembanyama San Antonio Spurs visit Jalen Brunson champion New York Knicks; Giannis Antetokounmpo Miami Heat vs Jayson Tatum Celtics Boston; LeBron James holiday career scoring leader returns Los Angeles face Lakers first time as Philadelphia 76er; reigning MVP Shai Gilgeous-Alexander Oklahoma City Thunder vs Minnesota Timberwolves; Denver Nuggets vs Stephen Curry Golden State Warriors close slate, ABC ESPN; NFL kicks off Netflix, Chicago Bears clinch playoff berth win/tie vs Green Bay Packers long postseason odds; Buffalo Bills visit Denver Broncos playoff rematch, winner AFC top seed entering penultimate week; NFL concludes defending champion Seattle Seahawks winners three straight hosting Los Angeles Rams Fox; NFL expansion challenge NBA traditional showcase, sports marketing analyst Bob Dorfman; NFL relentless, not sure NBA counterattack; spread across platforms hurdle some viewers; old traditional do not like searching platforms, understood strategy attract younger audience; not worried fans tire, ultimate reality TV, captive holiday audience little else besides umpteenth A Christmas Story, exciting NFL/NBA matchup hard pass up.",
+    "body": [
+      "The NBA NFL Christmas Day feast gives US sports fans eight games to unwrap on Friday, as the NFL muscles further onto the NBA's traditional Christmas turf with three matchups carrying real playoff weight.",
+      "Basketball has owned the holiday since 1947, and its five-game slate opens with a Finals rematch as Victor Wembanyama's San Antonio Spurs visit Jalen Brunson and the champion New York Knicks. Giannis Antetokounmpo and the Miami Heat then take on Jayson Tatum's Celtics in Boston, before the day's most personal storyline: LeBron James, the holiday's career scoring leader, returns to Los Angeles to face the Lakers for the first time as a Philadelphia 76er. Reigning MVP Shai Gilgeous-Alexander leads the Oklahoma City Thunder against the Minnesota Timberwolves, and the Denver Nuggets meet Stephen Curry's Golden State Warriors to close out the NBA schedule on ABC and ESPN.",
+      "The NFL, meanwhile, is no longer treating Christmas as someone else's day. Its tripleheader kicks off on Netflix, where the Chicago Bears can clinch a playoff berth with a win or a tie against the Green Bay Packers, who face long postseason odds. The Buffalo Bills then visit the Denver Broncos in a playoff rematch, with the winner holding the AFC's top seed entering the penultimate week of the season. The football day concludes on Fox with the defending champion Seattle Seahawks, winners of three straight, hosting the Los Angeles Rams. Every one of the three games carries consequences for January, which is exactly the point of the league's holiday push.",
+      "The expansion poses a genuine challenge to the NBA's traditional showcase, according to sports marketing analyst Bob Dorfman, who called the NFL relentless and said he is not really sure how the NBA can counterattack. The spread of games across platforms is another hurdle for some viewers; Dorfman admitted he is old and traditional and does not like searching platforms to find his games, though he understood the strategy of attracting a younger audience. Still, he was not worried fans would tire of the feast: with a captive holiday audience and little else to watch besides the umpteenth viewing of A Christmas Story, he said, an exciting NFL or NBA matchup is hard to pass up. Eight games, two leagues, one very full Christmas."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Christmas box office record",
+    "headline": "Christmas box office record in sight as Doomsday leads $297 million weekend",
+    "dek": "The Christmas box office record of $296.7 million from 2015 is under threat, with projections above $297 million led by Avengers: Doomsday and Jumanji: Open World.",
+    "slug": "christmas-box-office-record-297-million-doomsday-jumanji",
+    "img": "assets/hero-christmas-box-office-record.webp",
+    "imgAlt": "Crowded cinema auditorium seen from behind the audience, rows of red seats facing a huge blank glowing screen",
+    "caption": "Photo: FindsMart Daily original — created for this story. Studio estimates on Sunday, December 27 will settle whether the 2015 record falls.",
+    "keywords": [
+      "Christmas box office record 297 million",
+      "Avengers Doomsday second weekend projection",
+      "Jumanji Open World Christmas opening 3292 theaters",
+      "Dune Part Three Christmas weekend box office"
+    ],
+    "tags": [
+      "BoxOffice",
+      "AvengersDoomsday",
+      "Jumanji",
+      "ChristmasMovies"
+    ],
+    "take": [
+      "Deadline projections put the December 25-27 frame above $297 million in the US and Canada, passing the $296.7 million record set in 2015.",
+      "These are projections, not results: Doomsday is tracked at $110 million to $140 million or more, and Jumanji: Open World at $45 million to $55 million."
+    ],
+    "sourceName": "MinuteWire, based on Deadline, Variety, Boxoffice Pro and Rentrak — Christmas Box Office Chases $297 Million Record as Avengers: Doomsday Leads Its Second Weekend, December 24, 2026",
+    "sourceUrl": "https://minutewirenews.com/articles/christmas-box-office-297-million-record-avengers-doomsday-second-weekend",
+    "sourceNote": "MinuteWire Dec 24 2026, sources Deadline Variety Boxoffice Pro Rentrak: Christmas weekend box office US/Canada could clear $297m Dec 25-27, passing $296.7m record 2015, Deadline projections; Doomsday leads after record $365.3m opening, record Monday Tuesday, $456.1m domestic through Tuesday; projections distribution sources Deadline, 2015 Star Wars Force Awakens led, Christmas Friday, Rentrak; projections not results, studio estimates Sunday Dec 27 settle comparison; Doomsday second weekend, record opening, record $47.2m Monday, record $43.5m Tuesday, domestic $456.1m through Tuesday Deadline, worldwide about $1.17bn Thursday morning; Deadline second weekend $110m-$140m or more, Variety tracking $116m-$127m; low end clear No 1, short best second weekend ever roughly $149m Force Awakens; Dune Part Three projected $40m or more second weekend; Sony Jumanji Open World opens Christmas Day 3,292 theaters, previews 2pm Dec 24, tracking $45m-$55m domestic, about $50m overseas Deadline; Werwulf $17m or more 2,636 theaters, Angry Birds Movie 3 about $20m, Mr Irrelevant about $10m 2,500 locations, The Debut expanding 1,227 theaters Deadline preview; Christmas Friday helps, ticket sales slow Christmas Eve Deadline; first hard numbers Friday grosses, record decided projected range Doomsday Jumanji Saturday Sunday; above $296.7m biggest Christmas weekend ever, North American box office already passed $10bn first time since 2019; below still strongest holiday frames, Marvel Monday Tuesday records first week; update studio estimates Sunday.",
+    "body": [
+      "The Christmas box office record is in genuine danger this weekend, with the United States and Canada projected to clear $297 million from Friday, December 25 through Sunday, December 27, passing the $296.7 million mark set in 2015.",
+      "That 2015 record was set when Star Wars: The Force Awakens led the market and Christmas also fell on a Friday, according to Deadline, citing Rentrak figures. The new projections come from distribution sources reported by Deadline, and they are exactly that — projections, not results. Studio estimates for the weekend land on Sunday, December 27, which is when the comparison with 2015 will be settled. Christmas Day falling on a Friday helps the frame, Deadline noted, because ticket sales traditionally slow on Christmas Eve, effectively giving the weekend an extra full day of holiday moviegoing.",
+      "Avengers: Doomsday leads the frame in its second weekend, arriving at Christmas with a record $365.3 million opening, a record $47.2 million Monday and a record $43.5 million Tuesday, for a domestic total of $456.1 million through Tuesday and a worldwide total of about $1.17 billion as of Thursday morning. Deadline's sources put its second weekend at $110 million to $140 million or more, while Variety's tracking is narrower at $116 million to $127 million. Even the low end makes it the clear number one film of the holiday weekend, though still short of the best second weekend ever, the roughly $149 million posted by The Force Awakens.",
+      "The record attempt does not rest on one film. Dune: Part Three is projected at $40 million or more in its second weekend, and Sony's Jumanji: Open World, opening Christmas Day in 3,292 theaters after preview screenings from 2 p.m. on December 24, is tracking at $45 million to $55 million domestically with about $50 million more overseas. Four other wide openings fill out the frame: Werwulf at $17 million or more in 2,636 theaters, The Angry Birds Movie 3 at about $20 million, Mr. Irrelevant at about $10 million in 2,500 locations, and The Debut expanding to 1,227 theaters. The first hard numbers arrive with Friday's grosses. A finish above $296.7 million would give the industry its biggest Christmas weekend ever, capping a year in which the North American box office has already passed $10 billion for the first time since 2019; a finish below it would still leave one of the strongest holiday frames on record."
+    ]
+  },
+  {
     "dateFull": "Thursday, December 24, 2026",
     "dateLine": "December 24, 2026",
     "dateShort": "Dec 24, 2026",
