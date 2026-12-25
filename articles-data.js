@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "December 25, 2026",
     "dateShort": "Dec 25, 2026",
     "category": "World",
+    "mainKeyword": "Kinshasa floods",
+    "headline": "Kinshasa floods kill 115 in Congo capital, 12 still missing",
+    "dek": "The Kinshasa floods killed 115 people this week, including 81 on Wednesday and Thursday alone, with 12 missing and over 5,600 households affected in the capital.",
+    "slug": "kinshasa-floods-kill-115-congo-capital-missing",
+    "img": "assets/hero-kinshasa-floods-115-killed-congo.webp",
+    "imgAlt": "Residents wading through a flooded street past modest homes in Kinshasa under grey skies",
+    "caption": "Photo: FindsMart Daily original — created for this story. Torrential rain turned Kinshasa streets into rivers this week.",
+    "keywords": [
+      "Kinshasa floods kill 115",
+      "Congo capital flooding December 2026",
+      "Kinshasa 5600 households flood",
+      "DR Congo health ministry flood report"
+    ],
+    "tags": [
+      "Kinshasa",
+      "Congo",
+      "Floods",
+      "WorldNews"
+    ],
+    "take": [
+      "A health ministry report seen by Reuters put the toll at 115 dead, with 81 of the deaths on Wednesday and Thursday alone and 12 people still missing.",
+      "More than 5,600 households were affected, at least 10 health facilities damaged, and wells and latrines hit across the city of over 15 million."
+    ],
+    "sourceName": "Reuters — Floods kill 115 in Congo's capital this week, health ministry report shows, December 24, 2026",
+    "sourceUrl": "https://www.reuters.com/world/africa/floods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24/",
+    "sourceNote": "Reuters Dec 24 2026, crawled 17:38 UTC: torrential rain flooding killed 115 in Congo capital this week incl 81 Wed+Thu, health ministry report seen by Reuters; 12 missing, >5,600 households affected, at least 10 health facilities damaged, sanitation wells/latrines hit; Kinshasa once fishing village banks Congo river, one of Africa largest megacities >15m, poorly regulated rapid urbanization vulnerable flash floods intense rain; at least 120 killed similar Dec 2022, around 30 killed flooding April last year, officials blamed illegal housing some deaths; deaths began Monday, 34 Mon+Tue.",
+    "body": [
+      "The Kinshasa floods have killed 115 people in Congo's capital this week, including 81 on Wednesday and Thursday alone, according to a health ministry report seen by Reuters, as torrential rain overwhelmed a megacity of more than 15 million people.",
+      "Twelve more people were still missing after the flooding, which affected more than 5,600 households, damaged at least 10 health facilities and hit sanitation infrastructure including wells and latrines, the report said. The deaths began on Monday, with 34 reported on Monday and Tuesday, before the toll climbed sharply in the middle of the week. For families in low-lying neighbourhoods, the damage to wells and latrines raises a second danger after the water itself: contaminated drinking water in a city where many households depend on shared sanitation.",
+      "Kinshasa's growth explains much of its exposure. Once a fishing village on the banks of the Congo river, it has become one of Africa's largest megacities, and poorly regulated rapid urbanization has made it increasingly vulnerable to flash floods after intense rains, Reuters reported. Homes built in flood paths and drainage channels leave residents with little protection when a storm parks over the capital, and each rainy season now carries the same grim arithmetic.",
+      "This week's disaster is not the city's first. At least 120 people were killed during a similar incident in December 2022, and around 30 people died during flooding in the city in April last year, when officials blamed illegal housing for some of the deaths. With 12 people still unaccounted for and thousands of households affected, the immediate task is rescue and clean water; the harder question, asked after every Kinshasa flood, is whether drainage, housing enforcement and early warning can be fixed before the next torrential downpour arrives."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "USA",
+    "mainKeyword": "Trump Cuba military",
+    "headline": "Trump Cuba military action decision due in next couple of weeks",
+    "dek": "The Trump Cuba military decision will come in the next couple of weeks, the president told NBC, insisting Havana cannot hold weapons that threaten the United States.",
+    "slug": "trump-cuba-military-action-decision-weeks",
+    "img": "assets/hero-trump-cuba-military-decision-havana.webp",
+    "imgAlt": "Havana seafront with classic cars and the Cuban flag at dusk, a naval vessel far offshore",
+    "caption": "Photo: FindsMart Daily original — created for this story. Havana's Malecon at dusk as Washington weighs its next move on Cuba.",
+    "keywords": [
+      "Trump Cuba military action decision",
+      "Trump NBC Cuba next couple weeks",
+      "Diaz-Canel combat readiness Cuba",
+      "US pressure Cuba Rubio talks"
+    ],
+    "tags": [
+      "Trump",
+      "Cuba",
+      "USA",
+      "MarcoRubio"
+    ],
+    "take": [
+      "Trump told NBC on Christmas Eve he would decide in the 'next couple of weeks' whether military operations against Cuba are necessary, suggesting no intervention before year-end.",
+      "Cuban President Miguel Diaz-Canel posted photos in military fatigues after a security briefing, saying the island has reached high levels of combat readiness."
+    ],
+    "sourceName": "Channel News Asia (AFP) — Trump says weighing whether Cuba military action necessary: NBC, December 25, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/world/donald-trump-weighing-cuba-military-action-necessary-nbc-6736626",
+    "sourceNote": "CNA/AFP Dec 25 2026 (published 11:03 SGT): Trump Thu Dec 24 decide next couple weeks whether launching military operations Cuba necessary, island cannot have offensive weapons threaten US; NBC Christmas Eve phone call quotes; nobody knows if action precipitate leadership change, nearly year-long pressure campaign; remarks suggested no intervention before end year, timeline media reports may considering; Cuba little early schedule; Mar-a-Lago reporters; Rubio speaking Cuba a lot, Cuban American; no weapons/military threat even small; timeframe not discuss, nothing potentially offensive; last Friday dramatic positive, broad two years term end, could sooner; Diaz-Canel warned hell on Earth if attacked; Thu presidency X photos fatigues security briefing Havana, high combat readiness step up preparedness; US stepped pressure early 2026 after ousting Maduro Venezuela ally Havana; Thu Trinidad and Tobago sever diplomatic ties, following Colombia break; Jan cut Venezuelan fuel shipments, extraordinary threat; months later sanctions most dealings Cuban state, almost all revenue; rolling blackouts shortages medicine food basics impossible; speculation similar operation, media reports White House military drawing plans; US military this week exercises near Guantanamo Bay naval base SE coast, no scale/duration; MarineTraffic two US vessels off northern coast Thu, one USS Hershel Woody Williams expeditionary sea base; UN Guterres Wed deep concern heightened rhetoric, peaceful resolution.",
+    "body": [
+      "The Trump Cuba military decision will be made in the 'next couple of weeks', US President Donald Trump told NBC News on Christmas Eve, as he weighed whether launching military operations against the island is necessary while insisting Cuba cannot hold offensive weapons that threaten the United States.",
+      "'We don't know, but over the next couple of weeks we'll figure it out,' Trump said in the phone call on Thursday, December 24. 'We don't know if they are making weapons or anything, but we'll figure it out.' He added that 'nobody knows' whether US military action would precipitate a change in Cuba's leadership, which his administration has sought through a nearly year-long pressure campaign. The remarks suggested he did not expect an intervention before the end of the year, a timeline media reports had said his administration may be considering. 'We'll see what happens. Cuba is a little bit early on the schedule,' he said, later telling reporters at his Mar-a-Lago estate in Florida that Secretary of State Marco Rubio 'has been speaking to Cuba a lot'. 'We don't want them to have weapons. We don't want them to have military, where there's any threat, even a small threat to the United States,' Trump added.",
+      "Havana answered with a show of readiness. The Cuban presidency on Thursday posted photos on X of President Miguel Diaz-Canel wearing military fatigues and receiving a security briefing in Havana. 'We have achieved high levels of combat readiness, but we must continue to step up our preparedness,' Diaz-Canel said, having earlier warned there would be 'hell on Earth' if any military attacked his island nation. The exchange followed Trump's prediction last Friday that 'something very dramatic and positive' will happen in Cuba within the next two years, when his term ends — though, he added, 'it could happen sooner'.",
+      "The pressure around Cuba keeps tightening. Washington stepped up its campaign in early 2026 after ousting Venezuelan president Nicolas Maduro, a key ally of Havana's communist government, cut off Venezuelan fuel shipments to Cuba in January, and months later slapped sanctions on most dealings with the Cuban state, starving it of almost all revenue amid rolling blackouts and shortages of medicine, food and other basics. On Thursday, Trinidad and Tobago became the latest Latin American country to sever diplomatic ties with Havana, following Colombia's recent break. This week the US military announced exercises near its naval base at Guantanamo Bay without giving their scale or duration, and tracking data showed two US military vessels off Cuba's northern coast on Thursday. UN chief Antonio Guterres on Wednesday expressed 'deep concern over heightened rhetoric' and urged a peaceful resolution — a call that now hangs on what Trump decides in the next couple of weeks."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "Tech",
+    "mainKeyword": "ISS spacewalk",
+    "headline": "ISS spacewalk stalls on stuck clamp in coolant pump repair",
+    "dek": "The ISS spacewalk on Christmas Eve removed two of four ammonia lines from a failed coolant pump, but a stuck clamp forced NASA to plan another outing to finish.",
+    "slug": "iss-spacewalk-stuck-clamp-coolant-pump-repair",
+    "img": "assets/hero-iss-spacewalk-coolant-pump-stuck.webp",
+    "imgAlt": "An astronaut in a white spacesuit repairing an external pump module on the space station above Earth",
+    "caption": "Photo: FindsMart Daily original — created for this story. The failed pump cannot be swapped until its last two fluid lines come off.",
+    "keywords": [
+      "ISS spacewalk stuck clamp",
+      "NASA coolant pump spacewalk Christmas Eve",
+      "Anil Menon Joshua Kutryk spacewalk",
+      "space station ammonia pump replacement"
+    ],
+    "tags": [
+      "NASA",
+      "ISS",
+      "Spacewalk",
+      "Space"
+    ],
+    "take": [
+      "Anil Menon and Joshua Kutryk spent 6 hours 20 minutes outside, removing two of four ammonia quick-disconnect lines and three of five electrical connectors.",
+      "A stuck spool positioning device — a clamp that must come off first — stopped work on the third line, so NASA is planning one or more additional spacewalks."
+    ],
+    "sourceName": "NASA — Astronauts Complete First Spacewalk for Thermal Repairs, December 24, 2026",
+    "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+    "sourceNote": "NASA ISS blog Dec 24 2026 1:52PM: Menon + CSA Kutryk concluded spacewalk 1:42pm EST; 6h20m, removed 2 of 4 quick disconnect fluid lines failed pump module, ammonia cool station systems; difficulty stuck spool positioning device clamp needed removed prior uninstalling quick disconnect, did not attempt fourth; ground moved other tasks, engineers use info incl photos develop new plans removing finicky disconnect next spacewalk; last two required removed allow failed unit replaced spare; disconnected 3 of 5 electrical connectors, loosened bolts failed+spare modules, moved adjustable grapple bar move both modules; planning one or more additional spacewalks, dates re-evaluated; sixth Menon, third Kutryk, 287th spacewalk assembly maintenance upgrades. CNA context same day: pump one of two external cooling loops, malfunctioned Monday, non-essential systems shut ease remaining loop, seven crew safe.",
+    "body": [
+      "The ISS spacewalk meant to start replacing a failed coolant pump ran into a stubborn piece of hardware on Christmas Eve, when a stuck clamp stopped two astronauts from disconnecting the last ammonia lines on the broken module.",
+      "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk spent 6 hours and 20 minutes outside the International Space Station on Thursday, December 24, concluding the outing at 1:42 p.m. EST, NASA said. They successfully removed two of the failed pump module's four quick-disconnect fluid lines, which carry ammonia used to help cool station systems. But the crew ran into difficulty with a stuck spool positioning device — a clamp that must be removed before a quick disconnect can be uninstalled — and did not attempt the fourth line at all. Ground teams moved the pair to other tasks while engineers use information from the spacewalkers, including photos of the device, to develop a new plan for freeing it on the next spacewalk.",
+      "The outing still moved the repair forward. Before coming back inside, Menon and Kutryk disconnected three of the five electrical connectors on the failed pump module, loosened bolts on both the failed unit and its spare, and repositioned an adjustable grapple bar that will be used to move both modules between locations on the station. The last two quick disconnects, however, must come off before the failed unit can be replaced by the spare, so the swap itself now waits on a clamp that refused to budge. NASA said it is planning one or more additional spacewalks to complete the replacement, with the dates being re-evaluated.",
+      "The failed pump serves one of the station's two external cooling loops, which regulate temperatures for the crew, equipment and science aboard the orbiting laboratory; it malfunctioned on Monday, forcing controllers to shut down some non-essential systems to ease pressure on the remaining loop, while all seven astronauts aboard stayed safe. Thursday's outing was the sixth spacewalk for Menon, the third for Kutryk, and the 287th conducted in support of station assembly, maintenance and upgrades. It is a reminder that on a 27-year-old station, even a Christmas Eve repair can hinge on one small clamp — and that the next crew to go outside will carry a plan written from photographs of the part that would not move."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "Sports",
+    "mainKeyword": "Illawarra Hawks Christmas",
+    "headline": "Illawarra Hawks Christmas thriller: 98-97 win stuns Sydney Kings",
+    "dek": "The Illawarra Hawks Christmas thriller ended 98-97 over the Sydney Kings, as Kendric Davis missed a last-second shot and Makur Maker's 28 points sealed a fourth straight win.",
+    "slug": "illawarra-hawks-christmas-thriller-98-97-sydney-kings",
+    "img": "assets/hero-illawarra-hawks-christmas-nbl.webp",
+    "imgAlt": "A basketball player in red shooting over two purple-jersey defenders in a packed Christmas night arena",
+    "caption": "Photo: FindsMart Daily original — created for this story. Illawarra stormed home 36-24 in the final quarter at Sydney's Afterpay Arena.",
+    "keywords": [
+      "Illawarra Hawks Christmas 98-97 Sydney",
+      "Makur Maker 28 points Hawks Kings",
+      "Kendric Davis last second miss NBL",
+      "NBL Christmas Day thriller Illawarra"
+    ],
+    "tags": [
+      "IllawarraHawks",
+      "SydneyKings",
+      "NBL",
+      "Basketball"
+    ],
+    "take": [
+      "Makur Maker scored 28 points and Tyler Harvey 21 as Illawarra came from 13 points down, winning the final quarter 36-24 for a fourth straight victory.",
+      "Kendric Davis finished with 30 points and 14 assists for Sydney but slipped and missed an off-balance shot at the buzzer that would have won it."
+    ],
+    "sourceName": "AAP — Illawarra stun Sydney in NBL Christmas Day thriller, December 25, 2026",
+    "sourceUrl": "https://www.aapnews.com.au/news/illawarra-upset-sydney-in-nbl-christmas-day-thriller",
+    "sourceNote": "AAP Dec 25 2026: Kendric Davis missed under-pressure last-second shot, Illawarra 98-97 NBL win Sydney Christmas Day, fourth straight; Kings trailed 98-92 inside final 30s Afterpay Arena Fri night, Davis deuce, Tyler Robertson three, Hawks backcourt turnover, possession 5.8s; Davis 30pts 14ast slipped recovered missed tough off-balance mid-range over Maker+Kelon Martin time expired; Maker 28 starred, Tyler Harvey 21 piloted fourth-quarter comeback 13 down; coach Justin Tatum believed, stormed home 36-24 final term, trust chip away stops; Xavier Cooks 20 Sydney, four-game winning streak ended; Maker early Illawarra up 22-10, Davis rally, 24-23 quarter, Torrey Craig dunk start second capped 12-0 run lead; Harvey long triple 54-52 halftime Hawks; Davis 17pts 9ast 3stl intermission, Maker 17pts 7 boards; Sydney third dominated 21-8, Illawarra 4-of-18, Davis pull-up triple fourth 73-60, Will Hickey reverse lay-up bell 73-62; fourth Maker Harvey Raul Neto Martin threes, Neto steal lay-up front 81-80 five minutes; Davis Maker exchanged triples lead changes, Harvey late long-range; Goorjian disappointing defensive breakdowns fourth, closing games issue.",
+    "body": [
+      "The Illawarra Hawks Christmas thriller delivered a finish worthy of the occasion on Friday night, as Kendric Davis missed an under-pressure, last-second shot and Illawarra escaped Sydney with a pulsating 98-97 NBL win, their fourth straight victory.",
+      "The Kings looked gone when they trailed 98-92 inside the final 30 seconds at Sydney's Afterpay Arena, before a Davis two-pointer, a Tyler Robertson three-pointer and a Hawks backcourt turnover gave the home side possession with 5.8 seconds remaining. The ball, predictably, ended in the hands of Davis, who finished with 30 points and 14 assists. He slipped, recovered, then missed a tough, off-balance mid-range shot over Makur Maker and Kelon Martin as time expired — and Sydney's four-game winning streak expired with it, despite Xavier Cooks adding 20 points.",
+      "That Illawarra were in front at all owed everything to their final quarter. Maker starred with 28 points and Tyler Harvey added 21, piloting a comeback from 13 points down as the Hawks stormed home 36-24 in the last term. 'We just believed,' coach Justin Tatum said. 'It was just a trust factor ... trying to find a way to chip away and get stops.' Maker, Harvey, Raul Neto and Martin all nailed three-pointers in the surge, before Neto's steal and lay-up suddenly put Illawarra in front 81-80 with five minutes to play. Davis and Maker, the two best players on the court, then exchanged more triples as the lead changed hands, until Harvey's late long-range salvo set up the frantic finish.",
+      "Earlier, the game had swung like a pendulum. Maker dominated early to put Illawarra up 22-10, Davis led a Kings rally to 24-23 at quarter-time, and Torrey Craig's dunk to start the second term capped a 12-0 Sydney run before Harvey's long triple gave the Hawks a 54-52 halftime lead. Sydney then strangled the third quarter 21-8, holding Illawarra to 4-of-18 shooting, and Davis's fourth triple stretched the margin to 73-60. 'Disappointing,' Sydney coach Brian Goorjian said. 'Defensive breakdowns in the fourth quarter, which hadn't been there the whole game. Closing out games has become an issue.' For Illawarra, a one-point Christmas win on the road, sealed by a missed buzzer shot, is the kind of gift no wrapping could improve."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Rosalia Lux Tour",
+    "headline": "Rosalia Lux Tour concert film lands on Prime Video for Christmas",
+    "dek": "The Rosalia Lux Tour concert film is streaming now on Prime Video and Amazon Music, a 96-minute Miami show arriving worldwide at midnight ET on Christmas Day.",
+    "slug": "rosalia-lux-tour-concert-film-prime-video-christmas",
+    "img": "assets/hero-rosalia-lux-tour-concert-film.webp",
+    "imgAlt": "A singer in an elegant gown on a red and gold lit arena stage seen from the crowd",
+    "caption": "Photo: FindsMart Daily original — created for this story. The film captures the sold-out Miami stop of the Lux Tour.",
+    "keywords": [
+      "Rosalia Lux Tour concert film Prime Video",
+      "Rosalia Live from Miami Amazon Music",
+      "Lux Tour film runtime 96 minutes",
+      "Rosalia Lux album Latin Grammy"
+    ],
+    "tags": [
+      "Rosalia",
+      "PrimeVideo",
+      "ConcertFilm",
+      "Music"
+    ],
+    "take": [
+      "'Amazon Music presents: ROSALIA, The LUX Tour - Live from Miami' arrived at 9 p.m. PT on December 24, midnight ET on Christmas Day, on Prime Video, Amazon Music and Twitch.",
+      "Co-directed by Rosalia and Pili Vila Tobella, the 96-minute film captures her sold-out September 16 show at Miami's Kaseya Center."
+    ],
+    "sourceName": "Just Jared — Rosalia's 'Lux Tour' Concert Film: How to Watch on Prime Video, December 24, 2026",
+    "sourceUrl": "https://www.justjared.com/2026/12/24/rosalia-lux-tour-concert-film-how-to-watch-streaming-release-time/",
+    "sourceNote": "Just Jared Dec 24 2026 (published Dec 25 01:48 UTC): Rosalia 34 Spanish superstar Lux Tour streaming concert film; filmed sold-out Kaseya Center Sep 16 Miami, biggest headlining tour; official title Amazon Music presents ROSALIA The LUX Tour Live from Miami, worldwide on demand 9pm PT Thu Dec 24 / midnight ET Christmas Day Dec 25 per Amazon; Prime Video + Amazon Music, simultaneous Twitch stream; US also Prime Video immediately after Christmas Eve Thursday Night Football; co-directed Rosalia + Pili Vila Tobella, runtime 1h36; 57 arena shows 17 countries support 2025 album Lux, singing 14 languages; album third Album of Year Latin Grammys November, first female artist feat; nine nominations 2027 Grammy Awards.",
+    "body": [
+      "The Rosalia Lux Tour concert film arrived as a Christmas gift for fans, landing worldwide on Prime Video and Amazon Music at 9 p.m. PT on Thursday, December 24 — midnight ET on Christmas Day — with a simultaneous stream on Twitch.",
+      "Officially titled 'Amazon Music presents: ROSALIA, The LUX Tour – Live from Miami', the film was shot during the 34-year-old Spanish superstar's sold-out concert at the Kaseya Center on September 16 in Miami, Florida, part of her biggest headlining tour to date. Viewers in the United States could also catch it on Prime Video immediately following the Christmas Eve edition of Thursday Night Football, a slot that put the performance in front of a holiday audience far beyond her usual crowd. Co-directed by Rosalia herself with Pili Vila Tobella, the concert film runs one hour and 36 minutes.",
+      "The release caps an extraordinary run for the album behind the tour. Rosalia played 57 arena shows across 17 countries in support of her 2025 album Lux, on which she sings in 14 different languages — an ambition that could have narrowed her audience and instead expanded it. In November the album earned her a third Album of the Year award at the Latin Grammys, making her the first female artist ever to achieve the feat, and she heads into the new year with nine nominations at the 2027 Grammy Awards.",
+      "For fans who missed the arena run, the Miami film is now the front-row seat: one sold-out night, preserved at the peak of the Lux era, available on demand through the holidays. And for everyone else, it is a useful measure of how far a Spanish-language artist singing in 14 tongues can travel — from a Miami arena in September to living rooms worldwide on Christmas morning, with Grammy night still to come."
+    ]
+  },
+  {
+    "dateFull": "Friday, December 25, 2026",
+    "dateLine": "December 25, 2026",
+    "dateShort": "Dec 25, 2026",
+    "category": "World",
     "mainKeyword": "Ukraine Christmas ceasefire",
     "headline": "Ukraine Christmas ceasefire largely holds as extension push stalls",
     "dek": "The Ukraine Christmas ceasefire largely held into Friday with no major strikes, but Kyiv and Moscow traded violation claims and an extension to January 7 stalled.",
