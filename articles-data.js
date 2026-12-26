@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "December 26, 2026",
     "dateShort": "Dec 26, 2026",
     "category": "World",
+    "mainKeyword": "Sheikh Hasina return",
+    "headline": "Sheikh Hasina return protests: 15,000 rally in Faridpur ahead of Monday border attempt",
+    "dek": "The Sheikh Hasina return plan brought about 15,000 supporters onto the streets in Faridpur on Saturday, with highways blocked ahead of Monday.",
+    "slug": "sheikh-hasina-return-protests-15000-faridpur-monday",
+    "img": "assets/hero-sheikh-hasina-return-protests-highway.webp",
+    "imgAlt": "Crowd of protesters on a Bangladesh highway at dusk with burning tyres and fallen trees blocking the road",
+    "caption": "Photo: FindsMart Daily original — created for this story. Supporters blocked highways with sandbags and fallen trees, cutting off parts of the southwest and south-centre from Dhaka.",
+    "keywords": [
+      "Sheikh Hasina return Monday Benapole",
+      "15000 supporters Faridpur protest",
+      "Awami League 48 hour lockdown",
+      "Bangladesh Hasina exile death sentence"
+    ],
+    "tags": [
+      "Bangladesh",
+      "SheikhHasina",
+      "AwamiLeague",
+      "WorldNews"
+    ],
+    "take": [
+      "Police said about 15,000 Hasina supporters gathered in Faridpur on Saturday, throwing Molotov cocktails, setting tyres on fire and vandalising toll booths.",
+      "The Awami League says Hasina, 79, will try to enter through a land border on Monday, ending more than two years in exile despite a death sentence."
+    ],
+    "sourceName": "Al Jazeera — Thousands protest in Bangladesh as ousted PM Hasina plans Monday return, December 26, 2026",
+    "sourceUrl": "https://www.aljazeera.com/amp/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+    "sourceNote": "Al Jazeera Dec 26: thousands demonstrating ahead of promised Monday return from exile India; police about 15,000 Faridpur stronghold banned Awami League Saturday, Molotov cocktails, tyres fire, vandalised toll booths establishments; party late Friday Hasina 79 attempt return land border Monday, possibly end 2+ years exile despite death sentence; 48-hour lockdown Sat-Sun rallies torchlight marches processions; Tanvir Chowdhury Dhaka highways blocked sandbags fallen trees cutting southwest south-central from capital; hundreds armed guards Petrapole-Benapole busiest crossing, planned entry; BNP + National Citizen Party gathered counter; many sceptical angry, Jessore resident quote, checkpoints special forces; deposed Aug 2024 student-led uprising, undisclosed India; last year court death by hanging crimes against humanity in absentia crackdown, denied; Bangladesh only via extradition face charges, New Delhi earlier week citizen return between them and government; tension since newly elected government earlier this year; clashes rival factions killed at least 26 since November police rights groups, thousands Awami League arrested.",
+    "body": [
+      "The Sheikh Hasina return plan brought thousands of supporters onto Bangladesh’s streets on Saturday, two days before the ousted prime minister says she will attempt to cross back from exile in India on Monday.",
+      "Police said about 15,000 people gathered in Faridpur district, a stronghold of Hasina’s banned Awami League party, where supporters threw Molotov cocktails, set tyres on fire and vandalised toll booths and other establishments, Al Jazeera reported. The party said late on Friday that Hasina, 79, will attempt to return through a land border on Monday, possibly ending more than two years in exile despite facing a death sentence in the country. It called a 48-hour “lockdown” across Bangladesh on Saturday and Sunday, including rallies, torchlight marches and processions to welcome her back. Al Jazeera’s Tanvir Chowdhury, reporting from Dhaka, said supporters had blocked highways with sandbags and fallen trees, cutting off southwestern and south-central parts of the country from the capital.",
+      "The border itself is already the focal point. Hundreds of armed guards are patrolling the Petrapole-Benapole crossing, the busiest between Bangladesh and India, from where Hasina said she plans to enter, while large numbers of Bangladesh Nationalist Party supporters and the student-backed National Citizen Party gathered there to counter any pro-Hasina protesters. Police have erected checkpoints and deployed special forces near the crossing in Jessore, where residents told Al Jazeera they remain sceptical she will return and angry at the prospect. Hasina was deposed in August 2024 after a mass student-led uprising and has lived at an undisclosed location in India since; last year a Bangladeshi court sentenced her to death by hanging in absentia for crimes against humanity over her government’s deadly crackdown on protesters, a charge she denied.",
+      "Dhaka says she can only return via extradition from India to face legal charges, while New Delhi said earlier this week that a citizen’s return is a matter between them and their government, leaving Monday’s crossing legally and politically contested before it begins. The stakes on the street are already clear: clashes between rival political factions have killed at least 26 people since November, according to police and rights groups, with thousands of Awami League supporters arrested, so whether Hasina crosses or not, the weekend lockdown will test how much control either side has over the roads to Benapole."
+    ]
+  },
+  {
+    "dateFull": "Saturday, December 26, 2026",
+    "dateLine": "December 26, 2026",
+    "dateShort": "Dec 26, 2026",
+    "category": "USA",
+    "mainKeyword": "US winter storm",
+    "headline": "US winter storm cancels 440 Christmas flights, leaves 81,000 without power",
+    "dek": "The US winter storm cancelled more than 440 flights and delayed 3,400 on Christmas Day, with over 81,000 customers still without power by nightfall.",
+    "slug": "us-winter-storm-christmas-flights-power-outages",
+    "img": "assets/hero-us-winter-storm-airport-snow.webp",
+    "imgAlt": "Snow-covered passenger jets and snowplows at a US airport during a winter storm, travellers watching from the terminal",
+    "caption": "Photo: FindsMart Daily original — created for this story. More than 121 million people were expected to travel around the Christmas holiday.",
+    "keywords": [
+      "US winter storm Christmas flights cancelled",
+      "440 flights cancelled 3400 delayed",
+      "Maine power outages Christmas",
+      "noreaster early next week forecast"
+    ],
+    "tags": [
+      "USA",
+      "WinterStorm",
+      "ChristmasTravel",
+      "Weather"
+    ],
+    "take": [
+      "More than 440 flights were cancelled and 3,400 delayed on Friday, after delays surpassed 7,600 the day before as the system crossed the Midwest.",
+      "Upwards of 200,000 customers had no electricity on Friday morning, and more than 81,000 were still in the dark by nightfall on Christmas."
+    ],
+    "sourceName": "Al Jazeera — Thousands of flights disrupted, power cut due to US storms: The latest, updated December 26, 2026",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest",
+    "sourceNote": "Al Jazeera updated Dec 26 06:55Z: powerful winter storms upending Christmas week travel, grounding NY flights, flooding New England, Midwest roads treacherous; tens thousands without power Christmas Day after Christmas Eve storms, 200,000+ customers businesses affected PowerOutage; 440+ cancelled 3,400 delayed Friday NBC FlightAware, day before delays 7,600+; West Coast LAX San Diego Harry Reid FAA; NY JFK LaGuardia Newark inbound halted Thu morning high winds, LaGuardia gusts 97kmh 60mph; Newark waits 3.5h+, LaGuardia lost 190 arrivals departures, Boston Logan 96, Chicago OHare most delays; Midwest third day Friday; Delta slid icy taxiway Minneapolis-St Paul, delays about hour, 196 aboard none hurt; Minnesota state police 290 vehicles off road one fatal crash 41 hours; Iowa blizzard Wed up to 36cm 14in, interstate sections closed; Michigan NWS Grand Rapids treacherous potentially life-threatening; New England locally catastrophic river flooding Weather Prediction Center; Maine 118,000+ dark Friday morning, 57,000+ without Friday night; Connecticut 7,800+ without Friday night, Yantic River Norwich Bozrah Franklin ordered leave, shelter, dam failure caution; Florida Panhandle flooded, 30cm 1ft some places, 13-25cm broad swath; El Nino may intensify; two deaths Minnesota Texas, southeast Texas tornado Tuesday killed at least one damaged 100+ homes; 200,000+ no electricity Friday morning, 81,000+ dark nightfall, Connecticut hardest Northeast 45,000+; 121m+ journeys, about 8m air; Duffy record nearly 50,000 flights Wednesday, 305,000+ Mon-Sun; Delta United American waivers; East Coast improved Christmas Day, temps plunge 17C 30F+, icy; Buffalo up to 61cm 2ft snow warnings until Saturday morning; new low southeast coast Sunday strengthen north through Tuesday, Gray Maine noreaster likely early next week, flood threat revive, complicate journeys home.",
+    "body": [
+      "The US winter storm turned Christmas week travel into a nationwide backlog, cancelling more than 440 flights and delaying 3,400 on Friday while tens of thousands of homes and businesses stayed without power.",
+      "The figures, reported by NBC News from FlightAware, followed a worse Christmas Eve, when delays surpassed 7,600 as the same weather system crossed the Midwest, Al Jazeera reported in an update on Saturday. New York’s three main airports took the heaviest early blow, with inbound traffic at JFK, LaGuardia and Newark halted on Thursday morning because of high winds and gusts at LaGuardia reaching 97km/h; by early evening Newark-bound passengers faced average waits of more than three and a half hours, LaGuardia lost 190 arrivals and departures, Boston Logan lost 96, and Chicago O’Hare recorded more delays than any other airport. West Coast airports including Los Angeles, San Diego and Harry Reid in Nevada were also disrupted, according to the Federal Aviation Administration, and Delta, United and American were among airlines offering waivers.",
+      "On the ground the storm was three hazards at once. In Minnesota a Delta plane slid off an icy taxiway at Minneapolis-St Paul, holding up flights to the hub by about an hour with 196 people aboard and no one reported hurt, while state police counted 290 vehicles off the road and one fatal crash over 41 hours; Iowa saw blizzard conditions with up to 36cm of snow and long interstate sections closed, and Michigan forecasters warned travel could be treacherous and potentially life-threatening. In New England the federal Weather Prediction Center warned of locally catastrophic river flooding: Maine had more than 118,000 customers in the dark on Friday morning and more than 57,000 still without power by Friday night, residents along Connecticut’s Yantic River were ordered to leave, and even the Florida Panhandle flooded, with at least 30cm of rain estimated in some places. Two deaths were attributed to the storm, one in Minnesota and one in Texas, where a tornado damaged more than 100 homes.",
+      "The scale of the disruption reflects the scale of the travel week: more than 121 million people were expected to make journeys around Christmas, about eight million by air, with a record of nearly 50,000 flights scheduled for Wednesday alone and more than 305,000 planned from Monday to Sunday. Conditions improved for much of the East Coast on Christmas Day, but temperatures were forecast to plunge by 17 degrees Celsius or more in some areas, turning wet surfaces icy, and Buffalo was expecting as much as 61cm of snow with warnings in force until Saturday morning. Forecasters also expect a new low-pressure system off the southeast coast on Sunday, strengthening as it moves north through Tuesday, so the journeys home may be hit by a second storm before the first one’s outages are fully cleared."
+    ]
+  },
+  {
+    "dateFull": "Saturday, December 26, 2026",
+    "dateLine": "December 26, 2026",
+    "dateShort": "Dec 26, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Avengers Doomsday box office",
+    "headline": "Avengers Doomsday box office crosses $1.25 billion in just 10 days",
+    "dek": "The Avengers Doomsday box office reached $1.25 billion to $1.28 billion worldwide in ten days, with $758 million overseas and a record run in India.",
+    "slug": "avengers-doomsday-box-office-125-billion-10-days",
+    "img": "assets/hero-avengers-doomsday-box-office-cinema.webp",
+    "imgAlt": "Packed cinema audience watching a superhero battle on a huge screen with popcorn in red seats",
+    "caption": "Photo: FindsMart Daily original — created for this story. The film hit $1 billion in six days, tying the second-fastest run to that mark.",
+    "keywords": [
+      "Avengers Doomsday box office 1.25 billion",
+      "Doomsday 758 million overseas China 119 million",
+      "Avengers Doomsday India 540 crore gross",
+      "third highest grossing film 2026"
+    ],
+    "tags": [
+      "AvengersDoomsday",
+      "BoxOffice",
+      "Marvel",
+      "Movies"
+    ],
+    "take": [
+      "Doomsday collected between $1.25 billion and $1.28 billion worldwide in ten days, roughly $495 million to $520 million of it in North America.",
+      "In India it crossed Rs 540 crore gross and Rs 453 crore net, only the second Hollywood film ever past Rs 500 crore gross in the country."
+    ],
+    "sourceName": "The Week — Avengers: Doomsday international box office collection crosses $750M in just 10 days, December 26, 2026",
+    "sourceUrl": "https://www.theweek.in/news/entertainment/2026/12/26/avengers-doomsday-global-box-office-collection.amp.html",
+    "sourceNote": "The Week Dec 26 16:17 IST: collected 1.25-1.28bn worldwide ten days; roughly 495-520m North America, 758m overseas incl over 119m China; 1bn in six days tied Spider-Man Brand New Day second-fastest; already third-highest-grossing film 2026 worldwide; India crossed 540cr gross 453cr net ten days, only second Hollywood film cross 500cr gross country; English over 254cr net, Hindi nearly 155cr, Tamil 26cr, Telugu 18cr; beaten lifetime Indian Avengers Age of Ultron Infinity War, trailing only Endgame; record 365.32m North American opening weekend narrowly beating Endgame; ten days crossed entire lifetime North America Age of Ultron 459m; globally needs about 130m more beat 1.41bn Ultron lifetime, trails Avengers 1.52bn Infinity War 2.05bn Endgame 2.94bn; ensemble Downey Jr Doctor Doom, Evans, Hemsworth, Mackie, Pugh, Pascal, Kirby, Rudd, Stan, Hiddleston, Stewart, McKellen.",
+    "body": [
+      "The Avengers Doomsday box office has crossed $1.25 billion worldwide in just ten days, putting Marvel’s latest blockbuster among the fastest-grossing films ever released.",
+      "The film has collected between $1.25 billion and $1.28 billion globally, earning roughly $495 million to $520 million in North America and $758 million overseas, including over $119 million in China, The Week reported on Saturday. With $1 billion in just six days, it tied Spider-Man: Brand New Day for being the second-fastest movie to reach that mark, and it is already the third-highest-grossing film of 2026 worldwide. The pace builds on a record $365.32 million North American opening weekend, narrowly beating Endgame, and in ten days Doomsday has already crossed the entire lifetime North American earnings of Avengers: Age of Ultron, which made $459 million.",
+      "India is where the run looks historic rather than merely huge. The film has crossed Rs 540 crore in gross collections and Rs 453 crore net in ten days, making it only the second Hollywood film ever to cross the Rs 500 crore gross mark in the country. The English version leads with over Rs 254 crore net, followed by Hindi at nearly Rs 155 crore, Tamil at Rs 26 crore and Telugu at Rs 18 crore, and it has already beaten the lifetime Indian earnings of The Avengers, Age of Ultron and Infinity War, trailing only Avengers: Endgame. A four-language split that deep is why the overseas total, not North America, is carrying the global number.",
+      "The remaining targets are all inside the franchise. Globally, Doomsday needs about $130 million more to beat the $1.41 billion lifetime total of Age of Ultron, though it still trails The Avengers at $1.52 billion, Infinity War at $2.05 billion and Endgame at $2.94 billion. With an ensemble led by Robert Downey Jr. as Doctor Doom alongside Chris Evans, Chris Hemsworth, Anthony Mackie, Florence Pugh and Pedro Pascal, the question for the second week is no longer whether the film is a hit, but how many of its own predecessors it can pass before the holiday audience thins out."
+    ]
+  },
+  {
+    "dateFull": "Saturday, December 26, 2026",
+    "dateLine": "December 26, 2026",
+    "dateShort": "Dec 26, 2026",
+    "category": "Tech",
+    "mainKeyword": "New York data center law",
+    "headline": "New York data center law forces Big Tech to pay, 70% renewable by 2040",
+    "dek": "The New York data center law requires sites of 20MW or more to use 70% renewable energy by 2040 and ends their state sales tax breaks.",
+    "slug": "new-york-data-center-law-70-percent-renewable-2040",
+    "img": "assets/hero-new-york-data-center-law-renewable.webp",
+    "imgAlt": "Large data center building at dusk with cooling units, solar panels, wind turbines and power lines in New York countryside",
+    "caption": "Photo: FindsMart Daily original — created for this story. Hyperscale sites must contribute at least $1 million per megawatt to a community investment fund.",
+    "keywords": [
+      "New York data center law Hochul",
+      "70 percent renewable 2040 20MW",
+      "hyperscale moratorium through 2027",
+      "1 million per megawatt community fund"
+    ],
+    "tags": [
+      "NewYork",
+      "DataCenters",
+      "BigTech",
+      "Energy"
+    ],
+    "take": [
+      "Data centers of 20MW or more must procure at least 70% of their energy from renewable sources by 2040 and lose state sales tax breaks.",
+      "Sites of 36MW and over need two public hearings per host community, a binding benefits agreement and $1 million per megawatt for local investment."
+    ],
+    "sourceName": "Office of Governor Kathy Hochul — Governor Hochul Signs Nation’s Strongest Data Center Protections into Law, December 2026",
+    "sourceUrl": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+    "sourceNote": "Governor NY official: Hochul signed legislation nations strongest protections unchecked hyperscale data centers, agreement governor legislature, bear costs energy demands, protect natural resources, host communities voice, builds first-in-nation statewide moratorium July; quote New Yorkers not footing bill, Big Tech pay own electric bills invest communities give say; 20MW+ procure at least 70% renewable by 2040; NYSERDA with DPS efficiency standards design operation; service classification, notify affected communities interconnection request; Energize NY provide own power or pay premium grid; ends state sales tax breaks 20MW+, guardrails recapture local exemptions IDA; local incentives new construction project labor agreements good-paying jobs; 20MW+ no discounted hydropower financial incentives NYPA; efficiency renewable environmental; avoids limiting hospitals schools critical; 36MW+ notice, at least two public hearings each host community, legally binding agreement benefits before DEC permits; invest projects benefit grid residential efficiency community infrastructure; at least 1m per MW community investment fund infrastructure green energy offset impact; moratorium extend additional six months after GEIS completion; July 2026 DPS GEIS, moratorium DEC no discretionary permits not complete, assess energy demand water use quality air quality; July executive order first moratorium; Gonzalez sponsor strongest regulations, moratorium until end 2027, hyperscale definition 36MW, consumer classes, public engagement community benefits environmental report indigenous; Barrett chapter amendment negotiations late last night, codify moratorium through 2027, compromise, 2027 session expand.",
+    "body": [
+      "The New York data center law signed by Governor Kathy Hochul sets what the state calls the nation’s strongest protections against unchecked hyperscale development, and its message to Big Tech is blunt: pay your own electric bills.",
+      "The legislation requires data centers with an energy capacity of 20MW or more to procure at least 70 percent of their energy from renewable sources by 2040, directs the New York State Energy Research and Development Authority, with the Department of Public Service, to set energy efficiency standards for design and operation, and creates a separate service classification so data center costs are not spread onto other customers. Developers must notify affected communities when filing an interconnection request, and under the governor’s Energize NY initiative large sites will have to provide their own power or pay a premium to tap into the grid. The law also ends state sales tax breaks for data centers of 20MW or more, adds guardrails and recapture provisions for local tax exemptions, requires project labor agreements for new construction receiving local incentives, and removes eligibility for discounted New York Power Authority hydropower and financial incentives.",
+      "Host communities get a formal seat at the table. Data centers of 36MW and over must give notice, hold at least two public hearings in each host community and enter a legally binding agreement on the benefits they will deliver before the Department of Environmental Conservation approves any permits, with investment directed to grid improvements, residential energy efficiency and community infrastructure. To support those negotiations, hyperscale developers must contribute at least $1 million per megawatt of power usage to a community investment fund for infrastructure and green energy improvements. The law carefully avoids limiting hospitals, schools and other critical institutions from building core infrastructure.",
+      "It also extends the pause that started the fight. Hochul’s July moratorium, the first statewide halt on new hyperscale data centers in the nation, is extended by an additional six months once the state completes its General Environmental Impact Survey of energy demand, water use and quality, and air quality, a timeline sponsor Senator Kristen Gonzalez described as running until the end of 2027 with hyperscale now defined at 36MW. Assemblymember Didi Barrett called the chapter amendment a compromise after negotiations that came down to the wire, and warned it cannot be the end of the conversation, which makes New York the test case other states will watch as AI-driven building collides with local power bills."
+    ]
+  },
+  {
+    "dateFull": "Saturday, December 26, 2026",
+    "dateLine": "December 26, 2026",
+    "dateShort": "Dec 26, 2026",
+    "category": "Sports",
+    "mainKeyword": "Sydney Sixers win",
+    "headline": "Sydney Sixers win by 27 runs over Heat as Chohan leaves in ambulance",
+    "dek": "The Sydney Sixers win over Brisbane Heat by 27 runs at the SCG was overshadowed by Jafer Chohan leaving the field in an ambulance after a collision.",
+    "slug": "sydney-sixers-win-heat-27-runs-chohan-ambulance",
+    "img": "assets/hero-sydney-sixers-win-scg-boxing-day.webp",
+    "imgAlt": "Fielder in magenta kit diving at the boundary rope during a night T20 match in a packed Sydney stadium",
+    "caption": "Photo: FindsMart Daily original — created for this story. Brisbane needed 56 from the last 23 balls when play resumed after the collision.",
+    "keywords": [
+      "Sydney Sixers win 27 runs Heat",
+      "Jafer Chohan ambulance collision Shaw",
+      "Joel Davies two wickets first over",
+      "SCG Boxing Day 22312 fans"
+    ],
+    "tags": [
+      "Cricket",
+      "BigBash",
+      "SydneySixers",
+      "BrisbaneHeat"
+    ],
+    "take": [
+      "Sydney defended 169 for 7 to restrict Brisbane to 142 for 6 in front of 22,312 fans, leaving both teams with 2-2 records this season.",
+      "Joel Davies took two wickets in the first over of the chase, leaving the Heat 2-2 before Nathan McSweeney’s 43 rebuilt the innings."
+    ],
+    "sourceName": "cricket.com.au — Sickening on-field collision mars Sixers’ win over Heat, December 26, 2026",
+    "sourceUrl": "https://www.cricket.com.au/news/4628124",
+    "sourceNote": "cricket.com.au Dec 26: Chohan driven off ambulance sickening clash teammate, 27-run BBL win Brisbane; Sixers 7-169, Brisbane 6-142, 22,312 SCG Saturday night; brutal collision Chohan Shaw sprint opposite directions eyes ball catch deep late; Shaw caught ball left shoulder cannoned Chohan face; force clattered Shaw over rope six Max Bryant; blood streaming nose; assessed 5+ minutes helped feet guided ambulance; resumed Heat 56 from 23 balls bridge too far; both 2-2, both Sydney wins against Brisbane; innings promise never took off; Seifert 38 off25 Shaw 36 off28 Philippe 28 off25 starts; Dwarshuis 22no off10 death, Johnson 2-26 Sandhu 2-32 pick; chase disastrous Davies 2-25 Weibgen Robinson first over 2-2; Khawaja missing family, Wildermuth 31 off27 McSweeney 43 off37 settle; Edwards 2-30 McSweeney 194cm height release sight screen plumb lbw; next ball Labuschagne lost sight felled slow yorker lbw, challenged successfully, fell Jordan 11 later chase fizzled.",
+    "body": [
+      "The Sydney Sixers win over the Brisbane Heat by 27 runs at the SCG on Boxing Day night was overshadowed by a sickening collision that sent spinner Jafer Chohan from the field in an ambulance.",
+      "Sydney posted 7-169 and restricted Brisbane to 6-142 in front of 22,312 fans, but the biggest talking point came late in the chase when English leg-spinner Chohan and teammate Lachlan Shaw sprinted from opposite directions with their eyes on the ball, both trying to take a catch in the deep, cricket.com.au reported. Shaw actually caught the ball before his left shoulder cannoned into Chohan’s face, and the force of the impact clattered Shaw over the boundary rope, turning the play into a six for Max Bryant. Chohan took the brunt of the collision, with blood immediately streaming from his nose; he was assessed for more than five minutes before being helped to his feet and guided into an ambulance. When play resumed, the Heat needed 56 from the last 23 balls, and it proved a bridge too far.",
+      "The match itself was decided at the start of the chase. Sydney’s innings had promise but never truly took off, as Tim Seifert made 38 off 25 balls, Shaw 36 off 28 and Josh Philippe 28 off 25 without going on with the job, before Ben Dwarshuis added an unbeaten 22 off 10 at the death; Spencer Johnson, with 2-26, and Gurinder Sandhu, with 2-32, were the pick of the Heat bowlers. Brisbane then lost Hugh Weibgen and Tim Robinson to left-arm spinner Joel Davies in the first over to slump to 2-2, and with Usman Khawaja missing for family reasons it fell to Jack Wildermuth, 31 off 27, and Nathan McSweeney, 43 off 37, to settle the chase.",
+      "Jack Edwards finished the job with 2-30, claiming McSweeney lbw with a release point so high, at 194cm, that the sight screen did not quite cover it, then felling Marnus Labuschagne with a slow yorker next ball; Labuschagne successfully challenged that lbw decision but fell to Chris Jordan for 11 soon after as the chase fizzled out. The result left both teams with 2-2 records, with both of Sydney’s wins this season coming against Brisbane, but the Sixers’ celebrations were rightly subdued: until there is news on Chohan, a Boxing Day win will be remembered for the ambulance on the outfield, not the margin."
+    ]
+  },
+  {
+    "dateFull": "Saturday, December 26, 2026",
+    "dateLine": "December 26, 2026",
+    "dateShort": "Dec 26, 2026",
+    "category": "World",
     "mainKeyword": "Kyiv missile attack",
     "headline": "Kyiv missile attack wounds 11 as Russia strikes an hour after Christmas truce ends",
     "dek": "The Kyiv missile attack wounded at least 11 people overnight, about an hour after the 48-hour Christmas truce expired, and cut water across much of the capital.",
