@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "December 26, 2026",
     "dateShort": "Dec 26, 2026",
     "category": "World",
+    "mainKeyword": "Kyiv missile attack",
+    "headline": "Kyiv missile attack wounds 11 as Russia strikes an hour after Christmas truce ends",
+    "dek": "The Kyiv missile attack wounded at least 11 people overnight, about an hour after the 48-hour Christmas truce expired, and cut water across much of the capital.",
+    "slug": "kyiv-missile-attack-after-christmas-truce-ends-11-wounded",
+    "img": "assets/hero-kyiv-missile-attack-christmas-truce.webp",
+    "imgAlt": "Night skyline of Kyiv across a frozen river with fire and smoke rising over apartment blocks",
+    "caption": "Photo: FindsMart Daily original — created for this story. Explosions were heard in Kyiv on either side of midnight as the Christmas truce expired.",
+    "keywords": [
+      "Kyiv missile attack Christmas truce ends",
+      "Russia strikes Kyiv December 26 2026",
+      "Vitali Klitschko ballistic missile Kyiv water outages",
+      "Ukraine Christmas ceasefire violations 7380"
+    ],
+    "tags": [
+      "Kyiv",
+      "Ukraine",
+      "Russia",
+      "WorldNews"
+    ],
+    "take": [
+      "Russia struck Kyiv with ballistic missiles about an hour after the 48-hour Christmas truce finished, wounding at least 11 people, authorities said on Saturday.",
+      "An infrastructure facility was hit, causing water outages in large swathes of the capital, where thousands were already without heating from earlier damage."
+    ],
+    "sourceName": "The Straits Times (AFP) — Russian missiles target Kyiv after Christmas truce ends, December 26, 2026",
+    "sourceUrl": "https://www.straitstimes.com/world/europe/russian-missiles-target-kyiv-after-christmas-truce-ends",
+    "sourceNote": "Straits Times/AFP Dec 26: ballistic missiles overnight, at least two explosions either side of midnight about an hour after 48h truce finished; Klitschko Telegram capital under ballistic attack stay in shelters; military admin at least 11 wounded, infrastructure facility hit, water outages large swathes, thousands already without heating; Russian MoD confirmed, said targeted power plant alleged supplied military production; ceasefire started late Dec 23, marked drop-off, violation claims; Russia rejected extension, Kremlin Dec 25 Putin no concrete proposals; Zaporizhzhia one elderly woman killed two men wounded, Vinnytsia Kherson strikes; Ukraine said truce attacks killed one civilian multiple military, 7380+ violations mostly drones; Russia accused Ukraine 3000+ breaches mostly drones; US-brokered first of three, next New Year Eve and Orthodox Christmas Jan; Dec 24 Zelensky + Britain France Germany Italy Poland EU leaders called extension, unique opportunity permanent peace.",
+    "body": [
+      "The Kyiv missile attack wounded at least 11 people overnight on Saturday, about an hour after a 48-hour Christmas truce expired, as Russia resumed ballistic missile strikes on the Ukrainian capital.",
+      "At least two explosions were heard on either side of midnight, Mayor Vitali Klitschko posted on Telegram that the capital was under ballistic missile attack and urged residents to remain in shelters, and the city military administration put the wounded at 11, AFP reported via The Straits Times. Klitschko said an infrastructure facility had been hit, causing water outages in large swathes of Kyiv, where thousands of residents were already without heating from earlier damage. Russia’s Ministry of Defense confirmed the strikes, saying it had targeted a power plant that it alleged supplied military production facilities. Authorities in south-eastern Zaporizhzhia said attacks there killed one elderly woman and wounded two men, while officials in central Vinnytsia and southern Kherson also reported overnight strikes.",
+      "The speed of the resumption underlined how thin the pause had been. The US-brokered ceasefire, which started late on December 23, brought a marked drop-off in large-scale attacks, but Ukraine accused Moscow of more than 7,380 violations during the 48 hours, mostly drone strikes, and said Russian attacks in that period killed one civilian and multiple military personnel. Russia accused Ukraine of over 3,000 breaches, also mostly drone strikes. On December 24, President Volodymyr Zelensky and the leaders of Britain, France, Germany, Italy and Poland and the European Union had called for the ceasefire to remain in place after Christmas, calling it a unique opportunity to move towards a more permanent peace. Russia rejected the extension, and the Kremlin said on December 25 that President Vladimir Putin had not received any concrete proposals to prolong it.",
+      "Two more two-day ceasefires are scheduled over the holiday period, for New Year’s Eve and for Orthodox Christmas in January, and Saturday’s strikes will shape how much either side trusts them. For Kyiv residents, the immediate reality is more basic: water cut across large parts of a freezing capital, shelters again at midnight, and a truce that lasted exactly as long as its timetable said it would."
+    ]
+  },
+  {
+    "dateFull": "Saturday, December 26, 2026",
+    "dateLine": "December 26, 2026",
+    "dateShort": "Dec 26, 2026",
+    "category": "Tech",
+    "mainKeyword": "South Korea customs hack",
+    "headline": "South Korea customs hack may have exposed data of 860,000 travellers",
+    "dek": "The South Korea customs hack, a suspected AI-assisted attack detected on Tuesday, may have exposed names, birth dates and partial passport numbers of 860,000 people.",
+    "slug": "south-korea-customs-hack-860000-travellers-data",
+    "img": "assets/hero-south-korea-customs-hack-airport.webp",
+    "imgAlt": "Travellers with suitcases at airport customs counters beneath a large red warning screen",
+    "caption": "Photo: FindsMart Daily original — created for this story. The customs declaration website lets travellers declare goods before arriving in South Korea.",
+    "keywords": [
+      "South Korea customs hack 860000",
+      "Korea Customs Service AI cyberattack",
+      "traveller declaration data breach passport",
+      "Yonhap customs hack December 2026"
+    ],
+    "tags": [
+      "SouthKorea",
+      "Cybersecurity",
+      "AI",
+      "DataBreach"
+    ],
+    "take": [
+      "An estimated 860,000 people may have had personal information exposed in a cyberattack involving artificial intelligence on the customs declaration website.",
+      "The data, collected over about five years, include names, dates of birth, the first three digits of passport numbers and accompanying family numbers."
+    ],
+    "sourceName": "Yonhap News Agency — Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site, December 25, 2026",
+    "sourceUrl": "https://en.yna.co.kr/view/AEN20261225002551320",
+    "sourceNote": "Yonhap Dec 25: estimated 860,000 may have been exposed, cyberattack involving AI, customs declaration website for travelers, KCS said Friday, latest series hacking incidents digitally connected country; detected unusual access Tuesday, immediately security measures blocking suspicious access; potentially compromised collected about five years, names DOB first three digits passport, number accompanying family; investigating full extent circumstances; KakaoTalk notifications earlier Friday all possibly compromised; Office of National Security stepping up preparedness government military private with NIS etc year-end New Year; monitoring credential stuffing leaked usernames passwords, suspicious logins.",
+    "body": [
+      "The South Korea customs hack may have exposed the personal information of an estimated 860,000 people, after a cyberattack involving artificial intelligence targeted the customs declaration website for travellers, the Korea Customs Service said on Friday.",
+      "The agency said it detected unusual access to the website on Tuesday and immediately took security measures, including blocking the suspicious access, Yonhap reported. The potentially compromised data were collected over a period of about five years and include names, dates of birth, the first three digits of passport numbers and the number of accompanying family members. The customs service said it was investigating the full extent of the breach and the circumstances surrounding the incident, and that it had sent notifications via KakaoTalk earlier on Friday to everyone whose personal information may have been compromised.",
+      "Yonhap described the incident as the latest in a series of hacking incidents to hit one of the world’s most digitally connected countries, which is why the AI element matters: the agency has said the attack involved artificial intelligence, even as the exact method remains under investigation. Also on Friday, the Office of National Security said it was stepping up cybersecurity preparedness across government, the military and the private sector in cooperation with the National Intelligence Service and other agencies to thwart attacks during the year-end and New Year holiday period.",
+      "Authorities have also stepped up monitoring to detect and block threats early, including credential stuffing, where attackers use previously leaked usernames and passwords to access accounts on other services, and suspicious login attempts. For the 860,000 travellers notified, the practical risk is that names, birth dates and partial passport details are exactly the kind of fragments used to impersonate people or unlock other accounts, so the investigation’s findings on whether data were merely accessed or taken will matter as much as the headline number."
+    ]
+  },
+  {
+    "dateFull": "Saturday, December 26, 2026",
+    "dateLine": "December 26, 2026",
+    "dateShort": "Dec 26, 2026",
+    "category": "USA",
+    "mainKeyword": "US holiday spending",
+    "headline": "US holiday spending rises 5% as Visa and Mastercard beat forecasts",
+    "dek": "US holiday spending rose 5% in the first seven weeks by Visa’s measure and 5.7% by Mastercard’s, double last year’s pace as gas prices fell.",
+    "slug": "us-holiday-spending-rises-5-percent-visa-mastercard",
+    "img": "assets/hero-us-holiday-spending-mall-christmas.webp",
+    "imgAlt": "Families carrying gift bags through a decorated American shopping mall at Christmas",
+    "caption": "Photo: FindsMart Daily original — created for this story. Electronics and software was the fastest-growing holiday category, up 18.4%.",
+    "keywords": [
+      "US holiday spending rises 5 percent Visa",
+      "Mastercard SpendingPulse 5.7 percent holiday",
+      "electronics software sales 18.4 percent",
+      "holiday retail sales November December 2026"
+    ],
+    "tags": [
+      "USA",
+      "HolidaySpending",
+      "Retail",
+      "Economy"
+    ],
+    "take": [
+      "Cash, debit and credit card sales rose 5% from November 1 through Sunday, double the revised 2.5% growth a year earlier, Visa reported.",
+      "Mastercard put holiday sales growth at 5.7%, with electronics and software up 18.4% on video games and AI tool subscriptions."
+    ],
+    "sourceName": "Associated Press via The Japan News — Holiday Shoppers Step up Spending at a Surprising Pace despite Some Economic Pressures, December 23, 2026",
+    "sourceUrl": "https://japannews.yomiuri.co.jp/news-services/ap/20261223-365367/",
+    "sourceNote": "AP Dec 23: first seven weeks, falling gas prices, solid job market; Nov1-Sunday cash debit credit +5% double revised 2.5% last year Visa Consulting Analytics; e-commerce +9.8%, in-person 71.2% share +3.2%; pace exceed Visa 4.5% Nov-Dec forecast Michael Brown US principal economist; excludes auto gas restaurants, not inflation adjusted; inflation adjusted +1.7% vs 0.3% year ago; surprised much stronger; gas fallen 8% since last month, gallon 29c more than year ago AAA, spiked war Iran; air travel cost stay local home goods; electronics appliance stores +5.5%, building materials garden +3.7%, clothing accessories +3.4%; Mastercard SpendingPulse +5.7% Nov1-Sunday above 5.5% forecast, surpass 4.2% 2025; Michelle Meyer momentum strong heading next year; electronics software video games AI subscriptions +18.4% fastest; Mastercard e-commerce +13.7% in-store +2.9%, excludes auto gas includes restaurants, about half gain inflation; consumer 70% GDP; anxiety uncertainty food prices; confidence higher second month Nov after lowest almost 13 years Sept, Conference Board retreated this month inflation job concerns; Adobe e-commerce +8.6% above 6.7% forecast, Saturday +16.5% $3.2bn; NRF sticking 4.2% forecast.",
+    "body": [
+      "US holiday spending rose at a surprising pace in the first seven weeks of the season, as falling gasoline prices left more room in budgets and a solid job market boosted confidence, new data released this week show.",
+      "From November 1 through Sunday, cash, debit and credit card sales rose 5%, double the revised 2.5% growth recorded in the same period last year, according to Visa’s Consulting and Analytics division, the Associated Press reported. E-commerce spending rose 9.8%, while in-person shopping, which accounted for 71.2% of holiday spending, increased 3.2%. Overall sales are on pace to exceed Visa’s 4.5% forecast for November and December, said Michael Brown, the company’s US principal economist, who called the result much stronger than expected. Even adjusted for higher prices, retail sales rose 1.7%, compared with 0.3% a year earlier. Mastercard’s SpendingPulse put holiday sales growth higher still, at 5.7%, above its 5.5% season forecast and the 4.2% increase of the 2025 holiday period.",
+      "Brown said falling gas prices, which had spiked due to the war in Iran, allowed consumers to spend more elsewhere: prices are down 8% since last month, though a gallon still costs 29 cents more than a year ago, according to AAA. Higher air travel costs may also have kept more Americans local and buying home goods. The standout category was electronics and software, up 18.4% on video games and subscriptions to artificial intelligence tools, the fastest-growing segment of the season, Mastercard’s Michelle Meyer said, calling the season momentum heading into next year. Electronics and appliance stores rose 5.5%, building materials and garden equipment 3.7%, and clothing and accessories 3.4%, Visa said.",
+      "Economists watch the holiday results closely because consumer spending drives about 70% of US gross domestic product, and there had been anxiety that uncertainty and higher food prices would force cutbacks. Instead the data point to a resilient consumer, though confidence remains fragile: it rose for a second month in November after falling to its lowest in almost 13 years in September, then the Conference Board reported a retreat this month on inflation and job concerns. Adobe counted e-commerce up 8.6%, above its 6.7% forecast, while the National Retail Federation is sticking to 4.2% growth for November and December, a forecast the Visa and Mastercard numbers already look set to beat."
+    ]
+  },
+  {
+    "dateFull": "Saturday, December 26, 2026",
+    "dateLine": "December 26, 2026",
+    "dateShort": "Dec 26, 2026",
+    "category": "Sports",
+    "mainKeyword": "Kyle Jamieson 100 wickets",
+    "headline": "Kyle Jamieson 100 wickets in 25 Tests equals Hadlee record at MCG",
+    "dek": "Kyle Jamieson 100 wickets came in his 25th Test at the MCG, equalling Richard Hadlee as the fastest New Zealander to the mark as Australia reached 81-3.",
+    "slug": "kyle-jamieson-100-wickets-equals-hadlee-boxing-day",
+    "img": "assets/hero-kyle-jamieson-100-wickets-mcg.webp",
+    "imgAlt": "Tall fast bowler in black kit raising a fist in celebration at a packed Melbourne cricket stadium",
+    "caption": "Photo: FindsMart Daily original — created for this story. Jamieson dismissed Jake Weatherald and Travis Head on a rain-shortened Boxing Day.",
+    "keywords": [
+      "Kyle Jamieson 100 wickets 25 Tests",
+      "Jamieson equals Hadlee record MCG",
+      "Boxing Day Test Australia New Zealand 81-3",
+      "Travis Head 48 Jamieson"
+    ],
+    "tags": [
+      "Cricket",
+      "NewZealand",
+      "BoxingDayTest",
+      "Jamieson"
+    ],
+    "take": [
+      "Jamieson dismissed Travis Head for 48 to reach 100 Test wickets in 25 matches, equalling Richard Hadlee’s New Zealand record from Napier in 1979.",
+      "His bowling average of 21.8 is the best among New Zealanders with at least 100 wickets, ahead of Hadlee’s 22.29, on a rain-shortened day."
+    ],
+    "sourceName": "Times of India — Kyle Jamieson matches 45-year-old Richard Hadlee record in Boxing Day Test, December 26, 2026; Stuff, December 26, 2026",
+    "sourceUrl": "https://timesofindia.indiatimes.com/sports/cricket/news/kyle-jamieson-matches-45-year-old-richard-hadlee-record-in-boxing-day-test/articleshow/137053180.cms",
+    "sourceNote": "TOI Dec 26 09:35 IST: joint-fastest NZ 100 Test wickets, 25th Test Boxing Day MCG Saturday, return XI third Test, record nearly five decades, Hadlee 25 vs Pakistan Napier 1979; started 98, Latham opted bowl green-tinged; 99 Weatherald 4 caught Rae, Head 48 Latham catch Australia 67/3; past Wagner Henry 26; fastest NZ 50 in nine surpassing Bond; average 21.8 best NZ min100 ahead Hadlee 22.29; Lohmann 16 fastest history, five share 17. Stuff: crowd 83,620, day two Sunday start half hour earlier 12pm NZ, series-clinching chase after Adelaide Monday; beat Henry Wagner 26 Taylor 27 Boult Southee 29; Weatherald return six tests outer pull square leg Rae sharp catch; rain 11.40am 70 min, resumed early lunch 1pm Head edge Latham; Australia 50-2 15 overs, 81-3 29 overs rain again; rested Adelaide, workload first three summer two India home Perth draw.",
+    "body": [
+      "Kyle Jamieson 100 wickets arrived in just his 25th Test on Saturday, equalling Sir Richard Hadlee as the fastest New Zealander to the landmark on the opening day of the Boxing Day Test against Australia at the Melbourne Cricket Ground.",
+      "Jamieson started the third Test with 98 wickets after returning to the XI, and wasted no time on a green-tinged surface after captain Tom Latham opted to bowl, the Times of India reported. He moved to 99 when Jake Weatherald, back in Australia’s lineup after six Tests on the outer, pulled him to square leg for four, where Michael Rae took a sharp two-handed catch. He then removed Travis Head, Australia’s only semi-fluent batter, for 48, Latham completing the catch as Australia slipped to 67-3 and Jamieson brought up his hundredth. Hadlee had also needed 25 matches, reaching the mark against Pakistan in Napier in 1979, and Jamieson moved past Neil Wagner and Matt Henry, who both took 26 Tests.",
+      "The numbers around the milestone are as striking as the speed. Jamieson’s bowling average of 21.8 is the best among New Zealanders with at least 100 Test wickets, narrowly ahead of Hadlee’s 22.29, and earlier in his career he became his country’s fastest to 50 wickets, in just nine matches, surpassing Shane Bond. Only England’s George Lohmann, in 16 matches in the late 19th century, reached 100 faster in Test history. Stuff reported an 83,620 crowd at the MCG, with Kiwis turning out in kits from all eras.",
+      "Rain kept interrupting the charge: Australia were 50-2 after 15 overs when it first arrived, and 81-3 after 29 overs when it returned, with Jamieson having sat out the Adelaide win after a heavy workload earlier in the summer. Play on day two starts half an hour earlier, and New Zealand are chasing a series-clinching win to follow Monday’s dramatic Adelaide victory, now with their giant quick standing alongside Hadlee in the record book."
+    ]
+  },
+  {
+    "dateFull": "Saturday, December 26, 2026",
+    "dateLine": "December 26, 2026",
+    "dateShort": "Dec 26, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Athimanoharam box office",
+    "headline": "Athimanoharam box office day 2 hits Rs 41.90 crore worldwide, beats Thudarum",
+    "dek": "The Athimanoharam box office reached Rs 41.90 crore worldwide in two days, as Mohanlal’s film held almost flat on Friday with Rs 9.45 crore net in India.",
+    "slug": "athimanoharam-box-office-day-2-4190-crore-worldwide",
+    "img": "assets/hero-athimanoharam-box-office-cinema.webp",
+    "imgAlt": "Packed Kerala cinema audience watching a warm family film scene on a large screen with popcorn",
+    "caption": "Photo: FindsMart Daily original — created for this story. Occupancy rose from 75% on day one to 80% on day two.",
+    "keywords": [
+      "Athimanoharam box office day 2 41.90 crore",
+      "Mohanlal Athimanoharam India net 18.95 crore",
+      "Athimanoharam beats Thudarum two day",
+      "Tharun Moorthy Sacnilk collection"
+    ],
+    "tags": [
+      "Athimanoharam",
+      "Mohanlal",
+      "BoxOffice",
+      "MalayalamCinema"
+    ],
+    "take": [
+      "Athimanoharam collected Rs 9.45 crore net in India on Friday, a drop of just 0.5%, for a two-day India net of Rs 18.95 crore and Rs 41.90 crore worldwide.",
+      "It is now the biggest two-day start for a standalone, non-franchise Mohanlal film, edging past Thudarum’s Rs 41.06 crore two-day global tally."
+    ],
+    "sourceName": "The Week — Athimanoharam Box Office Day 2: Mohanlal-starrer crosses Rs 41 crore worldwide, beats Thudarum two-day record, December 26, 2026",
+    "sourceUrl": "https://www.theweek.in/news/entertainment/2026/12/26/athimanoharam-box-office-day-2-collection.amp.html",
+    "sourceNote": "The Week Dec 26 11:17 IST, Sacnilk: director Tharun Moorthy Malayalam family entertainer, Thursday opening 9.50cr net, Friday 9.45cr net 2510 tracked shows India, 0.5% dip, occupancy 75% day1 to 80% day2; two-day India net 18.95cr domestic gross 22.15cr; Kerala 9.50cr 86% Friday domestic gross, Karnataka 70 lakh; international day2 10cr, two-day overseas gross 19.75cr, worldwide 41.90cr; third Mohanlal all-time two-day India and global, L2 Empuraan 102.22cr worldwide 32.10cr India net, Drishyam 3 76.18cr 26.90cr top two, biggest standalone non-franchise; edged Thudarum 41.06cr global, beating domestic net by 5.10cr; day2 India net third-highest second day Malayalam history; Saturday advance bookings 5.92cr.",
+    "body": [
+      "The Athimanoharam box office reached Rs 41.90 crore worldwide after two days, as Mohanlal’s Malayalam family entertainer held almost flat on Friday and set the highest two-day opening for an original Mohanlal film.",
+      "After a Thursday opening of Rs 9.50 crore net, Athimanoharam collected Rs 9.45 crore net across 2,510 tracked shows in India on Friday, a minimal 0.5% dip backed by theatre occupancy rising from 75% on day one to 80% on day two, The Week reported from Sacnilk figures. That takes the two-day India net to Rs 18.95 crore and domestic gross to Rs 22.15 crore. Kerala powered the run, contributing Rs 9.50 crore, or 86%, of Friday’s domestic gross, while Karnataka added Rs 70 lakh. Internationally the film earned Rs 10 crore on day two, pushing two-day overseas gross to Rs 19.75 crore.",
+      "The comparison that gives the run its weight is with Mohanlal’s own franchise giants. Athimanoharam now stands third on his all-time list for two-day collections in India and globally, behind L2: Empuraan at Rs 102.22 crore worldwide and Drishyam 3 at Rs 76.18 crore, but it owns the biggest two-day start for a standalone, non-franchise Mohanlal movie. It has also edged past the two-day global tally of Thudarum, his previous film with director Tharun Moorthy, which made Rs 41.06 crore, while beating that film’s domestic net by Rs 5.10 crore.",
+      "Its day-two India net of Rs 9.45 crore is the third-highest second-day figure in Malayalam cinema history, and Saturday advance bookings of Rs 5.92 crore point to a blockbuster opening weekend. For a family entertainer without a franchise behind it, holding flat on day two while occupancy climbs is the clearest sign word of mouth, not just opening-day fans, is carrying the film."
+    ]
+  },
+  {
+    "dateFull": "Saturday, December 26, 2026",
+    "dateLine": "December 26, 2026",
+    "dateShort": "Dec 26, 2026",
+    "category": "World",
     "mainKeyword": "Nigeria Christmas crush",
     "headline": "Nigeria Christmas crush kills 19 in Calabar after false rice handout report",
     "dek": "The Nigeria Christmas crush killed at least 19 people and injured 12 in Calabar after false reports of a rice distribution drew a large crowd on Friday.",

@@ -6,7 +6,42 @@
   <description>World, tech, sports and entertainment news, updated through the day.</description>
   <language>en</language>
   <atom:link href="https://ahmedsumonoq-debug.github.io/findsmart-daily/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 26 Dec 2026 01:10:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 07:10:00 GMT</lastBuildDate>
+  <item>
+    <title>Kyiv missile attack wounds 11 as Russia strikes an hour after Christmas truce ends</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/kyiv-missile-attack-after-christmas-truce-ends-11-wounded.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/kyiv-missile-attack-after-christmas-truce-ends-11-wounded.html</guid>
+    <description>The Kyiv missile attack wounded at least 11 people overnight, about an hour after the 48-hour Christmas truce expired, and cut water across much of the capital.</description>
+    <category>World</category>
+  </item>
+  <item>
+    <title>South Korea customs hack may have exposed data of 860,000 travellers</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/south-korea-customs-hack-860000-travellers-data.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/south-korea-customs-hack-860000-travellers-data.html</guid>
+    <description>The South Korea customs hack, a suspected AI-assisted attack detected on Tuesday, may have exposed names, birth dates and partial passport numbers of 860,000 people.</description>
+    <category>Tech</category>
+  </item>
+  <item>
+    <title>US holiday spending rises 5% as Visa and Mastercard beat forecasts</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/us-holiday-spending-rises-5-percent-visa-mastercard.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/us-holiday-spending-rises-5-percent-visa-mastercard.html</guid>
+    <description>US holiday spending rose 5% in the first seven weeks by Visa’s measure and 5.7% by Mastercard’s, double last year’s pace as gas prices fell.</description>
+    <category>USA</category>
+  </item>
+  <item>
+    <title>Kyle Jamieson 100 wickets in 25 Tests equals Hadlee record at MCG</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/kyle-jamieson-100-wickets-equals-hadlee-boxing-day.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/kyle-jamieson-100-wickets-equals-hadlee-boxing-day.html</guid>
+    <description>Kyle Jamieson 100 wickets came in his 25th Test at the MCG, equalling Richard Hadlee as the fastest New Zealander to the mark as Australia reached 81-3.</description>
+    <category>Sports</category>
+  </item>
+  <item>
+    <title>Athimanoharam box office day 2 hits Rs 41.90 crore worldwide, beats Thudarum</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/athimanoharam-box-office-day-2-4190-crore-worldwide.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/athimanoharam-box-office-day-2-4190-crore-worldwide.html</guid>
+    <description>The Athimanoharam box office reached Rs 41.90 crore worldwide in two days, as Mohanlal’s film held almost flat on Friday with Rs 9.45 crore net in India.</description>
+    <category>Entertainment</category>
+  </item>
   <item>
     <title>Nigeria Christmas crush kills 19 in Calabar after false rice handout report</title>
     <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/nigeria-christmas-crush-kills-19-calabar-rice-rumour.html</link>
@@ -321,41 +356,6 @@
     <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/intel-china-ai-chips-2-million-crescent-island-commitments.html</guid>
     <description>Intel China AI chips have won commitments for more than 2 million Crescent Island units from ByteDance, Alibaba and Tencent, worth over $20 billion.</description>
     <category>Tech</category>
-  </item>
-  <item>
-    <title>Lazio beat Inter 2-1 to win Italian Super Cup as Isaksen scores twice</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/lazio-beat-inter-2-1-italian-super-cup-isaksen-double.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/lazio-beat-inter-2-1-italian-super-cup-isaksen-double.html</guid>
-    <description>Lazio beat Inter 2-1 at San Siro to win the Italian Super Cup, with Gustav Isaksen scoring twice and Christos Mandas making stunning late saves.</description>
-    <category>Sports</category>
-  </item>
-  <item>
-    <title>Senegal IMF loan of $2 billion approved as Olympic workers await pay</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/senegal-imf-loan-2-billion-olympic-workers-unpaid.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/senegal-imf-loan-2-billion-olympic-workers-unpaid.html</guid>
-    <description>Senegal IMF loan approval releases $365.6 million immediately, while more than 800 Youth Olympics workers still wait for unpaid wages.</description>
-    <category>Business</category>
-  </item>
-  <item>
-    <title>Trump Eisenkot talks: no immediate Iran plan after first Mar-a-Lago meeting</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/trump-eisenkot-talks-no-immediate-iran-plan-mar-a-lago.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/trump-eisenkot-talks-no-immediate-iran-plan-mar-a-lago.html</guid>
-    <description>Trump Eisenkot talks at Mar-a-Lago ended with no immediate plan on Iran, as the new Israeli prime minister sought a reset after 12 days in office.</description>
-    <category>World</category>
-  </item>
-  <item>
-    <title>SpaceX Starship double catch recovers both stages of an orbital rocket</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/spacex-starship-double-catch-both-stages-flight-16.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/spacex-starship-double-catch-both-stages-flight-16.html</guid>
-    <description>SpaceX Starship double catch on Flight 16 recovered the booster and the orbiting ship at the same Texas tower, a first for an orbital rocket.</description>
-    <category>Tech</category>
-  </item>
-  <item>
-    <title>US consumer confidence falls to 92.2 as November optimism fades</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/us-consumer-confidence-falls-92-2-december-2026.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/us-consumer-confidence-falls-92-2-december-2026.html</guid>
-    <description>US consumer confidence falls 10.2 points to 92.2 in December, nearly reversing November’s surge as jobs, prices and markets worried households.</description>
-    <category>Business</category>
   </item>
 </channel>
 </rss>
