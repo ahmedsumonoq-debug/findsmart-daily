@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "December 27, 2026",
     "dateShort": "Dec 27, 2026",
     "category": "World",
+    "mainKeyword": "Hezbollah chief killed",
+    "headline": "Hezbollah chief killed in Israeli strike near Beirut, group confirms",
+    "dek": "The Hezbollah chief killed near Beirut was Bilal Abu Issa, its military chief of staff, in the closest strike to the capital in months.",
+    "slug": "hezbollah-chief-killed-bilal-abu-issa-beirut-strike",
+    "img": "assets/hero-hezbollah-chief-beirut-coast.webp",
+    "imgAlt": "Beirut coastal cityscape at dusk with apartment buildings in the hills south of the capital",
+    "caption": "Photo: FindsMart Daily original — created for this story. Israel said the strike was to remove an immediate threat.",
+    "keywords": [
+      "Hezbollah chief killed Bilal Abu Issa",
+      "Israeli strike Dohet al-Hoss Beirut",
+      "Hezbollah third military chief targeted",
+      "Eisenkot first senior Hezbollah strike"
+    ],
+    "tags": [
+      "Hezbollah",
+      "Lebanon",
+      "Israel",
+      "WorldNews"
+    ],
+    "take": [
+      "Hezbollah confirmed on Sunday that Bilal Abu Issa died in Saturday’s strike on an apartment building in Dohet al-Hoss, Mount Lebanon.",
+      "Abu Issa took over about a year ago after his predecessor Haytham Ali Tabatabai was killed, making him the third Hezbollah military chief targeted."
+    ],
+    "sourceName": "Al Jazeera — Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut, December 27, 2026",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+    "sourceNote": "Al Jazeera Dec 27: Hezbollah confirmed military chief of staff killed Israeli strike south Beirut, closest attack capital months; Saturday Israeli military Telegram struck Bilal Abu Issa hideout Mount Lebanon remove immediate threat; Lebanon NNA apartment building Dohet al-Hoss; confirmation hours later Sunday, public funeral southern Lebanon Sunday supporters honour slain leader; Israeli official news conference repeated attempts rebuild military capabilities, Abu Issa engine, direct threat Israeli civilians, Reuters; took over about year ago predecessor Haytham Ali Tabatabai killed Beirut, third military chief targeted war Lebanon; first senior figure since PM Gadi Eisenkot took office Dec 10; Israel Hayom political leadership approved, US notified; military alert possible response, safety instructions border communities unchanged; conflict began March Hezbollah fired Israel two days into US-Israel war Iran; ground offensive seized swath southern Lebanon; ceasefire April, US-brokered framework June ties withdrawal disarmament, leader Naim Qassem null and void, troops south strikes continued; Dec 14 weapons sites Bekaa first approved Eisenkot, drone vehicle south killed two Dec 16; protests since Dec 1 cabinet referred seized explosives Judicial Council, explosives seized Oct 5 meant against Israel, analysts fear trial implicate leaders disarmament, Qassem existential, paused Christmas; UN peacekeepers withdraw phases Security Council Dec 18.",
+    "body": [
+      "The Hezbollah chief killed in an Israeli strike south of Beirut was Bilal Abu Issa, the group’s military chief of staff, Hezbollah confirmed on Sunday in what was the closest attack to the Lebanese capital in months.",
+      "Israel’s military said on Saturday that it had struck Abu Issa at a hideout in the Mount Lebanon area to remove an immediate threat, Al Jazeera reported, while Lebanon’s state-run National News Agency said the attack hit an apartment building in Dohet al-Hoss. Hezbollah’s confirmation came hours later on Sunday, with the group announcing a public funeral in southern Lebanon and calling on supporters to honour its slain leader. An Israeli military official told a news conference that Hezbollah had repeatedly tried over several months to rebuild its military capabilities and that Abu Issa was the engine behind those efforts, posing a direct threat to Israeli civilians.",
+      "Abu Issa had held the post for only about a year, taking over after an Israeli strike in Beirut killed his predecessor, Haytham Ali Tabatabai, and he is the third Hezbollah military chief Israel has targeted in its war with Lebanon. Saturday’s strike was also the first on a senior Hezbollah figure since Prime Minister Gadi Eisenkot took office on December 10, with the newspaper Israel Hayom reporting that Israel’s political leadership approved the attack and the United States was notified. Israel said its military was on alert for a possible response, though safety instructions for communities near the Lebanese border had not changed.",
+      "The killing lands on a truce that was already fragile. The latest conflict began in March after Hezbollah fired at Israel two days into the US-Israel war on Iran, followed by an Israeli ground offensive that seized a swath of southern Lebanon, an April ceasefire and a June US-brokered framework tying any Israeli withdrawal to Hezbollah’s disarmament, a deal leader Naim Qassem called null and void. Israeli troops remain in the south and strikes have continued, including weapons sites in the Bekaa Valley on December 14 and a drone strike that killed two people on December 16, while Hezbollah has staged street protests since December 1 over a seized explosives shipment referred to the Judicial Council. With UN peacekeepers due to withdraw in phases after a December 18 Security Council resolution, the loss of a third chief of staff in quick succession leaves both the ceasefire and Hezbollah’s command under fresh strain."
+    ]
+  },
+  {
+    "dateFull": "Sunday, December 27, 2026",
+    "dateLine": "December 27, 2026",
+    "dateShort": "Dec 27, 2026",
+    "category": "World",
+    "mainKeyword": "Russia pounds Kyiv",
+    "headline": "Russia pounds Kyiv an hour after Christmas ceasefire ends, one killed",
+    "dek": "Russia pounds Kyiv with 11 ballistic missiles and dozens of drones an hour after the truce ended, leaving 3,000 blocks without heat.",
+    "slug": "russia-pounds-kyiv-missiles-christmas-ceasefire",
+    "img": "assets/hero-russia-kyiv-dark-apartments.webp",
+    "imgAlt": "Dark Kyiv apartment blocks in snow at night with a power plant in the distance",
+    "caption": "Photo: FindsMart Daily original — created for this story. At least 3,000 Kyiv apartment blocks were left without heating.",
+    "keywords": [
+      "Russia pounds Kyiv Christmas ceasefire",
+      "11 ballistic missiles North Korea Kyiv",
+      "3000 apartment blocks without heat",
+      "Zelenskyy warns strikes before New Year"
+    ],
+    "tags": [
+      "Ukraine",
+      "Russia",
+      "Kyiv",
+      "WorldNews"
+    ],
+    "take": [
+      "Ukrainian officials said one person was killed and 13 wounded, with power, water and heat cut to parts of Kyiv.",
+      "President Zelenskyy said 11 ballistic missiles, including some supplied by North Korea, hit power, water and heating facilities."
+    ],
+    "sourceName": "Channel News Asia — Russia pounds Kyiv with missiles after Christmas ceasefire, one person killed, December 27, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
+    "sourceNote": "CNA Dec 27: Russia attacked Kyiv missiles drones about hour after Christmas ceasefire ended, killing one wounding 13 cutting power water heat parts capital, Ukrainian officials; first three planned holiday pauses ended 9.01pm GMT Friday Dec 25, shortly afterward pounding ballistic missiles jet drones Zelenskyy; Putin deliberately discredit diplomatic efforts American side, make life hard cities agreed calm, expect American more active protecting diplomacy preventing escalation; Russia hit capital shortly before ceasefire Wednesday killing six damaging Dnipro bridges; residents much two-day ceasefire without power; resident Dmytro Roziuk 29 shrapnel cynical bombardment immediately after; Zelenskyy 11 ballistic missiles some North Korea dozens jet drones power water centralised heating; at least 3000 apartment blocks without heat temperatures just above freezing; intelligence chief stockpiling missiles possible attack final days year; grid operator engineers repair where safety allowed; air force Saturday evening 187 long-range drones down 146; Vinnytsia two wounded; Russia Defence intercepted destroyed 172 Ukrainian drones regions 12 hours Saturday TASS; Russia statement drones missiles artillery temporary deployment sites 42 districts; ceasefire clashes drone front, neither long-range cities far battlefield; previous ceasefires mixed, US peace few results prisoner exchanges; Ukraine General Staff broken 7383 times killing wounding frontline civilians; Russia broadly observed Ukraine violated 5924 drones artillery; Perm governor 48 drones downed minor damage; ceasefires Dec31-Jan2 New Year Jan6-8 Orthodox Christmas; Kremlin Thursday rebuffed extend through Jan8; Putin no proposal other three two-day periods.",
+    "body": [
+      "Russia pounds Kyiv with missiles and drones about an hour after a Christmas ceasefire ended, killing one person and wounding 13 while cutting power, water and heat to parts of the Ukrainian capital, officials said.",
+      "The first of three planned holiday pauses ended at 9.01pm GMT on Friday, December 25, and shortly afterwards Russia began pounding Ukraine with ballistic missiles and jet-powered drones, President Volodymyr Zelenskyy said, according to Channel News Asia. Zelenskyy accused President Vladimir Putin of deliberately trying to discredit American diplomatic efforts and make life hard for people in Ukrainian cities even during an agreed period of calm, and he called on the American side to be more active in protecting diplomacy and preventing escalation. The attack followed a Russian strike shortly before the ceasefire began on Wednesday that killed six people and damaged bridges across the Dnipro River, and many Kyiv residents had already spent much of the two-day truce without power.",
+      "Zelenskyy said Russia used 11 ballistic missiles, including some supplied by North Korea, and dozens of jet-powered drones against power, water and centralised heating facilities, leaving at least 3,000 apartment blocks without heat as temperatures hovered just above freezing. Ukraine’s air force said on Saturday evening that Russia had attacked with 187 long-range drones, of which 146 were downed, while authorities in Vinnytsia reported two people wounded there and the state grid operator said engineers were repairing damage where safety allowed. Zelenskyy also shared warnings from his intelligence chief that Russia was stockpiling missiles for a possible attack in the final days of the year.",
+      "Both sides accused each other of breaking the pause, with Ukraine’s General Staff counting 7,383 Russian violations and Russia’s Defence Ministry saying the ceasefire was broadly observed while accusing Ukraine of 5,924 violations, though neither side reported long-range attacks on distant cities during the truce itself. Russia said its forces struck temporary deployment sites of Ukrainian soldiers in 42 districts and intercepted 172 Ukrainian drones in 12 hours on Saturday. Two more ceasefires are due from December 31 to January 2 for New Year and January 6 to 8 for Orthodox Christmas, but the Kremlin on Thursday rebuffed Zelenskyy’s proposal to extend the first pause through January 8, leaving Kyiv to face the next deadline with thousands still waiting for heat."
+    ]
+  },
+  {
+    "dateFull": "Sunday, December 27, 2026",
+    "dateLine": "December 27, 2026",
+    "dateShort": "Dec 27, 2026",
+    "category": "Tech",
+    "mainKeyword": "Trump AI chip bill",
+    "headline": "Trump AI chip bill will be signed despite China retaliation warning",
+    "dek": "The Trump AI chip bill tightening China’s access to advanced semiconductors will be signed, Beijing warns of resolute countermeasures.",
+    "slug": "trump-ai-chip-bill-china-access-curbs",
+    "img": "assets/hero-trump-ai-chip-bill-semiconductor.webp",
+    "imgAlt": "Advanced AI computer chip on a circuit board held by tweezers in a semiconductor laboratory",
+    "caption": "Photo: FindsMart Daily original — created for this story. Congress approved the chip package unanimously.",
+    "keywords": [
+      "Trump AI chip bill sign China",
+      "AI Overwatch Chip Security Match Act",
+      "China resolute countermeasures chips",
+      "150 day allies chipmaking equipment"
+    ],
+    "tags": [
+      "AIChips",
+      "China",
+      "Trump",
+      "Tech"
+    ],
+    "take": [
+      "The package includes the AI Overwatch Act, the Chip Security Act and the Match Act, extending controls to allied chipmaking equipment.",
+      "The Match Act gives officials 150 days to seek allied agreement, with a possible 90-day waiver pushing full effect into 2027."
+    ],
+    "sourceName": "Moneycontrol (Bloomberg) — Trump plans to sign bill restricting China’s access to AI chips, December 26, 2026",
+    "sourceUrl": "https://www.moneycontrol.com/news/business/trump-plans-to-sign-bill-restricting-china-s-access-to-ai-chips-risking-fresh-trade-tensions-14111488.html",
+    "sourceNote": "Moneycontrol/Bloomberg Dec 26: Trump plans sign legislation tightening China access advanced AI chips extending export controls allied chipmaking equipment, Beijing retaliatory, trade truce extended; reading tonight shortly before Christmas sign, reporters Thursday Mar-a-Lago Palm Beach; package AI Overwatch Act Chip Security Act Match Act new controls high-end semiconductors extends restrictions equipment allies; change heart previously leaning veto, concerns economic impact likely large-scale trade war worse; Guo Jiakun stop politicizing weaponizing trade tech, otherwise resolute countermeasures Friday briefing; Commerce Ministry retaliate law major disruptions supply chains; unwilling congressional override unanimous, Congress nullified veto Epstein files; Nasdaq 100 climbed 0.5% pared NBC sign soon, rare earth rose; signing strain relations truce extended six months past Jan 10 expiration, Commerce Thursday erroneous measures countermeasures implemented; narrow truce tariff ceasefire fresh tech rare earths non-tariff; Trump downplayed massive retaliation very good relationship understand; flexibility implementation softened delayed, details up to president guard elite chips other sell; months implement assuaging China, Match 150-day allies agreement key restrictions, 90-day national security waiver full later 2027; Chip Security requirements up to year signing waived competitiveness national security; bipartisan fallout Nvidia CEO Jensen Huang affair suspected Chinese spy investigations diversion chips China.",
+    "body": [
+      "The Trump AI chip bill tightening China’s access to advanced semiconductors will be signed, President Donald Trump has said, prompting Beijing to warn of retaliation even as the two countries extend their trade truce.",
+      "Trump told reporters on Thursday at his Mar-a-Lago club in Palm Beach, Florida, that he would read the legislation shortly before Christmas and sign it, Moneycontrol reported, citing Bloomberg. The package combines the AI Overwatch Act, the Chip Security Act and the Match Act, imposing new controls on high-end semiconductors and extending US export restrictions to chipmaking equipment built by allies. The decision marks an apparent change of heart after Trump had signalled he was leaning towards a veto and warned the measure would likely cause a large-scale trade war, and it suggests he is unwilling to face another congressional override after lawmakers approved the bill unanimously.",
+      "China responded within a day. Foreign Ministry spokesman Guo Jiakun called on Washington to stop politicising and weaponising trade and tech issues and warned that otherwise China will respond with resolute countermeasures, while the Commerce Ministry said Beijing would retaliate if the bill became law and cautioned that the changes would cause major disruptions to global supply chains. Trump downplayed the risk, saying he has a very good relationship with China and that they understand what is happening, but signing threatens to narrow the newly extended six-month trade truce, which runs past its January 10 expiration, to little more than a tariff ceasefire while tech and rare-earth restrictions escalate.",
+      "How hard the law bites will depend on implementation, where Trump insisted a lot of the details are up to the president and that while elite chips must be guarded, other chips should be sold. US officials have months to work through the details: the Match Act sets a 150-day deadline to seek agreement from allies before key restrictions take effect and allows a 90-day national security waiver that could push full implementation into later 2027, while key Chip Security Act requirements can be introduced up to a year after signing and waived if competitiveness and national security conditions are met. The bill’s bipartisan support grew amid the fallout from Nvidia chief executive Jensen Huang’s affair with a suspected Chinese spy and investigations into AI chips diverted to China, so the signature is only the start of a longer contest over who controls the hardware of the AI race."
+    ]
+  },
+  {
+    "dateFull": "Sunday, December 27, 2026",
+    "dateLine": "December 27, 2026",
+    "dateShort": "Dec 27, 2026",
+    "category": "Sports",
+    "mainKeyword": "Donnarumma error",
+    "headline": "Donnarumma error nearly costs City before 2-1 win at Newcastle",
+    "dek": "A Donnarumma error gifted Newcastle an equaliser, but Haaland and Doku sealed a 2-1 City win that cut Arsenal’s lead to three points.",
+    "slug": "donnarumma-error-city-beat-newcastle-2-1",
+    "img": "assets/hero-donnarumma-goalkeeper-save-stadium.webp",
+    "imgAlt": "Goalkeeper in a bright kit diving to claw a football away from the top corner under stadium floodlights",
+    "caption": "Photo: FindsMart Daily original — created for this story. Donnarumma later made a crucial save to protect the win.",
+    "keywords": [
+      "Donnarumma error Manchester City Newcastle",
+      "Haaland Doku City 2-1 Newcastle",
+      "Maresca rest Donnarumma silly goals",
+      "City three points behind Arsenal"
+    ],
+    "tags": [
+      "PremierLeague",
+      "ManCity",
+      "Donnarumma",
+      "Football"
+    ],
+    "take": [
+      "Erling Haaland scored for the seventh consecutive game and Jeremy Doku restored the lead less than a minute after Newcastle equalised.",
+      "Manager Enzo Maresca said City probably need to rest Donnarumma because they cannot continue to concede silly goals."
+    ],
+    "sourceName": "The Daily Star — Donnarumma to be rested after latest howler, December 27, 2026",
+    "sourceUrl": "https://www.thedailystar.net/sports/football/news/cant-continue-concede-silly-goals-donnarumma-be-rested-after-latest-howler-4370681",
+    "sourceNote": "Daily Star Dec 27: Maresca hinted Donnarumma taken out firing line latest error 2-1 win Newcastle Saturday; Haaland opener Doku stunning second-placed City close within three points leaders Arsenal; Jacob Murphy level gifted possession Donnarumma; Maresca routinely defended compatriot series glaring mistakes patience wearing thin; probably think giving rest cannot continue concede silly goals; easy silly not good second half very good save Gigi situation; understudy Geronimo Rulli only League Cup, could Premier League first Tuesday trip struggling Everton; gap matter little unless successful appeal widespread breaches financial rules, hearing ended verdict January, swingeing sanctions severe points penalty unless overturn guilty; form suffered ruling September; third win last 10 league needed Haaland Doku overcome night forget; Haaland seventh consecutive sprinted Gvardiol pass past Lewis Hall Dan Burn low under Lukas Hornicek; Newcastle won four previous five turn difficult start Matthias Jaissle; held bay moment madness; attempted release Doku quick throw presented Murphy chip over Italy captain; Doku spared blushes terrific top corner less minute restart; sank knees celebration relief; Semenyo wide O’Reilly denied Malick Thiaw goal-line; redemption Fernandez-Pardo top corner stretched 1.96m claw safety; Cherki low post Hornicek; pressure Arsenal trip Crystal Palace Sunday.",
+    "body": [
+      "A Donnarumma error nearly cost Manchester City at Newcastle before Erling Haaland and Jeremy Doku secured a 2-1 win that moved the second-placed side within three points of Premier League leaders Arsenal.",
+      "Haaland opened the scoring for the seventh consecutive game, sprinting onto Josko Gvardiol’s pass, accelerating past Lewis Hall and Dan Burn and finishing low under Lukas Hornicek, The Daily Star reported. Newcastle, who had won four of their previous five games under Matthias Jaissle, had been held at bay until goalkeeper Gianluigi Donnarumma attempted a quick throw to release Doku and instead presented the ball to Jacob Murphy, who measured a chip over the Italy captain to perfection. Doku spared his keeper’s blushes almost immediately, firing a terrific finish into the top corner less than a minute after the restart while Donnarumma sank to his knees in celebration and relief.",
+      "Manager Enzo Maresca has routinely defended his compatriot through a series of glaring mistakes this season, but his patience now appears to be wearing thin. Maresca said City probably need to think about giving Donnarumma some rest because they cannot continue to concede silly goals, adding that easy goals are not good even though the keeper made a very good save in the second half. Understudy Geronimo Rulli has so far featured only in the League Cup and could be thrust into Premier League action for the first time in Tuesday’s trip to struggling Everton.",
+      "City still needed Donnarumma’s redemption to protect the points, as Matias Fernandez-Pardo’s strike arrowed towards the top corner before the keeper stretched his 1.96-metre frame to claw it away, while Antoine Semenyo fired wide, Nico O’Reilly was denied by Malick Thiaw’s goal-line clearance and Rayan Cherki hit the post. It was only City’s third win in 10 league games, with form suffering since September’s financial-rules ruling and an appeal verdict expected in January that could bring a severe points penalty. For now the victory applies pressure on Arsenal before their trip to Crystal Palace on Sunday, but Maresca’s words suggest the next team sheet may matter as much as the table."
+    ]
+  },
+  {
+    "dateFull": "Sunday, December 27, 2026",
+    "dateLine": "December 27, 2026",
+    "dateShort": "Dec 27, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "King box office",
+    "headline": "King box office crosses Rs 257 crore worldwide as makers trim 9 minutes",
+    "dek": "The King box office reached Rs 257.75 crore worldwide in three days, even as theatres began screening a cut trimmed by nearly nine minutes.",
+    "slug": "king-box-office-257-crore-worldwide-trimmed",
+    "img": "assets/hero-king-box-office-cinema-lobby.webp",
+    "imgAlt": "Crowded Indian multiplex cinema lobby with Christmas decorations and queues at ticket and popcorn counters",
+    "caption": "Photo: FindsMart Daily original — created for this story. Sunday is the first test of the tighter cut.",
+    "keywords": [
+      "King box office 257 crore worldwide",
+      "Shah Rukh Khan King Day 3 collection",
+      "King trimmed 8 minutes 54 seconds",
+      "King overseas 100 crore Sacnilk"
+    ],
+    "tags": [
+      "ShahRukhKhan",
+      "King",
+      "BoxOffice",
+      "Bollywood"
+    ],
+    "take": [
+      "King collected Rs 36.55 crore net in India on Day 3 across 16,574 shows, taking its India net total to Rs 131.55 crore.",
+      "The censor-approved edits cut the runtime from 197 minutes to nearly 189 minutes from Sunday, Day 4."
+    ],
+    "sourceName": "The Week — King Box Office Day 3: SRK-starrer crosses Rs 257 crore worldwide, December 27, 2026",
+    "sourceUrl": "https://www.theweek.in/news/entertainment/2026/12/27/shah-rukh-khan-king-box-office-250-crore.amp.html",
+    "sourceNote": "The Week Dec 27 12:16 IST: Shah Rukh Khan King crossed 257 crore worldwide three days, makers voluntarily cut nearly nine minutes incl Durga Puja fight Day4; crossed 250 crore three days, Day3 Saturday 36.55 crore net India 16574 shows Hindi 36 crore Telugu 40 lakh Tamil 15 lakh; three-day India net 131.55 crore gross 157.75, overseas 30 crore Saturday international 100 crore worldwide gross 257.75 Sacnilk; trails 2023 blockbusters same stage Pathaan 313 crore worldwide 166.75 India net, Jawan 383.18 worldwide 206.06 net; solid overseas hold 12 crore behind Pathaan internationally; Sunday Day4 trimmed version protests legal notice Durga Puja fight audience feedback over-three-hour length director Siddharth Anand voluntarily cut 8m54s eight scenes; censor approved runtime 197 to nearly 189, removals 2m55 Durga Puja action, trimmed fights Suhana Khan Abhay Verma, 46-second hospital Shah Rukh Deepika Padukone, two brief Abhishek Bachchan; 16.25 crore net Day4 advance bookings Sunday first test tighter cut.",
+    "body": [
+      "The King box office has crossed Rs 257 crore worldwide in just three days, even as Shah Rukh Khan’s action thriller begins Sunday screenings in a version trimmed by nearly nine minutes.",
+      "On Day 3, Saturday, King collected Rs 36.55 crore net in India across 16,574 shows, with Hindi contributing Rs 36 crore and Telugu and Tamil adding Rs 40 lakh and Rs 15 lakh respectively, The Week reported. That took the three-day India net total to Rs 131.55 crore and India gross to Rs 157.75 crore, while overseas earnings of Rs 30 crore on Saturday pushed the international total to Rs 100 crore and the worldwide gross to Rs 257.75 crore, according to Sacnilk’s reported figures. The overseas hold is the standout, sitting just Rs 12 crore behind Pathaan internationally at the same stage.",
+      "The comparison with Khan’s 2023 blockbusters is less flattering at home. After three days Pathaan stood at Rs 313 crore worldwide with Rs 166.75 crore India net, while Jawan had surged to Rs 383.18 crore worldwide and Rs 206.06 crore India net, leaving King well behind both despite its strong headline total. That gap helps explain why the makers moved quickly on audience feedback about the film’s over-three-hour length, alongside protests and a legal notice over a Durga Puja fight sequence.",
+      "From Sunday, Day 4, theatres are screening a trimmed version after director Siddharth Anand and the team voluntarily cut 8 minutes and 54 seconds across eight scenes, with censor board approval reducing the runtime from 197 minutes to nearly 189 minutes. The major removals include the 2-minute-55-second Durga Puja action sequence, trimmed fight scenes featuring Suhana Khan and Abhay Verma, a 46-second hospital scene between Shah Rukh Khan and Deepika Padukone, and two brief scenes involving Abhishek Bachchan. With Rs 16.25 crore net already locked in Day 4 advance bookings, Sunday becomes the first test of whether the tighter cut can turn a big opening into a longer run."
+    ]
+  },
+  {
+    "dateFull": "Sunday, December 27, 2026",
+    "dateLine": "December 27, 2026",
+    "dateShort": "Dec 27, 2026",
+    "category": "World",
     "mainKeyword": "Boko Haram attack",
     "headline": "Boko Haram attack kills 56 Chadian soldiers in five-hour Lake Chad battle",
     "dek": "The Boko Haram attack on a Chadian patrol near the Niger border killed 56 soldiers and wounded 145, with the army saying over 200 fighters also died.",

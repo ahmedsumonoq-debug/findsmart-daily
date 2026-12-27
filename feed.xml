@@ -6,7 +6,42 @@
   <description>World, tech, sports and entertainment news, updated through the day.</description>
   <language>en</language>
   <atom:link href="https://ahmedsumonoq-debug.github.io/findsmart-daily/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 27 Dec 2026 01:15:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 07:15:00 GMT</lastBuildDate>
+  <item>
+    <title>Hezbollah chief killed in Israeli strike near Beirut, group confirms</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/hezbollah-chief-killed-bilal-abu-issa-beirut-strike.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/hezbollah-chief-killed-bilal-abu-issa-beirut-strike.html</guid>
+    <description>The Hezbollah chief killed near Beirut was Bilal Abu Issa, its military chief of staff, in the closest strike to the capital in months.</description>
+    <category>World</category>
+  </item>
+  <item>
+    <title>Russia pounds Kyiv an hour after Christmas ceasefire ends, one killed</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/russia-pounds-kyiv-missiles-christmas-ceasefire.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/russia-pounds-kyiv-missiles-christmas-ceasefire.html</guid>
+    <description>Russia pounds Kyiv with 11 ballistic missiles and dozens of drones an hour after the truce ended, leaving 3,000 blocks without heat.</description>
+    <category>World</category>
+  </item>
+  <item>
+    <title>Trump AI chip bill will be signed despite China retaliation warning</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/trump-ai-chip-bill-china-access-curbs.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/trump-ai-chip-bill-china-access-curbs.html</guid>
+    <description>The Trump AI chip bill tightening China’s access to advanced semiconductors will be signed, Beijing warns of resolute countermeasures.</description>
+    <category>Tech</category>
+  </item>
+  <item>
+    <title>Donnarumma error nearly costs City before 2-1 win at Newcastle</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/donnarumma-error-city-beat-newcastle-2-1.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/donnarumma-error-city-beat-newcastle-2-1.html</guid>
+    <description>A Donnarumma error gifted Newcastle an equaliser, but Haaland and Doku sealed a 2-1 City win that cut Arsenal’s lead to three points.</description>
+    <category>Sports</category>
+  </item>
+  <item>
+    <title>King box office crosses Rs 257 crore worldwide as makers trim 9 minutes</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/king-box-office-257-crore-worldwide-trimmed.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/king-box-office-257-crore-worldwide-trimmed.html</guid>
+    <description>The King box office reached Rs 257.75 crore worldwide in three days, even as theatres began screening a cut trimmed by nearly nine minutes.</description>
+    <category>Entertainment</category>
+  </item>
   <item>
     <title>Boko Haram attack kills 56 Chadian soldiers in five-hour Lake Chad battle</title>
     <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/boko-haram-attack-kills-56-chadian-soldiers-lake-chad.html</link>
@@ -321,41 +356,6 @@
     <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/nepal-flood-death-toll-4568-missing-declared-dead.html</guid>
     <description>The Nepal flood death toll has risen to 4,568 after hundreds of people missing since August were formally declared dead, clearing the way for family claims.</description>
     <category>World</category>
-  </item>
-  <item>
-    <title>Cold Supermoon Christmas Eve peak is the closest full moon since 2018</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/cold-supermoon-christmas-eve-closest-full-moon-2018.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/cold-supermoon-christmas-eve-closest-full-moon-2018.html</guid>
-    <description>The Cold Supermoon Christmas Eve peak arrived at 1:28 a.m. UTC on December 24, about 221,667 miles away — the closest full moon to Earth since January 2018.</description>
-    <category>Tech</category>
-  </item>
-  <item>
-    <title>LeBron James Nike deal stays as he sells Futures Basketball League stake</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/lebron-james-nike-deal-sell-futures-basketball-league-stake.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/lebron-james-nike-deal-sell-futures-basketball-league-stake.html</guid>
-    <description>The LeBron James Nike deal is staying intact after the Sixers star said he will sell his Futures Basketball League stake to end Nike's concerns about the rival league.</description>
-    <category>Sports</category>
-  </item>
-  <item>
-    <title>Bono Edge Christmas Homecoming with Letterman premieres on YouTube tonight</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/bono-edge-christmas-homecoming-letterman-youtube-christmas-eve.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/bono-edge-christmas-homecoming-letterman-youtube-christmas-eve.html</guid>
-    <description>Bono Edge Christmas Homecoming with David Letterman premieres on YouTube on Christmas Eve, honouring Glen Hansard and supporting Dublin Simon Community.</description>
-    <category>Entertainment</category>
-  </item>
-  <item>
-    <title>Afghanistan strikes Pakistan facility in retaliation for Paktika airstrikes</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/afghanistan-strikes-pakistan-north-waziristan-paktika-retaliation.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/afghanistan-strikes-pakistan-north-waziristan-paktika-retaliation.html</guid>
-    <description>Afghanistan strikes Pakistan in North Waziristan, saying it hit a facility used by intelligence personnel and Islamic State militants.</description>
-    <category>World</category>
-  </item>
-  <item>
-    <title>Nvidia chips found in Iranian drones used against US forces, officials say</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/nvidia-chips-found-iranian-drones-jetson-us-forces.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/nvidia-chips-found-iranian-drones-jetson-us-forces.html</guid>
-    <description>Nvidia chips found inside intercepted Iranian drones were Jetson Orin and Thor processors moved through Southeast Asia and China, officials say.</description>
-    <category>Tech</category>
   </item>
 </channel>
 </rss>
