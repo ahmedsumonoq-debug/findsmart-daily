@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "December 27, 2026",
     "dateShort": "Dec 27, 2026",
     "category": "World",
+    "mainKeyword": "Nigeria stampede kills",
+    "headline": "Nigeria stampede kills 20 women at Bauchi Christmas food handout",
+    "dek": "A Nigeria stampede kills at least 20 women at a Bauchi Christmas food handout, the second deadly crush in two days after 19 died in Calabar.",
+    "slug": "nigeria-stampede-kills-20-women-bauchi-christmas-food",
+    "img": "assets/hero-nigeria-bauchi-food-queue.webp",
+    "imgAlt": "Women in colourful dress queuing with sacks outside a Nigerian government house gate at golden hour",
+    "caption": "Photo: FindsMart Daily original — created for this story. The gate broke as the crowd surged, the governor said.",
+    "keywords": [
+      "Nigeria stampede kills 20 women Bauchi",
+      "Bauchi Christmas food distribution crush",
+      "Calabar stampede 19 dead second",
+      "Tinubu season of grief Nigeria"
+    ],
+    "tags": [
+      "Nigeria",
+      "Bauchi",
+      "Stampede",
+      "WorldNews"
+    ],
+    "take": [
+      "Governor Bala Mohammed said the crowd was too much and the gate broke as women pushed to enter the Bauchi State Government House.",
+      "It was the second Christmas food stampede in two days, after 19 people died at a charity event in Calabar on Friday."
+    ],
+    "sourceName": "The Business Standard (UNB/AP) — Stampede at Nigeria Christmas food distribution kills 20 women, December 27, 2026",
+    "sourceUrl": "https://www.tbsnews.net/world/stampede-nigeria-christmas-food-distribution-kills-20-women-1643841",
+    "sourceNote": "TBS/UNB/AP Dec 27: at least 20 women killed stampede Christmas food distribution Bauchi State north-eastern Nigeria governor police said Saturday; incident state government house large number gathered food aid; second stampede Christmas food after 19 died Friday Christmas charity southern Calabar; Governor Bala Mohammed confirmed visiting scene crowd uncontrollable pushing rushing, lost 20 women pushing rushing crowd too much gate broke; police huge crowd some forcibly broke entrance gate, spokesman Nafui Habib participants forcibly broke gate fell surging crowd trampled fellow celebrants; President Bola Tinubu sorrow both, season joy goodwill become season grief too many families; high inflation removal fuel subsidies devaluation currency sweeping reforms, government defended necessary rising living costs pushed poverty; World Bank technical report earlier year estimated 139 million Nigerians living poverty or vulnerable falling poverty.",
+    "body": [
+      "A Nigeria stampede kills at least 20 women at a Christmas food distribution in Bauchi State, officials said on Saturday, the second deadly crush linked to a festive handout in the country in two days.",
+      "The women died at the Bauchi State Government House in north-eastern Nigeria, where a large crowd had gathered to receive food aid, The Business Standard reported, citing the state governor and police. Governor Bala Mohammed confirmed the deaths after visiting the scene, saying the crowd had become uncontrollable amid pushing and rushing and that the gate itself broke. Police spokesman Nafui Habib said some participants forcibly broke through the entrance gate, fell amid the surging crowd and were trampled by fellow celebrants as people tried to enter the Government House.",
+      "The Bauchi deaths came a day after 19 people died on Friday at a Christmas charity event in the southern city of Calabar, making two fatal stampedes at Christmas food distributions in 48 hours. President Bola Tinubu expressed sorrow over both incidents, saying what should have been a season of joy and goodwill has become a season of grief for too many Nigerian families. The back-to-back tragedies have turned attention to how handouts are organised when demand far outstrips supply, and to the desperation driving crowds to force their way through gates for food.",
+      "Nigeria has been grappling with high inflation since the government removed fuel subsidies and devalued the national currency as part of sweeping economic reforms, measures the government has defended as necessary even as they contributed to rising living costs and pushed more people into poverty. A World Bank technical report published earlier this year estimated that 139 million Nigerians are now living in poverty or remain vulnerable to falling into it. Against that backdrop, a seasonal handout meant to help families through Christmas instead left 20 women dead in Bauchi, and a country already mourning Calabar counting its losses again."
+    ]
+  },
+  {
+    "dateFull": "Sunday, December 27, 2026",
+    "dateLine": "December 27, 2026",
+    "dateShort": "Dec 27, 2026",
+    "category": "USA",
+    "mainKeyword": "Florida stabbing kills",
+    "headline": "Florida stabbing kills woman and three children day after Christmas",
+    "dek": "A Florida stabbing kills a 34-year-old woman and three children in St. Petersburg, with two boys surviving and the suspect in intensive care.",
+    "slug": "florida-stabbing-kills-woman-three-children-st-petersburg",
+    "img": "assets/hero-florida-apartment-dawn-police.webp",
+    "imgAlt": "Quiet Florida apartment complex at dawn with palm trees, police tape and a police car in the distance",
+    "caption": "Photo: FindsMart Daily original — created for this story. Police called the attack a domestic tragedy.",
+    "keywords": [
+      "Florida stabbing kills three children",
+      "St Petersburg Marisol Vista stabbing",
+      "Jonathan Gilmore Haight murder charges",
+      "domestic tragedy day after Christmas"
+    ],
+    "tags": [
+      "Florida",
+      "StPetersburg",
+      "Crime",
+      "USA"
+    ],
+    "take": [
+      "Police said the suspect called 911 just after 6am on Saturday and told them he had killed his family at the Marisol Vista apartments.",
+      "The children killed were a 7-year-old twin boy and girls aged 9 and 10; boys aged 7 and 13 survived and were stable by Saturday evening."
+    ],
+    "sourceName": "CNN — Suspect in Florida stabbing that killed 3 children and woman had filed for divorce, records show, December 26, 2026",
+    "sourceUrl": "https://www.cnn.com/2026/12/26/us/st-petersburg-florida-apartment-stabbing?cid=external-feeds_iluminar_meta",
+    "sourceNote": "CNN Dec 26: three young children woman killed two other children wounded Florida apartment Saturday police domestic tragedy, suspected attacker attempted kill himself; suspect 38 Jonathan Gilmore Haight charged four counts first-degree murder two attempted first-degree murder police Saturday evening; filed divorce wife October nearly 11 years marriage court records, charged misdemeanor domestic battery two previous cases neither conviction; officers found victims St Petersburg near Tampa just after 6am responding call Haight in apartment, surviving children suspect serious injuries critical, victims stabbed; Assistant Chief Mike Kovacsev caller 911 said killed family, wounds self-inflicted; spokesperson declined confirm relationship victims state law; wounded child let officers in, lifesaving measures surviving boys 7 and 13 suspect; dispatch female subject front door yelling unclear adult or girl injured, boy neck laceration child difficulty breathing; Marisol Vista Kovacsev most horrific incidents very long time; injured children stable Saturday evening likely recover, suspect very critical ICU; killed 7 twin boy girls 9 10 woman 34; investigators what led, history domestic mental health; 2010 Largo former girlfriend pleaded not guilty prosecutors declined girlfriend requested not pursue; 2022 wife dismissed, five children then; temporarily barred wife children no firearms; Pinellas sheriff protective order days after, wife affidavit suicide note took medications left truck; agreed domestic violence intervention, married since 2016; Mayor-elect Charlie Crist day after Christmas especially difficult, look after neighbours; hotline 800-799-7233 text START 88788.",
+    "body": [
+      "A Florida stabbing kills a woman and three young children in a St. Petersburg apartment the morning after Christmas, in what police described as a domestic tragedy that also left two other children wounded.",
+      "Officers found the victims just after 6am on Saturday while responding to a call from the suspect himself, who was still in the apartment, CNN reported. Assistant Police Chief Mike Kovacsev said the man who called 911 told police he had killed his family, and his own wounds were self-inflicted. One of the wounded children let officers into the Marisol Vista apartment complex near Tampa, where officers performed lifesaving measures on the two surviving boys, aged 7 and 13, and on the suspect. Kovacsev called it one of the most horrific incidents officers have had to deal with in a very long time.",
+      "The children killed were a 7-year-old twin boy and two girls aged 9 and 10, police said, and the woman who died was 34. The injured children were in stable condition by Saturday evening and were likely to recover, while the suspect, identified as 38-year-old Jonathan Gilmore Haight, was in very critical condition in an intensive care unit. He has been charged with four counts of first-degree murder and two counts of attempted first-degree murder, police said on Saturday evening, though a spokesperson declined to confirm his relationship with the victims, citing state law.",
+      "Court records show Haight filed for divorce from his wife in October after nearly 11 years of marriage, and that he had twice before been charged with misdemeanor domestic battery without a conviction: in 2010 after a dispute with a former girlfriend in Largo, where prosecutors declined to proceed after she asked them not to, and in 2022 after an incident involving his wife, when the case was dismissed and he was temporarily barred from seeing his wife and children or having firearms. Investigators are still trying to determine what led up to the stabbings, including any history of domestic incidents or mental health concerns. St. Petersburg Mayor-elect Charlie Crist said the news a day after Christmas was especially difficult to comprehend and urged neighbours to look after one another through the holiday season."
+    ]
+  },
+  {
+    "dateFull": "Sunday, December 27, 2026",
+    "dateLine": "December 27, 2026",
+    "dateShort": "Dec 27, 2026",
+    "category": "Tech",
+    "mainKeyword": "North Korean crypto hacks",
+    "headline": "North Korean crypto hacks used AI and fake video calls to steal $400m",
+    "dek": "North Korean crypto hacks dubbed FaceStealer used US AI tools and fake video calls to steal over $400 million from more than 1,400 victims.",
+    "slug": "north-korean-crypto-hacks-ai-facestealer-400-million",
+    "img": "assets/hero-north-korea-ai-hacker-monitors.webp",
+    "imgAlt": "Hooded hacker silhouette at a desk of glowing monitors showing blurred code and a video-call window",
+    "caption": "Photo: FindsMart Daily original — created for this story. AI was involved in nearly every stage, the report says.",
+    "keywords": [
+      "North Korean crypto hacks AI FaceStealer",
+      "400 million stolen crypto 1400 victims",
+      "Binance five workers compromised",
+      "Gemini Claude ChatGPT Grok hackers"
+    ],
+    "tags": [
+      "NorthKorea",
+      "Crypto",
+      "AI",
+      "CyberSecurity"
+    ],
+    "take": [
+      "The FBI calls the operation FaceStealer: victims were tricked into video meetings, compromised, then impersonated to trap their contacts.",
+      "Hackers used Google Gemini, Anthropic Claude, OpenAI ChatGPT and xAI Grok, with AI involved in nearly every stage of the hacks."
+    ],
+    "sourceName": "TechCrunch — North Korean crypto hacks are reportedly powered by AI and social engineering, December 26, 2026",
+    "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "sourceNote": "TechCrunch Dec 26 1:30pm PST Anthony Ha: even before 6.3 billion hack prompted Binance pause withdrawals several days fall, North Korean hackers compromised computers at least five workers crypto exchange, new Wall Street Journal report; WSJ reviewed data servers tied North Korean operation FBI dubbed FaceStealer; far beyond Binance employees data information stolen more than 1400 victims, FBI FaceStealer resulted more than 400 million stolen crypto; hackers used variety AI tools American companies Google Gemini Anthropic Claude OpenAI ChatGPT xAI Grok; AI involved nearly every stage, perpetrators also classic social engineering; one crypto founder tricked video meeting computer compromised face recorded, contacts believed video calls him also compromised computers stolen crypto; Binance told WSJ aware breaches addressed them time.",
+    "body": [
+      "North Korean crypto hacks powered by American AI tools and classic social engineering have stolen more than $400 million, according to a report on an operation the FBI has dubbed FaceStealer.",
+      "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had already compromised the computers of at least five workers at the crypto exchange, TechCrunch reported, citing a new Wall Street Journal investigation. The Journal reviewed data from servers tied to the operation and found it reached far beyond Binance employees, with information stolen from more than 1,400 victims. Binance told the Journal it was aware of the breaches and had addressed them at the time.",
+      "The server data reportedly shows the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s ChatGPT and xAI’s Grok, with AI involved in nearly every stage of the hacks. Yet the method still depended on old-fashioned deception: one crypto founder described being tricked into a video meeting during which his computer was compromised and his face was recorded, after which contacts who believed they had joined video calls with him also had their computers compromised and crypto stolen. The stolen face became the key to the next victim.",
+      "The FaceStealer findings land at an uncomfortable moment for the AI industry, whose tools are now documented inside a state-linked theft campaign rather than a hypothetical risk assessment. The same assistants marketed for coding help and productivity were, on this evidence, woven through an operation that turned trust between colleagues into an attack path, one recorded face at a time. For crypto firms, the lesson is narrower and harder: a familiar face on a video call is no longer proof of who is on the other end."
+    ]
+  },
+  {
+    "dateFull": "Sunday, December 27, 2026",
+    "dateLine": "December 27, 2026",
+    "dateShort": "Dec 27, 2026",
+    "category": "Sports",
+    "mainKeyword": "Cooper Flagg",
+    "headline": "Cooper Flagg youngest ever with 40 points and 15 assists as Mavs rally",
+    "dek": "Cooper Flagg, the youngest player ever with 40 points and 15 assists in an NBA game, led Dallas from 14 down to beat Phoenix 117-109 on Saturday.",
+    "slug": "cooper-flagg-youngest-40-points-15-assists-mavericks",
+    "img": "assets/hero-cooper-flagg-dunk-arena.webp",
+    "imgAlt": "Basketball player in a plain blue uniform leaping for a one-handed dunk in a packed arena",
+    "caption": "Photo: FindsMart Daily original — created for this story. Flagg turned 20 on Monday.",
+    "keywords": [
+      "Cooper Flagg youngest 40 points 15 assists",
+      "Mavericks rally Suns 117-109",
+      "Flagg 41 points career high assists",
+      "Dallas four straight wins Booker 31"
+    ],
+    "tags": [
+      "NBA",
+      "CooperFlagg",
+      "Mavericks",
+      "Basketball"
+    ],
+    "take": [
+      "Flagg finished with 41 points and a career-high-tying 15 assists, his 13th double-double of the season.",
+      "Dallas closed on a 15-2 run, with Daniel Gafford’s alley-oop from Flagg breaking a 109-109 tie with 1:29 to play."
+    ],
+    "sourceName": "Sportsnet (AP) — Flagg scores 41, drops 15 dimes as Mavericks rally past Suns, December 27, 2026",
+    "sourceUrl": "https://www.sportsnet.ca/nba/article/flagg-scores-41-drops-15-dimes-as-mavericks-rally-past-suns/?lightmode=false&season=2025&tab=players&template=basic&type=post",
+    "sourceNote": "Sportsnet/AP: Dallas Cooper Flagg 41 points 15 assists Mavericks rallied 14-point deficit late third beat Phoenix Suns 117-109 Saturday night; 13th double-double 11th first half at least 30 points both matching totals 2025-26 Rookie Year season; shot 13 of 23 floor 15 of 16 free throw equaled career high assists set Wednesday 117-111 win Sacramento; Dallas finished 15-2 run hitting last nine shots 56.3%; Daniel Gafford alley-oop Flagg break 109-109 tie 1:29 first lead since midway second; Devin Booker 31 lead Suns average 34.1 last seven, Phoenix trailing 111-109 1:14 missed two free throws; Santi Aldama 18 bench Mavericks 19-11 won four straight seven last eight, last season 19th win Jan 22 19-26; Miles Bridges 16 Phoenix 15-16 lost second straight season-best five-game streak, Jordan Goodwin 16 Collie Gillespie 14 combined 7 of 17 threes bench; Flagg turned 20 Monday youngest NBA player game 40 points 15 assists; Aldama averaging 0.9 threes hit 3 of 4; Dallas without starters Kyrie Irving fifth straight left knee PJ Washington Jr sixth finger sprain; Suns host Golden State Monday Mavericks host Miami Tuesday.",
+    "body": [
+      "Cooper Flagg, the youngest player in NBA history to record 40 points and 15 assists in a game, carried the Dallas Mavericks from 14 points down to a 117-109 win over the Phoenix Suns on Saturday night.",
+      "Flagg, who turned 20 on Monday, finished with 41 points and 15 assists as Dallas rallied from a 14-point deficit late in the third quarter, Sportsnet reported. It was his 13th double-double and his 11th first half of at least 30 points, both matching his totals for his entire 2025-26 Rookie of the Year season. He shot 13 of 23 from the floor and 15 of 16 from the free-throw line, equalling the career high in assists he had set only on Wednesday night in a 117-111 win at Sacramento.",
+      "Dallas finished the game on a 15-2 run, hitting its last nine shots from the floor and shooting 56.3 per cent overall. When Daniel Gafford converted an alley-oop from Flagg to break a 109-109 tie with 1:29 to play, it was the Mavericks’ first lead since midway through the second period. Devin Booker scored 31 points to lead Phoenix, lifting his average to 34.1 over his last seven games, but with the Suns trailing 111-109 and 1:14 left he missed two free throws that might have changed the ending.",
+      "Santi Aldama added 18 points off the bench for Dallas, who improved to 19-11 with a fourth straight win and seven victories in eight games, a mark they did not reach last season until January 22. Miles Bridges scored 16 for Phoenix, now 15-16 after a second straight loss following a season-best five-game winning streak, and Dallas did it without starters Kyrie Irving, out a fifth straight game with a left knee problem, and P.J. Washington Jr., out a sixth with a finger sprain. Phoenix hosts Golden State on Monday while Dallas hosts Miami on Tuesday, with Flagg’s record night already in the books."
+    ]
+  },
+  {
+    "dateFull": "Sunday, December 27, 2026",
+    "dateLine": "December 27, 2026",
+    "dateShort": "Dec 27, 2026",
+    "category": "Business",
+    "mainKeyword": "China industrial profits",
+    "headline": "China industrial profits rise 14.8% as AI electronics boom carries growth",
+    "dek": "China industrial profits rose 14.8% in January-November to 7.45 trillion yuan, with electronics alone contributing 10 points of the growth.",
+    "slug": "china-industrial-profits-rise-148-ai-electronics",
+    "img": "assets/hero-china-electronics-factory-robots.webp",
+    "imgAlt": "Robotic arms and cleanroom workers assembling circuit boards in a bright Chinese electronics factory",
+    "caption": "Photo: FindsMart Daily original — created for this story. High-tech manufacturing profits rose 51.3%.",
+    "keywords": [
+      "China industrial profits 14.8 percent",
+      "7.45 trillion yuan January November",
+      "electronics profits doubled AI demand",
+      "November industrial profits 4.9 percent"
+    ],
+    "tags": [
+      "China",
+      "IndustrialProfits",
+      "AI",
+      "Business"
+    ],
+    "take": [
+      "November alone grew just 4.9%, a sharp slowdown from the January-November pace, even as the 11-month total reached 7.45 trillion yuan.",
+      "Electronics profits doubled and high-tech manufacturing profits rose 51.3%, together driving most of the overall growth."
+    ],
+    "sourceName": "Xinhua — New growth drivers lift China’s industrial profits 14.8 pct in first 11 months, December 27, 2026",
+    "sourceUrl": "https://english.news.cn/20261227/2f43929b76a84e3583f09df94fb11d4f/c.html",
+    "sourceNote": "Xinhua Dec 27 Beijing: profits China industrial firms above designated size rose 14.8% year on year first 11 months 2026 electronics high-tech manufacturing major support NBS Sunday; above designated size annual main business revenue at least 20 million yuan about 2.98m dollars; combined profits 7.45 trillion yuan Jan-Nov NBS; mining rose 38.3 manufacturing gained 16.4 electricity heat gas water production supply fell 17.6; November alone increased 4.9%; electronics main support profits doubled first 11 months contributing 10.0 percentage points overall growth; rapid AI demand computing-power chips smart terminals automated manufacturing basic materials, optoelectronic devices semiconductor discrete devices rose 74.5 and 44.2; high-tech manufacturing rose 51.3 contributing 10.1 points, equipment manufacturing grew 18.8 contributing 7.4; nonferrous metals petrochemical support; rigid demand new energy AI nonferrous mining industry rose 55.6 and 62.4 together contributing 4.1 points; petroleum processing returned profit total 117.34 billion yuan; unit costs fall per 100 yuan operating revenue costs 85.08 down 0.36, operating revenue profit margin 5.68 up 0.41 points; statistician Yu Weining production stable new drivers expanded faster, efforts keep economic circulation smooth sustained improvement industrial economy.",
+    "body": [
+      "China industrial profits rose 14.8 per cent year on year in the first 11 months of 2026, official data showed on Sunday, with electronics and high-tech manufacturing providing the major support behind the headline number.",
+      "Combined profits at industrial firms above designated size, those with annual main business revenue of at least 20 million yuan, totalled 7.45 trillion yuan in January-November, Xinhua reported, citing the National Bureau of Statistics. Mining profits rose 38.3 per cent and manufacturing profits gained 16.4 per cent, while profits in electricity, heat, gas and water production and supply fell 17.6 per cent. November alone was far cooler, with industrial profits up just 4.9 per cent year on year, a reminder that the strong 11-month figure rests heavily on earlier momentum.",
+      "The engine is artificial intelligence. Electronics was the main support, its profits doubling in the first 11 months and contributing 10.0 percentage points of the overall 14.8 per cent growth, as rapid AI development drove demand for computing-power chips, smart terminals, automated manufacturing and basic materials. Within the sector, profits in optoelectronic devices rose 74.5 per cent and semiconductor discrete devices 44.2 per cent, while high-tech manufacturing profits jumped 51.3 per cent, contributing 10.1 points, and equipment manufacturing grew 18.8 per cent for a further 7.4 points.",
+      "The gains spread into the supply chain behind the boom: nonferrous metal mining and industry profits rose 55.6 and 62.4 per cent on rigid demand from new energy and AI, together contributing 4.1 points, and petroleum processing returned to profit with 117.34 billion yuan. Firms also kept more of what they earned, with costs per 100 yuan of operating revenue falling to 85.08 yuan and the operating revenue profit margin reaching 5.68 per cent, up 0.41 points. Statistician Yu Weining said industrial production remained stable and new growth drivers expanded faster, though November’s 4.9 per cent reading leaves open whether the AI-led surge can keep carrying the whole sector into 2027."
+    ]
+  },
+  {
+    "dateFull": "Sunday, December 27, 2026",
+    "dateLine": "December 27, 2026",
+    "dateShort": "Dec 27, 2026",
+    "category": "World",
     "mainKeyword": "Hezbollah chief killed",
     "headline": "Hezbollah chief killed in Israeli strike near Beirut, group confirms",
     "dek": "The Hezbollah chief killed near Beirut was Bilal Abu Issa, its military chief of staff, in the closest strike to the capital in months.",
