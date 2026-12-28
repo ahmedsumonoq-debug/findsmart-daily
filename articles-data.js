@@ -1,6 +1,234 @@
 /* FindsMart Daily article data - extracted Dec 21 for homepage speed. Load before main script. */
 var ARTICLES = [
   {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "World",
+    "mainKeyword": "Sheikh Hasina return",
+    "headline": "Sheikh Hasina return faces arrest warning as Bangladesh tightens Benapole border",
+    "dek": "The Sheikh Hasina return planned for Monday faces an arrest warning, tightened Benapole security and unrest that left a police officer dead on Sunday.",
+    "slug": "sheikh-hasina-return-benapole-arrest-warning-monday",
+    "img": "assets/hero-hasina-benapole-border-dawn.webp",
+    "imgAlt": "Border guards behind sandbags and a metal gate at dawn with a distant crowd in winter haze",
+    "caption": "Photo: FindsMart Daily original — created for this story. Security was tightened at major crossings on Sunday.",
+    "keywords": [
+      "Sheikh Hasina return Benapole Monday",
+      "Hasina immediate arrest warning",
+      "Bangladesh unrest December 27 2026",
+      "Awami League return announcement"
+    ],
+    "tags": [
+      "Bangladesh",
+      "SheikhHasina",
+      "Benapole",
+      "WorldNews"
+    ],
+    "take": [
+      "Chief prosecutor Aminul Islam said a convicted person must be arrested immediately and taken to Dhaka after inspecting Benapole with a 12-member tribunal team.",
+      "Dhaka says extradition under the treaty with India is the only legal route, and officials say Hasina has no valid passport or travel permit."
+    ],
+    "sourceName": "The Hindu — Bangladesh on edge amid unrest ahead of Hasina planned return, December 28, 2026",
+    "sourceUrl": "https://www.thehindu.com/news/international/bangladesh-on-edge-amid-unrest-ahead-of-hasinas-planned-return/article71863151.ece",
+    "sourceNote": "Hindu Dec 28: Bangladesh on edge Sunday Dec 27 deepening unrest, security tightened major border crossings day ahead ousted PM Sheikh Hasina announced return India, Dhaka formal extradition only option; despite death sentence vowed cross Monday morning Petrapole-Benapole West Bengal, refusal or standoff; 12-member ICT team inspected Benapole Sunday, chief prosecutor Aminul Islam convicted person arrested immediately taken Dhaka; State Minister Foreign Affairs Shama Obaed Islam return only legal process extradition treaty India; violence Sunday police sub-inspector shot dead several injured; DB SI Babla Das killed at least five injured unidentified activists fire crude bombs police Jashore near Benapole about 6pm; police initially blamed Awami League, injured hospitalised; crude bombs Jashore Central Jail afternoon no injury; Chattogram Bayezid SI Ariful Islam shot right leg constable Shakhawat Hossain NCP activist hurt blamed Awami League; patrols surveillance after Saturday violence two dead; Awami League banned announced Friday Dec 25 79-year-old return Benapole Monday Dec 28; unclear travel without valid documents; High Commission New Delhi Press Minister Saidur Rahman deceptive no valid passport travel permit, propaganda; fled India Aug 2024 weeks protests ended 15-year rule; death sentence absentia ICT Nov 2025 crimes against humanity crackdown.",
+    "body": [
+      "The Sheikh Hasina return announced for Monday morning has put Bangladesh on edge, with security tightened at major border crossings and prosecutors warning that the ousted former prime minister will be arrested if she tries to cross from India.",
+      "Hasina, 79, has vowed to enter through the Petrapole-Benapole frontier from West Bengal despite the death sentence she faces at home, The Hindu reported. A 12-member International Crimes Tribunal team inspected the Benapole land border on Sunday, and its chief prosecutor, Aminul Islam, said a convicted person must be arrested immediately and taken to Dhaka. State Minister for Foreign Affairs Shama Obaed Islam repeated that Hasina and other accused whose trials have concluded must return through the legal process under the extradition treaty Bangladesh has with India, while the Bangladesh High Commission in New Delhi said she holds neither a valid Bangladeshi passport nor a travel permit and called the announcement deceptive.",
+      "The wait for Monday has already turned violent. Detective Branch Sub-Inspector Babla Das was shot dead and at least five others were injured when unidentified activists opened fire and hurled crude bombs at police in Jashore, close to the Benapole border, at about 6pm on Sunday, police said, initially blaming activists of Hasina’s banned Awami League. Crude bombs also exploded near Jashore Central Jail earlier in the afternoon without reported injuries, and in Chattogram a police sub-inspector was shot in the right leg while a constable and a National Citizen Party activist were hurt in another attack blamed on Awami League activists. Security forces stepped up patrols and surveillance nationwide after violence on Saturday left two people dead.",
+      "Hasina fled to India in August 2024 after weeks of student-led protests ended her 15-year rule, and the tribunal sentenced her to death in absentia in November 2025 for crimes against humanity over the crackdown on protesters. Her party announced the Monday return on Friday, but how she would travel without valid documents remains unclear, leaving three possibilities at the border: refusal of entry, arrest on Bangladeshi soil, or a standoff watched by a country already counting fresh casualties before she has even appeared."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "USA",
+    "mainKeyword": "US lawmakers warn",
+    "headline": "US lawmakers warn Trump against Cuba military action as assets build up",
+    "dek": "US lawmakers warn President Trump against military action in Cuba, saying Congress has not authorised a war as tankers and a Navy ship gather nearby.",
+    "slug": "us-lawmakers-warn-trump-cuba-military-action",
+    "img": "assets/hero-capitol-dusk-cuba-warning.webp",
+    "imgAlt": "The US Capitol dome lit at dusk under dramatic clouds with people walking on the street",
+    "caption": "Photo: FindsMart Daily original — created for this story. Cuba lies 90 miles off Florida.",
+    "keywords": [
+      "US lawmakers warn Cuba military action",
+      "Jeffries war of aggression Cuba",
+      "Trump decide Cuba couple weeks",
+      "22 tanker planes Florida Cuba"
+    ],
+    "tags": [
+      "USA",
+      "Cuba",
+      "Trump",
+      "Congress"
+    ],
+    "take": [
+      "Incoming House speaker Hakeem Jeffries said a war of aggression is not the answer and the United States must not launch military action against Cuba.",
+      "Republican Senator Rand Paul asked whether America could avoid starting a new war while still trying to stop the last one."
+    ],
+    "sourceName": "Channel News Asia (AFP) — US lawmakers warn against launching Cuba military action, December 28, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/world/us-lawmakers-warn-cuba-military-action-6738696",
+    "sourceNote": "CNA Dec 28: growing chorus US lawmakers Sunday Dec 27 warned against military action Cuba, buildup assets concerns possible attack; weeks reports Trump could order oust communist government, AFP flight data Saturday at least 22 tanker planes repositioned Florida; Trump Sunday Fox chance to free Cuba not happy expanding drones missiles all over country, America never position; Sen Cory Booker Foreign Relations no evidence imminent threat no compelling justification no plan after, cannot plunge unconstitutional ill-conceived conflict; movements US Navy ship off Cuba; administration pressure since beginning year effective oil embargo sanctions worsened dire economy; Jeffries incoming speaker humanitarian crisis addressed war aggression not answer must NOT launch; Trump Thursday NBC decide next couple weeks necessary, Sunday declined details Fox; UN ambassador Mike Waltz Saturday government shaky most diplomatically isolated ever; Sen Eric Schmitt Armed Services echoed downplayed Navy Caribbean nothing newsworthy, sanctions working probably course; service members training vicinity Guantanamo Bay Southern Command; Sen Chris Van Hollen signs White House prepping operations, Congress not authorised people do not want regime change war; Sen Rand Paul led efforts authorisation Iran war, can we not start new war still stopping last; other Republicans support intervention, Rep Carlos Gimenez only Cuban-born Congress Trump revered hero toppled Havana, nearest threat adversary to friend national interest; Cuba 90 miles Florida.",
+    "body": [
+      "US lawmakers warn President Donald Trump against launching military action in Cuba, a growing chorus from both parties that grew louder on Sunday as American tankers, a Navy ship and training near Guantanamo Bay fed fears of an attack.",
+      "An AFP analysis of flight data on Saturday showed at least 22 tanker planes repositioned to Florida in recent days, Channel News Asia reported, after weeks of reports that Trump could order an operation to oust Cuba’s communist government. Trump told a Fox News reporter on Sunday that America has a chance to free Cuba and that he is not happy about an expanding arsenal of drones and missiles all over the island, while declining to discuss details. On Thursday he had told NBC News he would decide in the next couple of weeks whether military action was necessary. A US Navy ship has also been present off Cuba’s coast, and service members took part in training exercises in the vicinity of the Guantanamo Bay installation, US Southern Command said.",
+      "The pushback was blunt. Hakeem Jeffries, the incoming speaker of the House, wrote that Cuba’s humanitarian crisis must be addressed but a war of aggression is not the answer, adding that the United States must not launch military action. Senator Cory Booker said Trump had presented no evidence of an imminent threat, no compelling justification and no plan for what would follow, warning against another unconstitutional and ill-conceived conflict. Senator Chris Van Hollen said signs indicate the White House is preparing for military operations and that Congress has not authorised action, while Republican Senator Rand Paul asked whether America could avoid starting a new war while some are still trying to stop the last one.",
+      "Not every Republican joined the warning. Senator Eric Schmitt, close to the administration, downplayed the Navy presence, said there was nothing particularly newsworthy about it and argued economic sanctions have been working, echoing UN ambassador Mike Waltz, who called Cuba’s government shaky and the most diplomatically isolated it has ever been. Florida Representative Carlos Gimenez, the only Cuban-born member of Congress, went further, saying Trump would be revered as a hero if he toppled Havana’s leadership. With Cuba just 90 miles off Florida and an oil embargo already deepening the island’s economic crisis, the argument in Washington is now openly between pressure that is working and a war nobody has authorised."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "Tech",
+    "mainKeyword": "SK hynix HBM4E",
+    "headline": "SK hynix HBM4E mass production starts early for AI accelerators",
+    "dek": "SK hynix HBM4E mass production has started ahead of schedule, with the 32GB eight-layer chip over 20 percent more power efficient than HBM4.",
+    "slug": "sk-hynix-hbm4e-mass-production-ai-memory",
+    "img": "assets/hero-hbm4e-memory-stack.webp",
+    "imgAlt": "Stacked gold and blue memory chip layers on a circuit board in a cleanroom close-up",
+    "caption": "Photo: FindsMart Daily original — created for this story. Samples of the 12-layer version went out in June.",
+    "keywords": [
+      "SK hynix HBM4E mass production",
+      "32GB eight layer HBM4E",
+      "16 Gbps per pin power efficiency",
+      "AI accelerator memory demand shift"
+    ],
+    "tags": [
+      "SKhynix",
+      "HBM4E",
+      "AI",
+      "Semiconductors"
+    ],
+    "take": [
+      "The eight-layer 32GB chip runs at over 16 gigabits per second per pin and improves power efficiency by more than 20 percent over HBM4.",
+      "Customers are shifting from taller stacks toward a balance of capacity, bandwidth, power efficiency and cost, the company said."
+    ],
+    "sourceName": "The Korea Times — SK hynix begins mass production of HBM4E, December 27, 2026",
+    "sourceUrl": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+    "sourceNote": "Korea Times Dec 27: SK hynix Sunday begin mass production next-generation HBM4E AI accelerators ahead original early next year respond changing demand; product eight-layer, demand toward 32GB eight-layer; CMO Kim Ju-seon early start provide large volumes multiple global customers validation accelerate optimise each system, work closely begin large shipments when needed launch schedules; until few months focus increasing stack 12 16 layer, recently accelerator makers balance capacity bandwidth power cost not max capacity; 32Gb DRAM dies sufficient fewer layers avoid technical challenges higher stacks; AI algorithms efficiency HBM systems demand cubes rising scale deployments drive eight-layer; supplied samples 12-layer 48GB June, preparing eight-layer anticipation enabled quick response bring forward; favourable sampling validation Big Tech better expected performance stability; speed over 16 Gbps per pin power efficiency over 20% predecessor HBM4; 32Gb dies sixth-generation 1c process 12nm base die advanced MR-MUF liquid protective gaps; base die customer performance quality supply stability; scale production demand experience previous generations; expand standard eight 12 layer custom HBM optimised systems workloads next-gen AI infrastructure; President CDO Cha Seon-yong advancing optimising DRAM base die packaging value, push boundaries performance quality manufacturability AI memory leadership.",
+    "body": [
+      "SK hynix HBM4E mass production has begun ahead of schedule, the South Korean memory maker said on Sunday, bringing forward a launch originally planned for early next year as AI customers change what they want to buy.",
+      "The product entering production is an eight-layer HBM4E chip with 32 gigabytes of capacity, The Korea Times reported. Chief Marketing Officer Kim Ju-seon said the early start will let the company provide large volumes to multiple global customers for validation and accelerate work to optimise the memory for each customer’s system, so large-scale shipments can begin when their product launch schedules require them. The company had already supplied samples of a taller 12-layer, 48GB version in June, but said it had been preparing the eight-layer product in anticipation of the market shift, and that sampling-stage tests with Big Tech companies showed better-than-expected performance and stability.",
+      "The shift is the story. Until a few months ago the industry chased taller stacks, with 12-layer and even 16-layer products drawing attention, but accelerator makers are now balancing capacity against bandwidth, power efficiency and cost rather than maximising memory alone. HBM4E uses 32-gigabit DRAM dies, so enough capacity fits in fewer layers while avoiding some technical challenges of higher stacks, and SK hynix says demand for HBM cubes is rising rapidly as customers scale up AI accelerator deployments. The chip runs at over 16 gigabits per second per pin and improves power efficiency by more than 20 percent over its predecessor, HBM4.",
+      "Inside, the memory combines dies built on the sixth-generation 1c process with a 12-nanometer base die and advanced mass reflow molded underfill packaging, which injects liquid protective material into the gaps between stacked dies. SK hynix said it will scale production in line with demand, expand standard eight-layer and 12-layer supply, and develop custom HBM with major customers for their systems and workloads. President and Chief Development Officer Cha Seon-yong called HBM4E the result of advancing every core technology from DRAM to packaging, a claim the validation queues at its customers will now test."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "Business",
+    "mainKeyword": "Hormuz tankers hit mines",
+    "headline": "Hormuz tankers hit mines and explode, Iran says four vessels burned",
+    "dek": "Hormuz tankers hit mines and exploded early on Sunday, Iran says, with four violating vessels burning in and around the strait in separate incidents.",
+    "slug": "hormuz-tankers-hit-mines-iran-says-four-explode",
+    "img": "assets/hero-hormuz-tanker-smoke-dawn.webp",
+    "imgAlt": "A large oil tanker sailing a narrow strait at dawn with dark smoke rising from a distant ship",
+    "caption": "Photo: FindsMart Daily original — created for this story. Iran says the vessels ignored its warnings.",
+    "keywords": [
+      "Hormuz tankers hit mines Iran",
+      "four oil tankers explode strait",
+      "IRGC navy ship to ship transfers",
+      "Strait of Hormuz forbidden region"
+    ],
+    "tags": [
+      "Hormuz",
+      "Oil",
+      "Iran",
+      "Shipping"
+    ],
+    "take": [
+      "Two incidents were reported by the IRGC navy and two by the Iranian Army navy, in waters west and east of the strait and north of Al Ghanam Island.",
+      "Iran tightened its grip on the strait on February 28, barring safe passage for vessels affiliated with Israel and the United States."
+    ],
+    "sourceName": "Xinhua — Iran says 4 violating oil tankers explode after hitting mines in Hormuz Strait, December 27, 2026",
+    "sourceUrl": "https://english.news.cn/20261227/732423043acb47c1830f3d4baaea49b1/c.html",
+    "sourceNote": "Xinhua Dec 27 Tehran: four violating oil tankers exploded caught fire Strait Hormuz hitting naval mines early Sunday Iran naval forces; two incidents IRGC navy two Iranian Army navy; IRGC statement Sepah News two vessels exploded oil smuggling ship-to-ship transfers one west strait other north Oman Al Ghanam Island; army website navy two violating tankers collided mines caught fire entering forbidden region east strait disregard warnings regulations; Iran tightened grip Feb 28 barring safe passage vessels belonging affiliated Israel United States following joint strikes Iranian territory.",
+    "body": [
+      "Hormuz tankers hit mines and exploded early on Sunday, Iran’s naval forces said, with four vessels it described as violating catching fire in and around the Strait of Hormuz in separate incidents.",
+      "Two of the incidents were reported by the navy of the Islamic Revolutionary Guard Corps and two by the Iranian Army’s navy, Xinhua reported from Tehran. The IRGC Navy said in a statement carried by its Sepah News outlet that two vessels exploded while conducting what it described as oil smuggling through ship-to-ship transfers, one west of the strait and the other north of Oman’s Al Ghanam Island. The army navy, in a statement on its website, said two more tankers collided with mines and caught fire after entering the forbidden region east of the strait in disregard of Iran’s warnings and regulations.",
+      "The statements named no vessels, flags or owners and gave no casualty details, so the claims rest on Tehran’s account alone. That matters for shippers and insurers trying to judge whether the waterway is passable: four burning tankers in a single morning, spread west, east and north of the strait, would signal that no route through or around it is being treated as safe by the force that says it controls the mines. Iran has framed every such incident as enforcement against smuggling and rule-breaking rather than attacks on ordinary traffic, a distinction the owners of the unnamed ships have not publicly confirmed or disputed.",
+      "The backdrop is a strait under wartime rules. Iran tightened its grip on February 28, barring safe passage for vessels belonging to or affiliated with Israel and the United States after their joint strikes on Iranian territory, and its warnings since then have defined forbidden regions that foreign captains must guess at from Iranian statements. Sunday’s four explosions, if confirmed, deepen the dilemma for energy markets: the oil still needs to move, but every transit now carries a mine risk that Tehran advertises as deliberate."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "Sports",
+    "mainKeyword": "Joao Pedro hat-trick",
+    "headline": "Joao Pedro hat-trick on first start since October sinks Coventry 3-1",
+    "dek": "A Joao Pedro hat-trick on his first Chelsea start since October beat Coventry City 3-1, lifting the Blues to eighth and four points off the top four.",
+    "slug": "joao-pedro-hat-trick-chelsea-beat-coventry-3-1",
+    "img": "assets/hero-joao-pedro-blue-celebration.webp",
+    "imgAlt": "A footballer in a plain blue kit celebrating with raised arms before a packed stadium crowd",
+    "caption": "Photo: FindsMart Daily original — created for this story. Pedro needed only seven minutes to score.",
+    "keywords": [
+      "Joao Pedro hat-trick Coventry Chelsea",
+      "Chelsea eighth Premier League",
+      "Joao Pedro 11 goal involvements",
+      "Mason-Clark consolation VAR"
+    ],
+    "tags": [
+      "PremierLeague",
+      "Chelsea",
+      "JoaoPedro",
+      "Football"
+    ],
+    "take": [
+      "Pedro scored in the seventh, 56th and 62nd minutes, then had to be substituted shortly after completing his hat-trick.",
+      "Only Erling Haaland, with 17, has more Premier League goal involvements this season than Pedro’s 11 in eight games."
+    ],
+    "sourceName": "beIN SPORTS — Coventry City 1-3 Chelsea, Joao Pedro hat-trick on return to line-up, December 27, 2026",
+    "sourceUrl": "https://www.beinsports.com/en-us/soccer/premier-league/articles/coventry-city-1-3-chelsea-joao-pedro-scores-game-winning-hat-trick-on-return-to-line-up-2026-12-27",
+    "sourceNote": "beIN Dec 27: Joao Pedro hat-trick first Chelsea start since October thumped Coventry 3-1 back winning ways Premier League; missed two months thigh injury substitute Monday defeat Aston Villa opened seventh added two either side hour; second pick flowing move Cole Palmer, treatment substituted shortly clinching match ball; Frank Lampard hosts goal substitute Ephron Mason-Clark winless four three points above bottom three; Coventry chance gifted Lacroix Gboho could not beat Martinez; Palmer pass right Gusto low centre Pedro could not miss; Chelsea few chances first half Palmer penalty appeal waved Gboho outside area; Coventry close second half Martinez clawed Rogers own net; quickfire double 2-0 56 tap-in Palmer Rogers Neto; third right-foot across Rushworth Rogers released; consolation VAR Thomas-Asante tenacity slip find Mason-Clark inside half evade offside; almost fourth Neto eighth four adrift top four; declared back cameras; eight league games 11 involvements eight goals three assists only Haaland 17 better; fourth player 20+ involvements calendar year 17 goals five assists after Fernandes Haaland Gibbs-White; hat-trick Aston Villa March; first Chelsea two away Premier League hat-tricks overall first treble two away same calendar year since Bobby Tambling 1962; Coventry conceded hat-trick Villa Nicolas Jackson previous home, second club hat-trick against consecutive home after Norwich Apr 2012 Feb Mar 2022.",
+    "body": [
+      "A Joao Pedro hat-trick on his first Chelsea start since October carried the Blues to a 3-1 win at Coventry City on Sunday, a return from injury so emphatic that the only worry was how it ended.",
+      "The Brazilian missed two months with a thigh injury before returning as a substitute in Monday’s defeat to Aston Villa, beIN SPORTS reported, and needed only seven minutes to open the scoring, finishing a low Malo Gusto centre after Cole Palmer slipped a pass into the right-hand channel. Coventry had already wasted a huge early chance when Yann Gboho, gifted possession by Maxence Lacroix, could not beat Emiliano Martinez, and Chelsea created little else before half-time beyond a Palmer penalty appeal waved away for a challenge ruled outside the area. Martinez then clawed away a Morgan Rogers deflection that nearly became an own goal early in the second half.",
+      "Chelsea punished the reprieve with a quickfire double. Pedro tapped in his second in the 56th minute at the end of a flowing move involving Palmer, Rogers and Pedro Neto, then completed the hat-trick six minutes later with a right-footed finish across Carl Rushworth after Rogers released him into the area, declaring to the cameras that he is back. The celebration came with a scare: Pedro received treatment and was substituted shortly after clinching the match ball. Substitute Ephron Mason-Clark pulled one back for Frank Lampard’s hosts after a VAR review, Brandon Thomas-Asante recovering from a slip to find him, but Chelsea almost added a fourth through Neto and saw out a win that lifts them to eighth, four points adrift of the top four.",
+      "The numbers underline what Chelsea missed. In only eight Premier League games this campaign Pedro has 11 goal involvements, eight goals and three assists, bettered only by Erling Haaland’s 17, and he is the fourth player to reach 20 involvements in the calendar year. He also scored a hat-trick at Aston Villa in March, becoming the first Chelsea player with two away Premier League hat-tricks and the first to net trebles in two away league games in one calendar year since Bobby Tambling in 1962. Coventry, winless in four and three points above the bottom three, conceded a home hat-trick for the second straight game."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Avengers Doomsday box office",
+    "headline": "Avengers Doomsday box office adds $118m as Disney passes $6 billion",
+    "dek": "The Avengers Doomsday box office added $118 million in its second weekend, passing $1.5 billion globally and pushing Disney beyond $6 billion for 2026.",
+    "slug": "avengers-doomsday-box-office-118-million-christmas-weekend",
+    "img": "assets/hero-christmas-cinema-queue.webp",
+    "imgAlt": "People queuing at a cinema counter under Christmas garlands, lights and a decorated tree",
+    "caption": "Photo: FindsMart Daily original — created for this story. The weekend was the biggest Christmas frame since 2015.",
+    "keywords": [
+      "Avengers Doomsday box office 118 million",
+      "Disney 6 billion global box office",
+      "Jumanji Open World 56 million",
+      "Christmas weekend 275 million Rentrak"
+    ],
+    "tags": [
+      "BoxOffice",
+      "AvengersDoomsday",
+      "Disney",
+      "Movies"
+    ],
+    "take": [
+      "In 12 days Doomsday reached $637.2 million domestically, unseating The Odyssey as the year’s second biggest domestic release.",
+      "Jumanji: Open World opened second with $56 million, while the whole industry projected $275 million for the Christmas weekend."
+    ],
+    "sourceName": "Channel News Asia (AP) — Avengers Doomsday fights off newcomers at North American box office, December 28, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/lifestyle/entertainment/avengers-doomsday-us-box-office-christmas-6738761",
+    "sourceNote": "CNA Dec 28: Dwayne Johnson Jumanji no match Doomsday North America Christmas; studio estimates Sunday Dec 27 Marvel added 118m second weekend fended newcomers Jumanji Open World Angry Birds 3 Werwulf Mr Irrelevant; nothing close half aggregate massive three days projected 275m biggest Christmas weekend since 2015 record 296.7 Rentrak, annual North America just over 10.4bn; 12 days unseated Odyssey second biggest domestic year 637.2m globally 1.5bn, few days left propelled Disney Toy Story 5 Devil Wears Prada 2 past 6bn global first only studio benchmark; dominance expected question leftovers newcomers, stretch Christmas New Year kids school adults vacation; Rentrak Paul Dergarabedian final 10 days vitally important Christmas Friday better, box office horsepower tailwind; second Sony Jumanji third reboot 56m first weekend 3757 locations international 58m reported 150m budget; Johnson Black Hart Gillan last hurrah critics panned worst rotten 45%; not inflation biggest Christmas Day debut 25.9m ending 2009 Sherlock Holmes lagged Doomsday 38.6 Christmas Day; Dune Part Three third 39.3 down 50% global 348.8; fourth Werwulf R gothic Eggers Taylor-Johnson Dafoe Focus 50m cost 20m 2658 theatres; Paramount Angry Birds 9.7 3065 Mr Irrelevant 9.5 2515 Tuggle final pick 1983 draft Corenswet only A CinemaScore; Artificial five theatres 91166 per screen Neon Guadagnino Garfield Altman Amazon MGM against sold out expands Jan 8; Eisenberg Debut wide 8m 1230 seventh Moore; over 10bn domestic highest since pandemic; Dergarabedian holdover strong first quarter 2027.",
+    "body": [
+      "The Avengers Doomsday box office kept its grip on North America over Christmas, adding an estimated $118 million in its second weekend and carrying Disney past a milestone no other studio has reached this year.",
+      "Studio estimates on Sunday showed the Marvel film fending off a wave of newcomers including Jumanji: Open World, The Angry Birds Movie 3, the horror Werwulf and the football drama Mr Irrelevant, Channel News Asia reported. Nothing came close to Doomsday by even half, yet together the industry generated a projected $275 million over three days, which would make it the biggest Christmas weekend since 2015, when the record $296.7 million was set, according to Rentrak. The frame should also lift the annual North American box office to just over $10.4 billion, the highest since the pandemic with more than $10 billion already counted.",
+      "In only 12 days Doomsday has reached $637.2 million domestically, unseating The Odyssey as the second biggest domestic release of the year, and $1.5 billion globally. With a few days of 2026 left it propelled Walt Disney Studios, also behind Toy Story 5 and The Devil Wears Prada 2, past $6 billion at the global box office, the first and only studio to reach that benchmark. Rentrak’s Paul Dergarabedian called the final 10 days of any box office year vitally important, noting that years when Christmas falls on a Friday perform even better and add horsepower heading into the home stretch.",
+      "Second place went to Sony’s Jumanji: Open World, the third film in the rebooted series, with an estimated $56 million from 3,757 locations and $58 million internationally against a reported $150 million production budget. Dwayne Johnson, Jack Black, Kevin Hart and Karen Gillan return for what is billed as their last hurrah, and weak reviews, a rotten 45 percent, did not stop the biggest Christmas Day debut ever at $25.9 million, ending a record held by 2009’s Sherlock Holmes, though Doomsday still made $38.6 million that day. Dune: Part Three took third with $39.3 million for $348.8 million globally, and Werwulf opened fourth with $20 million, leaving the stretch to New Year, with kids out of school and adults on vacation, to decide how much more the holdovers can gather."
+    ]
+  },
+  {
     "dateFull": "Sunday, December 27, 2026",
     "dateLine": "December 27, 2026",
     "dateShort": "Dec 27, 2026",
