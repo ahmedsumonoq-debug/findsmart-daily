@@ -6,7 +6,42 @@
   <description>World, tech, sports and entertainment news, updated through the day.</description>
   <language>en</language>
   <atom:link href="https://ahmedsumonoq-debug.github.io/findsmart-daily/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 28 Dec 2026 01:15:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 07:15:00 GMT</lastBuildDate>
+  <item>
+    <title>Serbia presidential election landslide for student-backed Saicic with 84.75%</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/serbia-presidential-election-saicic-landslide-8475.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/serbia-presidential-election-saicic-landslide-8475.html</guid>
+    <description>The Serbia presidential election gave student-backed professor Radomir Saicic 84.75 percent, a landslide on turnout of only about 33 percent.</description>
+    <category>World</category>
+  </item>
+  <item>
+    <title>AI chip export bill will become law unsigned as Trump refuses to sign</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/ai-chip-export-bill-law-unsigned-trump.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/ai-chip-export-bill-law-unsigned-trump.html</guid>
+    <description>The AI chip export bill restricting China’s access will become law without President Trump’s signature after he refused to sign or veto it.</description>
+    <category>Tech</category>
+  </item>
+  <item>
+    <title>Asian markets fall as chip curbs shadow final trading week of 2026</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/asian-markets-fall-chip-curbs-final-week.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/asian-markets-fall-chip-curbs-final-week.html</guid>
+    <description>Asian markets fall in a tentative start to the final trading week of 2026, with South Korea’s KOSPI down over 1 percent on US chip curbs.</description>
+    <category>Business</category>
+  </item>
+  <item>
+    <title>Manchester United beat Forest 2-0 to climb out of relegation zone</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/manchester-united-beat-forest-2-0-relegation-zone.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/manchester-united-beat-forest-2-0-relegation-zone.html</guid>
+    <description>Manchester United beat Forest 2-0 through Tielemans and Rashford goals in four minutes, climbing to 17th and out of the bottom three.</description>
+    <category>Sports</category>
+  </item>
+  <item>
+    <title>Kennedy Center Honors break precedent in arena as Anka closes with My Way</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/kennedy-center-honors-arena-anka-my-way.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/kennedy-center-honors-arena-anka-my-way.html</guid>
+    <description>The Kennedy Center Honors aired from a basketball arena for the first time, honouring Paul Anka, Andy Garcia and three more lifetime achievers.</description>
+    <category>Entertainment</category>
+  </item>
   <item>
     <title>Sheikh Hasina return faces arrest warning as Bangladesh tightens Benapole border</title>
     <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/sheikh-hasina-return-benapole-arrest-warning-monday.html</link>
@@ -321,41 +356,6 @@
     <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/megaspeed-singapore-charges-monday-nvidia-chip-probe.html</guid>
     <description>The Megaspeed Singapore charges land on Monday: two criminal-proceeds counts against the former Nvidia customer accused of diverting AI chips to China.</description>
     <category>Tech</category>
-  </item>
-  <item>
-    <title>Jake Paul knockout loss to Cedric Doumbe in sixth round in Dubai</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/jake-paul-knockout-loss-cedric-doumbe-dubai-sixth-round.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/jake-paul-knockout-loss-cedric-doumbe-dubai-sixth-round.html</guid>
-    <description>The Jake Paul knockout loss came late in the sixth round in Dubai, as Cedric Doumbe's left hand landed on the jaw Anthony Joshua broke a year ago.</description>
-    <category>Sports</category>
-  </item>
-  <item>
-    <title>US Christmas storm cancels more than 700 flights nationwide</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/us-christmas-storm-cancels-700-flights-evacuations.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/us-christmas-storm-cancels-700-flights-evacuations.html</guid>
-    <description>The US Christmas storm cancelled more than 700 flights and delayed over 7,600 on Christmas Eve, forcing evacuations in Connecticut and Georgia.</description>
-    <category>USA</category>
-  </item>
-  <item>
-    <title>Emily in Paris final season lands on Netflix with 10 episodes</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/emily-in-paris-final-season-netflix-10-episodes.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/emily-in-paris-final-season-netflix-10-episodes.html</guid>
-    <description>The Emily in Paris final season is streaming now: all 10 episodes of season 6 landed on Netflix on Christmas Eve, closing Emily Cooper's story.</description>
-    <category>Entertainment</category>
-  </item>
-  <item>
-    <title>Pakistan funeral bombing kills 27 mourners in Khyber Pakhtunkhwa</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/pakistan-funeral-bombing-kills-27-khyber-pakhtunkhwa.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/pakistan-funeral-bombing-kills-27-khyber-pakhtunkhwa.html</guid>
-    <description>The Pakistan funeral bombing killed at least 27 mourners and wounded about 20 in Qambar Khel village, Khyber Pakhtunkhwa, near the Afghan border on Thursday.</description>
-    <category>World</category>
-  </item>
-  <item>
-    <title>Trump AI chip bill signing pledged despite China trade war fears</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/trump-ai-chip-bill-signing-china-export-controls.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/trump-ai-chip-bill-signing-china-export-controls.html</guid>
-    <description>The Trump AI chip bill decision is set: the president says he will sign the export restrictions on advanced chips to China and other adversaries, with no veto.</description>
-    <category>USA</category>
   </item>
 </channel>
 </rss>

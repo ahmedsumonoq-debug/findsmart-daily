@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "December 28, 2026",
     "dateShort": "Dec 28, 2026",
     "category": "World",
+    "mainKeyword": "Serbia presidential election",
+    "headline": "Serbia presidential election landslide for student-backed Saicic with 84.75%",
+    "dek": "The Serbia presidential election gave student-backed professor Radomir Saicic 84.75 percent, a landslide on turnout of only about 33 percent.",
+    "slug": "serbia-presidential-election-saicic-landslide-8475",
+    "img": "assets/hero-serbia-election-night-crowd.webp",
+    "imgAlt": "A crowd of young people waving plain red, blue and white flags under confetti before a columned parliament building at night",
+    "caption": "Photo: FindsMart Daily original — created for this story. Saicic promised to be a president for all.",
+    "keywords": [
+      "Serbia presidential election Saicic 84.75",
+      "Radomir Saicic student movement victory",
+      "Serbia turnout 33 percent election",
+      "Ivica Dacic 8.5 percent"
+    ],
+    "tags": [
+      "Serbia",
+      "Election",
+      "Saicic",
+      "WorldNews"
+    ],
+    "take": [
+      "EU chief Ursula von der Leyen congratulated Saicic on Monday, calling the landslide a mandate for strong democratic institutions, free media and the rule of law.",
+      "Turnout was around 33 percent, less than half of October’s nearly 70 percent and well below the 58 percent of the 2022 presidential election."
+    ],
+    "sourceName": "The Korea Times — Student-backed professor Radomir Saicic wins Serbia presidential vote, December 28, 2026",
+    "sourceUrl": "https://www.koreatimes.co.kr/world/20261228/student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+    "sourceNote": "Korea Times Dec 28 Belgrade: chemistry professor political newcomer Radomir Saicic declared victory Sunday Serbia presidential election, cementing student-led movement October triumph over long-ruling nationalists; 84.75% nearly 98% polling stations electoral commission; EU chief Ursula von der Leyen congratulated Monday mandate strong democratic institutions free media fight corruption rule law X; three months after Aleksandar Vucic dominated 14 years cut short second term run PM crushing defeat Student List; Saicic everyone voted wanted better beautiful Serbia; voting smooth less crowded; turnout around 33% students less half October nearly 70% below 58% 2022; 65 satisfied circumstances Baric arms factory blast; directed strength resources helping victims; three candidates smallest field nearly 25 years; frontrunner momentum parliamentary victory no polls; country others look up freely choose change government every word counts equally law; president same attention trust earned and yet earn; rival Ivica Dacic outgoing interior minister Socialist leader Vucic coalition partner 8.5%; Bogoljub Karic businessman ally Vucic 4.19%; counting underway; low-key campaign analyst Rasa Nedeljkov CRTA AFP; Dec 12 blast Baric killed at least 20 injured nearly 1800 hundreds homeless; state bodies return normal life; Western reports Russia GRU may behind, Moscow denied cause not established, illuminate responsibility; SNS neither field endorse; turnout holiday boycott three candidates likely win; first election long time without incidents serious irregularities absence violence pressure intimidation noteworthy vs two months ago.",
+    "body": [
+      "The Serbia presidential election ended in a landslide on Sunday, with chemistry professor and political newcomer Radomir Saicic, backed by the student movement, winning 84.75 percent of the vote as counting neared completion.",
+      "Results from nearly 98 percent of polling stations gave Saicic that share, the electoral commission said, The Korea Times reported from Belgrade. His main rival, outgoing interior minister and Socialist Party leader Ivica Dacic, a longtime coalition partner of former president Aleksandar Vucic, took 8.5 percent, while businessman Bogoljub Karic, whose movement was also allied with Vucic, secured 4.19 percent. European Commission chief Ursula von der Leyen congratulated Saicic on Monday, writing that the Serbian people had confirmed the Student List’s strong mandate for democratic institutions, free media, the fight against corruption and the rule of law.",
+      "The victory completes a remarkable three months. Vucic, who dominated Serbian politics for 14 years, cut short his second presidential term to run for prime minister, only to suffer a crushing defeat to the Student List in October’s parliamentary election. Saicic, 65, rode that momentum as the clear frontrunner in a field of only three candidates, the smallest in nearly 25 years, with Vucic’s Serbian Progressive Party neither fielding nor endorsing anyone. He promised to devote the same attention to those who trusted him and those whose trust he has yet to earn, saying everyone who voted wanted a better and more beautiful Serbia.",
+      "The mandate comes with a warning in the numbers. Turnout stood at around 33 percent, less than half of October’s nearly 70 percent and well below the 58 percent recorded in 2022, in a campaign overshadowed by the December 12 arms factory blast in Baric that killed at least 20 people, injured nearly 1,800 and left hundreds homeless. Saicic said his campaign directed its strength toward helping victims, and analyst Rasa Nedeljkov of the CRTA watchdog cited the tragedy, the holiday season, an opposition boycott and the foregone result. Yet he also noted this was the first election in a long time without violence, pressure or serious irregularities, a quiet ballot that now hands the students the presidency as well as parliament."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "Tech",
+    "mainKeyword": "AI chip export",
+    "headline": "AI chip export bill will become law unsigned as Trump refuses to sign",
+    "dek": "The AI chip export bill restricting China’s access will become law without President Trump’s signature after he refused to sign or veto it.",
+    "slug": "ai-chip-export-bill-law-unsigned-trump",
+    "img": "assets/hero-ai-chip-cleanroom-closeup.webp",
+    "imgAlt": "A large computer chip on a circuit board in a blue-lit cleanroom with a robotic arm behind it",
+    "caption": "Photo: FindsMart Daily original — created for this story. The bill passed the House 331 to zero.",
+    "keywords": [
+      "AI chip export bill Trump unsigned",
+      "Export Controls Modernization Act 2026",
+      "chip security mechanism diversion",
+      "Nvidia Blackwell China ban"
+    ],
+    "tags": [
+      "AI",
+      "Chips",
+      "Trump",
+      "China"
+    ],
+    "take": [
+      "The Senate passed the bill by unanimous consent on December 20 and the House followed a day later by 331 votes to zero.",
+      "Certain export fines rise from $300,000 to $1.2 million, and exported chips must carry a security mechanism to detect illegal diversion."
+    ],
+    "sourceName": "Al Jazeera — Trump refuses to sign US Congress’s effort to restrict chip sales to China, December 28, 2026",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+    "sourceNote": "Al Jazeera Dec 28: Trump refused sign bill Congress restrict China semiconductor chips advanced AI parts; Sunday decided not block Export Controls Modernization Act 2026 becoming law; allow misguided legislation move forward will not sign so bad dangerous country national security 495-word social post; unclear power stop; rare bipartisan final days 119th Congress; Dec 20 Senate unanimous consent none object, next day House 331-0; tighten export distribution; chip security mechanism verify illegally diverted destinations concern; penalties fines 300k to 1.2m four times; reports audits licensing; scrutiny Nvidia since late Oct CEO Jensen Huang accused affair Alice Huang alleged Chinese intelligence asset; Singapore Megaspeed reportedly diverted Nvidia chips China unauthorised media; senators pressed Commerce Secretary Howard Lutnick why not blacklist, denied delay slow-walked; China denied using Alice Huang, Guo Jiakun stop politicising weaponising, refrain implementation retaliate; Dec 24 poised sign not read, reading tonight before Christmas guard elite chips, sign details up president; Sunday serious damage relationship China, meeting Xi Florida G20 sidelines, best relationship washed away; claim China withdraw agriculture purchases soybeans double biggest order dead; endorsed lower-grade chips Aug 2025 Nvidia H20 15% revenue; critics top chips disadvantage tech military; relax argue sales reliance US; China make own chips not reliant; without signature veto expected automatically law early January.",
+    "body": [
+      "The AI chip export bill passed unanimously by Congress will become law without President Donald Trump’s signature, after he announced on Sunday that he will neither sign it nor veto it.",
+      "Trump wrote in a 495-word social media post that he will allow the Export Controls Modernization Act of 2026 to move forward but will not sign it because it is, in his words, so bad and dangerous for the country and its national security, Al Jazeera reported. The refusal is a sharp reversal: on December 24 he told reporters he had not yet read the bill but would do so before Christmas, emphasised that the United States should guard its elite chips, and said plainly that he would sign it. Without a signature or a veto, the act is expected to become law automatically in early January.",
+      "Congress had moved with rare bipartisan force in the final days of the 119th Congress. The Senate passed the bill by unanimous consent on December 20, with no senator objecting, and the House followed the next day by 331 votes to zero. The law tightens how advanced American technology can be exported and distributed abroad: certain products must carry a chip security mechanism letting the government verify they have not been illegally diverted to destinations of concern, penalties for export violations rise with some fines jumping from $300,000 to $1.2 million, and the administration must produce reports and audits of its licensing decisions.",
+      "The fight grew out of the Nvidia scandal, in which Singaporean company Megaspeed reportedly diverted Nvidia chips to China without authorisation and senators pressed Commerce Secretary Howard Lutnick on why it was not blacklisted sooner, a delay he denied. China has denied seeking US technology through the affair, told Washington to stop politicising trade and technology issues, and warned of retaliation. Trump argued the law seriously damages relations with Beijing and claimed China’s promised doubling of purchases of American soybeans, wheat, corn and pork is now dead, while warning that China will end up making its own chips. Critics of looser sales say top American chips in Chinese hands would disadvantage US technology and the military; the unsigned law now tests that argument in force."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "Business",
+    "mainKeyword": "Asian markets fall",
+    "headline": "Asian markets fall as chip curbs shadow final trading week of 2026",
+    "dek": "Asian markets fall in a tentative start to the final trading week of 2026, with South Korea’s KOSPI down over 1 percent on US chip curbs.",
+    "slug": "asian-markets-fall-chip-curbs-final-week",
+    "img": "assets/hero-asian-trading-floor-morning.webp",
+    "imgAlt": "Traders at desks with red and green market charts before a city skyline seen through office windows",
+    "caption": "Photo: FindsMart Daily original — created for this story. Nasdaq futures dipped 0.56 percent.",
+    "keywords": [
+      "Asian markets fall KOSPI Nikkei",
+      "US China chip curbs stocks",
+      "Nasdaq futures dip December 28",
+      "Fed minutes Wednesday rate hikes"
+    ],
+    "tags": [
+      "Markets",
+      "Asia",
+      "Stocks",
+      "Business"
+    ],
+    "take": [
+      "The KOSPI slipped over 1 percent and the Nikkei was 0.1 percent lower, leaving MSCI Asia-Pacific shares down 0.1 percent.",
+      "Investors await Wednesday’s Federal Reserve minutes after a rate rise and signals of more hikes in 2027."
+    ],
+    "sourceName": "Reuters — Stocks hesitant as US bill to curb China’s chip access casts shadow, December 28, 2026",
+    "sourceUrl": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+    "sourceNote": "Reuters Dec 28: global stocks tentative start final week year Monday sentiment fragile Trump allow bill curb China advanced AI chips law without signature; Truth Social unnecessary harm ties reduce dependence, allow misguided move forward not sign bad dangerous national security; tech hammered past weeks bill passed no opposition tit-for-tat China just agreed six-month extension tariff-capping Busan trade agreement; Trump initially sign China resolute countermeasures; KOSPI slipped over 1% early, Nikkei 0.1% lower, MSCI Asia-Pacific down 0.1%, Nasdaq futures dipped 0.56% S&P futures slipped 0.3%; Anna Wu Floodlines market full step-up China chip curbs major policy bottleneck chipmakers, lump coal stocking wishful thinkers AI trade no lag; doubts AI trade volatile questioned investment amounts valuations justified; focus Wednesday Fed minutes latest meeting raised rates suggested more hikes 2027; hints further hikes inflation above 2% target traders pricing at least two more hikes next year; hike wagers robust growth risk-off safe haven dollar path 8% gain 2026 strongest since 2022; dollar index steady 106.11 near 21-month high mid-Dec, euro firmed 0.2% 1.0700 yen 161.98 wary intervention; BOJ debated weak yen inflation board member most important domestic prices summary December meeting Monday.",
+    "body": [
+      "Asian markets fall in a hesitant start to the final trading week of 2026 on Monday, as a US bill curbing China’s access to advanced AI chips cast a shadow over fragile investor sentiment.",
+      "South Korea’s tech-heavy KOSPI slipped over 1 percent in early trading while Japan’s Nikkei was 0.1 percent lower, leaving MSCI’s broadest index of Asia-Pacific shares down 0.1 percent, Reuters reported. Nasdaq futures dipped 0.56 percent and S&P futures slipped 0.3 percent. The trigger was President Donald Trump’s announcement that he will allow the export-control legislation to become law without his signature, calling it unnecessary, harmful to ties with China and likely to reduce Chinese dependence on US technology, even as he declined to block it.",
+      "Tech stocks have already been hammered in recent weeks as the bill, passed by Congress with no opposition, raised the prospect of tit-for-tat measures with China just as the two countries agreed a six-month extension of their tariff-capping Busan trade agreement. Beijing reacted sharply when Trump first indicated he would sign, vowing resolute countermeasures. Anna Wu, founder of Floodlines Research, said the market has taken the legislation as a full step-up in China chip curbs and a major policy bottleneck for chipmakers, calling it a lump of coal in the stocking of anyone hoping the AI trade returns without a lag. The nerves add to wider doubts about how much is being invested in AI and whether valuations are justified.",
+      "The other test this holiday-shortened week is Wednesday’s minutes of the Federal Reserve’s latest meeting, when the central bank raised rates and suggested more hikes in 2027. Investors will hunt for hints on further increases as the Fed tries to bring inflation, still persistently above its 2 percent target, down; traders are pricing at least two more hikes next year. Those wagers, robust US growth and periodic safe-haven flows have put the dollar on course for an 8 percent gain in 2026, its strongest since 2022, with the dollar index steady at 106.11 near a 21-month high. The euro firmed 0.2 percent to $1.0700 and the yen sat at 161.98 per dollar, keeping intervention risk alive after Bank of Japan policymakers debated the weak yen’s effect on prices."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "Sports",
+    "mainKeyword": "Manchester United beat Forest",
+    "headline": "Manchester United beat Forest 2-0 to climb out of relegation zone",
+    "dek": "Manchester United beat Forest 2-0 through Tielemans and Rashford goals in four minutes, climbing to 17th and out of the bottom three.",
+    "slug": "manchester-united-beat-forest-2-0-relegation-zone",
+    "img": "assets/hero-red-kit-stadium-celebration.webp",
+    "imgAlt": "A footballer in a plain red kit celebrating with raised arms before a packed stadium crowd under floodlights",
+    "caption": "Photo: FindsMart Daily original — created for this story. Rashford scored his first United goal in over two years.",
+    "keywords": [
+      "Manchester United beat Forest 2-0",
+      "Rashford first United goal two years",
+      "Tielemans Rashford four minutes",
+      "United 17th relegation zone"
+    ],
+    "tags": [
+      "PremierLeague",
+      "ManUtd",
+      "Rashford",
+      "Football"
+    ],
+    "take": [
+      "United sat bottom on Christmas Day for the first time since 1936, and only four Premier League sides have escaped the drop from there.",
+      "The third league win of the campaign lifted United above Crystal Palace, Ipswich and Fulham into 17th place."
+    ],
+    "sourceName": "Channel News Asia — Man Utd beat Forest to climb out of Premier League relegation zone, December 28, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/world/manchester-united-beat-forest-premier-league-6738631",
+    "sourceNote": "CNA Dec 28 Manchester: United clawed out bottom three goals Tielemans Rashford beat Forest 2-0 Sunday Dec 27 ease relegation fears; bottom Christmas Day first since 1936; only four Premier League era escaped drop that position, two goals four minutes after half-time tension Old Trafford hope 20-time champions turned corner; Pochettino important victory lost five first six league, good professional solid clean sheet important; both well-worked corners Tielemans near post narrow angle Mount deflected; Rashford lashed Sels near post first United goal more two years loans Villa Barcelona; Pochettino boring Christmas far family Argentina Spain sacrifice help survive; signs life Arsenal hanging 3-2 last weekend; quality final third first Premier League clean sheet season; dominated first 45 no breakthrough Mount offside Dorgu build-up; second period front second time league since Pochettino; Fernandes corner Mount edge box volley ricochet Tielemans high past Sels; Forest caught flat-footed corner routine Rashford outside box Fernandes pass drilled past Sels should better low right; first netted United Dec 1 2024 early Amorim; career appeared over cast out Villa loan; successful Barcelona shortage takers wages; pivotal survival; hip injury sidelined much season cutting edge disastrous start relegation risk first since 1974; Pochettino Marcus decisive scoring threat experience quality talented; third league win above Palace Ipswich Fulham 17th within three points 15th Sunderland host Wednesday.",
+    "body": [
+      "Manchester United beat Forest 2-0 on Sunday to claw out of the Premier League bottom three, with Youri Tielemans and Marcus Rashford scoring in four second-half minutes at Old Trafford.",
+      "United had sat bottom of the table on Christmas Day for the first time since 1936, Channel News Asia reported, and only four sides in the Premier League era have escaped the drop from that position. Manager Mauricio Pochettino, who had lost five of his first six league games in charge, called it an important, professional and solid victory and stressed the clean sheet, United’s first in the league this season. There had been signs of life in last weekend’s 3-2 defeat at leaders Arsenal, but this time the quality in the final third counted after a first half United dominated without a breakthrough, Mason Mount having a goal ruled out for offside against Patrick Dorgu in the build-up.",
+      "Both goals came from well-worked corners just after half-time, only the second time United have led a league game since Pochettino took charge. Bruno Fernandes picked out Mount on the edge of the box, his volley ricocheted kindly, and Tielemans shot high past Matz Sels from a narrow angle at the near post. Forest failed to learn, and moments later Rashford hung back outside the box to receive Fernandes’s pass and drilled the ball past Sels, who should have done better low to his right, for his first United goal in more than two years.",
+      "Rashford last scored for United on December 1, 2024, in the early days of Ruben Amorim, who cast him out weeks later before loan spells at Aston Villa and Barcelona; even after a successful season in Spain, wage demands left few permanent takers, and a hip injury has sidelined him for much of this campaign. Pochettino said Marcus can be decisive, with experience, quality and talent, and the third league win of United’s season lifted them above Crystal Palace, Ipswich and Fulham into 17th, within three points of 15th-placed Sunderland, who visit on Wednesday. For a club that risked relegation for the first time since 1974, hope has replaced tension, at least until midweek."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Kennedy Center Honors",
+    "headline": "Kennedy Center Honors break precedent in arena as Anka closes with My Way",
+    "dek": "The Kennedy Center Honors aired from a basketball arena for the first time, honouring Paul Anka, Andy Garcia and three more lifetime achievers.",
+    "slug": "kennedy-center-honors-arena-anka-my-way",
+    "img": "assets/hero-kennedy-honors-arena-gala.webp",
+    "imgAlt": "Formally dressed guests at round tables facing a golden stage with an orchestra inside a large arena",
+    "caption": "Photo: FindsMart Daily original — created for this story. The ceremony was held on December 7 and aired December 27.",
+    "keywords": [
+      "Kennedy Center Honors Capital One Arena",
+      "Paul Anka My Way finale",
+      "Andy Garcia Barbara Mandrell honorees",
+      "Kennedy Center renovation 250 million"
+    ],
+    "tags": [
+      "KennedyCenterHonors",
+      "PaulAnka",
+      "AndyGarcia",
+      "Entertainment"
+    ],
+    "take": [
+      "The December 7 ceremony moved off campus for the first time in nearly five decades because the main building is shut for renovation.",
+      "CeeLo Green and Richard Marx sang Anka hits before Anka himself ended the show belting out My Way."
+    ],
+    "sourceName": "USA TODAY — Trump’s Kennedy Center Honors ceremony broke precedent with new venue, December 28, 2026",
+    "sourceUrl": "https://www.usatoday.com/story/entertainment/celebrities/2026/12/27/kennedy-center-honors-2026-trump-capital-one-arena/93364490007/",
+    "sourceNote": "USA Today Dec 27/28 Washington: ceremony broke precedents basketball arena honoree sang honor themselves expletive; board chair Trump warned ripped down unless name added front; aired CBS Dec 27 on demand Paramount+ lifetime prizes Andy Garcia Paul Anka David Foster David Mamet Barbara Mandrell; renovation forced Dec 7 off-campus first nearly five-decade history Capital One Arena; black-tie sliders crab rolls 30 dollar cocktails Bud Light Experience stands cordoned; donors VIPs around 40 round tables floor president Melania gold pantsuit; Trump skipped first term hosted last year; second term board loyalists chairman name building audiences donors flee, Rep Joyce Beatty sued Judge Christopher Cooper ordered name removed; shut main building two-year 250m renovation urgent safety, Beatty could stayed open; Cooper blocked inscription renovated restored by Donald J Trump Dec 4 allowed renovation, Truth Social construction recognition, Dec 5 rendering Greco-Roman Corinthian columns, Dec 7 red carpet dead concept; Garcia Cuban immigrant Untouchables Godfather Part III Ocean Eleven; daughter Dominik Garcia-Lorido work never disrupted family recitals little league, portrayed Arturo Sandoval 2000 TV movie jazz musician performance Grammy producer Cuban music; Mandrell sisters Louise Irlene variety show early 1980s age 13 steel guitar bartender glass do everything fans; Trisha Yearwood Garth Brooks I Was Country 1981, Wynonna Judd Billy Gibbons If Loving You Is Wrong; Rob Lowe Foster 16-time Grammy Love Theme St Elmo Fire saxophone Clinton White House duet Barbara Streisand fake; orchestra recorded Foster power ballads Hard to Say Sorry All By Myself I Will Always Love You; Mamet Pulitzer Glengarry Glen Ross pro-Trump nobody talking, William H Macy class honest loyal bread cheese guilt American Buffalo monologue Joe Mantegna Angie Harmon Jordan Lage; Bill Maher Mark Twain Prize June feud Trump honor Anka teen idol 15 songwriter 900 titles seven decades measles; Trump special friend Mar-a-Lago; CeeLo She’s a Lady Tom Jones Richard Marx Put Your Head on My Shoulder Anka ended My Way mentor Frank Sinatra thank honor God bless America.",
+    "body": [
+      "The Kennedy Center Honors broke precedent after precedent this year, staging its lifetime achievement gala in a basketball arena and letting an honoree sing to honour himself.",
+      "The annual event aired on CBS on December 27 and is on demand at Paramount+, bestowing prizes on actor Andy Garcia, singer and songwriter Paul Anka, music producer David Foster, writer David Mamet and country star Barbara Mandrell, USA TODAY reported. But the bigger headline was the venue: renovation of the Kennedy Center’s main building forced the December 7 ceremony off campus for the first time in its nearly five-decade history, to the Capital One Arena, where black-tie patrons could buy sliders, crab rolls and $30 cocktails at a concession stand while around 40 round tables for donors and VIPs sat on the floor beside the stage.",
+      "The move sits inside a political fight. President Donald Trump, the center’s board chair, has warned it could end up being ripped down unless his name is added to the building; a federal judge ordered his name removed after Representative Joyce Beatty sued, while allowing the two-year, $250 million renovation, which the board says fixes urgent safety issues and critics say never required a full shutdown, to proceed. Trump and First Lady Melania Trump sat among the floor tables as the tributes unfolded around them.",
+      "The honorees still got their moments. Garcia’s daughter Dominik Garcia-Lorido recalled a father who never let work disrupt family recitals and little league games, before Arturo Sandoval, whom Garcia portrayed in a 2000 television movie, performed in honour of his Grammy-winning side career in Cuban music. Mandrell’s sisters Louise and Irlene told of her playing steel guitar at 13 with a bartender’s glass, Trisha Yearwood and Garth Brooks sang her 1981 anthem, and Rob Lowe teased 16-time Grammy winner Foster over a saxophone stunt once pulled on President Bill Clinton. William H. Macy called Mamet the most generous, honest and loyal man he has ever known, and Bill Maher traced Anka from teen idol at 15 to 900 song titles across seven decades. CeeLo Green sang She’s a Lady and Richard Marx Put Your Head on My Shoulder, before Anka himself ended the show belting out My Way, the anthem he wrote for his mentor Frank Sinatra."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "World",
     "mainKeyword": "Sheikh Hasina return",
     "headline": "Sheikh Hasina return faces arrest warning as Bangladesh tightens Benapole border",
     "dek": "The Sheikh Hasina return planned for Monday faces an arrest warning, tightened Benapole security and unrest that left a police officer dead on Sunday.",
