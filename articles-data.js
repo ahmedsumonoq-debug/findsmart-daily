@@ -4,6 +4,196 @@ var ARTICLES = [
     "dateFull": "Monday, December 28, 2026",
     "dateLine": "December 28, 2026",
     "dateShort": "Dec 28, 2026",
+    "category": "USA",
+    "mainKeyword": "US strike Cuba",
+    "headline": "US strike Cuba hits Havana shipyard as Trump warns of severer attack",
+    "dek": "The US strike Cuba operation hit a Havana military facility and naval shipyard, with Trump claiming all offensive weapons were destroyed.",
+    "slug": "us-strike-cuba-havana-drone-missile-program",
+    "img": "assets/hero-havana-harbour-smoke-dawn.webp",
+    "imgAlt": "Smoke rising over harbour warehouses and a naval shipyard at dawn with a fighter jet silhouette in a cloudy sky",
+    "caption": "Photo: FindsMart Daily original — created for this story. The strikes began at 3am Cuban time.",
+    "keywords": [
+      "US strike Cuba Havana shipyard",
+      "Trump precision strike Cuba drones",
+      "Hegseth F-35 Cuba strike",
+      "Russia Iran condemn Cuba attack"
+    ],
+    "tags": [
+      "Cuba",
+      "Trump",
+      "USA",
+      "Havana"
+    ],
+    "take": [
+      "Defense Secretary Pete Hegseth said US F-35 fighter jets carried out the strikes, led by Southern Command.",
+      "Iran condemned the attack as military aggression and Russia called it blatant, entirely unprovoked aggression."
+    ],
+    "sourceName": "Channel News Asia — Trump says US military launched precision strike against Cuba, December 28, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/world/trump-us-military-strike-cuba-6739266",
+    "sourceNote": "CNA Dec 28: Trump said Monday US struck military facilities destroyed weapons Havana after long threatening communist leadership; completely successful all offensive weapons eliminated destroyed Truth Social military facility naval shipyard hit; prospect conflict top Iran war alarmed politicians US spectrum Latin America; at my direction US Military Southern Command precision strike eliminate offensive drone missile program early-hours; administration repeatedly inept corrupt ouster occasionally threatening intervention; if Cuba offensive moves much more powerful severe attack brutal dictatorship; Cuba sanctions decades denies threat Diaz-Canel warned last month hell on earth invasion; no immediate reaction Havana at announcement; ready willing able help Cuba free joyous successful; Hegseth F-35 Southern Command led covertly procuring assembling storing testing attack drones; began 3am Cuban hit four warehouse units Havana no further planned CBS reporter X sources Reuters could not verify White House no comment; Iran foreign ministry condemned military aggression Baqaei strongest terms; Kremlin aide Ushakov blatant aggression entirely unprovoked could to some extent affect US-Russia relations; sanctions weakened scarce water electricity failed dislodge; frictions intensified 2026 cut fuel supply year-long oil blockade unprecedented crisis investors flee tourism collapse; nearly one year after ousted Maduro emboldening unresolved Iran war now Cuba; army upwards 50000 warned bloodbath many dead; capabilities unknown untested obsolete Soviet-era little match; backlash Democrats warned Republicans weary overseas; Democrats won November midterms vowing cut Iran funding energy costs; implications region sceptical Rubio prospects Cuban American Florida parents emigrated 1950s leading 2028 contender avoided Iran association Cuba special interest directly involved; 145km Florida irritant since Castro 1959; 1961 Bay of Pigs CIA exiles spectacular failure; 1962 missile crisis almost nuclear war remove sites; Obama 2014 end isolation 2016 first sitting president since 1926 visit tourists; Trump resurrected pressure something dramatic positive before leaves two years; amid buildup assets Navy ship off coast; lawmakers warned Booker Van Hollen Senate Foreign Relations.",
+    "body": [
+      "The US strike Cuba operation struck military facilities in Havana in the early hours of Monday, in a dramatic escalation President Donald Trump said destroyed the island’s offensive weapons.",
+      "Trump announced on Truth Social that at his direction the United States military and Southern Command had launched a precision strike against Cuba to eliminate its offensive drone and missile programme, Channel News Asia reported. He said a military facility and naval shipyard were hit, called the strike completely successful, and claimed all offensive weapons, of which there were many, had been eliminated and destroyed. Defense Secretary Pete Hegseth said US F-35 fighter jets carried out the strikes, which Southern Command led, and accused Cuba of covertly procuring, assembling, storing and testing attack drones. A CBS reporter citing sources said the strikes began at 3am Cuban time and hit four warehouse units in Havana, with no further attacks planned, though Reuters could not verify that report and the White House did not respond to a request for comment.",
+      "Trump paired the announcement with a warning and an offer. If Cuba makes any offensive moves against the US, he said, a much more powerful and severe attack will be thrust upon them, calling the government a brutal dictatorship, while adding that the United States is ready, willing and able to help Cuba be free, joyous and successful. His administration has repeatedly called the Cuban government inept and corrupt and called for its ouster, occasionally threatening military intervention. Cuba, under Washington’s economic sanctions for decades, denies it is a threat, and President Miguel Diaz-Canel warned last month there would be hell on earth if an invasion took place; Havana had no immediate reaction to Monday’s announcement in the first reports.",
+      "Condemnation came quickly from abroad. Iran’s foreign ministry spokesman Esmaeil Baqaei said Tehran condemns this crime, this military aggression, in the strongest terms, while Kremlin foreign policy aide Yuri Ushakov called the attack blatant aggression, entirely unprovoked, and said it could to some extent affect US-Russia relations. The prospect of conflict in Cuba, on top of the unresolved war with Iran, has alarmed politicians across the spectrum in the US as well as around Latin America, including Senators Cory Booker and Chris Van Hollen, who had warned Trump against a military operation. The strike follows a year in which Washington cut off Cuba’s fuel supply, tipping the island, 145 kilometres off Florida, into unprecedented economic crisis, and comes amid a buildup of American military assets in the region, including a US Navy ship off Cuba’s coast."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "World",
+    "mainKeyword": "Cameroon crowd crush",
+    "headline": "Cameroon crowd crush kills 21 at Yaounde concert, organisers arrested",
+    "dek": "The Cameroon crowd crush killed 21 people and injured 31 before a Tiakola concert in Yaounde, and the organisers have been arrested.",
+    "slug": "cameroon-crowd-crush-kills-21-yaounde-concert",
+    "img": "assets/hero-stadium-gate-shoes-dusk.webp",
+    "imgAlt": "Scattered shoes and bags outside a stadium gate at dusk with emergency vehicle lights on the road behind",
+    "caption": "Photo: FindsMart Daily original — created for this story. Tiakola cancelled the rest of his tour.",
+    "keywords": [
+      "Cameroon crowd crush 21 killed",
+      "Tiakola Yaounde concert crush",
+      "Ngoa-Ekelle stadium stampede",
+      "Cameroon organisers arrested crush"
+    ],
+    "tags": [
+      "Cameroon",
+      "Yaounde",
+      "Tiakola",
+      "WorldNews"
+    ],
+    "take": [
+      "Officials said the stadium was packed well beyond its normal limit of around 5,000, with an unofficial ticketing system blamed.",
+      "Around 15,000 people were expected at the show, a staff member said, though the actual number appeared higher."
+    ],
+    "sourceName": "South China Morning Post — Cameroon arrests organisers of French rapper’s concert after crowd crush kills 21, December 28, 2026",
+    "sourceUrl": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
+    "sourceNote": "SCMP Dec 28: organisers concert Cameroon capital 21 crushed arrested spokesman late Sunday; 31 injured crowds poured stadium French rapper Tiakola perform; apprehended purposes investigation communications minister Rene Emmanuel Sadi press conference; 27 regional tour new album did not perform crush late Saturday Ngoa-Ekelle military stadium witnesses later Instagram cancelling rest tour; Sadi sources packed crowd well beyond normal limit estimated around 5000; unofficial ticketing likely excessive number wanting attend; prime minister provisional toll mainly young compatriots 21 deaths 31 injured non-critical injured progressively released hospitals; emergency cabinet Sunday; President Paul Biya sincere condolences; young concertgoers panic; entering around 7pm crush shoving pushing 18 Kendra Medong; girls asthma fainting suffocating; anxious parents outside searching children; Aline Fadimatou call home deaths rushed find daughter phone not going; Yaounde hospital morgue families identify children sobbing; shock father 19 woman trampled; staff pushing 7pm thousands access; asked form line did not wait pushing shoving anonymity; around 15000 expected actual higher; Tiakola real William Mundala touring Africa album WpointM; days after Abidjan Ivory Coast cut short Dec 20 unruly crowd.",
+    "body": [
+      "The Cameroon crowd crush that killed 21 people before a concert in the capital Yaounde has led to the arrest of the show’s organisers, the government spokesman said late on Sunday.",
+      "Another 31 people were injured as crowds poured into the Ngoa-Ekelle military stadium where French rapper Tiakola was set to perform on Saturday night, the South China Morning Post reported. Communications minister Rene Emmanuel Sadi said the organisers were apprehended for the purposes of the investigation. Citing several sources, he said the stadium at the time of the crush was packed, with a crowd well beyond its normal limit, estimated at around 5,000, and pointed to an unofficial ticketing system which likely led to an excessive number of people wanting to attend. A member of the event staff said around 15,000 people were originally expected, though the actual number appeared to have been higher.",
+      "The prime minister’s office said the provisional toll from the tragedy, which mainly hit young compatriots, stands at 21 deaths and 31 people injured in non-critical condition, adding that the injured were progressively being released from hospitals. An emergency cabinet meeting was held on Sunday, and President Paul Biya sent his sincere condolences to the affected families. Outside the venue, young concertgoers described the panic: 18-year-old Kendra Medong said that when they started entering around 7pm there was a crush, with people shoving and pushing each other and girls with asthma fainting and suffocating. A staff member said pushing broke out as thousands tried to access the venue, adding: we asked people to form a line, but they didn’t wait.",
+      "Anxious parents wandered outside the stadium searching for their children, while at the Yaounde hospital morgue families arrived to identify the bodies of their children to the sounds of sobbing. Tiakola, 27, whose real name is William Mundala, did not perform and later posted on Instagram that he was cancelling the rest of his African tour to promote his latest album, WpointM. The deadly crush came just days after his concert in Abidjan, Ivory Coast’s largest city, was cut short on December 20 following unruly behaviour by the crowd, a warning sign now at the centre of questions over how Saturday’s show was allowed to fill far beyond its limit."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "Tech",
+    "mainKeyword": "Gemini cryptanalysis safeguards",
+    "headline": "Gemini cryptanalysis safeguards roll out on Carbon and Neon models",
+    "dek": "Gemini cryptanalysis safeguards are now rolling out on Google’s Carbon and Neon models to stop the AI being used to break encryption.",
+    "slug": "gemini-cryptanalysis-safeguards-carbon-neon-encryption",
+    "img": "assets/hero-encryption-shield-server-room.webp",
+    "imgAlt": "A glowing blue digital padlock inside a shield hologram in a dark server room corridor",
+    "caption": "Photo: FindsMart Daily original — created for this story. Defenders can still port code to post-quantum cryptography.",
+    "keywords": [
+      "Gemini cryptanalysis safeguards Carbon Neon",
+      "Google DeepMind encryption safeguards",
+      "post-quantum cryptography migration NSA",
+      "Gemini prohibited use policy encryption"
+    ],
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI",
+      "Encryption"
+    ],
+    "take": [
+      "Google will update its Generative AI Prohibited Use Policy to state explicitly that reducing encryption security is banned.",
+      "The NSA has warned undisclosed AI discoveries pose a significant threat to systems protecting sensitive information."
+    ],
+    "sourceName": "Reuters — Google rolls out Gemini safeguards to curb cryptography risks, December 27, 2026",
+    "sourceUrl": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+    "sourceNote": "Reuters Dec 27: Alphabet Google DeepMind said Sunday begun rolling safeguards latest Gemini Carbon Neon prevent usage break widely used cryptographic schemes; blog updating Generative AI Prohibited Use Policy more explicit using models reduce security widely used encryption prohibited did not specify action violators; defenders cybersecurity still port code post-quantum cryptography secure software cryptographic libraries; earlier month Google other major US tech urged organizations move post-quantum as soon as possible after NSA undisclosed discoveries leading AI companies significant threat systems protect sensitive information.",
+    "body": [
+      "Gemini cryptanalysis safeguards have begun rolling out on Google’s latest models, Carbon and Neon, as the company moves to stop its AI being used to break widely used encryption.",
+      "Google DeepMind, the AI lab under Alphabet-owned Google, said on Sunday that it has started deploying the safeguards on Carbon and Neon in order to prevent usage of Gemini to break widely used cryptographic schemes, Reuters reported. Cryptanalysis is the study of attacks on the mathematical schemes that scramble and protect information, and the new guardrails are aimed squarely at requests that would weaken that protection. The announcement makes Google the latest major lab to draw a hard line around encryption-breaking work as frontier models grow more capable at advanced mathematics and code.",
+      "The safeguards come with a policy change. DeepMind said in a blog post that it will update its Generative AI Prohibited Use Policy to make it even more explicit that using its models to reduce the security of widely used encryption software is prohibited. It did not specify what action would be taken against users who violate the policy. At the same time, Google stressed that defensive work remains open: cybersecurity defenders can still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic libraries, keeping the tool available for the people trying to strengthen systems rather than break into them.",
+      "The timing follows a stark warning from Washington. Earlier this month, Google and other major US technology companies urged organisations to move to post-quantum cryptography as soon as possible, after the US National Security Agency said undisclosed discoveries by leading AI companies posed a significant threat to systems that protect sensitive information. That combination, a government warning about secret breakthroughs and a public pledge to migrate, is what makes Sunday’s rollout significant: the same industry racing to build more powerful models is now racing to fence off one of their most sensitive possible uses, while pushing the internet toward encryption designed to withstand both quantum computers and AI-assisted attacks."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "Sports",
+    "mainKeyword": "India sweep Sri Lanka",
+    "headline": "India sweep Sri Lanka 3-0 as Sooryavanshi 66 seals Pune runfest",
+    "dek": "India sweep Sri Lanka 3-0 in the T20 series after teenage Vaibhav Sooryavanshi’s 25-ball 66 set up a 17-run win in a Pune runfest on Sunday.",
+    "slug": "india-sweep-sri-lanka-t20-sooryavanshi-66-pune",
+    "img": "assets/hero-blue-kit-cricketer-six.webp",
+    "imgAlt": "A cricketer in a plain blue kit hitting a six under floodlights before a packed stadium crowd",
+    "caption": "Photo: FindsMart Daily original — created for this story. Sri Lanka last won a T20 against India in January 2023.",
+    "keywords": [
+      "India sweep Sri Lanka 3-0 T20",
+      "Sooryavanshi 66 off 25 Pune",
+      "Shreyas Iyer Tilak Varma fifties",
+      "Dasun Shanaka 76 Sri Lanka"
+    ],
+    "tags": [
+      "Cricket",
+      "India",
+      "SriLanka",
+      "T20"
+    ],
+    "take": [
+      "Sooryavanshi reached his half-century in 17 balls and took 33 runs off one over from Chamindu Wickramasinghe.",
+      "India host Zimbabwe in three one-day internationals in January as both sides build to the ODI World Cup."
+    ],
+    "sourceName": "Reuters — India sweep Sri Lanka T20 series as Sooryavanshi shines in Pune runfest, December 27, 2026",
+    "sourceUrl": "https://www.reuters.com/sports/cricket/india-sweep-sri-lanka-t20-series-as-sooryavanshi-shines-pune-runfest-2026-12-27/",
+    "sourceNote": "Reuters Dec 27: Sooryavanshi 17-ball half-century hosts held feisty Sri Lanka 17-run Sunday completing 3-0 Twenty20 sweep; fiery 66 off 25 tone runfest Pune target 260; Sri Lanka last won T20 India Jan 2023 same city only 242; chose bat whipped Wickramasinghe 33 second over swinging beamer face clearing square leg; 15 first international fifty since July Abhishek Ishan fell early; 102-2 powerplay seven sixes five boundaries; Viyaskanth lbw tossed-up straight; captain Iyer 51 Tilak 54 adding 91 fourth Naman Dhir 30 not out Dube 28 259-6; required 13 over early setbacks Siraj 2-35 knocked Nissanka stumps slight outswing; Kusal Kamindu cheap 21-3 fourth; Sineth Jayawardena 41 off 24 falling Varun 2-57; Shanaka 76 five sixes four boundaries 19-ball fifty edged short ball keeper needed 88 five overs; too big gap late Wickramasinghe 48 Viyaskanth 34 all out two balls left; India host Zimbabwe three ODIs January Sri Lanka New Zealand 50-over build next year ODI World Cup.",
+    "body": [
+      "India sweep Sri Lanka 3-0 in their Twenty20 series after teenage opener Vaibhav Sooryavanshi lit up a Pune runfest and the hosts held off a feisty chase by 17 runs on Sunday.",
+      "Sooryavanshi’s fiery 66 off 25 balls set the tone as India, choosing to bat first, piled up 259 for six and set Sri Lanka a target of 260, Reuters reported. The 15-year-old whipped Chamindu Wickramasinghe for 33 runs in the second over, even swinging at a beamer coming straight at his face and clearing the square-leg boundary, and raced to a 17-ball half-century, his first international fifty since July, even as Abhishek Sharma and Ishan Kishan fell early. India reached 102 for two in the powerplay, guided by seven sixes and five boundaries from Sooryavanshi, before spinner Vijayakanth Viyaskanth trapped him lbw with a tossed-up straight ball.",
+      "The home side stayed the course through the middle overs. Captain Shreyas Iyer made 51 and Tilak Varma 54, adding 91 runs for the fourth wicket, before Naman Dhir finished unbeaten on 30 and Shivam Dube added 28 to carry India to their imposing total. Facing a daunting required run rate of 13 an over, Sri Lanka, who last won a T20 match against India in January 2023 in the same city, suffered early setbacks as Mohammed Siraj, who took two for 35, knocked off Pathum Nissanka’s stumps with a slight outswing. Kusal Mendis and Kamindu Mendis also fell cheaply, leaving the visitors 21 for three in the fourth over.",
+      "Sri Lanka refused to fold. Sineth Jayawardena scored a quick 41 off 24 balls before falling to Varun Chakravarthy, and Dasun Shanaka kept the runs flowing with 76, hitting five sixes and four boundaries to bring up a 19-ball fifty. But he edged a short ball to the wicketkeeper with Sri Lanka still needing 88 from five overs, and despite late flurries from Wickramasinghe, 48, and Viyaskanth, 34, the visitors were all out for 242 with two balls left. India now host Zimbabwe in three one-day internationals in January, while Sri Lanka begin a 50-over series in New Zealand, as both teams build toward next year’s ODI World Cup."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "King box office",
+    "headline": "King box office crosses Rs 326 crore worldwide in four days",
+    "dek": "The King box office has crossed Rs 326 crore worldwide in four days, with Shah Rukh Khan’s film passing Rs 200 crore gross in India.",
+    "slug": "king-box-office-326-crore-worldwide-four-days",
+    "img": "assets/hero-cinema-lobby-christmas-queue.webp",
+    "imgAlt": "Moviegoers queueing in a grand red and gold cinema lobby with a Christmas tree and a blank golden poster frame",
+    "caption": "Photo: FindsMart Daily original — created for this story. King is Shah Rukh Khan’s first theatrical release since Dunki.",
+    "keywords": [
+      "King box office 326 crore worldwide",
+      "Shah Rukh Khan King day 4 collection",
+      "Suhana Khan King debut",
+      "King India gross 201 crore"
+    ],
+    "tags": [
+      "King",
+      "ShahRukhKhan",
+      "BoxOffice",
+      "Bollywood"
+    ],
+    "take": [
+      "King collected Rs 36.75 crore net in India on day four, a marginal 0.5 percent rise on day three.",
+      "Overseas, the film added an estimated Rs 25 crore on day four, taking its international gross to Rs 125 crore."
+    ],
+    "sourceName": "Filmfare — King Box Office Collection Day 4: Shah Rukh Khan’s Film Crosses Rs 300 Crore Worldwide, December 28, 2026",
+    "sourceUrl": "https://www.filmfare.com/news/bollywood/king-box-office-collection-day-4-shah-rukh-khans-film-crosses-rs-300-crore-worldwide-87928.amp",
+    "sourceNote": "Filmfare Dec 28: earns Rs326 crore worldwide four days inching Jawan Pathaan; strong run mixed reviews entered Rs100 crore club three days crossed Rs300 crore worldwide first four; Sacnilk Siddharth Anand collected Rs36.75 crore net India Day4 across languages marginal 0.5% increase Day3 Rs36.55 total India net Rs168.30 gross Rs201.82; overseas estimated Rs25 crore fourth cumulative Rs125 worldwide gross Rs326.82; milestones third-fastest Shah Rukh Rs150 crore Hindi net club four days only Jawan Pathaan faster three matched four-day pace KGF Chapter2 Stree2 Gadar2 Baahubali2; action thriller back theatres after 2023 Dunki experienced assassin life turn young woman Mahek Suhana dangerous revenge loyalty survival; ensemble Deepika Abhishek Rani Anil Jackie Arshad Jaideep Raghav Abhay Abhishek antagonist Deepika reunites Jawan.",
+    "body": [
+      "The King box office run has crossed Rs 326 crore worldwide in just four days, as Shah Rukh Khan’s Christmas release powers through mixed reviews toward his biggest recent hits.",
+      "The Siddharth Anand action thriller entered the Rs 100 crore club within three days of release and has now passed Rs 300 crore worldwide in its first four days, Filmfare reported, citing Sacnilk figures. On day four it collected Rs 36.75 crore net in India across languages, a marginal 0.5 percent increase on its day-three collection of Rs 36.55 crore, a rare Sunday rise that suggests word of mouth is holding through the holiday weekend. With that, the film’s total India net collection stands at Rs 168.30 crore, while its India gross has reached Rs 201.82 crore, crossing the Rs 200 crore gross mark at home.",
+      "Overseas business has been just as strong. King collected an estimated Rs 25 crore internationally on its fourth day, taking its cumulative overseas gross to Rs 125 crore and its worldwide gross to Rs 326.82 crore. Filmfare noted the total is inching closer to Khan’s own Jawan and Pathaan, the twin 2023 blockbusters that reset his box-office ceiling. King has also become his third-fastest film to enter the Rs 150 crore Hindi net club, achieving the feat in four days; only Jawan and Pathaan reached the milestone faster, in three days each, and the film has matched the four-day pace of KGF: Chapter 2, Stree 2, Gadar 2 and Baahubali 2.",
+      "The numbers mark a notable theatrical return. King brings Khan back to cinemas after his 2023 release Dunki, playing an experienced assassin whose life takes an unexpected turn when he crosses paths with a young woman named Mahek, played by his daughter Suhana Khan, drawing both into a dangerous journey driven by revenge, loyalty and survival. The ensemble also features Deepika Padukone, reuniting with Khan after Jawan, Abhishek Bachchan as the antagonist, and Rani Mukerji, Anil Kapoor, Jackie Shroff, Arshad Warsi, Jaideep Ahlawat, Raghav Juyal and Abhay Verma. With the Christmas-New Year corridor still ahead, the question is no longer whether King is a hit, but how close it can climb to the records its star set three years ago."
+    ]
+  },
+  {
+    "dateFull": "Monday, December 28, 2026",
+    "dateLine": "December 28, 2026",
+    "dateShort": "Dec 28, 2026",
     "category": "World",
     "mainKeyword": "Serbia presidential election",
     "headline": "Serbia presidential election landslide for student-backed Saicic with 84.75%",
