@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "December 29, 2026",
     "dateShort": "Dec 29, 2026",
     "category": "World",
+    "mainKeyword": "Hasina return blocked",
+    "headline": "Hasina return blocked at Benapole gate as seven killed near Gopalganj",
+    "dek": "Hasina return blocked at the Benapole land port after Dhaka locked the gate, while clashes near Gopalganj killed at least seven and injured over 60.",
+    "slug": "hasina-return-blocked-benapole-gate-seven-killed",
+    "img": "assets/hero-hasina-border-gate-containers.webp",
+    "imgAlt": "Locked iron border gate with trucks, containers, sandbags and security personnel at dawn",
+    "caption": "Photo: FindsMart Daily original — created for this story. More than 1,500 security personnel were deployed at the crossing.",
+    "keywords": [
+      "Hasina return blocked Benapole",
+      "Sheikh Hasina Petrapole December 28",
+      "Gopalganj clashes seven killed",
+      "Bangladesh 1500 security Benapole"
+    ],
+    "tags": [
+      "Bangladesh",
+      "Hasina",
+      "Benapole",
+      "WorldNews"
+    ],
+    "take": [
+      "Hasina said authorities locked the gate and placed trucks and containers to stop her crossing from Petrapole into Benapole.",
+      "Her son Sajeeb Wazed said she would return to Delhi and was unlikely to attempt another crossing until the government changed."
+    ],
+    "sourceName": "Dawn / Reuters / AFP — Bangladesh blocks Hasina return as violence erupts, December 29, 2026",
+    "sourceUrl": "https://www.dawn.com/news/2054519",
+    "sourceNote": "Dawn Dec29: Hasina Monday refused entry after two years exile India, first public appearance Petrapole West Bengal, planned Benapole, locked gate trucks containers, 79, no one can stop return motherland try again; 1500+ security incl female police army prison van sandbags Lt Col Khan, golf cart walked toward Bangladesh Indian forces escorted back crowds; son Sajeeb Wazed return Delhi unlikely another until govt changed, relieved arrest harm risk; 7+ killed 60+ injured Gopalganj police hospital Reuters; 3 homemade bombs border, police sub-inspector shot dead Sunday Awami League; Dhaka NCP excavator Awami office, Jatiya Party attack stun grenades; Jessore BNP machetes explosives press chased; rival clashes 30+ killed since November, railway cancelled 27 trains month end border shops shut; all-party Tarique Rahman condemned India facilitation explanation diplomatic; India nationals stay indoors no comment, extradition legal review voluntary separate, Dec24 letter foreign secretary shared Bangladesh; Nov2025 death sentence absentia crimes humanity UN up to 1400 killed, daughter Mujibur Rahman, appeal deadline expired, chief prosecutor sentence enforced if returned.",
+    "body": [
+      "Hasina return blocked at the border became the defining image of Monday, as ousted prime minister Sheikh Hasina said she was refused entry into Bangladesh after arriving at the Petrapole crossing in India’s West Bengal state. It was her first public appearance in two years of exile in India, and she had planned to cross through the Benapole land port before, in her words, Dhaka authorities locked the gate and placed trucks and containers to prevent her entry.",
+      "The 79-year-old told reporters this is my country and that her father liberated it, calling the authorities in Dhaka illegal for stopping her. She vowed that no one can stop her returning to her motherland and said she would try again before leaving in a car. On the Bangladeshi side, authorities reinforced the crossing with sandbags and deployed more than 1,500 security personnel, including female police officers, alongside army troops and a prison van, border guard commander Lt Col Golam Mohammad Saiful Alam Khan said. He said Hasina walked towards Bangladesh after arriving in a golf cart, before Indian forces escorted her back as crowds approached.",
+      "Inside Bangladesh, news of the attempted comeback triggered widespread violence. At least seven people were killed and more than 60 injured in clashes near Hasina’s stronghold of Gopalganj, police and a hospital official told Reuters. Anti-Hasina protesters detonated three home-made bombs on the Bangladeshi side of the border, and a police sub-inspector had been shot dead on Sunday during clashes with Awami League activists. In Dhaka, National Citizen Party members tried to tear down the Awami League office with an excavator and attacked the allied Jatiya Party office before police fired stun grenades, while in Jessore ruling party activists were seen wielding machetes and chasing away members of the press.",
+      "The political fallout is widening. Rival clashes have killed more than 30 people since November, Bangladesh Railway cancelled 27 train services nationwide until month’s end, and an all-party meeting chaired by Prime Minister Tarique Rahman condemned India for allegedly facilitating the crossing. Hasina’s son, Sajeeb Wazed, told Reuters his mother would return to Delhi and was unlikely to attempt another crossing until Bangladesh’s government changed, adding he was relieved she did not enter given the risks. A tribunal sentenced Hasina to death in absentia in November 2025 for crimes against humanity during the 2024 uprising, and the chief prosecutor has said the sentence would be enforced if she returned."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "Business",
+    "mainKeyword": "Oil prices rise",
+    "headline": "Oil prices rise to $91.21 as Hormuz tanker attacks revive supply fears",
+    "dek": "Oil prices rise on Tuesday as Brent crude climbed 1.2% to $91.21 a barrel after two tankers were struck near Oman in the Strait of Hormuz on Monday.",
+    "slug": "oil-prices-rise-brent-9121-hormuz-tanker-attacks",
+    "img": "assets/hero-hormuz-tankers-oman-dusk.webp",
+    "imgAlt": "Two oil tankers in a narrow strait beside rocky mountains at dusk with smoke rising",
+    "caption": "Photo: FindsMart Daily original — created for this story. Brent had settled at $90.15 a barrel on Monday.",
+    "keywords": [
+      "oil prices rise Brent 91.21",
+      "Hormuz tanker attacks Oman",
+      "WTI 80.90 December 29",
+      "Iran sanctions blockade talks"
+    ],
+    "tags": [
+      "Oil",
+      "Brent",
+      "Hormuz",
+      "BusinessNews"
+    ],
+    "take": [
+      "Brent crude futures rose $1.06 to $91.21 a barrel by 0459 GMT, while US WTI traded $1 higher at $80.90.",
+      "Iran said it will not negotiate with the US unless sanctions are lifted and the American naval blockade ends."
+    ],
+    "sourceName": "Channel News Asia / Reuters — Oil prices rise as Hormuz tanker attacks revive supply concern, December 29, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/business/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concern-6740511",
+    "sourceNote": "CNA Dec29: oil rose Tuesday Hormuz attacks Gulf tensions supply risks; Brent +1.06 +1.2% 91.21 by0459GMT WTI +1 +1.25% 80.90; Brent settled -65c -0.7% 90.15 Monday; US destroyed Iranian sea drone suspected mines Monday; two tankers struck Monday near Oman Hormuz UKMTO; Iran Monday no negotiate unless sanctions lifted naval blockade ended, Washington offered direct talks excluded both; Sachdeva SS WealthStreet fresh attacks Tehran preconditions impasse persist, geopolitical risk premium resurgence comfort US unlikely further attacks Iran; Cuba strike lift brief global uncertainty, limited Cuba supply wider conflict Caribbean Gulf Mexico support; Brent +nearly50% year Iran war Ukrainian Russian energy constrained; US SPR 255.7m barrels last week lowest records 1982 DOE.",
+    "body": [
+      "Oil prices rise again on Tuesday as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused on supply risks. Brent crude futures were up $1.06, or 1.2 percent, at $91.21 a barrel by 0459 GMT, while US West Texas Intermediate futures traded $1 higher, or 1.25 percent, at $80.90. The move reversed Monday’s settle, when Brent had fallen 65 cents to $90.15 a barrel.",
+      "The trigger was a fresh round of maritime incidents. Two tankers were struck on Monday near Oman while transiting the Strait of Hormuz, the United Kingdom Maritime Trade Operations agency said, and the US military said the same day it had destroyed an Iranian sea drone suspected of attempting to lay mines in the strait. For traders, each incident in the narrow waterway raises the same question: how much crude can keep moving if shipping itself becomes a target?",
+      "Diplomacy offered no relief. Iran said on Monday it would not negotiate with the United States unless sanctions were lifted and an American naval blockade ended, after Washington offered direct talks that excluded both issues. Sugandha Sachdeva of SS WealthStreet said fresh tanker attacks and Tehran’s preconditions suggest the diplomatic impasse may persist, fuelling a resurgence in the geopolitical risk premium even as markets had earlier drawn comfort from indications the US was unlikely to launch further attacks on Iran.",
+      "Other shocks are adding to the premium rather than replacing it. Any lift from Monday’s US military strike on Cuba was brief, analysts said, but it added to global uncertainty over maritime trade through the Caribbean and the Gulf of Mexico. Brent futures have now risen nearly 50 percent so far this year as the war in Iran and Ukrainian attacks on Russian energy infrastructure constrained supplies, while US Strategic Petroleum Reserve stocks fell to 255.7 million barrels last week, their lowest level in records dating back to 1982. With reserves thin and two chokepoints under pressure at once, oil has little cushion left."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "Tech",
+    "mainKeyword": "China draft AI law",
+    "headline": "China draft AI law with 81 articles reaches first legislative reading",
+    "dek": "China draft AI law has been submitted to the top legislature for a first reading, with six chapters and 81 articles on development, governance and safety.",
+    "slug": "china-draft-ai-law-81-articles-first-reading",
+    "img": "assets/hero-china-ai-law-assembly.webp",
+    "imgAlt": "Legislative assembly hall with red seats and a glowing blue artificial intelligence hologram",
+    "caption": "Photo: FindsMart Daily original — created for this story. The session runs from Monday to Thursday this week.",
+    "keywords": [
+      "China draft AI law 81 articles",
+      "NPC Standing Committee AI first reading",
+      "China AI governance tiered",
+      "Xinhua December 28 AI law"
+    ],
+    "tags": [
+      "China",
+      "AI",
+      "TechNews",
+      "Regulation"
+    ],
+    "take": [
+      "The draft was submitted at the 26th session of the 14th National People’s Congress Standing Committee, running Monday to Thursday.",
+      "It calls for a national coordination mechanism and safety risk prevention across the entire life cycle of AI."
+    ],
+    "sourceName": "Xinhua — China top legislature mulls draft AI law, December 28, 2026",
+    "sourceUrl": "https://english.news.cn/20261228/4bca4c36ca1e419ea215b8d95c5b98c7/c.html",
+    "sourceNote": "Xinhua Dec28 Beijing: draft AI law submitted top legislature first reading Monday; foundational comprehensive, provisions development governance international cooperation, room application industries; 26th session 14th NPC Standing Committee Monday-Thursday; rapid advances governance need home globally, path Chinese characteristics independent innovation application-driven ecosystem collaboration openness mutually beneficial safety controllability; people-centered common good humanity; six chapters 81 articles balancing development security, national coordination mechanism, efficient coordinated innovation system; comprehensive safety risk system entire life cycle; strengthen innovation industrial chain supportive ecosystem, assess social impact respond proactively R&D application industrial growth; governance tiered categorized mechanism dynamically adaptable regulatory, ethics safety principles, specific rules key AI technologies.",
+    "body": [
+      "China draft AI law has taken its first formal step through the legislature, after a draft law on artificial intelligence was submitted to China’s top legislature for its first reading on Monday. State news agency Xinhua described the proposal as foundational and comprehensive legislation for the field, setting out provisions on AI development, governance and international cooperation while leaving room for the technology’s application across various industries.",
+      "The draft was submitted at the 26th session of the 14th National People’s Congress Standing Committee, which runs from Monday to Thursday this week. It consists of six chapters and 81 articles, and calls for balancing AI development with security safeguards, establishing a national coordination mechanism to guide the sector, and building an efficient and coordinated innovation system. A first reading is the start of deliberation, not passage into law, but it signals Beijing wants one national framework rather than a patchwork of rules.",
+      "The language of the draft tries to hold two goals together. Xinhua said it outlines a development path built on independent innovation, application-driven growth, ecosystem collaboration, openness and mutually beneficial cooperation, alongside safety and controllability. It aims to keep AI development people-centered and serving the common good, while building a comprehensive system to prevent and address safety risks throughout the entire life cycle of AI, from research to deployment.",
+      "On governance, the draft sets out a tiered and categorized mechanism and a dynamically adaptable regulatory system, with basic principles for AI ethics and safety governance and specific rules for key AI technologies. It also seeks to strengthen innovation capacity across the industrial chain, assess AI’s social impact and respond proactively. What companies will watch next is the detail Xinhua did not publish: which systems count as key, what each tier must do, and what happens when safety duties are breached. Those definitions will decide whether the law becomes a model other countries copy or a framework only China can operate."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "Sports",
+    "mainKeyword": "Ronaldo 992 crystals",
+    "headline": "Ronaldo 992 crystals trophy honours eight-goal chase to 1,000 in Dubai",
+    "dek": "Ronaldo 992 crystals trophy was presented in Dubai as The Greatest honour, with eight blank spaces left for the goals he still needs to reach 1,000.",
+    "slug": "ronaldo-992-crystals-trophy-eight-goals-1000-dubai",
+    "img": "assets/hero-ronaldo-crystal-trophy-dubai.webp",
+    "imgAlt": "Footballer seen from behind holding a crystal ball trophy on a gold awards stage in Dubai",
+    "caption": "Photo: FindsMart Daily original — created for this story. The honour was presented at Atlantis The Palm on Monday.",
+    "keywords": [
+      "Ronaldo 992 crystals trophy",
+      "Globe Soccer Awards The Greatest",
+      "Ronaldo eight goals 1000",
+      "Al Nassr 144 goals 169"
+    ],
+    "tags": [
+      "Ronaldo",
+      "Football",
+      "GlobeSoccer",
+      "SportsNews"
+    ],
+    "take": [
+      "Laszlo Boloni, who gave Ronaldo his Sporting Lisbon debut in 2002, presented the new The Greatest honour in Dubai.",
+      "Ronaldo said reaching 1,000 goals will definitely happen and would be even better than his first Champions League or Ballon d’Or."
+    ],
+    "sourceName": "VnExpress International — Ronaldo receives The Greatest award adorned with 992 crystals, December 29, 2026",
+    "sourceUrl": "https://e.vnexpress.net/news/sports/football/ronaldo-receives-the-greatest-award-adorned-with-992-crystals-5161405.html",
+    "sourceNote": "VnExpress Dec29: Ronaldo inaugural The Greatest Globe Soccer bespoke 992 crystals official goals; Atlantis Palm Monday Laszlo Boloni Romanian coach first-team debut Sporting 2002 career 2+ decades; highlight reel tributes; new category ball trophy 992 club country eight blank 1000 Goal; recent penalty Al Nassr 3-1 Al Ahli Saudi Super Cup Dec23 Man Match team trophies38; 1000 more than accolades will definitely happen important trophy even better first Champions League Ballon; 170+ individual honors World Soccer Talk five Ballons four Golden Boots three UEFA top scorer seven Champions League top scorer three La Liga Puskas; honored since2011 Player Century 2001-2020 Best Middle East 2023-2025 this year Joao Felix; presented Mens Player Mbappe also Best Forward over Messi Haaland Kane Yamal, PSG Best Club Coach Luis Enrique Defender Hakimi Midfielder Vitinha President Al-Khelaifi; Saudi Jan2023 144 goals169 0.85, domestic continental focus; ready to retire; founded Dubai2010 Tommaso Bendoni jury80 fan20.",
+    "body": [
+      "Ronaldo 992 crystals trophy turned a career countdown into the centrepiece of the Globe Soccer Awards in Dubai, where Cristiano Ronaldo became the inaugural recipient of The Greatest honour on Monday. The bespoke ball-shaped trophy is encrusted with 992 crystals, each representing an official goal for club and country, and eight spaces have been left intentionally blank for the milestone he is still chasing: 1,000 career goals.",
+      "The honour was presented at Atlantis The Palm by Laszlo Boloni, the Romanian coach who handed Ronaldo his first-team debut for Sporting Lisbon in 2002, launching a professional career now spanning more than two decades. Organisers screened a highlight reel of his goals alongside tributes from former teammates and coaches before he stepped on stage. His most recent goal came from the penalty spot in Al Nassr’s 3-1 victory over Al Ahli in the Saudi Super Cup final on December 23, earning Man of the Match honours and lifting his tally of team trophies to 38.",
+      "Ronaldo made clear the last eight goals matter more to him than the prizes that defined his prime. He insisted reaching 1,000 will definitely happen, calling it one of the most important trophies of his life and even better than his first Champions League win or Ballon d’Or. The new award adds to a collection of more than 170 individual honours, including five Ballons d’Or, four European Golden Boots and seven Champions League top-scorer crowns. Since arriving in Saudi Arabia in January 2023, he has scored 144 goals in 169 appearances for Al Nassr.",
+      "The night also showed the next generation taking its share. Ronaldo personally presented the Men’s Player of the Year trophy to Kylian Mbappe, who also won Best Forward, while Paris Saint-Germain swept Best Men’s Club, Best Coach for Luis Enrique, Best Defender for Achraf Hakimi, Best Midfielder for Vitinha and Best President for Nasser Al-Khelaifi. The Best Middle East award Ronaldo won from 2023 to 2025 went this year to his teammate Joao Felix. At the same time, the five-time Ballon d’Or winner said he is ready to retire when the time comes. Eight goals stand between him and a number no one has reached; the empty spaces on the trophy are now the most watched countdown in football."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "King box office",
+    "headline": "King box office crosses Rs 352.73 crore worldwide on day five",
+    "dek": "King box office collection crossed Rs 352.73 crore worldwide in five days, even as Shah Rukh Khan film fell 61.6% in India on its first Monday test.",
+    "slug": "king-box-office-day-five-35273-crore-worldwide",
+    "img": "assets/hero-king-cinema-crowd-lobby.webp",
+    "imgAlt": "Packed Indian multiplex cinema lobby with queues and a glowing golden screen",
+    "caption": "Photo: FindsMart Daily original — created for this story. The film released in theatres on December 24.",
+    "keywords": [
+      "King box office day 5 352.73 crore",
+      "Shah Rukh Khan King Monday drop",
+      "King India net 184.15 crore",
+      "King overseas 132 crore"
+    ],
+    "tags": [
+      "Bollywood",
+      "ShahRukhKhan",
+      "BoxOffice",
+      "Entertainment"
+    ],
+    "take": [
+      "King earned Rs 14.60 crore net in India on day five across 14,113 shows, down 61.6% from Sunday Rs 38 crore.",
+      "India totals stand at Rs 184.15 crore net and Rs 220.73 crore gross, with overseas gross at Rs 132 crore."
+    ],
+    "sourceName": "Moneycontrol — King box office collection Day 5, December 29, 2026",
+    "sourceUrl": "https://www.moneycontrol.com/entertainment/king-box-office-collection-day-5-shah-rukh-khan-s-action-thriller-nears-rs-200-cr-net-crosses-rs-350-cr-worldwide-article-14112737.html",
+    "sourceNote": "Moneycontrol Dec29 07:34 IST: King crossed Rs350cr worldwide sharp domestic drop day5, net near200; trade Rs14.60cr net India 14113 shows avg10345; Hindi14.25 13589 Telugu27L394 Tamil8L130, day4 38.00 drop61.6%; total184.15 net220.73 gross India; overseas +7 day5 cumulative132 worldwide352.73; opened49.25 day2 45.75 day3 36.55 Sunday38 Monday14.60; behind Pathaan Jawan opening weekend, both300 worldwide first3 days King5 days350, surpassed Dunki129.95 same period; theatres Thu Dec24 return 3 years Dunki2023 Suhana debut father post-credit Aryan sequel tease; Siddharth Anand ensemble SRK Suhana Deepika Abhishek Jaideep Raghav Abhay Rani Anil, second Siddharth after Pathaan.",
+    "body": [
+      "King box office momentum carried Shah Rukh Khan’s action thriller past Rs 350 crore worldwide in five days, even as its first weekday test exposed a sharp Monday drop. Trade reports put the worldwide gross at Rs 352.73 crore, built from Rs 220.73 crore gross in India and Rs 132 crore overseas. The domestic net total now stands at Rs 184.15 crore, close to the Rs 200 crore mark, but the pace has clearly changed since the Christmas weekend.",
+      "On day five, King earned Rs 14.60 crore net in India across 14,113 shows, averaging Rs 10,345 per show. The Hindi version led with Rs 14.25 crore from 13,589 shows, while Telugu added Rs 27 lakh from 394 shows and Tamil Rs 8 lakh from 130 shows. Compared with Sunday’s Rs 38 crore, the all-language figure marks a 61.6 percent drop, the steepest fall since release. Overseas markets added another Rs 7 crore on the day.",
+      "The five-day arc shows a front-loaded run: Rs 49.25 crore on opening day, Rs 45.75 crore on day two, Rs 36.55 crore on day three, a Sunday lift to Rs 38 crore, then Monday at Rs 14.60 crore. That still puts King well ahead of Dunki, which made Rs 129.95 crore over the same period, but behind Shah Rukh Khan’s earlier blockbusters Pathaan and Jawan in opening momentum. Both crossed Rs 300 crore worldwide within their first three days, whereas King needed five days to reach Rs 350 crore.",
+      "The film, directed by Siddharth Anand, hit theatres on Thursday, December 24, marking Shah Rukh Khan’s return to the big screen after three years since Dunki in 2023, with Suhana Khan making her acting debut alongside her father. The ensemble also includes Deepika Padukone, Abhishek Bachchan, Jaideep Ahlawat, Raghav Juyal, Abhay Verma, Rani Mukerji and Anil Kapoor, and a post-credit scene teased a sequel launch for Aryan Khan. The question for the second weekend is whether holiday crowds return in force, or whether Monday’s drop is the new normal for a film that opened on star power and now has to hold on word of mouth."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "World",
     "mainKeyword": "Cuba diplomatic ties",
     "headline": "Cuba diplomatic ties with US ended as Diaz-Canel accuses Washington of extermination",
     "dek": "Cuba diplomatic ties with the United States have been ended by Havana after US warplanes bombed military facilities in the capital early on Monday.",
