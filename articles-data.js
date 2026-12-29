@@ -1,6 +1,234 @@
 /* FindsMart Daily article data - extracted Dec 21 for homepage speed. Load before main script. */
 var ARTICLES = [
   {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "World",
+    "mainKeyword": "Cuba diplomatic ties",
+    "headline": "Cuba diplomatic ties with US ended as Diaz-Canel accuses Washington of extermination",
+    "dek": "Cuba diplomatic ties with the United States have been ended by Havana after US warplanes bombed military facilities in the capital early on Monday.",
+    "slug": "cuba-diplomatic-ties-us-ended-diaz-canel",
+    "img": "assets/hero-cuba-embassy-flag-dusk.webp",
+    "imgAlt": "Grand embassy building at dusk with an empty flagpole, palm trees and cars leaving through iron gates",
+    "caption": "Photo: FindsMart Daily original — created for this story. Havana said US diplomats would be given a timeline to depart.",
+    "keywords": [
+      "Cuba diplomatic ties US ended",
+      "Diaz-Canel exterminate Cuba",
+      "Havana US strikes December 28",
+      "Cuba US diplomats depart"
+    ],
+    "tags": [
+      "Cuba",
+      "USA",
+      "Havana",
+      "WorldNews"
+    ],
+    "take": [
+      "President Miguel Diaz-Canel said it is intolerable to keep diplomatic relations with a country that attacks yours.",
+      "He still offered constructive dialogue between equals, with respect for Cuban sovereignty, and separated the American people from their government."
+    ],
+    "sourceName": "Reuters — Cuban president Diaz-Canel says US government seeking to exterminate Cuba, December 28, 2026",
+    "sourceUrl": "https://www.reuters.com/world/americas/cuban-president-diaz-canel-says-us-government-seeking-exterminate-cuba-2026-12-28/",
+    "sourceNote": "Reuters Dec 28: Diaz-Canel Monday US government seeking exterminate country, leadership will not stop defense; US warplanes bombed Havana early morning destroy drones weapons Trump direct threat; intolerable diplomatic relations country attacks yours, policy cannot directed minority Florida, Cuba earlier ending diplomatic relations timeline US diplomats depart; decades sanctions genocide extermination erase Cuban Revolution, military uniform state TV; reaffirm constructive dialogue equals respect sovereignty, distinguishes American people government; may future not be death.",
+    "body": [
+      "Cuba diplomatic ties with the United States have been ended by Havana, President Miguel Diaz-Canel announced on Monday, hours after US warplanes bombed military facilities in the Cuban capital in the early morning. Washington said the strikes were meant to destroy drones and other weapons, and President Donald Trump described the communist-led island as a direct threat to the United States.",
+      "Diaz-Canel, speaking in a video broadcast on state television while dressed in military uniform, said the US government is seeking to exterminate his country and that Cuba’s leadership will not stop in its defence. He called it intolerable to maintain diplomatic relations with a country that attacks yours, and said US policy toward Cuba cannot be directed by what he characterised as a minority in the state of Florida. Havana said earlier in the day that it was ending diplomatic relations and would give US diplomats in Cuba a timeline to depart.",
+      "The Cuban president framed the bombing as the latest step in decades of sanctions and other measures against the island. He described those actions as a genocide toward the Cuban people, an extermination and a desire to erase every trace of the Cuban Revolution. The language was among the strongest Havana has used toward Washington in years, and it underlines how far the confrontation has moved beyond the pressure campaign of sanctions, fuel restrictions and threats that preceded the strikes.",
+      "Even so, Diaz-Canel left a door open. He reaffirmed what he called the revolution’s long-standing willingness to establish constructive dialogue between equals, with respect for Cuban sovereignty, echoing earlier comments by his foreign minister. He also drew a line between the American people and their government. He closed with a stark line for his own country: may the future of our people not be death. What happens next depends on whether Washington treats the rupture as a pause before talks, or as the start of a wider confrontation neither side can easily walk back."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "USA",
+    "mainKeyword": "Noreaster snow storm",
+    "headline": "Noreaster snow storm dumps 21.5 inches on Virginia and cuts power to 700,000",
+    "dek": "The noreaster snow storm dumped more than a foot of snow on parts of the Appalachians, cancelled over 750 flights and left 700,000 without power.",
+    "slug": "noreaster-snow-storm-virginia-power-outages-flights",
+    "img": "assets/hero-noreaster-snow-power-lines.webp",
+    "imgAlt": "Snow-buried cars and houses in a small American town with sparking power lines in whiteout wind",
+    "caption": "Photo: FindsMart Daily original — created for this story. Gusts up to 70 mph were reported in Boston and Long Island.",
+    "keywords": [
+      "noreaster snow storm Virginia 21.5 inches",
+      "700000 power outages December 28",
+      "750 flights cancelled holiday travel",
+      "Providence rain December record"
+    ],
+    "tags": [
+      "USA",
+      "Weather",
+      "Noreaster",
+      "Travel"
+    ],
+    "take": [
+      "More than 750 flights were cancelled and another 600 delayed by the morning of December 28, mostly around New York, Boston and Washington.",
+      "Providence, Rhode Island recorded 10.14 inches of rain by 3 p.m., close to its December record of 10.75 inches from 1969."
+    ],
+    "sourceName": "USA TODAY — Nor’easter dumps over a foot of snow, and that’s just the beginning, December 28, 2026",
+    "sourceUrl": "https://www.usatoday.com/story/news/weather/2026/12/28/noreaster-east-coast-travel-delays-weather/93393954007/",
+    "sourceNote": "USA TODAY Dec 28: powerful noreaster eastern US torrential rain heavy wind power hundreds thousands flights holiday; foot snow Appalachians 40-60mph 1-4in rain Mid-Atlantic New England DC Philadelphia NYC Boston; Virginia over foot expected few; explosive intensification Mid-Atlantic NWS; 750+ cancelled 600 delayed morning Dec28 FlightAware NYC Boston DC; 5pm 700k+ outages 100k+ Massachusetts tracker; gusts 70 Boston Long Island; Providence 10.14in 3pm record 10.75 Dec1969; Virginia 300k+ earlier; NJ Gov Sherrill emergency flooded roads saturated Christmas Eve; 6-12in Adirondacks Catskills isolated 18+ whiteout; Blue Ridge warnings; Blacksburg advised Dec27 3-7in higher, actual twice; Mustoe VA 21.5 Glady WV 20 Simmonsville 20 Pilot Woolwine 19 Mountain Lake Park MD 10; Orrison cold air; VDOT stay off I-81 I-77 I-64; earlier storm flooding; AAA 121m travel Dec23-Jan3; California atmospheric river Dec29 flash flooding Bay Area, Sierra 5ft snow possible, 1.5-3in rain 4 Santa Cruz.",
+    "body": [
+      "The noreaster snow storm slamming the eastern United States dumped more than a foot of snow on parts of the Appalachians, knocked out power to hundreds of thousands of people and grounded flights in the middle of the busy holiday travel season. Forecasters warned the system could still produce winds of 40 to 60 mph and bring 1 to 4 inches of rain across a wide swath of the Mid-Atlantic and New England, affecting Washington, Philadelphia, New York City and Boston.",
+      "The travel damage was already severe by Monday. More than 750 flights had been cancelled and another 600 delayed as of the morning of December 28, according to FlightAware, with most cancellations concentrated at airports in New York City, Boston and Washington. By 5 p.m., more than 700,000 power outages had been reported, including more than 100,000 in Massachusetts, and winds gusting up to 70 mph were recorded in Boston and on Long Island. In Providence, Rhode Island, 10.14 inches of rain had fallen by 3 p.m., close to the December record of 10.75 inches set in 1969.",
+      "The snow itself caught people off guard. The National Weather Service office in Blacksburg, Virginia had advised early on December 27 that 3 to 7 inches could fall at higher elevations; by the next morning, actual totals were more than twice that in some places. Preliminary reports reached 21.5 inches in Mustoe, Virginia, 20 inches in Glady, West Virginia and Simmonsville, Virginia, and 19 inches in Pilot and Woolwine, Virginia. Virginia transport officials asked drivers to stay off parts of Interstates 81, 77 and 64 after an unusually high number of incidents, while New Jersey Governor Mikie Sherrill declared a state of emergency and warned that saturated ground made flooding the biggest concern.",
+      "The storm arrived days after an earlier system flooded roads and triggered emergency declarations, and some areas had not recovered before this one intensified. It also landed during one of the busiest travel periods in decades, with a near-record 121 million Americans expected to travel at least 50 miles between December 23 and January 3, according to AAA. The other coast faces its own trouble: an atmospheric river is forecast to bring flash flooding to the San Francisco Bay area on December 29, with up to five feet of snow possible in the Sierra Nevada."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "Tech",
+    "mainKeyword": "Megaspeed Nvidia servers",
+    "headline": "Megaspeed Nvidia servers case: Singapore charges firm over 576 transfers",
+    "dek": "The Megaspeed Nvidia servers case reached court in Singapore, where prosecutors charged the cloud firm over 576 servers worth about $161.8 million.",
+    "slug": "megaspeed-nvidia-servers-singapore-charges-576",
+    "img": "assets/hero-megaspeed-server-racks-gavel.webp",
+    "imgAlt": "Rows of black AI server racks with green lights and a judge gavel in the foreground",
+    "caption": "Photo: FindsMart Daily original — created for this story. The case was adjourned until February 22.",
+    "keywords": [
+      "Megaspeed Nvidia servers Singapore charged",
+      "576 servers 161.8 million",
+      "Aperia International Superphi transfer",
+      "Nvidia H800 export controls China"
+    ],
+    "tags": [
+      "Nvidia",
+      "Singapore",
+      "AIChips",
+      "TechNews"
+    ],
+    "take": [
+      "Prosecutors allege 512 Dell H800 servers worth $142.8 million and 64 Asustek H800 servers worth $19.04 million were transferred to Superphi.",
+      "Five individuals and seven companies have now been charged in Singapore over the alleged illegal transfer of Nvidia chips."
+    ],
+    "sourceName": "The Hindu / Reuters — Megaspeed charged by Singapore prosecutors in case linked to Nvidia, December 28, 2026",
+    "sourceUrl": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
+    "sourceNote": "Hindu/Reuters Dec28: Singapore prosecutors charged Megaspeed suspicion helping smuggle Nvidia chips China two offences Monday law confiscate proceeds serious crime; charge sheets Jan-May2024 conspired Aperia transfer servers criminal conduct; 512 Dell H800 $142.8m 64 Asustek H800 $19.04m to Superphi accused receiving illegally acquired; police five individuals seven companies charged; 576 servers; H800 downgraded after H100 A100 banned China late2022, US restrictions year later H800 same; Aperia charged fraud false representation, home affairs minister servers may AI chips; lawyer Sreenivasan declined; Aperia Superphi Asustek no comment; adjourned Feb22; max fine S$1m $770k or twice proceeds higher; scrutiny Jensen Huang affair Alice Huang US accused Chinese intelligence links China denies; investigating since Feb2025 false declarations finance ministry; US probing since2024 export controls China AI chips.",
+    "body": [
+      "The Megaspeed Nvidia servers case moved into a Singapore courtroom on Monday, as prosecutors charged the cloud-computing firm with two offences under a law used to confiscate the proceeds of serious crime. Megaspeed has been under investigation on suspicion of helping to smuggle advanced Nvidia chips into China, and the charges make Singapore the first country to bring a criminal case against the company over the alleged diversion of US semiconductors.",
+      "In charge sheets seen by Reuters, prosecutors allege that between January and May 2024, Megaspeed conspired with Aperia International to transfer servers gained through criminal conduct. The company is accused of involvement in moving 512 Dell H800 servers valued at $142.8 million, plus 64 Asustek Computer H800 servers valued at $19.04 million, to Superphi, another firm accused by Singapore of receiving illegally acquired servers from Aperia. Together the case covers 576 servers containing Nvidia chips, worth about $161.8 million in total.",
+      "Singapore police said five individuals and seven companies, including Megaspeed, have now been charged over the alleged illegal transfer. The H800 at the centre of the case is a downgraded chip Nvidia developed after its more powerful H100 and A100 were banned from export to China in late 2022; subsequent US restrictions a year later placed the H800 under the same export controls. Aperia has previously been charged in Singapore with acquiring servers through fraud by false representation, and the home affairs minister has said the servers may have contained Nvidia AI chips.",
+      "Megaspeed’s lawyer, Sreenivasan Narayanan, declined to comment, and Aperia, Superphi and Asustek did not immediately respond to requests for comment. The case has been adjourned until February 22, and companies convicted under the provisions used face a maximum fine of S$1 million, about $770,000, or twice the value of the criminal proceeds, whichever is higher. Singaporean authorities have been investigating Megaspeed and several other companies since February 2025 over suspected false declarations in server purchases, while US authorities have been probing the firm since 2024 over potential violations of export controls on advanced AI chips to China."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "Business",
+    "mainKeyword": "Wall Street falls",
+    "headline": "Wall Street falls as Cuba strikes and chip curbs unsettle final trading week",
+    "dek": "Wall Street falls in thin holiday trading as Cuba strikes and looming China chip curbs pushed the Nasdaq down 0.37% and the S&P 500 down 0.16%.",
+    "slug": "wall-street-falls-cuba-strikes-chip-curbs",
+    "img": "assets/hero-wall-street-red-screens.webp",
+    "imgAlt": "Traders seen from behind on a New York trading floor under large red downward chart screens",
+    "caption": "Photo: FindsMart Daily original — created for this story. Trading volume is typically light between Christmas and New Year.",
+    "keywords": [
+      "Wall Street falls Cuba strikes",
+      "Nasdaq 25093.78 December 28",
+      "SP 500 7418.97 chip curbs",
+      "cruise stocks Caribbean tensions"
+    ],
+    "tags": [
+      "Markets",
+      "Nasdaq",
+      "WallStreet",
+      "BusinessNews"
+    ],
+    "take": [
+      "The S&P 500 lost 11.96 points to 7,418.97 and the Dow fell 56.85 points to 50,482.30 in preliminary data.",
+      "Cruise operators Norwegian, Royal Caribbean and Carnival slipped on worries Caribbean tensions could hurt the industry."
+    ],
+    "sourceName": "Channel News Asia / Reuters — Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite, December 29, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/business/us-markets-nasdaq-sp-500-cuba-attack-6740301",
+    "sourceNote": "CNA Dec29 05:16 updated 06:46: Nasdaq SP lower Monday Dec28 US strikes Cuba geopolitical uncertainty; Trump airstrikes Havana threats overthrow communist; Detrick Carson seven-day rally give-back uncertainty Cuba; Sunday Trump allow bill restrict China advanced AI chips law harm Beijing; restrictions weighed tech Nasdaq; light volume Christmas New Year volatility; Philadelphia Semiconductor up106% mid-June now37% YTD; energy outperformers 2026 war supply; seven 11 sectors outperformed communication sole loser; value over growth rotation Detrick; 2027 Democratic Congress regulation Fed; SP -11.96 -0.16% 7418.97 Nasdaq -93.37 -0.37% 25093.78 Dow -56.85 -0.11% 50482.30 preliminary; rare-earth Critical Metals USA Rare Earth advanced China considered curbs retaliation; crypto Coinbase Strategy Robinhood lower bitcoin record retreat; cruise Norwegian Royal Caribbean Carnival slipped Caribbean tensions.",
+    "body": [
+      "Wall Street falls for a second reason in as many days: investors returned from the Christmas break to US military strikes on Cuba and a fresh round of China chip restrictions, and the Nasdaq and S&P 500 both ended lower on Monday. The selling was orderly rather than panicked, but it showed how quickly geopolitical uncertainty can return in the thin trading week between Christmas and New Year’s Day, when light volume can heighten volatility.",
+      "Early on Monday, President Donald Trump ordered airstrikes on military facilities in Havana, ramping up his threats to overthrow the island’s communist leadership. A day earlier, he had said he would allow a bill passed by Congress to restrict China’s access to advanced AI chips to become law, even while warning it would harm relations with Beijing. Those impending restrictions weighed on tech stocks and dragged the Nasdaq down, while the Cuba attack added to a list of geopolitical uncertainties that have rattled markets over the past year.",
+      "By the close, preliminary data showed the S&P 500 down 11.96 points, or 0.16 percent, at 7,418.97, the Nasdaq Composite down 93.37 points, or 0.37 percent, at 25,093.78, and the Dow Jones Industrial Average down 56.85 points, or 0.11 percent, at 50,482.30. Ryan Detrick, chief market strategist at Carson Group, called the move a small give-back after one of the strongest seven-day rallies on record, while warning that uncertainty is bubbling up again with Cuba leading the charge. The Philadelphia SE Semiconductor Index, up 106 percent for the year in mid-June, is now up about 37 percent.",
+      "The cross-currents were visible in individual stocks. Rare-earth names such as Critical Metals and USA Rare Earth advanced as China considered export curbs in retaliation for the chip law, while cryptocurrency-linked shares including Coinbase, Strategy and Robinhood fell as bitcoin retreated from record highs. Cruise operators Norwegian Cruise Line Holdings, Royal Caribbean and Carnival slipped on fears that Caribbean tensions could hurt their business. With only a handful of trading sessions left in 2026, energy stocks remain the year’s clear outperformers, and investors are already looking to 2027, when a Democratic-controlled Congress and Federal Reserve policy will shape the next phase."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "Sports",
+    "mainKeyword": "New Zealand 374",
+    "headline": "New Zealand 374 gives 146-run lead over Australia as Blundell scores 112",
+    "dek": "New Zealand 374 all out before lunch on day four in Melbourne left Australia trailing by 146 runs, with Tom Blundell top-scoring with 112.",
+    "slug": "new-zealand-374-australia-146-lead-blundell-112",
+    "img": "assets/hero-new-zealand-batsman-century.webp",
+    "imgAlt": "Batsman in black kit raising his bat to a packed Melbourne crowd with the wicketkeeper behind the stumps",
+    "caption": "Photo: FindsMart Daily original — created for this story. New Zealand lead the four-test series 1-0.",
+    "keywords": [
+      "New Zealand 374 Australia 146 lead",
+      "Tom Blundell 112 Melbourne test",
+      "Pat Cummins 2-89 Cameron Green",
+      "New Zealand Australia third test day four"
+    ],
+    "tags": [
+      "Cricket",
+      "NewZealand",
+      "Australia",
+      "TestCricket"
+    ],
+    "take": [
+      "New Zealand added only 28 runs on Tuesday morning after resuming on 346 for seven on a hot Melbourne day.",
+      "Australia captain Pat Cummins finished with 2-89 and Cameron Green took 2-41, including Blundell for 112."
+    ],
+    "sourceName": "Reuters — New Zealand bowled out for 374, lead Australia by 146 in third test, December 29, 2026",
+    "sourceUrl": "https://www.reuters.com/sports/cricket/new-zealand-bowled-out-374-lead-australia-by-146-third-test-2026-12-29/",
+    "sourceNote": "Reuters Dec29 00:01UTC: NZ bowled out 374 before lunch day four third test Tuesday first-innings lead146 MCG; added28 resuming346-7 hot morning; Blundell top112 caught behind Green; Green2-41 second Nathan Smith36 nicked slips Steve Smith diving one-handed; Cummins2-89 wrapped Jamieson caught behind16; NZ lead four-test1-0 won77 Adelaide first test victory15 years Australia.",
+    "body": [
+      "New Zealand 374 all out was the score that greeted Australia before lunch on day four of the third test at the Melbourne Cricket Ground on Tuesday, leaving the hosts with a first-innings deficit of 146 runs and a difficult task to save the match. The visitors had resumed on 346 for seven on a hot morning and added only 28 more runs, but the damage had largely been done the day before, and the lead gives New Zealand firm control of a test that could decide the series.",
+      "Tom Blundell finished as the top scorer with 112, caught behind off the bowling of Cameron Green, whose spell helped Australia limit the final margin. Green, who ended with figures of 2-41, took a second wicket when Nathan Smith, on 36, nicked the ball to the slips, where Steve Smith dived to take an outstanding one-handed catch. Australia captain Pat Cummins then wrapped up the innings, finishing with 2-89 after having Kyle Jamieson caught behind for 16.",
+      "For Australia, the numbers tell a story of a side chasing the game. A 146-run first-innings lead on a Melbourne pitch that has already seen four days of cricket means the hosts must bat long simply to set New Zealand a target, let alone force a win. Every session they survive now matters, and any early wickets in their second innings would leave them fighting to avoid defeat rather than pushing for victory.",
+      "The wider series context makes the position even more significant. New Zealand lead the four-test series 1-0 after winning by 77 runs in Adelaide, their first test victory in Australia in 15 years. A second win in Melbourne would seal the series with a match to spare and mark one of the great touring results in their history. Australia, by contrast, need their batters to produce the kind of long, patient innings that has so far eluded them in this match."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "MBC Entertainment Awards",
+    "headline": "MBC Entertainment Awards 2026 air live tonight with Jun Hyun-moo hosting ninth year",
+    "dek": "The MBC Entertainment Awards 2026 air live tonight at 8:50 p.m. Korea time, with Jun Hyun-moo hosting for a ninth straight year alongside Jang Do-yeon.",
+    "slug": "mbc-entertainment-awards-2026-live-tonight-hosts",
+    "img": "assets/hero-mbc-awards-gold-stage.webp",
+    "imgAlt": "Glamorous awards stage with a gold trophy, purple spotlights and audience silhouettes",
+    "caption": "Photo: FindsMart Daily original — created for this story. Last year’s grand prize went to Yoo Jae-suk.",
+    "keywords": [
+      "MBC Entertainment Awards 2026 live tonight",
+      "Jun Hyun-moo ninth year host",
+      "Best Couple vote closed December 25",
+      "MBC Daesang winner announced live"
+    ],
+    "tags": [
+      "MBC",
+      "KEntertainment",
+      "Awards",
+      "Korea"
+    ],
+    "take": [
+      "Jang Do-yeon hosts for a second year and Minami of girl group RESCENE joins as a new host.",
+      "The Best Couple viewer vote closed on December 25 and the winner is announced during the live broadcast."
+    ],
+    "sourceName": "Korea Decoded — MBC Entertainment Awards 2026: tonight, 8:50 p.m., December 29, 2026",
+    "sourceUrl": "https://koreadecoded.net/news/381-mbc-entertainment-awards-2026-december-29-time-hosts-how-to-",
+    "sourceNote": "KoreaDecoded Dec29: MBC air 2026 Entertainment Awards live Tuesday Dec29 8:50pm KST Jun Hyun-moo ninth year Jang Do-yeon second Minami RESCENE; wraps variety Home Alone Hangout with Yoo The Manager Radio Star Rookie Coach Kim Yeon-koung2; Best Couple viewer vote closed Dec25 announced live; last year grand prize Yoo Jae-suk; Daesang top entertainer; official page program.imbc.com/2026ent; weekend lineup top ratings 20-54 Rookie Coach biggest second-half hit, Save Me Holmes Sora Jinkyung Manito Club; eight Best Couple teams Kian84 Kwon Hwa-woon, Yoo Jae-suk Heo Kyung-hwan, Lee So-ra Hong Jin-kyung, Wonee Lee Seon-min Yoo Young-woo; watch MBC TV live stream site app; Daesang nominees not released Dec28 winner near end usually after midnight; Drama Awards Dec30 Gayo Daejejeon Dec31 8:50.",
+    "body": [
+      "The MBC Entertainment Awards 2026 air live tonight, Tuesday, December 29, at 8:50 p.m. Korea time on MBC TV, closing out a year of the network’s variety programming with its grand prize, the Daesang, for the year’s top entertainer. Jun Hyun-moo hosts for the ninth year in a row, joined by Jang Do-yeon for a second year and Minami of the girl group RESCENE as a new host.",
+      "The ceremony wraps up a season built around long-running favourites such as Home Alone, Hangout with Yoo, The Manager and Radio Star, alongside the hit Rookie Coach Kim Yeon-koung 2, which MBC says was its biggest second-half success. The network said its weekend lineup kept the top weekly ratings among viewers aged 20 to 54 through 2026, with newer shows including Save Me! Holmes, Sora and Jinkyung and Manito Club also part of the year being celebrated.",
+      "One of the night’s most watched results is already decided by viewers. The Best Couple award was settled by a vote on the official programme page that closed on December 25, with eight teams in contention, including Kian84 and Kwon Hwa-woon from Extreme84, Yoo Jae-suk and Heo Kyung-hwan from Hangout with Yoo, Lee So-ra and Hong Jin-kyung from Sora and Jinkyung, and RESCENE’s Wonee with Lee Seon-min and Yoo Young-woo from The Manager. The winner is revealed during the broadcast.",
+      "The biggest question, who takes the Daesang, remains open: the nominees had not been officially released as of December 28, and the winner is announced near the end of the show, usually after midnight. Last year’s grand prize went to Yoo Jae-suk. Viewers in Korea can watch on MBC TV or through the network’s live stream on its official site and app. The awards are the first of three straight MBC year-end nights, followed by the MBC Drama Awards on December 30 and the MBC Gayo Daejejeon on December 31, both at 8:50 p.m."
+    ]
+  },
+  {
     "dateFull": "Monday, December 28, 2026",
     "dateLine": "December 28, 2026",
     "dateShort": "Dec 28, 2026",
