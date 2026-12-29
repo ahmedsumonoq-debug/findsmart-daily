@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "December 29, 2026",
     "dateShort": "Dec 29, 2026",
     "category": "World",
+    "mainKeyword": "Russia 70 missiles",
+    "headline": "Russia 70 missiles prepared for Ukraine energy and water attacks, Zelenskiy warns",
+    "dek": "Russia 70 missiles are being prepared to strike Ukraine energy, critical infrastructure and water systems ahead of the New Year ceasefire, Zelenskiy said.",
+    "slug": "russia-70-missiles-ukraine-energy-water-zelenskiy",
+    "img": "assets/hero-ukraine-missiles-night-city.webp",
+    "imgAlt": "Missile contrails over a snowy Eastern European city skyline and power lines at night",
+    "caption": "Photo: FindsMart Daily original — created for this story. The warning came in Zelenskiy nightly video address on Monday.",
+    "keywords": [
+      "Russia 70 missiles Ukraine",
+      "Zelenskiy mass attacks infrastructure",
+      "Ukraine New Year ceasefire",
+      "NASAMS interceptors delayed"
+    ],
+    "tags": [
+      "Ukraine",
+      "Russia",
+      "Zelenskiy",
+      "WorldNews"
+    ],
+    "take": [
+      "Zelenskiy said intelligence reports Russia is preparing around 70 missiles targeting energy facilities, critical infrastructure and water supply systems.",
+      "He said US air defence interceptor deliveries, including a promised NASAMS package, have been delayed."
+    ],
+    "sourceName": "Reuters — Zelenskiy says Russia gearing up for new mass attacks on infrastructure, December 28, 2026",
+    "sourceUrl": "https://www.reuters.com/world/europe/zelenskiy-says-russia-gearing-up-new-mass-attacks-infrastructure-2026-12-28/",
+    "sourceNote": "Reuters Dec28: Zelenskiy Monday Russia gearing new mass attacks infrastructure dozens missiles ahead second of three holiday ceasefires nearly five-year war; nightly address instructed top negotiators speak US counterparts impending attacks; second phase supposed yet planning massive attack intelligence; around70 energy critical water; first Christmas ceasefire clashes drone front, no long-range distant cities either; second New Year third Orthodox Christmas Jan7; US interceptors slowdown evidence delayed NASAMS promised agreed not delivered.",
+    "body": [
+      "Russia 70 missiles are being prepared for a new wave of mass attacks on Ukrainian infrastructure, President Volodymyr Zelenskiy warned on Monday, citing intelligence reports. Speaking in his nightly video address, he said Moscow was gearing up to strike ahead of the second of three holiday ceasefires arranged in the nearly five-year-old war, and that he had instructed Ukraine top negotiators to speak to their US counterparts about the impending attacks.",
+      "The targets, Zelenskiy said, are the systems civilians depend on in winter: energy facilities, critical infrastructure and water supply systems. They are preparing dozens of missiles, around 70, he said, adding that the second phase of the ceasefire is supposed to take place yet Russia is once again planning a massive attack ahead of it. The second ceasefire coincides with the New Year holiday, while the third is set for Russian Orthodox Christmas on January 7.",
+      "The warning lands after a first ceasefire over Christmas that held only in part. Throughout that period, both sides reported clashes and drone attacks close to the front line, but neither side reported long-range attacks on distant cities. A strike of the size Zelenskiy described would break that pattern and test whether the holiday truce framework means anything beyond the front.",
+      "Ukraine air defence supply is part of the same picture. Zelenskiy said scheduled deliveries of US interceptors to counter such attacks have slowed, pointing in particular to a large package of missiles for NASAMS systems that was promised and agreed upon but has still not been delivered. With around 70 missiles reportedly being readied and interceptor deliveries delayed, Kyiv is asking Washington to treat the next few days as a deadline, not a pause."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "Tech",
+    "mainKeyword": "Claude Desktop module",
+    "headline": "Claude Desktop module removed after hidden device check backlash",
+    "dek": "Claude Desktop module codenamed Umber Finch has been removed after users found it checked devices without clear notice, Anthropic confirming a fraud test.",
+    "slug": "claude-desktop-module-umber-finch-removed-anthropic",
+    "img": "assets/hero-claude-laptop-magnifier.webp",
+    "imgAlt": "Laptop with glowing orange circuit interface inspected by a magnifying glass on a dark desk",
+    "caption": "Photo: FindsMart Daily original — created for this story. The module was found in Windows and Mac versions of the app.",
+    "keywords": [
+      "Claude Desktop module Umber Finch",
+      "Anthropic removes hidden module",
+      "Claude 153 system queries",
+      "Addy Osmani account farms"
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI",
+      "TechNews"
+    ],
+    "take": [
+      "A developer found the encrypted umber-finch.bin file on Christmas Day; it decrypted through Anthropic servers about 30 seconds after login.",
+      "Anthropic engineer Addy Osmani said the test targeted account farms and resellers, did not read chats, and has been turned off."
+    ],
+    "sourceName": "CNBC TV18 — Anthropic removes hidden Claude Desktop module after spyware allegations, December 29, 2026",
+    "sourceUrl": "https://www.cnbctv18.com/technology/anthropic-removes-hidden-claude-desktop-module-after-spyware-allegations-20062038.htm",
+    "sourceNote": "CNBC TV18 Dec29: Anthropic removed hidden module Claude Desktop users concerns collecting computer info without knowledge Windows Mac device details; people spyware company testing identify misusing accounts; developer WJZ_P investigation after several accounts banned earlier month; Christmas Day Windows encrypted umber-finch.bin decrypted Anthropic servers ~30s login; GitHub report 153 system queries offline Windows 136 fields; hardware IDs TPM antivirus Defender BitLocker network ports VM proxy keyboard mouse count 5s not keys; backlash removed module code Windows macOS v20.3155.2 Monday; Osmani X test some accounts catch farms resell against policy didnt read chats turned off, not involved pushed off higher bar; Kobeissi Symbolic criticised defence chats invited read, username machine ID fingerprint OS install CPU GPU motherboard BIOS drives monitors audio screen lock idle battery events, antivirus encryption Secure Boot Windows activation ports DNS proxy block tracking detect investigation tools.",
+    "body": [
+      "Claude Desktop module removal has become a trust test for Anthropic, after the company took a hidden device-checking component out of its desktop app following a wave of user backlash. The module, codenamed Umber Finch, was present in both Windows and Mac versions and checked several details about a user device. Some users called it spyware; Anthropic said it was testing a way to identify people misusing Claude accounts.",
+      "The discovery came from outside the company. A developer known as WJZ_P said the investigation began after several of their Claude accounts were banned earlier this month. On Christmas Day, examining the Windows version, they found an encrypted file named umber-finch.bin that was decrypted through Anthropic servers around 30 seconds after a user logged in. Shared on GitHub, the findings said the module made 153 system queries when run offline on Windows and generated a report containing 136 fields, covering hardware identifiers, TPM keys, antivirus software, Windows Defender, BitLocker and active network ports, and checking for virtual machines or proxies. It counted keyboard and mouse activity over five seconds without recording the keys pressed.",
+      "Anthropic response came in two steps: removal, then explanation. The module and related code were stripped from Windows and macOS builds in version 20.3155.2, released on Monday. Addy Osmani, an engineer working on Claude Code, confirmed on X that it was a test on some Claude Desktop accounts to catch account farms and people who resell access, which is against policy, adding that it did not read chats and the test has been turned off. He also said he was not involved in introducing the changes, pushed for them to be switched off as soon as he learned of them, and asked that the company hold a higher bar in future.",
+      "Critics say the reassurance misses the point. Nadim Kobeissi of Symbolic Software argued that conversations are the one thing users explicitly invited Claude to read, while the module could retrieve the Windows username, machine identifier, hardware fingerprint and operating system install date, inventory hardware, inspect security settings and network configuration, and even detect tools used to investigate Claude itself. For an AI company that sells safety and transparency, the lesson is plain: a fraud test users discover by reverse engineering will be judged as surveillance, whatever the intention."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "Sports",
+    "mainKeyword": "Pranav world rapid",
+    "headline": "Pranav world rapid champion at 20, beating Praggnanandhaa in Istanbul final",
+    "dek": "Pranav world rapid champion crown came at age 20 in Istanbul, as the Indian grandmaster finished on 10 of 13 ahead of Magnus Carlsen and Alexey Sarana.",
+    "slug": "pranav-world-rapid-champion-carlsen-istanbul",
+    "img": "assets/hero-pranav-chess-istanbul.webp",
+    "imgAlt": "Young chess player seen from behind moving a white piece at a tournament hall in Istanbul",
+    "caption": "Photo: FindsMart Daily original — created for this story. Pranav won his last three games to finish clear first.",
+    "keywords": [
+      "Pranav world rapid champion",
+      "Pranav Venkatesh 10 of 13 Istanbul",
+      "Carlsen silver Sarana bronze",
+      "first Indian since Anand 2017"
+    ],
+    "tags": [
+      "Chess",
+      "Pranav",
+      "Carlsen",
+      "SportsNews"
+    ],
+    "take": [
+      "Pranav beat Praggnanandhaa Rameshbabu in 48 moves in the final round to finish outright first on 10 of 13 points.",
+      "Defending champion Magnus Carlsen took silver and Alexey Sarana bronze, both half a point behind on 9.5."
+    ],
+    "sourceName": "ChessBase — Pranav Venkatesh crowned world rapid champion at 20, December 29, 2026",
+    "sourceUrl": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-3",
+    "sourceNote": "ChessBase Dec29: Pranav first Indian since Anand World Rapid, 20yo three straight wins outright 10/13 Istanbul beat Praggnanandhaa final, defending Carlsen silver Sarana bronze half behind; ended Monday unexpected, World Junior last year; final day seven half behind six co-leaders 6.5/9, draw Sarana round10, three wins clear ahead Carlsen Caruana Erigaisi no playoff; six 9.5 Carlsen Sarana Abdusattorov Caruana Aronian Giri tiebreak; first Indian open since Anand Riyadh2017 both Chennai; ranked47 classical2666 peak2679 Nov; Dec2024 youth rapid blitz golds Brežice 9.5/11 19.5/22, Mar7 2025 junior 9/11 Petrovac; did not play Carlsen Caruana Erigaisi; beat Ponomariov Bu Pragg; after Ponomariov half behind Carlsen Pragg, black vs Bu caught; final four shared9/12 Carlsen Pragg Abdusattorov Pranav worst tiebreak; white all-Indian, pawn up convert48; Carlsen extra pawn queen endgame Abdusattorov fortress draw move68 champion under two years after U18 title.",
+    "body": [
+      "Pranav world rapid champion is the headline Indian chess has waited nine years for, after 20-year-old grandmaster Pranav Venkatesh won the World Rapid Championship in Istanbul on Monday. He finished outright first on 10 points from 13 rounds, beating compatriot Praggnanandhaa Rameshbabu in the final round, and became the first Indian player to win the open title since Viswanathan Anand claimed it in Riyadh in 2017. Both champions hail from Chennai.",
+      "The finish was a surge, not a stroll. Pranav began the final day among seven players half a point behind six co-leaders on 6.5 from 9, drew his round-ten game against Alexey Sarana, then collected three consecutive victories. He beat veterans Ruslan Ponomariov and Bu Xiangzhi, the second with the black pieces, to catch the leaders, and went into the thirteenth round as one of four players sharing first on 9 from 12, with the worst tiebreak of the group. A draw would likely not have been enough.",
+      "In the all-Indian final-round game, Pranav emerged from the opening a pawn ahead and converted the advantage against his higher-rated compatriot in 48 moves. On the neighbouring board, defending champion Magnus Carlsen pressed an extra pawn in a queen endgame against Nodirbek Abdusattorov, but the Uzbek grandmaster built a fortress and held the draw on move 68. That result made Pranav champion without a playoff, a little under two years after he won the same title in the under-18 category.",
+      "Carlsen settled for silver and Sarana for bronze as the best tiebreaks among six players on 9.5 points, alongside Abdusattorov, Fabiano Caruana, Levon Aronian and Anish Giri. Pranav, ranked 47th in the world in classical chess at 2666 with a peak of 2679 in November, had already shown this pattern at age-group level: youth rapid and blitz golds in December 2024, then the classical World Junior title in March 2025. Istanbul was the senior breakthrough, earned by winning the last three games when only wins would do."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Avengers Doomsday box office",
+    "headline": "Avengers Doomsday box office hits $1.55 billion in second weekend",
+    "dek": "Avengers Doomsday box office reached an estimated $1.55 billion worldwide after two weekends, ranking third among 2026 films behind Spider-Man and Odyssey.",
+    "slug": "avengers-doomsday-box-office-155-billion-second-weekend",
+    "img": "assets/hero-doomsday-cinema-crowd.webp",
+    "imgAlt": "Crowds on a red carpet in a golden cinema multiplex lobby beneath a glowing screen",
+    "caption": "Photo: FindsMart Daily original — created for this story. The film earned $262.6 million worldwide over December 25 to 27.",
+    "keywords": [
+      "Avengers Doomsday box office 1.55 billion",
+      "Doomsday third biggest 2026 film",
+      "Doomsday China 149.1 million",
+      "Jumanji Open World 114 million"
+    ],
+    "tags": [
+      "Marvel",
+      "BoxOffice",
+      "Avengers",
+      "Entertainment"
+    ],
+    "take": [
+      "Doomsday earned an estimated $262.6 million worldwide from December 25 to 27, more than double its closest competitor.",
+      "It is already the fifth-biggest Marvel Cinematic Universe film and the 15th biggest film of all time worldwide."
+    ],
+    "sourceName": "Screen Daily — Avengers: Doomsday hits $1.5bn worldwide on second weekend, December 2026",
+    "sourceUrl": "https://www.screendaily.com/news/avengers-doomsday-hits-1-5bn-worldwide-on-second-weekend-jumanji-open-world-debuts-on-114m/5223681.article",
+    "sourceNote": "Screen Daily: chart Dec25-27 Doomsday 262.6 world 144.6 intl cume1.5bn intl908m 53 territories, Jumanji114, Dune348.7; ruled second frame 262.6 more double closest total two weekends previews1.55bn; North America drop68%, intl comparison hard opening612.2 previews, second intl144.6 Christmas Friday dampened; third 2026 behind Spider-Man Brand New Day2.54bn Odyssey1.81bn; fifth MCU overtaken Deadpool Wolverine1.338 Black Panther1.350 Age Ultron1.405 Avengers1.521, above last two Spider-Man No Way Home Brand New Day Infinity War Endgame; 15th all time above Lion King1.66 Jurassic World1.67 not inflation; China149.1 UK Ireland83.1 Mexico62.9 overtaken India55.6 Brazil42.9 Germany36.8 South Korea36.4 Australia34.6 France31.6 Italy26.2 Spain22.5 Philippines17.5; Dune Imax most China Doomsday3m format total34m.",
+    "body": [
+      "Avengers Doomsday box office run has crossed another line, with the Disney and Marvel Studios release reaching an estimated $1.55 billion worldwide after just two weekends of play including extensive previews. Over December 25 to 27 alone it took $262.6 million globally, more than double its closest competitor, even as the North American weekend-to-weekend drop reached 68 percent from its giant opening.",
+      "The international picture explains the scale. Estimated takings outside North America in the second weekend were $144.6 million, taking the international cumulative to about $908 million across 53 territories, with Christmas Day falling on a Friday dampening numbers in some markets. China leads all international markets with $149.1 million to date, ahead of UK and Ireland on $83.1 million, while Mexico at $62.9 million has overtaken India at $55.6 million. Brazil, Germany, South Korea, Australia, France, Italy, Spain and the Philippines follow.",
+      "In the record books, Doomsday is already the third-biggest film of 2026 globally, behind only Spider-Man: Brand New Day at $2.54 billion and The Odyssey at $1.81 billion. It is the fifth-biggest film in Marvel Cinematic Universe history, having overtaken Deadpool and Wolverine, Black Panther, Avengers: Age of Ultron and the first Avengers film, with only the last two Spider-Man films and the last two Avengers films above it. Worldwide it now ranks 15th of all time, just below The Lion King remake and Jurassic World, in comparisons not adjusted for inflation.",
+      "The rest of the Christmas chart shows how far ahead it is. Jumanji: Open World opened second with $114 million worldwide, Dune: Part Three reached $348.7 million after two weekends, and Shah Rukh Khan King made a four-day worldwide opening of $38.3 million. A 68 percent second-weekend drop would hurt most films; for Doomsday it still left a weekend bigger than any rival full opening. The question now is not whether it dominates the holiday season, but how close it gets to the two 2026 films still ahead of it."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "USA",
+    "mainKeyword": "Veterans compensation law",
+    "headline": "Veterans compensation law signed for 58,000 medically retired combat veterans",
+    "dek": "Veterans compensation law signed by President Trump boosts pay for an estimated 58,000 medically retired veterans with combat-related injuries in the US.",
+    "slug": "veterans-compensation-law-58000-trump-signs",
+    "img": "assets/hero-veterans-signing-florida.webp",
+    "imgAlt": "Uniformed veterans seen from behind at a signing table with an American flag in a bright Florida room",
+    "caption": "Photo: FindsMart Daily original — created for this story. The law is named for the late Maj. Richard Star.",
+    "keywords": [
+      "veterans compensation law 58000",
+      "Trump signs veterans package Palm Beach",
+      "Maj Richard Star law",
+      "VA disability retirement offset"
+    ],
+    "tags": [
+      "Veterans",
+      "Trump",
+      "USA",
+      "Politics"
+    ],
+    "take": [
+      "The law ends the rule forcing combat-injured retirees with under 20 years of service to give up part of their retirement pay.",
+      "It also lets spouses of fallen warriors keep benefits if they remarry and aims to improve mental health and caregiver programs."
+    ],
+    "sourceName": "Associated Press via WVLT — Trump signs law upping compensation for medically retired veterans, December 28, 2026",
+    "sourceUrl": "https://www.wvlt.tv/2026/12/28/trump-signs-law-upping-compensation-medically-retired-veterans-with-combat-related-injuries/",
+    "sourceNote": "AP Dec28 Palm Beach: Trump Monday signed package boosts estimated58000 medically retired combat injuries; changes required under20 give up portion retirement when VA disability; quote transforming veterans services; originally criticism Democrats veterans groups pay by changing tinnitus sleep apnea ratings lowered some future; House cleared Senate removed cost offsets bipartisan Congress Trump 23-day Florida holidays; quote wounds earned benefits flesh blood ending unfair penalty; increase severe service-connected, spouses fallen keep remarried; improve mental health caregiver; named Maj Richard Star Army Reserve combat engineer advocate; Gulf Afghanistan Iraq medically retired toxic burn pits died lung cancer51 2021.",
+    "body": [
+      "Veterans compensation law changes signed on Monday will boost payments for an estimated 58,000 veterans who are medically retired because of combat-related injuries. President Donald Trump signed the package in Palm Beach, Florida, ending provisions that had required combat-injured retirees with under 20 years of service to give up a portion of their military retirement pay when they also receive Veterans Affairs disability compensation.",
+      "Those who have suffered wounds in battle have earned every cent of their benefits with their own flesh and blood, Trump told a ceremony attended by veterans and military families, saying the law ends that unfair penalty. He framed the signing as completing a transformation of veterans services, during a 23-day stay in Florida for the holidays.",
+      "The final version is not the one first proposed. The original plan drew sharp criticism from Democrats and some veterans groups that otherwise supported higher compensation, because it sought to pay for the extra benefits by changing how the department rates tinnitus or sleep apnea, which would have effectively lowered disability compensation for some future veterans. After the measure cleared the House, changes in the Senate version removed those cost offsets, winning strong bipartisan support and clearing the path through Congress.",
+      "Beyond the headline fix, Trump said the measure will increase benefit payments for those with severe, service-connected disabilities, allow spouses of fallen warriors to keep their benefits even if they remarry, improve veteran access to mental health services and enhance caregiver programs. The law is named in honour of the late Maj. Richard Star, an Army Reserve combat engineer and disabled-veterans advocate who deployed in the Gulf War, Afghanistan and Iraq, was medically retired after exposure to toxic burn pits, and died of lung cancer at 51 in 2021. For the 58,000 retirees caught by the old offset, the change is not symbolic: it is retirement pay they no longer have to surrender."
+    ]
+  },
+  {
+    "dateFull": "Tuesday, December 29, 2026",
+    "dateLine": "December 29, 2026",
+    "dateShort": "Dec 29, 2026",
+    "category": "World",
     "mainKeyword": "Hasina return blocked",
     "headline": "Hasina return blocked at Benapole gate as seven killed near Gopalganj",
     "dek": "Hasina return blocked at the Benapole land port after Dhaka locked the gate, while clashes near Gopalganj killed at least seven and injured over 60.",
