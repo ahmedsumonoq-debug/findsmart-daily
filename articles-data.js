@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "December 30, 2026",
     "dateShort": "Dec 30, 2026",
     "category": "World",
+    "mainKeyword": "Jazan refinery tanker",
+    "headline": "Jazan refinery tanker hit by projectile after Houthi warning on Saudi ports",
+    "dek": "A Jazan refinery tanker was struck by an unidentified projectile on Wednesday, UKMTO said, with the crew safe and no environmental impact identified.",
+    "slug": "jazan-refinery-tanker-hit-projectile-houthi-warning",
+    "img": "assets/hero-jazan-refinery-tanker-dawn.webp",
+    "imgAlt": "Oil tanker docked beside a coastal refinery with storage tanks at dawn",
+    "caption": "Photo: FindsMart Daily original — created for this story. The Jazan refinery can process 400,000 barrels of crude oil per day.",
+    "keywords": [
+      "Jazan refinery tanker projectile",
+      "UKMTO tanker struck Saudi Arabia",
+      "Houthi warning seven Saudi ports",
+      "Aramco Jazan 400000 barrels"
+    ],
+    "tags": [
+      "SaudiArabia",
+      "Houthis",
+      "RedSea",
+      "WorldNews"
+    ],
+    "take": [
+      "Saudi civil defence said a threat in Jazan had passed minutes after issuing an alert, but did not identify the threat.",
+      "The Houthis had called for the evacuation of seven Saudi Red Sea ports and warned vessels that failed to comply could be targeted."
+    ],
+    "sourceName": "ThePrint / Reuters — Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery, December 30, 2026",
+    "sourceUrl": "https://theprint.in/world/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery/3139851/",
+    "sourceNote": "Reuters Dec30: Saudi civil defence threat southern Jazan passed minutes after alert potential danger amid Houthi threats energy facilities Red Sea ports; Jazan Red Sea bordering Yemen Aramco refinery 400k bpd, authorities did not identify threat or site affected; unidentified projectile struck tanker Aramco refinery Jazan UKMTO Wed crew safe no environmental impact; verified source no further details, statement followed alerts unclear related; Saudi gov media no immediate comment; Tue Houthis attacked energy facilities Najran Jazan Aramco pumping east Yanbu key export hub, no Saudi confirmation; Houthis evacuation Saudi Red Sea ports cancel voyages vessels targeted, seven Jeddah King Abdullah Yanbu Commercial King Fahd Industrial Yanbu Rabigh Jazan NEOM; response Saudi attacks Yemeni ports civilian vessels Ras Isa; coalition avoid civilian; fighting intensified since Houthis captured strategic Red Sea coast September advancing Bab el-Mandeb; Red Sea alternative Hormuz; Houthis control populous incl Sanaa missiles drones since civil war reignited July spillover US-Israeli Iran war.",
+    "body": [
+      "A Jazan refinery tanker was struck by an unidentified projectile on Wednesday, the British navy-affiliated maritime agency UKMTO said, adding that the crew was safe and no environmental impact had been identified. The incident at the Saudi Aramco refinery in Jazan, on the Red Sea coast bordering Yemen, came amid threats by Yemen’s Iran-aligned Houthis against Saudi energy facilities and Red Sea ports, and shortly after Saudi civil defence authorities issued and then lifted an alert for the southern region.",
+      "Saudi civil defence said a threat in Jazan had passed minutes after the alert against potential danger, but the authorities did not identify the threat or say whether any site had been affected. UKMTO said it received the tanker report from a verified source but gave no further details, and it was not immediately clear whether the civil defence alerts and the strike were related. The Saudi government media office did not immediately respond to a request for comment. Jazan is home to an Aramco refinery with the capacity to process 400,000 barrels of crude oil per day, which makes any hit near the facility a matter of immediate concern for energy markets as well as for shipping.",
+      "The strike followed a rapid escalation in Houthi threats. On Tuesday, the group said it had attacked energy facilities in the southern regions of Najran and Jazan and an Aramco pumping station east of Yanbu, the kingdom’s key Red Sea oil export hub, though there was no immediate Saudi confirmation. The Houthis also called for the immediate evacuation of Saudi ports on the Red Sea and urged international shipping companies to cancel voyages there, warning that vessels that failed to comply could be targeted. The warning covered seven ports: Jeddah, King Abdullah Port, Yanbu Commercial Port, King Fahd Industrial Port in Yanbu, Rabigh, Jazan and the Port of NEOM.",
+      "The Houthis said the warning was in response to what they described as Saudi attacks on Yemeni ports and the targeting of civilian commercial vessels at Yemen’s Ras Isa port, while the Saudi-led coalition fighting the group has previously said it takes all necessary measures to avoid civilian targets. Fighting has intensified since the Houthis captured strategic areas along Yemen’s Red Sea coast in September, advancing towards the Bab el-Mandeb Strait. With the Strait of Hormuz caught in the Iran war on the other side of the Arabian peninsula, Red Sea access remains essential for Gulf oil producers, and Wednesday’s hit shows how quickly that alternative route can come under pressure too."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "Tech",
+    "mainKeyword": "Oracle Broadcom loan",
+    "headline": "Oracle Broadcom loan of up to $15.7 billion to buy OpenAI Jalapeno chips, report says",
+    "dek": "The Oracle Broadcom loan of up to $15.7 billion would finance purchases of OpenAI’s Jalapeño chips, in a first such arrangement for the AI developer.",
+    "slug": "oracle-broadcom-loan-157-billion-openai-jalapeno-chips",
+    "img": "assets/hero-ai-chip-data-centre-blue.webp",
+    "imgAlt": "Close-up of a glowing AI chip on a circuit board inside a dark data centre",
+    "caption": "Photo: FindsMart Daily original — created for this story. Jalapeño is OpenAI’s first custom AI chip, unveiled in June.",
+    "keywords": [
+      "Oracle Broadcom loan 15.7 billion",
+      "OpenAI Jalapeno chips financing",
+      "Oracle lease chips back OpenAI",
+      "first financing arrangement OpenAI"
+    ],
+    "tags": [
+      "Oracle",
+      "Broadcom",
+      "OpenAI",
+      "TechNews"
+    ],
+    "take": [
+      "Reuters could not immediately verify the report, and Oracle, Broadcom and OpenAI did not immediately respond to requests for comment.",
+      "Both Oracle and Broadcom disclosed loans of the same size in filings earlier this month without naming the other party."
+    ],
+    "sourceName": "Channel News Asia / Reuters — Oracle borrowing up to $16 billion to buy OpenAI’s Jalapeño chips, the Information reports, December 30, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+    "sourceNote": "CNA/Reuters Dec29 published Dec30: Oracle arranged borrow nearly16bn Broadcom purchase OpenAI custom Jalapeno first financing AI developer Information Tue; Broadcom loan up to15.7bn finance purchases Oracle own outright lease back OpenAI people familiar; total chip purchases could exceed loan; Reuters could not verify, companies no immediate comment outside hours; June OpenAI unveiled first custom chip Jalapeno engineers designed Broadcom AI inference crunching answer queries ChatGPT; Oracle disclosed loan up to15.7bn filing earlier month no supplier; Broadcom separately filing loan same size customer AI equipment no name.",
+    "body": [
+      "The Oracle Broadcom loan of up to $15.7 billion would finance Oracle’s purchases of OpenAI’s custom-designed Jalapeño chips, the Information reported on Tuesday, in what would be the first such financing arrangement for the AI developer. Oracle has arranged to borrow nearly $16 billion from Broadcom, according to the report, which cited people familiar with the matter. Under the arrangement, Oracle could own the chips outright and lease them back to OpenAI, and the total value of Oracle’s chip purchases could exceed the loan amount.",
+      "The structure underlines how the AI buildout is being financed. Rather than OpenAI buying its own silicon outright, a cloud partner borrows from the chip’s co-designer to purchase the hardware and then rents the capacity back. For Oracle, the deal ties its data centre expansion directly to OpenAI’s demand. For Broadcom, lending to the buyer helps secure a very large order for a chip it helped design. And for OpenAI, the arrangement spreads the cost of deploying its first in-house processor across a partner’s balance sheet instead of its own.",
+      "There is independent paper behind the report, even if the names were missing from it. Oracle disclosed a loan agreement for up to $15.7 billion in a filing earlier this month without naming the supplier, and Broadcom separately disclosed in a filing a loan of the same size to finance a customer’s AI equipment purchases, without naming the customer. Reuters said it could not immediately verify the Information’s account, and Oracle, Broadcom and OpenAI did not immediately respond to requests for comment outside regular business hours, so the identities in the deal rest for now on the report’s sources.",
+      "The chip at the centre of the financing is Jalapeño, OpenAI’s first custom AI chip, unveiled in June. Its engineers designed it with Broadcom for AI inference, the process of crunching data to answer queries in applications such as ChatGPT, rather than for training new models. Inference is where the everyday cost of serving hundreds of millions of users sits, which is why a custom chip, and a $15.7 billion loan to buy it in volume, matters far beyond one financing deal. If the reported arrangement holds, it will be watched as a template for how the next wave of AI hardware gets paid for."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "Business",
+    "mainKeyword": "Asian shares mixed",
+    "headline": "Asian shares mixed as Kospi falls 1.6% while Nikkei and Hang Seng rise",
+    "dek": "Asian shares mixed on Wednesday as South Korea’s Kospi dropped 1.6% on chip losses, while Japan’s Nikkei added 0.4% and Hong Kong’s Hang Seng gained 1.1%.",
+    "slug": "asian-shares-mixed-kospi-falls-nikkei-hang-seng-rise",
+    "img": "assets/hero-asian-shares-trading-floor.webp",
+    "imgAlt": "Traders seen from behind at desks under large chart screens with a city skyline beyond",
+    "caption": "Photo: FindsMart Daily original — created for this story. Brent crude fell 1.3% to $86.01 a barrel in early Wednesday trading.",
+    "keywords": [
+      "Asian shares mixed December 30",
+      "Kospi falls 1.6 percent 5153",
+      "Nikkei 60985 Hang Seng 22744",
+      "Brent crude 86.01 oil falls"
+    ],
+    "tags": [
+      "Markets",
+      "Asia",
+      "Kospi",
+      "BusinessNews"
+    ],
+    "take": [
+      "SK Hynix sank 3.8% and Samsung Electronics shed 3% as chipmakers lost ground ahead of a US law restricting China’s access to advanced chips.",
+      "Markets in Japan and South Korea close Thursday and reopen January 4, while Hong Kong and Australia have shortened sessions."
+    ],
+    "sourceName": "The Week / Associated Press — Asian shares are mixed after a pullback in major tech stocks drags Wall St lower, December 30, 2026",
+    "sourceUrl": "https://www.theweek.in/wire-updates/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower.html",
+    "sourceNote": "AP Dec30: Asian shares mixed Wed after tech pullback Wall St, US futures edged higher oil fell; Nikkei +0.4% 60985.36 Tokyo Electron -1.5 Advantest -0.7; Kospi -1.6% 5153.39 SK Hynix -3.8 Samsung -3; Hang Seng +1.1% 22744.52 Shanghai -0.1 3560.65; ASX200 -0.1 9067.80 Taiex -0.2; Japan Korea closed Thu reopen Jan4 Hong Kong Australia shortened; Tue SP -0.3 Dow -0.1 Nasdaq -0.6 holiday week final days 2026; 58% SP red Alphabet -1.6 Netflix -2.4 Nvidia -1.2 down25% year Oct high; chipmakers ahead Friday US law restricting China advanced chips equipment; AI strength SP within5.5% Oct high up8% year under3 sessions; travel drag Cuba strike; Fed minutes Wed early Dec raised signalled more hikes; Thu jobless claims low layoffs Nov cut6000 revisions; Brent -1.3% 86.01 US crude -1.3 77.94; dollar 162.36 yen from162.75 euro1.0628.",
+    "body": [
+      "Asian shares mixed on Wednesday after another pullback in major technology stocks dragged Wall Street lower, with South Korea leading the region down while Japan and Hong Kong moved higher. US futures edged higher and oil prices fell, leaving investors to close out the final trading days of 2026 with the AI trade, rather than the calendar, setting the mood.",
+      "South Korea’s Kospi dropped 1.6 percent to 5,153.39 as memory chipmaker SK Hynix sank 3.8 percent and Samsung Electronics shed 3 percent. Japan’s benchmark Nikkei 225 added 0.4 percent to 60,985.36, even as chip equipment maker Tokyo Electron fell 1.5 percent and testing equipment maker Advantest lost 0.7 percent. In Hong Kong, the Hang Seng gained 1.1 percent to 22,744.52, while the Shanghai Composite index dipped 0.1 percent to 3,560.65. Australia’s S&P/ASX 200 slid 0.1 percent to 9,067.80 and Taiwan’s Taiex sank 0.2 percent.",
+      "The pressure on chipmakers has a date attached to it. Shares in the sector have lost ground recently ahead of Friday’s implementation of a US law further restricting China’s access to advanced US chips and chipmaking equipment, a reminder that the supply chain behind the AI rally runs through export controls as much as through data centres. The caution followed Tuesday’s session in the US, where the S&P 500 fell 0.3 percent, the Dow Jones Industrial Average slipped 0.1 percent and the Nasdaq composite slid 0.6 percent, with roughly 58 percent of S&P 500 stocks closing in the red. Alphabet fell 1.6 percent, Netflix dropped 2.4 percent and Nvidia lost 1.2 percent, leaving its stock down about 25 percent this year after an all-time high in October.",
+      "Even so, the year is ending from a position of strength for US benchmarks: renewed strength in AI-linked stocks earlier this month has pulled the S&P 500 back within 5.5 percent of its October all-time high, and with less than three trading days left the index is up 8 percent for the year. The final week is light on economic updates, but the Federal Reserve is due on Wednesday to release minutes from its early December meeting, where it raised its benchmark rate and signalled more hikes could come in the new year. In energy, Brent crude fell 1.3 percent to $86.01 a barrel and US benchmark crude slid 1.3 percent to $77.94. Japan and South Korea close Thursday and reopen on January 4, while Hong Kong and Australia have shortened sessions."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "Sports",
+    "mainKeyword": "South Africa level series",
+    "headline": "South Africa level series with 191-run win over England at Centurion",
+    "dek": "South Africa level series at 1-1 after beating England by 191 runs at Centurion, with David Bedingham’s 182 and four wickets each for Rabada and Nortje.",
+    "slug": "south-africa-level-series-191-run-win-england-centurion",
+    "img": "assets/hero-south-africa-bowler-centurion.webp",
+    "imgAlt": "Cricket fast bowler in green and gold seen from behind in his delivery stride at a packed stadium",
+    "caption": "Photo: FindsMart Daily original — created for this story. The deciding third Test starts at Newlands in Cape Town on January 3.",
+    "keywords": [
+      "South Africa level series 1-1",
+      "England bowled out 217 Centurion",
+      "Bedingham 182 Rabada Nortje 4-59",
+      "Cape Town decider January 3"
+    ],
+    "tags": [
+      "Cricket",
+      "SouthAfrica",
+      "England",
+      "TestCricket"
+    ],
+    "take": [
+      "England, chasing a target of 409, were 81 for 5 at lunch on the fourth day and never recovered.",
+      "Marco Jansen and Dane Paterson added 68 runs for the tenth wicket to stretch South Africa’s lead."
+    ],
+    "sourceName": "ICC — South Africa bounce back with a stellar win in Centurion, December 29, 2026",
+    "sourceUrl": "https://www.icc-cricket.com/tournaments/world-test-championship/news/south-africa-bounce-back-with-a-stellar-win-in-centurion",
+    "sourceNote": "ICC Dec29: South Africa level three-game WTC series England1-1 brilliant win Centurion; Bedingham182 big difference won despite 20-run first innings deficit; England won opening Johannesburg218; day4 Jansen Paterson added23 before Paterson Archer, 10th wicket68 target409; record chase Rabada new ball Gay caught behind second over Smith duck; Paterson Duckett Brook22 off18 Rabada Lawrence Nortje gully; lunch Root Cox 81/5; Nortje Root Cox 24th 26th overs Atkinson Archer entertainment formality; Rabada Baker wicket 191 win Rabada standout Nortje identical4/59; decider Cape Town Jan3; schedule first17-21Dec Johannesburg England218 second26-30 Centurion SA191 third3-7Jan2027 Cape Town.",
+    "body": [
+      "South Africa level series at 1-1 against England after completing an emphatic 191-run victory in the second Test at Centurion on Tuesday, a result built on David Bedingham’s 182 and a fearsome new-ball display from Kagiso Rabada and Anrich Nortje. The Proteas won despite conceding a slender 20-run advantage in the first innings, turning a match that could have slipped away into a rout inside four days and setting up a decider at Newlands in Cape Town from January 3.",
+      "The final push came on the fourth morning, when Marco Jansen and Dane Paterson added 23 crucial runs before Paterson fell to Jofra Archer. In total the tenth wicket added 68 runs, helping South Africa set England a target of 409, a record chase that always looked improbable. Rabada’s new-ball brilliance made it tougher still: he had Emilio Gay caught behind in his second over before Jamie Smith was bowled for a duck, Paterson struck from the other end to remove Ben Duckett, and a counter-attacking Harry Brook played one shot too many to fall for 22 off 18 balls, also to Rabada.",
+      "By lunch England were 81 for 5, with captain Joe Root at the crease alongside Jordan Cox, and the afternoon brought no escape. Cox added valuable runs in the second session, but Nortje had Root and Cox dismissed in the 24th and 26th overs respectively, and although Gus Atkinson and Archer provided some entertainment with free-flowing batting, the result had long become a formality. It was Rabada who finished things in style, taking the wicket of Sonny Baker to secure the 191-run win, with Rabada and Nortje finishing on identical figures of 4 for 59.",
+      "The swing between the two Tests could hardly be sharper. England won the opening match in Johannesburg by 218 runs, and South Africa have now answered with a 191-run win of their own, so the three-match ICC World Test Championship series goes to Cape Town level at 1-1. The third Test runs from January 3 to 7, 2027, and on the evidence of Centurion, where one big innings and one hostile pace pair decided everything, the decider is likely to turn on which side’s top order survives the new ball."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Disney box office",
+    "headline": "Disney box office crosses $6 billion in 2026 as Avengers Doomsday powers studio",
+    "dek": "The Disney box office crossed $6 billion worldwide on December 27, the first studio to reach the mark in 2026, powered by Avengers: Doomsday’s $1.545 billion.",
+    "slug": "disney-box-office-6-billion-avengers-doomsday-2026",
+    "img": "assets/hero-disney-box-office-cinema-premiere.webp",
+    "imgAlt": "Packed cinema auditorium with audience silhouettes facing a huge glowing screen on premiere night",
+    "caption": "Photo: FindsMart Daily original — created for this story. Disney has now topped the global box office in 10 of the past 11 years.",
+    "keywords": [
+      "Disney box office 6 billion 2026",
+      "Avengers Doomsday 1.545 billion",
+      "first studio cross 6 billion",
+      "Toy Story 5 billion worldwide"
+    ],
+    "tags": [
+      "Disney",
+      "BoxOffice",
+      "AvengersDoomsday",
+      "Movies"
+    ],
+    "take": [
+      "Avengers: Doomsday opened with $977.55 million worldwide, the second-highest global debut in cinema history behind Avengers: Endgame.",
+      "It is the sixth time Disney has passed $6 billion in a year, after 2016 to 2019 and again in 2025."
+    ],
+    "sourceName": "Dimsum Daily — Disney crosses US$6 billion global box office in 2026 as Avengers: Doomsday powers Wall Street optimism, December 30, 2026",
+    "sourceUrl": "https://www.dimsumdaily.hk/disney-crosses-us6-billion-global-box-office-in-2026-as-avengers-doomsday-powers-wall-street-optimism/",
+    "sourceNote": "Dimsum Dec30: Walt Disney Studios crossed6bn global Sunday27Dec first Hollywood studio threshold year Wall Street shares; sixth time surpassed6bn annual 2016-2019 2025 topped global10 of past11; decisive Avengers Doomsday opened18Dec global opening977.55m second-highest debut behind Endgame North America record365.3m international612.3m; second weekend Christmas +118m NA +146m overseas cumulative1.545bn third 2026 behind Spider-Man Brand New Day2.5bn Odyssey1.8bn; Toy Story5 second-highest NA animated opening surpassed1bn; Devil Wears Prada2 693.5m double original326.6m franchise past1bn; Hoppers opened88m largest original animated debut since Coco2017; Universal first pass5bn late Sept Odyssey; Bergman moviegoing alive seven studios; DIS near135 up20% YTD near52wk136.64 down9.37 five years; Bloomberg Businessweek29Dec Massar roughly6bn of approx10bn box office reliance Star Wars Marvel strategy paying; CEO DAmaro Nov earnings theatrical beyond tickets streaming products parks hotels cruises; Q4 revenue +15.5% 25.95bn extra53rd week1.6bn EPS1.77 vs1.681 entertainment+17 streaming subs+19; consensus139.90 upside3.6 Goldman155 Needham160 Morgan153 BofA195; guidance double-digit EPS FY27 excl53rd FCF11bn buybacks9bn dividend2.00; tests content spend26bn Shanghai Hong Kong parks softness earnings quarter ending31Dec investor May2027.",
+    "body": [
+      "The Disney box office crossed $6 billion worldwide on Sunday, December 27, making Walt Disney Studios the first Hollywood studio to reach the threshold in 2026 and underlining how completely the year’s theatrical business has run through one company. It is the sixth time Disney has surpassed $6 billion in annual worldwide ticket sales, following the streaks from 2016 to 2019 and again in 2025, and the studio has now topped the global box office in 10 of the past 11 years.",
+      "The decisive push came from Marvel Studios’ Avengers: Doomsday, which opened on December 18 with a global opening weekend of $977.55 million, the second-highest worldwide debut in cinema history behind Avengers: Endgame. That included a North American record opening of $365.3 million and approximately $612.3 million internationally. In its second weekend over the Christmas holiday, the film added $118 million in North America and $146 million overseas, lifting its cumulative global haul to $1.545 billion and making it the third-highest-grossing film of 2026 worldwide, behind Spider-Man: Brand New Day at $2.5 billion and Christopher Nolan’s The Odyssey at $1.8 billion.",
+      "Beyond Marvel, the slate across Pixar and 20th Century Studios did the underpinning. Toy Story 5 recorded the second-highest North American opening weekend for an animated feature in history and has surpassed $1 billion worldwide. The Devil Wears Prada 2 grossed $693.5 million globally, more than double the $326.6 million earned by the original film two decades ago, pushing the two-film franchise past $1 billion combined. Pixar’s Hoppers opened with $88 million globally, the largest worldwide debut for an original animated title since Coco in 2017. For scale, Comcast-owned Universal Pictures had been the first studio to pass $5 billion worldwide, in late September, driven largely by The Odyssey.",
+      "Disney Entertainment Studios chairman Alan Bergman marked the milestone by saying moviegoing is alive and well, and the numbers have renewed investor focus on the shares, trading near $135, up more than 20 percent this year and close to a 52-week high of $136.64. The question hanging over the celebration is concentration: roughly $6 billion of the year’s approximately $10 billion box office sits with one studio, and a quarter of Disney’s total came from a single December Marvel release. Chief executive Josh D’Amaro has argued that theatrical hits drive value far beyond ticket sales, into streaming, consumer products, games, theme parks, hotels and cruise ships. The $6 billion mark says the strategy worked in 2026; whether it can be repeated without a Doomsday-sized opening is the test for 2027."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "World",
     "mainKeyword": "Russia Ukraine prisoner swap",
     "headline": "Russia Ukraine prisoner swap of 700 each begins in Belarus before New Year ceasefire",
     "dek": "The Russia Ukraine prisoner swap will free 700 captives from each side over two days in Belarus, completing the largest exchange of the nearly five-year war.",
