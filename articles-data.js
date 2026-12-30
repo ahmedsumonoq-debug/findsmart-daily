@@ -1,6 +1,234 @@
 /* FindsMart Daily article data - extracted Dec 21 for homepage speed. Load before main script. */
 var ARTICLES = [
   {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "World",
+    "mainKeyword": "Russia Ukraine prisoner swap",
+    "headline": "Russia Ukraine prisoner swap of 700 each begins in Belarus before New Year ceasefire",
+    "dek": "The Russia Ukraine prisoner swap will free 700 captives from each side over two days in Belarus, completing the largest exchange of the nearly five-year war.",
+    "slug": "russia-ukraine-prisoner-swap-700-belarus-new-year",
+    "img": "assets/hero-prisoner-swap-buses-snow.webp",
+    "imgAlt": "Two white buses at a snowy border checkpoint at dawn with soldiers seen from behind",
+    "caption": "Photo: FindsMart Daily original — created for this story. The exchange is set to complete a total of just over 3,400 prisoners swapped this month.",
+    "keywords": [
+      "Russia Ukraine prisoner swap 700 each",
+      "Belarus prisoner exchange December 30",
+      "New Year ceasefire Ukraine Russia",
+      "Arakhamia Medinsky prisoner swap"
+    ],
+    "tags": [
+      "Ukraine",
+      "Russia",
+      "PrisonerSwap",
+      "WorldNews"
+    ],
+    "take": [
+      "Davyd Arakhamia said 700 prisoners from each side would be exchanged, while Vladimir Medinsky said the process would stretch over two days.",
+      "New pauses in fighting are planned from Thursday to January 2 for New Year and from January 6 to 8 for Orthodox Christmas."
+    ],
+    "sourceName": "Associated Press via Military.com — Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire, December 29, 2026",
+    "sourceUrl": "https://www.military.com/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike-before-ceasefire",
+    "sourceNote": "AP Dec29: Russia Ukraine poised swap hundreds POWs officials Tuesday, Kyiv warned Moscow preparing major missile attack before ceasefire; exchange 700 each Wednesday Arakhamia, Medinsky confirmed stretch two days; complete largest exchange nearly 5-year war total just over 3400 swapped month; agreements US-led peace, pauses Thu-Jan2 New Year Jan6-8 Orthodox Christmas after first 48h Christmas; Trump exchange Wed Thu Belarus hosted last swaps two weeks ago, diplomacy reminder honor commitments; no major breakthrough ending war began Feb24 2022, hundreds thousands soldiers thousands civilians killed; Moscow Kyiv accuse violations, Ukraine recorded 7383 Russian violations Defense Ministry late Monday; Zaporizhzhia 3 killed 4 wounded two attacks Tuesday; Zelenskyy intelligence new massive strike, NASAMS deliveries stalled; acute air defence shortage Patriot ballistic; Ukraine drone depth 904km to 2500km since July2025 Brovdi, Starshield alternatives.",
+    "body": [
+      "The Russia Ukraine prisoner swap of 700 captives from each side is set to unfold over Wednesday and Thursday in Belarus, officials from both countries said on Tuesday, completing the largest exchange of the nearly five-year-old war. Davyd Arakhamia, the parliamentary head of Ukraine’s governing party, announced the 700-for-700 exchange, and Vladimir Medinsky, Russia’s chief negotiator, confirmed it and said the process would stretch over two days.",
+      "The handover completes a total of just over 3,400 prisoners swapped this month under agreements that arose from US-led peace efforts. US President Donald Trump said the latest exchange would take place in Belarus, which shares a border with both Russia and Ukraine and hosted the previous swaps about two weeks ago. He called the swaps a powerful reminder of what can be achieved through diplomacy and said he expects both sides to fully honour their agreed commitments in the ceasefire planned to begin on Thursday.",
+      "That ceasefire is the second of the holiday pauses: after a first 48-hour truce around Christmas last week, new pauses are planned from Thursday to January 2 for New Year and from January 6 to 8 for Orthodox Christmas. Yet the first truce already showed how fragile the arrangement is, with Moscow and Kyiv accusing each other of violations and Ukraine’s Defense Ministry recording 7,383 Russian violations late on Monday. On Tuesday, three people were killed and four wounded in two separate Russian attacks on the southeastern city of Zaporizhzhia.",
+      "Kyiv also warned that Moscow is preparing a major missile attack before the ceasefire begins, with President Volodymyr Zelenskyy saying intelligence reports show Russia readying a new massive strike this week and that deliveries of missiles for the Norwegian-American NASAMS air defence system have stalled. Washington’s diplomatic push has so far yielded no major breakthrough on ending the war, which began with Russia’s all-out invasion on February 24, 2022 and has killed hundreds of thousands of soldiers and thousands of civilians. For the 1,400 families waiting at the border, though, this week’s exchange is the most concrete result diplomacy has produced."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "Tech",
+    "mainKeyword": "Gemini code stolen",
+    "headline": "Gemini code stolen from Google testing environment in Christmas breach, company confirms",
+    "dek": "Gemini code stolen by a hacker came from versions of Google’s Hydrogen and Carbon models, taken through an employee credential over Christmas, Google said.",
+    "slug": "gemini-code-stolen-google-testing-environment-christmas",
+    "img": "assets/hero-gemini-data-centre-red-light.webp",
+    "imgAlt": "Dark data centre corridor with blue server racks and a red warning light on glass",
+    "caption": "Photo: FindsMart Daily original — created for this story. Google said there were no signs of access to customer, user or training data.",
+    "keywords": [
+      "Gemini code stolen Google breach",
+      "Gemini 4 Hydrogen Carbon hacker",
+      "Google employee credential intrusion",
+      "first AI code theft disclosed"
+    ],
+    "tags": [
+      "Google",
+      "Gemini",
+      "CyberSecurity",
+      "TechNews"
+    ],
+    "take": [
+      "Alphabet filed a disclosure with the US Securities and Exchange Commission classifying the breach under rules for material cybersecurity incidents.",
+      "Experts said the severity depends on whether model code means the inferencing stack or the far more valuable model weights."
+    ],
+    "sourceName": "Channel News Asia / Reuters — Google says hacker stole code of two Gemini AI models in data breach, December 29, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/world/google-hacker-stole-code-gemini-ai-models-data-breach-6741601",
+    "sourceNote": "CNA/Reuters Dec29 updated Dec30: hacker stole software code two recently released Gemini 4 Hydrogen Carbon Alphabet said Tuesday, experts first disclosed theft AI technology major Silicon Valley; blog rogue actor exploited vulnerability involving employee credential cloud testing environment obtain code Thursday Friday Dec24-25; scope not detailed no comment; Alphabet down nearly2% more SP Nasdaq paring early afternoon; breach amid multiple attempts access copy work out code Google other AI companies unnamed; espionage focus source code weights data hardware valuable, weights prized expensive training; SEC disclosure material cybersecurity; no signs tampering insider unauthorised customer user training; experts severity what stolen, Guerrero-Saade SentinelOne inferencing stack not worrying, weights crown jewels replicate offering; Hydrogen released last month cutting-edge development, Carbon late October advanced cyber withheld public safety; law enforcement investigate, CISA no comment FBI declined; first publicly known code theft leading AI Isaac Evans Semgrep; Matt Suiche Tolmo not last, Mistral security incident two days earlier testing environments, relation unknown.",
+    "body": [
+      "Gemini code stolen from a Google cloud testing environment over the Christmas holiday has become the first disclosed theft of AI technology from a major Silicon Valley firm, after Alphabet confirmed on Tuesday that a hacker obtained software code from versions of two of its recently released models, Gemini 4 Hydrogen and Gemini 4 Carbon. In a blog post, Google said the rogue actor exploited a vulnerability involving an employee credential to break into the standalone testing environment and take the code on Thursday and Friday, December 24 and 25.",
+      "The company did not detail the scope of the theft and did not respond to requests for comment, but it moved quickly to limit the damage in public. Google said there were no signs of model tampering, insider involvement, or unauthorised access to customer, user or training data, and that its security teams had blocked the attacker’s access. Alphabet also filed a disclosure with the US Securities and Exchange Commission, classifying the breach under rules for material cybersecurity incidents, while its shares fell nearly 2 percent before paring losses by early afternoon.",
+      "How serious the theft is depends on a question Google has not answered: what exactly was taken. Juan Andres Guerrero-Saade of cybersecurity firm SentinelOne said that if model code means the inferencing stack, the software setup that runs a trained model to produce answers, it is not all that worrying. If it is shorthand for model weights, the condensed result of a very expensive training pipeline that an attacker could use to replicate part of Google’s offering, that is a different level of concern altogether. The two models were released only weeks ago: Hydrogen last month for cutting-edge development work, and Carbon in late October with advanced cybersecurity capabilities withheld from the general public for safety reasons.",
+      "Google said the breach came amid multiple attempts to access, copy or work out the code used by its own and other AI companies’ models, and that it is working with law enforcement to identify the attacker. Isaac Evans of software security firm Semgrep called it the first publicly known occurrence of code theft from a leading AI company, while Matt Suiche of Tolmo warned it would not be the last, noting the disclosure came two days after French firm Mistral reported a security incident affecting its own testing environments. Frontier labs, he said, are now among the most valuable targets in computing."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "Business",
+    "mainKeyword": "Stocks fall second day",
+    "headline": "Stocks fall second day as AI worries and rising yields dim Santa Claus rally hopes",
+    "dek": "Stocks fall second day in a row on Wall Street, with the S&P 500 down 0.34% and the Nasdaq down 0.61% as AI worries and Treasury yields weighed on tech.",
+    "slug": "stocks-fall-second-day-ai-worries-yields-santa-rally",
+    "img": "assets/hero-wall-street-red-charts-dec30.webp",
+    "imgAlt": "Traders seen from behind on a New York trading floor under large red downward chart screens",
+    "caption": "Photo: FindsMart Daily original — created for this story. The 10-year Treasury yield reached 5.105%, its highest since December 4.",
+    "keywords": [
+      "stocks fall second day December 29",
+      "SP 500 7393 Nasdaq 24936",
+      "Alphabet biggest drag Dow Gemini",
+      "Santa Claus rally hopes dim"
+    ],
+    "tags": [
+      "Markets",
+      "WallStreet",
+      "Nasdaq",
+      "BusinessNews"
+    ],
+    "take": [
+      "Preliminary data put the S&P 500 down 25.41 points at 7,393.56 and the Nasdaq Composite down 154.40 points at 24,936.23.",
+      "The Federal Reserve releases minutes of its latest meeting on December 30, after raising rates twice this year by a quarter point each time."
+    ],
+    "sourceName": "The Straits Times / Reuters — S&P 500 and Nasdaq fall on AI worries and rising yields, December 29, 2026",
+    "sourceUrl": "https://www.straitstimes.com/business/companies-markets/sp-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution",
+    "sourceNote": "Straits Times/Reuters Dec29: SP Nasdaq closed lower Dec29 AI trade worries tech megacaps, Treasury yields rise, US Cuba strikes held equities; Google hacker stole code two Gemini, Alphabet biggest drag Dow; Nvidia Microsoft lower, Micron Broadcom declined, SP IT index down; Polcari SlateStone drift next couple days new year slate clean movement, hacking real technology not fail-safe; preliminary SP -25.41 -0.34% 7393.56 Nasdaq -154.40 -0.61% 24936.23 Dow -27.52 -0.05% 50456.72; Trump Dec27 allow curbs Chinese access advanced US tech law unsigned; investors question AI trade debt-funded buildout uncertain returns rates rise Fed hike expectations; Nvidia export scrutiny Huang affairs uncertainty; 10y yield 5.105% highest Dec4; Cuba severed ties Dec28 no retaliation limited trade contained; majority 11 sectors lower energy +1% oil fell Hormuz attacks; second straight lower Santa Claus rally final five first two Stock Trader Almanac diminished; Fed minutes Dec30 clues, raised twice quarter point; IonQ jumped join SP MidCap400 Jan4.",
+    "body": [
+      "Stocks fall second day in a row on Wall Street, as the S&P 500 and Nasdaq closed lower on Tuesday with worries over the AI trade weighing on tech megacaps, a rise in Treasury yields and the recent US military strikes in Cuba all holding equities in check. The session extended a soft start to the final trading week of the year and further dimmed hopes of a Santa Claus rally, the seasonal pattern in which the S&P 500 gains over the final five trading sessions of the year and the first two of the next.",
+      "The immediate trigger was Google’s disclosure that a hacker stole copies of code from two of its widely available Gemini AI models, sending shares of parent company Alphabet down as the biggest drag on the Dow. Other megacaps fell too, with Nvidia and Microsoft closing lower and chipmakers Micron Technology and Broadcom declining, pulling down the S&P 500 information technology index. By the close, preliminary data showed the S&P 500 down 25.41 points, or 0.34 percent, at 7,393.56, the Nasdaq Composite down 154.40 points, or 0.61 percent, at 24,936.23, and the Dow Jones Industrial Average down 27.52 points, or 0.05 percent, at 50,456.72.",
+      "Behind the day’s move sits a broader set of doubts about the AI trade. President Donald Trump said on December 27 he would allow legislation curbing Chinese access to advanced US technology to become law without his signature, and investors are questioning whether the debt-funded buildout of AI infrastructure can deliver returns that justify the heavy spending, especially as interest rates rise on expectations of more Federal Reserve rate hikes. Yields on US Treasuries climbed on Tuesday, with the benchmark 10-year Treasury reaching 5.105 percent, its highest level since December 4.",
+      "Not everything fell: the majority of the 11 major S&P sectors were lower, but the energy index gained more than 1 percent and helped curb the declines, even as oil prices fell despite fresh attacks on shipping in and near the Strait of Hormuz. Ken Polcari of SlateStone Wealth expects the market to drift for the next couple of days before the new year wipes the slate clean. Investors now turn to the Federal Reserve minutes due on December 30 for clues on the rate outlook, after a year in which the Fed raised rates twice by a quarter point each time."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "Sports",
+    "mainKeyword": "Anthony Davis Warriors trade",
+    "headline": "Anthony Davis Warriors trade sends Draymond Green to Washington in blockbuster deal",
+    "dek": "The Anthony Davis Warriors trade will send Draymond Green, Moses Moody and Kristaps Porzingis to Washington, plus a 2032 unprotected first-round pick, reports say.",
+    "slug": "anthony-davis-warriors-trade-draymond-green-washington",
+    "img": "assets/hero-anthony-davis-warriors-dunk.webp",
+    "imgAlt": "Tall basketball player in blue and gold uniform dunking with two hands seen from behind in a packed arena",
+    "caption": "Photo: FindsMart Daily original — created for this story. Davis has averaged just over 24 points and 11.3 rebounds per game this season.",
+    "keywords": [
+      "Anthony Davis Warriors trade",
+      "Draymond Green Wizards deal",
+      "Warriors 2032 first round pick",
+      "Anthony Davis 24 points 11.3 rebounds"
+    ],
+    "tags": [
+      "NBA",
+      "Warriors",
+      "AnthonyDavis",
+      "Basketball"
+    ],
+    "take": [
+      "ESPN and The Athletic, citing anonymous league sources, reported the deal on Tuesday; it has not been officially announced by the teams.",
+      "Golden State sit 11th in the Western Conference at 16-17 and are trying to reignite their playoff challenge before the February break."
+    ],
+    "sourceName": "GMA News Online / Agence France-Presse — Anthony Davis heading to Warriors in blockbuster Wizards trade: reports, December 30, 2026",
+    "sourceUrl": "https://www.gmanetwork.com/news/sports/basketball/1014086/anthony-davis-heading-to-warriors-in-blockbuster-wizards-trade-reports/story/",
+    "sourceNote": "GMA/AFP Dec30 06:56: Washington Wizards star Anthony Davis heading Golden State Warriors blockbuster trade Draymond Green Moses Moody Kristaps Porzingis opposite, multiple US media Tuesday; ESPN Athletic anonymous league sources Wizards also Warriors 2032 unprotected first round pick; latest move 10-time All-Star traded Dallas Lakers Luka Doncic 2025; 33 won title Lakers 2020 subsequently traded Wizards earlier this year; removes pillar championship generation Green; Green key Finals 2015 2017 2018 2022 departure follows Klay Thompson 2024; shockwaves Tuesday; Magic Johnson miss combative shield Curry enforcer emotional physical leader basketball IQ catalyst point forward X; analysts Green may immediately moved Wizards LeBron 76ers potential; Warriors reignite Western playoff mid-season break February; 11th 16-17; Davis elite defence scoring support Curry; season just over24ppg 11.3 rebounds.",
+    "body": [
+      "The Anthony Davis Warriors trade reported on Tuesday would send the Washington Wizards star to Golden State in a blockbuster deal that moves Draymond Green, Moses Moody and Kristaps Porzingis in the opposite direction, according to multiple US media reports. ESPN and The Athletic, citing league sources speaking on condition of anonymity, said the Wizards would also receive the Warriors’ 2032 unprotected first-round draft pick, a measure of how much Golden State are willing to pay to change their season now.",
+      "For Davis, it is the latest turn in a restless two years. The 10-time All-Star was traded to the Dallas Mavericks by the Los Angeles Lakers in exchange for Luka Doncic in 2025, then moved on to the Wizards earlier this year. The 33-year-old, who won an NBA title with the Lakers in 2020, now lands with a Warriors team sitting 11th in the Western Conference at 16-17 and looking to reignite their playoff challenge as the mid-season break approaches in February. He gives them an elite defensive talent and scoring support for veteran Stephen Curry, averaging just over 24 points per game this season along with 11.3 rebounds.",
+      "The emotional cost of the deal sits on the other side of the ledger. Green’s reported departure removes another pillar of the Warriors’ championship-winning generation, following Klay Thompson’s exit in 2024. Green played a key role in Golden State’s NBA Finals victories in 2015, 2017, 2018 and 2022, and news of his departure sent shockwaves across the league on Tuesday. Lakers legend Earvin Magic Johnson wrote that the Warriors will miss Green’s presence in a big way, calling him Curry’s enforcer, the team’s emotional and physical leader, and a catalyst for their offence as point forward.",
+      "What happens to Green next is already part of the speculation, with some analysts suggesting he may be moved on immediately from the Wizards, and LeBron James and the Philadelphia 76ers seen as a potential landing spot. For now, the reported trade is a clear statement of intent from Golden State: a fading dynasty core broken up, a future first-round pick surrendered, and the season bet on Davis staying healthy next to Curry. Until the teams announce it officially, it remains a reported deal, but its shape alone has reshaped the Western Conference conversation."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "SBS Entertainment Awards 2026",
+    "headline": "SBS Entertainment Awards 2026 air live tonight with BESTie and RESCENE performing",
+    "dek": "The SBS Entertainment Awards 2026 air live tonight at 8:50 p.m. Korea time, with BESTie, RESCENE and The Ballad of Us 2 cast in the revealed lineup.",
+    "slug": "sbs-entertainment-awards-2026-live-tonight-bestie-rescene",
+    "img": "assets/hero-sbs-awards-gold-violet-stage.webp",
+    "imgAlt": "Glamorous awards stage in gold and violet light with trophies and microphone stands in the foreground",
+    "caption": "Photo: FindsMart Daily original — created for this story. Jun Hyun Moo, Cha Tae Hyun and Joo Woo Jae co-host the ceremony.",
+    "keywords": [
+      "SBS Entertainment Awards 2026 live",
+      "BESTie Love Options viral again",
+      "RESCENE Pretty Girl tribute KARA",
+      "SBS awards hosts Jun Hyun Moo"
+    ],
+    "tags": [
+      "SBS",
+      "KEntertainment",
+      "Awards",
+      "Korea"
+    ],
+    "take": [
+      "BESTie return 13 years after Love Options went viral again and earned the quartet its first-ever music show win.",
+      "RESCENE will perform their remake of Pretty Girl as a tribute to KARA, pioneers of the Hallyu wave."
+    ],
+    "sourceName": "Mworago / Naver — SBS Entertainment Awards 2026: BESTie, RESCENE and a host of stars in the lineup, December 29, 2026",
+    "sourceUrl": "http://en.mworago.com/2026/12/29/sbs-entertainment-awards-2026-bestie-rescene-and-a-host-of-stars-in-the-lineup/",
+    "sourceNote": "Mworago Dec29 source Naver: 2026 SBS Entertainment Awards revealed first names stage Dec30 exclusive performances presenters must-see close year; two girl groups music BESTie historic 13 years Love Options viral again quartet success first-ever music show win fans; RESCENE tribute pioneers Hallyu remake Pretty Girl KARA iconic; variety Ballad of Us 2 cast, Jung Seung Hwan winner Kim So Yeon duo, all six TOP6 group; project AmuttA band Cha Tae Hyun co-host presenter performer; presenters Song Ji Hyo Kim Do Hyun tvN 100 Days of Deception reunite, Woni RESCENE Seo In Young Kim Won Hoon Choi Mina Sue Ayaka Miyoshi; air live Dec30 8:50pm KST Jun Hyun Moo Cha Tae Hyun Joo Woo Jae co-host surprises.",
+    "body": [
+      "The SBS Entertainment Awards 2026 air live tonight, Wednesday, December 30, at 8:50 p.m. Korea time, with the network revealing the first names set to light up the stage in a lineup built around exclusive performances and a star-studded list of award presenters. Jun Hyun Moo, Cha Tae Hyun and Joo Woo Jae will co-host what SBS promises will be an evening full of surprises to close out the year.",
+      "Two girl groups take centre stage on the music front, and both arrive with a story. BESTie are having a historic moment thirteen years after the release of their song Love Options, which has gone viral again and brought the quartet unexpected success, including its first-ever music show win, an achievement celebrated by longtime fans and new listeners alike. RESCENE, meanwhile, will pay tribute to the pioneers of the Hallyu wave with a performance of their remake of Pretty Girl, KARA’s iconic hit.",
+      "Variety fans have their own set pieces to look forward to. The cast of The Ballad of Us 2 will appear, with singer Jung Seung Hwan and the show’s winner Kim So Yeon forming a special duo while all six TOP 6 finalists take the stage together for a group performance. Project group AmuttA, which brings together several personalities under the banner of a full-fledged band, will also perform, and its members include Cha Tae Hyun, who doubles as co-host and performer on the night.",
+      "The presenter lineup mixes reunions with first-time pairings. Song Ji Hyo and Kim Do Hyun, who appeared together in the tvN drama 100 Days of Deception, reunite to present an award, and the list also includes Woni of RESCENE, singer Seo In Young, comedian Kim Won Hoon, Choi Mina Sue and Japanese actress Ayaka Miyoshi. For viewers, tonight’s ceremony is the second of Korea’s big year-end entertainment nights in a row, and the BESTie comeback alone gives it a moment few award shows can script."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "USA",
+    "mainKeyword": "US measles cases",
+    "headline": "US measles cases reach 9,934 with 23 deaths as CDC updates national tally",
+    "dek": "US measles cases have reached 9,934 confirmed infections in 2026 with 23 deaths and 1,025 hospitalisations, the CDC reported in its December 29 update.",
+    "slug": "us-measles-cases-9934-deaths-23-cdc-update",
+    "img": "assets/hero-measles-hospital-corridor.webp",
+    "imgAlt": "Nurse in scrubs seen from behind pushing a supply cart down an American hospital corridor",
+    "caption": "Photo: FindsMart Daily original — created for this story. Weekly CDC updates resume on January 8 after the holiday pause.",
+    "keywords": [
+      "US measles cases 9934",
+      "measles deaths 23 CDC 2026",
+      "measles hospitalisations 1025",
+      "kindergarten MMR coverage 92.4"
+    ],
+    "tags": [
+      "USA",
+      "Measles",
+      "CDC",
+      "Health"
+    ],
+    "take": [
+      "Ninety-seven percent of this year’s cases were in people who were unvaccinated or whose vaccination status was unknown.",
+      "Kindergarten MMR coverage has fallen to 92.4% in 2025-26, below the more than 95% the CDC says supports community immunity."
+    ],
+    "sourceName": "Contagion Live — Measles update: December 29, 2026, reporting CDC data",
+    "sourceUrl": "https://www.contagionlive.com/view/measles-update-december-29-2026",
+    "sourceNote": "Contagion Dec29: CDC 9934 cases as Dec28 additional724 7.9% prior, 9210 Dec17, holiday gap 11 days not true week; 724 fewer previous updates 885 904 1382, avg66/day vs197/day 7 days ending Dec17 preliminary; 9915 cases 47 jurisdictions list, 19 international visitors unchanged; 44 new outbreaks 2026 unchanged, 96% 9586 outbreak-associated 8201 outbreaks 2026 1385 outbreaks 2025, cases 2026 outbreaks +718 non-outbreak 342 to348; deaths23 up22 Dec18 vs3 all2025 CSTE standard definition, no jurisdiction breakout states most current, Ohio first death decades cases topped7800; FAQ contagious droplets airborne eliminated US2000 continuous12mo lost status2026, symptoms fever cough runny nose red eyes rash face down 3-5 days, MMR 2 doses97% first12-15mo second4-6y; hospitalisations1025 10% up930, under5 19% 344/1856, adults20+13%529/3991,5-19 4%152/4032; under5 cases1856 +155,5-19 4032,97% unvaccinated unknown; elimination plan framework reduce illness regain sustain, kindergarten MMR 95.2 2019-20 to92.4 2025-26 approx280k kindergartners risk below95 community immunity; probable cases aware confirmed only higher possible; outbreak 3+ related; weekly Friday resume Jan8 2027.",
+    "body": [
+      "US measles cases have reached 9,934 confirmed infections in 2026, the Centers for Disease Control and Prevention reported on Tuesday, with the national death toll rising to 23 and hospitalisations passing 1,000. The update, the agency’s first since December 18 after a pause for the federal holidays, added 724 cases over an 11-day reporting window, a 7.9 percent increase on the 9,210 confirmed cases reported as of December 17.",
+      "The pace, at least, has slowed. The 724 new cases average about 66 per day, compared with roughly 197 per day in the seven days ending December 17, and the increase is smaller than any of the three previous updates, which added 885, 904 and 1,382 cases. The CDC cautions that the 2025 and 2026 counts are preliminary and subject to change, and that its page includes only confirmed cases notified by jurisdictions, so the true national total could be higher. Cases have now been reported by 47 jurisdictions, with 19 more among international visitors to the United States.",
+      "The burden is falling hardest on the youngest. Hospitalisations rose to 1,025, or 10 percent of confirmed cases, up from 930 in the December 18 update. Children younger than five had the highest hospitalisation rate at 19 percent, 344 of 1,856 cases, followed by adults aged 20 and older at 13 percent and those aged 5 to 19 at 4 percent. Ninety-seven percent of this year’s cases occurred in people who were unvaccinated or whose vaccination status was unknown, and 96 percent are outbreak-associated, across 44 new outbreaks reported in 2026.",
+      "The deeper problem is the immunity gap behind the numbers. Measles was declared eliminated in the US in 2000, but continuous spread lasting at least 12 months led the country to lose elimination status in 2026, and the CDC has released a US Measles Elimination Plan aimed at regaining it. Kindergarten MMR coverage has fallen from 95.2 percent in the 2019-20 school year to 92.4 percent in 2025-26, leaving approximately 280,000 kindergartners at risk and sitting below the more than 95 percent coverage the CDC says supports community immunity. Two doses of the MMR vaccine provide about 97 percent protection. Weekly updates resume on January 8."
+    ]
+  },
+  {
     "dateFull": "Tuesday, December 29, 2026",
     "dateLine": "December 29, 2026",
     "dateShort": "Dec 29, 2026",
