@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "December 30, 2026",
     "dateShort": "Dec 30, 2026",
     "category": "World",
+    "mainKeyword": "Bangladesh security operation",
+    "headline": "Bangladesh security operation launched after 17 killed in Hasina return clashes",
+    "dek": "The Bangladesh security operation involves the army, police and intelligence agencies after clashes on Monday killed at least 17 people and injured nearly 200.",
+    "slug": "bangladesh-security-operation-army-17-killed-hasina-return",
+    "img": "assets/hero-bangladesh-army-checkpoint-dusk.webp",
+    "imgAlt": "Soldiers and police seen from behind at a road checkpoint with an armoured vehicle at dusk",
+    "caption": "Photo: FindsMart Daily original — created for this story. Troops were deployed in five districts, including Gopalganj and surrounding areas.",
+    "keywords": [
+      "Bangladesh security operation army",
+      "17 killed Hasina return clashes",
+      "Salahuddin Ahmed joint operation",
+      "Benapole border Hasina escorted back"
+    ],
+    "tags": [
+      "Bangladesh",
+      "SheikhHasina",
+      "WorldNews",
+      "Dhaka"
+    ],
+    "take": [
+      "Nearly 30 people have been killed this month in clashes involving Hasina supporters, security forces and rival political groups.",
+      "At least nine people were killed on Monday near a bridge linking Gopalganj and neighbouring Narail district, hospital authorities said."
+    ],
+    "sourceName": "Reuters — Bangladesh launches security crackdown after Sheikh Hasina failed return from India, December 30, 2026",
+    "sourceUrl": "https://www.reuters.com/world/asia-pacific/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-india-2026-12-30/",
+    "sourceNote": "Reuters Dec30: nationwide security operation army police intelligence after Hasina failed return India deadly violence, broader crackdown concern; Home Minister Salahuddin Ahmed late Tue aimed eliminating terrorism, govt ruling party called Hasina supporters terrorists; clashes Mon killed at least17 injured nearly200, nearly30 killed month Hasina supporters security rival groups; Awami League banned retains support, prolonged unrest garment industry second exporter China employment; Hasina senior leaders fled India other Aug2024 uprising, rank-file hiding re-emerging home district Gopalganj promise return; AL leaders India estimated >1m active members 175m when in power; army police BGB SRB intelligence joint effective immediately, quote uproot terrorism; troops five districts incl Gopalganj surrounding, focus law order recover illegal firearms explosives IED arrest violence; at least9 killed Mon bridge Gopalganj Narail blocked supporters Benapole hospital; Mashrafe Bin Mortaza father arrested remanded six days alleged bomb police; Hasina Benapole Mon escorted back Indian forces machete crowds Bangladesh, anti-Hasina homemade bombs; strained ties; extradition sought oppose voluntary martyr; New Delhi Tue careful processing judicial voluntary obvious; death sentence absentia Nov2025 crimes humanity UN >1400 killed denies ordering; ruled20 years total final15 consecutive, PM Tarique Rahman exile London much period.",
+    "body": [
+      "The Bangladesh security operation launched after ousted Prime Minister Sheikh Hasina’s failed return from India sparked deadly violence involves the army, police and intelligence agencies, raising concerns about a broader crackdown on her party and its supporters. Home Minister Salahuddin Ahmed said late on Tuesday that the operation was aimed at eliminating “terrorism”. He did not name anyone, but the government and the ruling party have repeatedly called Hasina and her supporters “terrorists”, and the announcement followed clashes that killed at least 17 people and injured nearly 200 across the country on Monday.",
+      "Ahmed said the army, police, Border Guard Bangladesh, Special Response Battalion and intelligence agencies would jointly carry out the security operation, effective immediately. “The army has been deployed in several districts as part of the joint operation,” he told reporters. “A nationwide joint operation to uproot terrorism will continue from this very moment.” Troops had been deployed in five districts, including Gopalganj and surrounding areas, following violent clashes and attacks on law enforcement personnel, and the operation would focus on restoring law and order, recovering illegal firearms and explosives, including improvised explosive devices, and arresting those involved in the violence.",
+      "The death toll shows how quickly the return attempt turned into a national crisis. Nearly 30 people have been killed this month in clashes involving Hasina supporters, security forces and rival political groups. At least nine people were killed on Monday near a bridge linking Gopalganj and neighbouring Narail district, where security forces blocked Hasina supporters heading towards the Benapole border crossing with India, hospital authorities said. Former Bangladesh national cricket captain Mashrafe Bin Mortaza, a former Awami League lawmaker from Narail, and his father were among those arrested following Monday’s unrest, and a court on Tuesday remanded both men for six days in connection with an alleged bomb attack on police.",
+      "Hasina attempted to cross the border at Benapole on Monday but was escorted back by Indian security forces as machete-wielding crowds approached from Bangladesh, while anti-Hasina protesters detonated homemade bombs on the Bangladeshi side. The episode has further strained ties between Bangladesh and India: Dhaka has repeatedly sought Hasina’s extradition but opposes her voluntary return, fearing it could allow her to portray herself as a political martyr, while New Delhi said on Tuesday that extradition requires careful processing at multiple levels, including judicial. With Awami League activities banned but its support base intact, and prolonged unrest a risk to the garment industry, the world’s second-biggest exporter after China, the operation’s scope will be watched far beyond the five districts where troops first deployed."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "Tech",
+    "mainKeyword": "AI CEOs testify Congress",
+    "headline": "AI CEOs testify Congress on February 9 as Democrats seek enforceable guardrails",
+    "dek": "Five AI CEOs testify Congress on February 9 before the House Energy and Commerce Committee, in an early test of Democratic plans to regulate the industry.",
+    "slug": "ai-ceos-testify-congress-february-9-musk-altman-zuckerberg",
+    "img": "assets/hero-ai-ceos-congress-hearing.webp",
+    "imgAlt": "Five executives seen from behind at a witness table facing lawmakers in a wood-panelled congressional hearing room",
+    "caption": "Photo: FindsMart Daily original — created for this story. A separate Senate panel also plans to invite the five executives, plus Microsoft chief Satya Nadella.",
+    "keywords": [
+      "AI CEOs testify Congress February 9",
+      "Musk Altman Zuckerberg Pichai Amodei hearing",
+      "Frank Pallone enforceable guardrails",
+      "Bernie Sanders AI jobs hearing"
+    ],
+    "tags": [
+      "ArtificialIntelligence",
+      "Congress",
+      "OpenAI",
+      "TechNews"
+    ],
+    "take": [
+      "Seven in 10 Americans think AI could trigger a US doomsday event within a decade, a Washington Post-Ipsos poll showed this month.",
+      "Altman has proposed a dedicated agency for the most powerful AI systems, while Amodei has advocated mandatory safety testing."
+    ],
+    "sourceName": "Channel News Asia / Reuters — Musk, Altman among AI bosses to face US Congress as Democrats seek regulation, December 30, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/business/musk-altman-among-ai-bosses-face-us-congress-democrats-seek-regulation-6741771",
+    "sourceNote": "CNA/Reuters Dec30 updated09:31 SGT: Musk Altman Amodei among CEOs leading US AI testify Congress Feb9 early test incoming Democratic majority regulate; Pichai Zuckerberg also House Energy Commerce incoming chairman Frank Pallone Jr Tue, among first new Congress; Democrats swept Nov midterms campaigning tighter AI regulation increased scrutiny little federal oversight; Congress largely unregulated Trump light-touch opposed state laws; Pallone quote rules road strong enforceable guardrails NJ; separately Tue incoming Senate HELP chairman Bernie Sanders invite five plus Microsoft Satya Nadella risks jobs public health society; Sanders letter unchecked destroy millions jobs undermine privacy threaten humanity; Meta declined House no immediate Senate, Alphabet OpenAI SpaceX Anthropic no immediate either, Microsoft no immediate Sanders; sentiment soured 7/10 Americans AI trigger US doomsday decade WaPo-Ipsos poll month; displace workers concentrate power; NYT Tue Meta chief AI Alexandr Wang private founders AI replace workers derogatory recording, Wang out context provocative scenarios risks mitigated; national security Nvidia Huang allegation Beijing denies; Gil Luria likely increase regulation mandate Nov leaders shape avoid slowdown; Altman federal dedicated agency most powerful common safety prevent catastrophic; Amodei mandatory testing independent oversight slowing until safeguards; Congress last week bill tightening advanced AI chip exports China bipartisan security leadership; Trump Sunday allow law without signature damage Beijing; bill Congress oversight chip sales safeguards diverted China.",
+    "body": [
+      "Five AI CEOs testify Congress on February 9, when Elon Musk, Sam Altman and Dario Amodei join Alphabet’s Sundar Pichai and Meta’s Mark Zuckerberg before the House Energy and Commerce Committee, in an early test of how aggressively the incoming Democratic majority intends to regulate the industry. Incoming chairman Frank Pallone Jr announced the hearing on Tuesday, and it will be among the first held by the new Congress. “The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails,” said Pallone, a New Jersey Democrat.",
+      "The hearing lands after an election fought partly on this issue. Democrats swept November’s midterm elections after campaigning heavily on tighter AI regulation, setting the stage for increased scrutiny of an industry that has faced relatively little federal oversight. Congress has so far largely left the fast-moving industry unregulated, while US President Donald Trump has favored a light-touch approach and opposed state-level AI laws. Public sentiment has soured sharply in the meantime: seven in 10 Americans think AI could trigger a US doomsday event within a decade, a Washington Post-Ipsos poll showed earlier this month, and concerns have mounted over AI’s potential to displace workers and concentrate economic power.",
+      "The five executives will not face only one panel. Separately on Tuesday, incoming Senate Health, Education, Labor and Pensions Committee Chairman Bernie Sanders said he would invite the five, along with Microsoft CEO Satya Nadella, to testify about AI’s potential risks to jobs, public health and society. Sanders, an independent senator from Vermont, warned in a letter to the executives that unchecked AI could destroy millions of jobs, undermine privacy and potentially threaten humanity’s existence. Meta declined to comment on the House hearing and did not immediately respond on the planned Senate hearing, while Alphabet, OpenAI, SpaceX and Anthropic did not immediately respond to requests for comment on either hearing, and Microsoft did not immediately respond on Sanders’ planned hearing.",
+      "What the executives say will matter because they do not agree with each other. Altman has called for federal oversight, proposing a dedicated agency to regulate the most powerful AI systems, set common safety standards and prevent potentially catastrophic harm. Amodei, meanwhile, has advocated mandatory safety testing, independent oversight and slowing the development of increasingly powerful AI models until adequate safeguards are in place. “It is very likely that Congress will look to increase regulation of the AI sector as a consequence of the mandate they received from voters in November,” said Gil Luria, chief investment officer at Schnitzer Foundations, adding that AI leaders will aim to shape the regulation so as not to slow development. With Congress last week passing a bill tightening restrictions on exports of advanced AI chips to China, February 9 is shaping up as the moment the guardrails debate moves from campaign language to legislative text."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "Business",
+    "mainKeyword": "Hyundai Kia settlement",
+    "headline": "Hyundai Kia settlement of $80 million over engines that could catch fire",
+    "dek": "The Hyundai Kia settlement with all US states is worth $80 million over defective engines that could fail and potentially catch fire, attorneys-general said.",
+    "slug": "hyundai-kia-settlement-80-million-engine-fires",
+    "img": "assets/hero-car-engine-inspection-smoke.webp",
+    "imgAlt": "Mechanic with a flashlight inspecting a smoking car engine bay in a workshop",
+    "caption": "Photo: FindsMart Daily original — created for this story. The companies issued nine recalls between 2015 and 2021 for the affected engines.",
+    "keywords": [
+      "Hyundai Kia settlement 80 million",
+      "engine fire recalls 2011 2017",
+      "extended warranty engine replacement",
+      "reopen warranty claims 19 months"
+    ],
+    "tags": [
+      "Hyundai",
+      "Kia",
+      "AutoIndustry",
+      "BusinessNews"
+    ],
+    "take": [
+      "The automakers agreed to settle but denied wrongdoing, and will provide compensation for vehicles destroyed by engine fires.",
+      "Hyundai said the settlement resolved claims over recalled vehicles from 2011 to 2017, after an earlier class-action settlement."
+    ],
+    "sourceName": "The Straits Times / Reuters — Hyundai, Kia US$80 million engine fire settlement, December 30, 2026",
+    "sourceUrl": "https://www.straitstimes.com/business/hyundai-kia-reach-us80-million-multistate-settlement-over-engine-fires",
+    "sourceNote": "Straits Times/Reuters: Hyundai Kia US80m S104m settlement all US states defective engines fail potentially catch fire AGs Dec29; sold2.5m vehicles engines knew prone failures fires seizures catastrophic AGs; nine recalls2015-2021 four-cylinder GDI MPI; direct payments states easier repairs compensation improve quality controls AGs; NY AG Letitia James Dec29 quote knew grave danger failed fix years owners hoops compensation destroyed; agreed settle denied wrongdoing extended warranties repair replacement at-risk compensation destroyed fires; reopen warranty claims denied last19 months failure detailed maintenance records states; Hyundai resolved recalled2011-2017 already class-action, increase awareness safety software detect early warning; Kia resolving investigations focus customers.",
+    "body": [
+      "The Hyundai Kia settlement announced on December 29 is worth US$80 million, reached with all US states over defective engines that could fail and potentially catch fire, several state attorneys-general said. It is the latest chapter in a long-running safety saga for the two South Korean automakers in their biggest overseas market, and it combines direct payments to states with concrete relief for owners: easier routes to repairs and compensation, extended warranty cover, and improved quality controls, according to the attorneys-general.",
+      "The states’ case rests on scale. Hyundai and Kia sold 2.5 million vehicles with engines that the companies knew were prone to failures, including fires, engine seizures and other catastrophic breakdowns, the attorneys-general said. Between 2015 and 2021 the companies issued nine recalls for four-cylinder gasoline direct injection and multiport injection engines. New York Attorney-General Letitia James put the allegation bluntly on December 29, saying the companies knew their engines were putting drivers in grave danger, failed to fix the problem for years, and then made car owners jump through hoops to get compensation when their vehicles were destroyed.",
+      "Hyundai and Kia agreed to settle but denied wrongdoing. Under the terms, they will provide extended warranties that cover engine repair or replacement costs for cars with at-risk engines, and provide compensation for vehicles destroyed by engine fires. Both automakers also agreed to reopen warranty claims that were denied in the last 19 months over customers’ failure to provide detailed maintenance records, the states said — a provision aimed at owners whose claims were turned away on paperwork rather than on the condition of the engine itself.",
+      "Hyundai said the settlement resolved claims over recalled vehicles from 2011 to 2017, and that it had already settled a class-action lawsuit over the vehicles. The new settlement will increase customer awareness of Hyundai’s safety efforts, such as software designed to detect potential engine issues early and provide drivers with advance warning, Hyundai said. Kia said resolving the states’ investigations would allow the company to remain focused on supporting its customers. For owners of the affected cars, the practical test now is whether the reopened claims and extended warranties work as promised, after a decade in which the recalls kept coming."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "Sports",
+    "mainKeyword": "Leeds thrash Hull",
+    "headline": "Leeds thrash Hull 5-0 to end unbeaten home record and climb into top four",
+    "dek": "As Leeds thrash Hull 5-0 in the Yorkshire derby, Daniel Farke’s side move up to fourth, with Anton Stach scoring twice off the bench late on.",
+    "slug": "leeds-thrash-hull-5-0-premier-league-top-four",
+    "img": "assets/hero-leeds-white-kits-celebration.webp",
+    "imgAlt": "Footballers in plain white kits seen from behind celebrating with arms raised before a packed floodlit stand",
+    "caption": "Photo: FindsMart Daily original — created for this story. Dominic Calvert-Lewin ends 2026 with 17 league goals after his fifth-minute penalty.",
+    "keywords": [
+      "Leeds thrash Hull 5-0",
+      "Calvert-Lewin penalty 17 league goals",
+      "Anton Stach two goals bench",
+      "Hull unbeaten home record ended"
+    ],
+    "tags": [
+      "PremierLeague",
+      "LeedsUnited",
+      "HullCity",
+      "Football"
+    ],
+    "take": [
+      "Hull, missing more than 10 players, had not conceded more than twice or lost by more than a single goal in a league game since promotion.",
+      "Leeds may drop out of the top four before hosting Everton on New Year’s Day, with Liverpool and Aston Villa still to play."
+    ],
+    "sourceName": "Sky Sports — Hull City 0-5 Leeds match report, December 29, 2026",
+    "sourceUrl": "https://www.skysports.com/football/hull-city-vs-leeds/report/559619",
+    "sourceNote": "Sky Sports: Leeds ended Hull unbeaten PL home record thrashing rivals5-0 Yorkshire derby move fourth; Farke first-half Calvert-Lewin Justin Elvedi Stach bench two stunning biggest win season; Hull missing >10 players not conceded >twice lost >single league since promoted surprise package; response Boxing Day defeat Aston Villa lead5min Calvert-Lewin spot handball Matt Crooks ends2026 17 league goals; Justin 38th consecutive PL doubled rebound37 Elvedi bullet header <3min later Longstaff corner; Stach caught Tzolakis dipping range10min left volley Wilson cross back post late; may drop top4 host Everton New Year Day Liverpool Villa play serious European contenders2027 signed off style; incidents penalty3 goal5 yellow25 Thomas, Justin37 Elvedi40 2m43 after, Stach80 87; Farke dominant easy flawless home best point amazing first three top performance clean sheet; Jakirovic problems short positions credit Leeds much better very far PL level; Longstaff man match on it strong squad bounce back.",
+    "body": [
+      "As Leeds thrash Hull 5-0 in the Yorkshire derby, they end Hull City’s unbeaten Premier League home record and move up to fourth in the table, signing off for the year with their biggest win of the season. Daniel Farke’s side blew their depleted opposition away with first-half goals from Dominic Calvert-Lewin, James Justin and Nico Elvedi before Anton Stach came off the bench to score two stunning late goals. Hull, who were missing more than 10 players, had not conceded more than twice or lost by more than a single goal in a league game since being promoted, but this season’s surprise package were not themselves as Leeds swept them aside.",
+      "In a perfect response to their Boxing Day defeat at Aston Villa, Leeds took the lead after five minutes as Calvert-Lewin converted from the spot following a handball by Matt Crooks, who was penalised for stopping the striker’s header reaching Sean Longstaff. The goal means Calvert-Lewin ends 2026 with 17 league goals. Justin, starting a 38th consecutive Premier League game for Leeds, doubled the advantage on the rebound after 37 minutes, and Elvedi’s bullet header from Longstaff’s corner added a third less than three minutes later — two minutes and 43 seconds after the second — to settle the contest before half-time.",
+      "The closing stages belonged to Stach. The substitute caught out Hull’s impressive goalkeeper Konstantinos Tzolakis with a dipping strike from range with 10 minutes to go, then volleyed in a sumptuous cross from fellow substitute Harry Wilson at the back post late on to complete the rout. “Perhaps it looked dominant and easy, but it was not. Hull had a nearly flawless home record. The best result you could get here was just a point. Amazing for us to be the first to come away from here with three points,” Farke said. “It was a top performance, a clean sheet and a proper scoreline.”",
+      "Hull boss Sergej Jakirovic was blunt in defeat: “It was very difficult to prepare this game because of all the problems we have. When you are short on positions, you know that you can’t play your best. But this is also credit to Leeds because they were much better than us today. We were very far from Premier League level.” Leeds may well drop out of the top four by the time they host Everton on New Year’s Day, with Liverpool and Aston Villa still to play, but Farke’s side showed they are serious contenders for European qualification in 2027. Man-of-the-match Longstaff summed up the mood: “From the start of the game you could tell we were on it and I thought we played really well.”"
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "EXO members leave",
+    "headline": "EXO members leave: Chen, Baekhyun and Xiumin depart as SM contracts expire",
+    "dek": "Three EXO members leave the group from January 8, 2027, as their SM Entertainment contracts expire on January 7, the agency announced on Wednesday.",
+    "slug": "exo-members-leave-chen-baekhyun-xiumin-sm-contracts-expire",
+    "img": "assets/hero-kpop-singers-backstage-farewell.webp",
+    "imgAlt": "Three singers in stage outfits seen from behind walking from bright stage lights into a dark backstage corridor",
+    "caption": "Photo: FindsMart Daily original — created for this story. Six members officially remain: Suho, Chanyeol, DO, Kai, Sehun and Lay.",
+    "keywords": [
+      "EXO members leave Chen Baekhyun Xiumin",
+      "SM Entertainment contracts expire January 7",
+      "EXO-CBX names logos not permitted",
+      "six members remain Suho Chanyeol DO Kai Sehun Lay"
+    ],
+    "tags": [
+      "EXO",
+      "Kpop",
+      "SMEntertainment",
+      "EntertainmentNews"
+    ],
+    "take": [
+      "SM said the move is not a separate action by the company, but the expiration of existing licences under the contracts.",
+      "From January 8 the three may not use the names, logos or identifying marks of EXO or the sub-unit EXO-CBX."
+    ],
+    "sourceName": "Channel News Asia — Exo members Chen, Baekhyun and Xiumin officially leave K-pop group, December 30, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/lifestyle/entertainment/exo-chen-baekhyun-xiumin-leave-6742346",
+    "sourceNote": "CNA Dec30 published11:22 SGT: SM announced Wed Dec30 Chen Baekhyun Xiumin officially depart; exclusive contracts expire Jan7 2027; effective Jan8 no longer members not permitted names logos images identifying marks group sub-unit EXO-CBX; statement not separate action expiration existing licenses contracts end; only six remain Suho Chanyeol DO Kai Sehun Lay.",
+    "body": [
+      "Three EXO members leave the K-pop group from January 8, 2027: South Korean agency SM Entertainment announced on Wednesday, December 30, that Chen, Baekhyun and Xiumin will officially depart, with their exclusive contracts expiring on January 7, 2027. The announcement formalises the end of the trio’s time in one of K-pop’s biggest acts and, with it, their right to perform under the group’s name.",
+      "In its statement, SM said that effective January 8, Chen, Baekhyun and Xiumin will “no longer be members of Exo and will not be permitted to use the names, logos, images, or other identifying marks” of the group and the sub-unit EXO-CBX. That restriction matters for fans as much as for the artists: the EXO-CBX identity, under which the three have worked as a unit, cannot be carried into their next chapter, and neither can the EXO name itself.",
+      "SM was careful to frame the departure as a contractual expiry rather than a punishment. “Please note that this is not a separate action being taken by the company, but rather the expiration of the existing licenses granted under their contracts with the company, which will end along with those contracts,” it wrote. In other words, the permissions the three held to use EXO and EXO-CBX branding were tied to the exclusive contracts, and both end together on January 7.",
+      "With the three gone, only six members of EXO officially remain in the group: Suho, Chanyeol, DO, Kai, Sehun and Lay. For a group whose identity has been built on its full line-up, the confirmation draws a clear line under a long period of uncertainty for fans, even if it settles little about what comes next for either side. Chen, Baekhyun and Xiumin will start January 8, 2027 as solo artists in the eyes of their former agency, and EXO will continue as six."
+    ]
+  },
+  {
+    "dateFull": "Wednesday, December 30, 2026",
+    "dateLine": "December 30, 2026",
+    "dateShort": "Dec 30, 2026",
+    "category": "World",
     "mainKeyword": "Jazan refinery tanker",
     "headline": "Jazan refinery tanker hit by projectile after Houthi warning on Saudi ports",
     "dek": "A Jazan refinery tanker was struck by an unidentified projectile on Wednesday, UKMTO said, with the crew safe and no environmental impact identified.",
