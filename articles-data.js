@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "December 31, 2026",
     "dateShort": "Dec 31, 2026",
     "category": "World",
+    "mainKeyword": "Turkey bus crash kills",
+    "headline": "Turkey bus crash kills 23 as New Year coach plunges off icy Erzurum road",
+    "dek": "A Turkey bus crash kills 23 people and injures 25 after a New Year tour coach fell about 50 metres from an icy highway near Erzurum early Thursday.",
+    "slug": "turkey-bus-crash-kills-23-erzurum-icy-road",
+    "img": "assets/hero-turkey-snowy-highway-rescue.webp",
+    "imgAlt": "Snowy mountain highway with guardrail and distant rescue vehicles under dawn clouds",
+    "caption": "Photo: FindsMart Daily original — created for this story. Some 250 rescuers were dispatched after the crash on the Erzurum-Tortum highway.",
+    "keywords": [
+      "Turkey bus crash kills 23 Erzurum",
+      "Diyarbakir Tbilisi tour coach 50 metres",
+      "45 passengers three staff 250 rescuers",
+      "Interior Minister Mustafa Ciftci 25 injured"
+    ],
+    "tags": [
+      "Turkey",
+      "BusCrash",
+      "Erzurum",
+      "WorldNews"
+    ],
+    "take": [
+      "Twenty people were pronounced dead at the scene and three more died in hospital, Governor Aydin Barus said.",
+      "One of the 25 injured people was in critical condition."
+    ],
+    "sourceName": "Arab News / AFP — 23 dead as tour bus plunges off road in eastern Turkiye, December 31, 2026",
+    "sourceUrl": "https://www.arabnews.com/middle-east/23-dead-as-tour-bus-plunges-off-road-in-eastern-turkiye-3018369",
+    "sourceNote": "Arab News/AFP Dec31 06:36 UTC: coach tourists eastern Turkiye Georgia celebrate New Year skidded icy roadside early Thu killing23 injuring25 officials; Interior Minister Mustafa Ciftci X unfortunately 23 lost lives 25 injured wintry; early Thu road northeastern Erzurum Tortum north losing control ice plunging steep roadside governor Aydin Barus local media; around2:24am tour bus Diyarbakir Tbilisi Georgia went cliff Erzurum-Tortum highway falling estimated50m164ft not driven appropriately road weather; truly tragic; 45 passengers 3 staff; total7 buses same company tourist trip Diyarbakir Tbilisi; very great loss deeply saddened; some250 rescuers police ambulance disaster dispatched 20 pronounced dead scene 3 more hospital, injured one critical.",
+    "body": [
+      "A Turkey bus crash kills 23 people after a coach carrying tourists to Georgia to celebrate New Year skidded off an icy roadside in eastern Turkiye early on Thursday, December 31, officials said, with 25 others injured. Interior Minister Mustafa Ciftci confirmed the toll in a post on X, writing: “Unfortunately, 23 people have lost their lives and 25 others have been injured,” in an accident that occurred in wintry conditions. The journey was meant to end in celebration across the border; instead it became one of the deadliest road crashes of the holiday season.",
+      "The crash happened in the early hours on the road between the northeastern city of Erzurum and Tortum, a town further north, where the coach lost control due to ice and plunged off a steep roadside, Erzurum provincial governor Aydin Barus told local media. “At around 2:24 am, a tour bus traveling from Diyarbakir to Tbilisi, Georgia, went over a cliff on the Erzurum-Tortum highway, falling an estimated 50 meters (164 feet) because it was not being driven appropriately for the road and weather conditions,” he said. “This is a truly tragic accident.”",
+      "There were 45 passengers and three staff members on the coach, Barus said, and it was not travelling alone. “There were a total of seven buses belonging to the same company on what we understand to be a tourist trip between Diyarbakir and Tbilisi, Georgia,” he said. “It is a very great loss of life, we are deeply saddened.” The other buses in the convoy underline how ordinary the trip was meant to be: a group New Year break, run in numbers, on a route the operator clearly expected to complete.",
+      "The rescue operation was large. Some 250 rescuers, including police, ambulance and disaster teams, were dispatched to help, with 20 people pronounced dead at the scene and three more dying in hospital. Of the injured, one was in critical condition, Barus said. For the families of the 48 people aboard, New Year’s Eve will now be remembered for a 2:24am fall on black ice — and for the question the governor has already raised about whether the driving matched the road and the weather."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "Tech",
+    "mainKeyword": "Meta AI chief apologises",
+    "headline": "Meta AI chief apologises after private rant calling humans stupid surfaces",
+    "dek": "The Meta AI chief apologises for an ableist slur in a private founders meeting, saying his language was totally dumb and wrong and taken out of context.",
+    "slug": "meta-ai-chief-apologises-private-rant-humans-stupid",
+    "img": "assets/hero-ai-executive-data-wall.webp",
+    "imgAlt": "Silhouetted executive seen from behind before a glowing blue world map data wall at night",
+    "caption": "Photo: FindsMart Daily original — created for this story. Alexandr Wang, 29, oversees the AI division at Meta.",
+    "keywords": [
+      "Meta AI chief apologises Alexandr Wang",
+      "humans are so stupid private meeting",
+      "45-minute audio recording founders",
+      "Scale AI 14 billion deal"
+    ],
+    "tags": [
+      "Meta",
+      "AlexandrWang",
+      "ArtificialIntelligence",
+      "TechNews"
+    ],
+    "take": [
+      "Wang joined Meta last year after the company signed a US$14 billion deal with his startup, Scale AI.",
+      "He said he takes AI risks seriously and believes they can be mitigated by the work in his lab."
+    ],
+    "sourceName": "Channel News Asia / AFP — Meta AI chief apologises for using dehumanising slur in humans are so stupid rant, December 30, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/business/meta-ai-chief-apologises-using-dehumanising-slur-humans-stupid-6742726",
+    "sourceNote": "CNA/AFP Dec30 15:44 SGT: Meta chief AI Alexandr Wang apologised Tue Dec29 ableist slur provocative language after NYT excerpts private meeting last summer; quote slur humans stupid AI better building businesses, derogatory demeans brain development disabilities; room startup founders 45-min audio reviewed Times; 29yo oversees AI division world biggest social media; Meta nearly4bn monthly users Facebook Instagram WhatsApp Muse new AI app; apologise language private event last summer totally dumb wrong on me X; rapid AI concerns risks critics inside outside slowdown regulators businesses society prepare; some workers warned doomsday destroy humanity; debate hand control autonomous AI, Amodei Altman rejected handover; Wang private imply inevitable shift human AI productivity mass unemployment; trade-off universal basic income funded abundance AI economy; joined Meta last year after US14bn deal Scale AI; left because massive reach despite qualms giants hollowing entirety human society economy slurping bone marrow; rather bone-dry skeleton be part most important event history humanity; Tue excerpts out context; take risks seriously discuss debate firmly believe mitigated work every day lab.",
+    "body": [
+      "The Meta AI chief apologises after excerpts from a private meeting last summer were published this week, in which Alexandr Wang used an ableist slur while arguing that artificial intelligence will outdo people at building businesses. Wang apologised on Tuesday, December 29, after The New York Times published excerpts from the meeting. “I apologise for language I used at a private event last summer. It was totally dumb and wrong and that’s on me,” the 29-year-old executive wrote on X.",
+      "The comments were made to a room full of startup founders, according to a 45-minute audio recording reviewed by the Times. Wang said humans are “so stupid” and that “AI is definitely going to be better at building businesses than humans”, using a derogatory word that demeans people with brain development disabilities. On Tuesday he said the excerpts were taken out of context. “I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we’re doing every day in our lab,” Wang said.",
+      "The apology lands at a sensitive moment for the industry. The rapid advancement of AI has triggered growing concerns about the technology’s risks, and critics from both inside and outside the industry have called for a slowdown to give regulators, businesses and society more time to properly prepare. Some workers building AI products have even warned of potential doomsday scenarios that could destroy humanity, while another debate is whether humans should hand over control to autonomous AI systems — a handover Anthropic chief Dario Amodei and OpenAI chief Sam Altman have publicly rejected. Wang’s private comments, by contrast, imply an inevitable shift from human to AI productivity that would lead to mass unemployment.",
+      "Wang is not a marginal figure. He oversees the AI division at the world’s biggest social media company, whose products reach nearly 4 billion monthly active users across Facebook, Instagram, WhatsApp and now Muse, its new AI app. He joined Meta last year after the company signed a US$14 billion deal with his startup, Scale AI, leaving, he said at the meeting, because of Meta’s massive global reach — despite his own qualms about tech giants hollowing out “the entirety of human society and economy, kind of like slurping a bone marrow”. Rather than become a bone-dry “skeleton” himself, he said, he decided to “be part of the most important event in the history of humanity”. The apology now has to carry the weight of those words."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "Business",
+    "mainKeyword": "Copper tariff 15 percent",
+    "headline": "Copper tariff 15 percent from January 1 sends global metal prices surging",
+    "dek": "A copper tariff 15 percent on refined imports starts January 1 and doubles to 30 percent in 2028, sending London prices up as much as 9.02 percent.",
+    "slug": "copper-tariff-15-percent-january-1-prices-surge",
+    "img": "assets/hero-copper-cathode-warehouse.webp",
+    "imgAlt": "Stacks of shiny copper plates and coils on pallets in an industrial warehouse with a forklift",
+    "caption": "Photo: FindsMart Daily original — created for this story. Chile accounts for 46 percent of US refined copper imports.",
+    "keywords": [
+      "Copper tariff 15 percent January 1 2027",
+      "30 percent January 1 2028 proclamation",
+      "London copper surged 9.02 percent",
+      "Chile 46 percent US refined imports"
+    ],
+    "tags": [
+      "Copper",
+      "Tariffs",
+      "DonaldTrump",
+      "BusinessNews"
+    ],
+    "take": [
+      "US refined copper supplies total around 1.7 million metric tons, enough for one year of domestic consumption, CRU analyst Craig Lang said.",
+      "The US imports roughly half of its copper needs each year and has only two operational copper smelters."
+    ],
+    "sourceName": "Channel News Asia / Reuters — Trump hits refined copper imports with 15% tariff, December 31, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
+    "sourceNote": "CNA/Reuters Dec31 18:28 SGT updated18:58: Trump imposed15% refined copper imports Jan1 sending global prices surging White House reduce dependence overseas expand domestic refining; late Wed Dec30 announcement double after year ended speculation follow through; tariffs pillar foreign trade despite judicial setbacks inflation concerns; prospect drawn refined copper US nearly2 years supplies key electrification tight top consumer China prices high most year; Ole Hansen Saxo global competition strategically important metal intensify; demand electrification growing regional physical supply tight miners struggling targets new projects lengthy timelines tariffs restrict free flow; London surged as much9.02% Shanghai hit9% daily upper limit prospect higher2028 sustaining tight outside US; probe Feb2025 Lutnick report Jun30 this year additional duties, Lutnick advised; quote necessary appropriate15 Jan1 2027 30 Jan1 2028 proclamation; pushing despite inflation voters trade policies crushing midterm defeat Republicans, Fed expected raise Jan; US supplies ample1.7m metric tons enough one year Craig Lang CRU; Chile46% imports followed Canada Congo Peru Mexico expect exemptions; 30 2028 incentivise flows US2027 tight rest world upward prices; imports roughly half needs two smelters Freeport Rio; imported expensive improve US mining smelting refining raise costs manufacturers electrical cars industrial; anticipation reshaped trade imports annual record first10 months China tight traders shipping US West Coast China; Tim Waterer Waterer KCM China refining dominance crosshairs, spreads calmed complacent safe.",
+    "body": [
+      "A copper tariff 15 percent on refined imports will start on January 1, 2027, after President Donald Trump signed a proclamation late on Wednesday, December 30, sending global prices of the metal surging as the White House tries to reduce dependence on overseas supply and expand the domestic refining industry. The duty will double after one year. “I determine that it is necessary and appropriate to impose an import duty on refined copper of 15 per cent starting on Jan 1, 2027, and of 30 per cent starting on Jan 1, 2028,” Trump said in the proclamation released by the White House.",
+      "Markets reacted within hours. London copper prices surged as much as 9.02 per cent, and Shanghai copper hit its 9 per cent daily upper limit, with the prospect of even higher tariffs in 2028 sustaining expectations for tight supply outside the US. “The global competition for this strategically important metal is set to intensify following the US tariff announcement,” said Ole Hansen, head of commodity strategy at Saxo Bank. “At a time when demand for electrification is growing, regional physical supply is already tight, major miners are struggling to meet production targets, and new mining projects face lengthy development timelines, the introduction of tariffs risks further restricting the free flow of available metal.”",
+      "The decision ends long-standing speculation. Trump launched a national security probe into copper imports in February 2025, directing Commerce Secretary Howard Lutnick to report by June 30 this year on refining capacity and markets, and Lutnick advised him to take this action, Trump said. The prospect of tariffs had already drawn refined copper into the US for nearly two years, leaving supplies of the metal that is key for electrification tight in top consumer China and keeping prices high for most of this year. US imports hit an annual record in just the first 10 months of the year, and supplies in China grew so tight that traders recently began shipping refined copper from the US West Coast to China.",
+      "The costs will be shared unevenly. US refined copper supplies are ample for now, totaling around 1.7 million metric tons, enough for one year of domestic consumption, said Craig Lang, principal analyst at commodities consultancy CRU. Chile accounts for 46 per cent of US refined copper imports, followed by Canada, Congo, Peru and Mexico, and Lang expects Chile and other suppliers to seek tariff exemptions. The US imports roughly half of its copper needs each year and only has two operational copper smelters, owned by Freeport-McMoRan and Rio Tinto. The tariff could improve the economics of US mining, smelting and refining projects, but it could also raise costs for manufacturers of electrical equipment, cars and other industrial goods — the bill for reshoring a metal the modern economy cannot do without."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "Sports",
+    "mainKeyword": "Cooper Flagg triple-double",
+    "headline": "Cooper Flagg triple-double with one good arm lifts Mavericks past Heat 115-99",
+    "dek": "A Cooper Flagg triple-double of 39 points, 11 rebounds and 10 assists, finished one-armed after a biceps injury, led Dallas past Miami 115-99.",
+    "slug": "cooper-flagg-triple-double-mavericks-heat-115-99",
+    "img": "assets/hero-basketball-player-arm-arena.webp",
+    "imgAlt": "Basketball player in blue seen from behind holding his right arm in a packed arena",
+    "caption": "Photo: FindsMart Daily original — created for this story. X-rays on Flagg’s right biceps were negative, coach Dusty May said.",
+    "keywords": [
+      "Cooper Flagg triple-double 39 points",
+      "Mavericks Heat 115-99 fifth straight",
+      "Naji Marshall three 10th assist",
+      "right biceps X-rays negative"
+    ],
+    "tags": [
+      "CooperFlagg",
+      "DallasMavericks",
+      "NBA",
+      "SportsNews"
+    ],
+    "take": [
+      "Flagg is averaging 39.2 points over the five-game winning streak on 56 percent shooting, with 11 assists per game.",
+      "Dallas matched its 20-11 record from late December 2024 with the win."
+    ],
+    "sourceName": "Sportsnet / Associated Press — Cooper Flagg secures triple-double as Mavericks await word on biceps injury, December 30, 2026",
+    "sourceUrl": "https://www.sportsnet.ca/nba/article/cooper-flagg-has-39-point-triple-double-as-mavericks-beat-heat/",
+    "sourceNote": "Sportsnet/AP Dec30: Dallas Flagg ball near midcourt one good arm; lost dribble left off hand recovered got Naji Marshall 3 attempt; Marshall in 10th assist second career triple-double12 days after first Mavericks held115-99 Miami blowing most26-point lead second half Tue night; 39 points11 rebounds fifth consecutive; coach Dusty May X-rays negative upper right arm heavily wrapped reporters injury right biceps twisted hit Davion Mitchell right leg dived loose ball late fourth; pretty painful contusion tolerate see tomorrow; good news two days off three-game trip Houston dire arm drooped; reigning Rookie Year jumper109-97 scrambled backcourt bent pain unable move Klay Thompson missed Miami 3; rookie Morez Johnson rebound brought up Flagg across midcourt arm side Johnson pass; quote downhill left rim turned dribbled lost scrum fell got find Naji incredible; timeout after Miami trip exited2:28 no return; Spoelstra before throwback impacts winning; quote winning plays; five streak matches longest season; turned20 after first five averaging39.2 two three40-point 56% 11 assists career-high15 back-to-back; matched20-11 late Dec2024 month before Doncic trade lottery landed former Duke Final Four; great month followed two losses start Dec eight wins nine; waits biceps.",
+    "body": [
+      "A Cooper Flagg triple-double was completed with one good arm on Tuesday night, as the young Dallas Mavericks star finished with 39 points, 11 rebounds and 10 assists in a 115-99 victory over the Miami Heat. It was his second career triple-double, 12 days after his first, and it sealed Dallas’ fifth consecutive victory after the Mavericks blew most of a 26-point lead in the second half. The final assist was the story: Flagg ended up with the ball near midcourt with only his left arm working, lost the dribble with his off hand, recovered, and found Naji Marshall for the three-pointer that made it 10 assists.",
+      "The injury came moments earlier. The reigning Rookie of the Year had hit a jumper for a 109-97 lead when he scrambled into the backcourt chasing a loose ball, dived, and twisted his right arm awkwardly when it hit Davion Mitchell’s right leg late in the fourth quarter. He was bent over in pain, unable to move the arm, as Klay Thompson missed a three for Miami. Rookie Morez Johnson Jr. grabbed the rebound and brought the ball up; Flagg got across midcourt still holding his arm at his side, took Johnson’s pass, and made the play. “I was gonna try and just go downhill with my left hand and take it to the rim, see what happened,” Flagg said. “Turned, dribbled, lost it, turned into a scrum. Fell on it, got it again. Just was able to find Naji and shoutout to Naji. Made an incredible shot.”",
+      "The Mavericks called timeout after one more Miami trip, and Flagg exited with 2:28 remaining and did not return. Coach Dusty May said X-rays were negative, and Flagg’s upper right arm was heavily wrapped when he met reporters; both said the injury was to his right biceps. “It’s pretty painful,” Flagg said. “I think it’s just kind of a contusion sort of thing. I have no idea what that even means. I think just I hit the muscle and it’s pretty painful. So we’ve just got to tolerate that and see how we feel tomorrow and going forward.” Dallas has two days off before opening a three-game trip in Houston.",
+      "The numbers behind the streak are startling. Flagg, who turned 20 after the first of the five victories, is averaging 39.2 points over the run, with two of his three 40-point games this season, on 56 per cent shooting, and 11 assists per game including a career-high 15 in back-to-back outings. The Mavericks matched their 20-11 record from late December 2024, a little more than a month before the Luka Doncic trade that led, improbably, to the draft lottery win that landed the former Duke star. Miami coach Erik Spoelstra had called Flagg a “throwback because he just impacts winning all across the board” before the game. He probably did not anticipate the first one-armed winning play of Flagg’s career."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "USA",
+    "mainKeyword": "Rose Parade postponed",
+    "headline": "Rose Parade postponed for first time in 138 years as California storm hits",
+    "dek": "The Rose Parade postponed for the first time in its 138-year history will not roll on January 1, with organisers hoping for Saturday, January 2 instead.",
+    "slug": "rose-parade-postponed-first-time-california-storm",
+    "img": "assets/hero-rose-parade-rain-boulevard.webp",
+    "imgAlt": "Rain-soaked boulevard with covered parade float, palm trees bending in storm wind at dawn",
+    "caption": "Photo: FindsMart Daily original — created for this story. The Rose Bowl game between Texas and Wake Forest is still set for Friday at 5pm.",
+    "keywords": [
+      "Rose Parade postponed first time 138 years",
+      "January 2 Colorado Boulevard goal",
+      "Dolly Parton grand marshal Welcome",
+      "Rose Bowl Texas Wake Forest 5pm"
+    ],
+    "tags": [
+      "RoseParade",
+      "California",
+      "Pasadena",
+      "USANews"
+    ],
+    "take": [
+      "Since its inception in 1890, the parade has only been canceled during World War II and the COVID-19 pandemic.",
+      "Forecasters predicted lightning, damaging winds, flooding and mudslides across the area."
+    ],
+    "sourceName": "Entertainment Weekly — Rose Parade postponed for first time ever due to severe storm, December 30, 2026",
+    "sourceUrl": "https://ew.com/rose-parade-postponed-first-time-ever-severe-storm-12432242",
+    "sourceNote": "EW Dec30: late Dolly Parton honored2027 grand marshal; wont roll planned; rain drenched Southern California Wed organizers announced annual Pasadena postponed first time history; 2027 will not Friday Jan1 statement EW consultation City Pasadena Fire Police National Weather Service forecasts hosting not safe viable; inception1890 only canceled WWII COVID never Sunday policy moves Monday Jan1 Sunday; goal Colorado Boulevard Sat Jan2 safety not confirm working determination update noon PST Thu Dec31 Tournament House; lament participants volunteers fans months preparing traveled distances grateful patience do everything Jan2; set begin8am Fri; Rose Bowl following Texas Longhorns Wake Forest Demon Deacons still Fri5pm; severe lightning damaging winds flooding mudslides; significant widespread urban roadway flooding NWS Robbie Munroe LA Times higher mudslides rock landslides areas200% twice normal rainfall before system; extreme rare; announced Dec16 grand marshal late Dolly died Aug25; Terry Madigan president everything begins Welcome no one made feel welcome Dolly said yes2021 before pandemic canceled never stopped hoping bring Pasadena day wont dreamed New Year welcome music love children books generous saving spot.",
+    "body": [
+      "The Rose Parade postponed for the first time in its history will not roll on New Year’s Day, organisers announced on Wednesday, December 30, as rain drenched Southern California cities. “The 2027 Rose Parade will not take place on Friday, January 1,” they said in a statement to Entertainment Weekly. “In consultation with our partners at the City of Pasadena, the Pasadena Fire Department, and the Pasadena Police Department, and based on the most current National Weather Service forecasts, we have determined that hosting the parade that day is not a safe or viable option.” The parade had been set to begin at 8am on Friday.",
+      "The decision breaks a run stretching back to the parade’s inception in 1890. Since then it has only been canceled during World War II and the COVID-19 pandemic, apart from its “never on a Sunday” policy, which automatically moves the event to Monday if New Year’s Day falls on a Sunday. Weather alone has never stopped it — until now. Forecasters predicted lightning, damaging winds, flooding and mudslides throughout the area, with the chance of “significant and widespread urban roadway flooding”, National Weather Service meteorologist Robbie Munroe said, according to the Los Angeles Times, and a higher-than-normal risk of mudslides, rock slides and landslides, with many areas already at about 200 per cent of normal rainfall before this system hits. Weather officials called the event “extreme and rare”.",
+      "Organisers are trying to save the parade rather than lose it. “Our goal is to bring the Rose Parade to Colorado Boulevard on Saturday, January 2, but because safety must guide our decision, we are not yet able to confirm the January 2 date,” officials said. “We are working toward that with real determination, and we will share an update at noon PST tomorrow, Thursday, December 31, at Tournament House.” They added: “We know how much this day means to the participants, volunteers and fans who have spent months preparing and, in many cases, traveled great distances to be here. We are grateful for your patience and support as we do everything possible to make a January 2 parade happen.”",
+      "One part of the tradition is untouched: the Rose Bowl football game, this year featuring the University of Texas Longhorns and Wake Forest University’s Demon Deacons, is still set for Friday at 5pm. And the parade’s theme gives the delay an added poignancy. Organisers announced on December 16 that the grand marshal would be the late Dolly Parton, who died on August 25. “At the Tournament of Roses, everything we do this year begins with a single word: Welcome. And no one ever made the world feel more welcome than Dolly Parton,” said Terry Madigan, president of the Tournament of Roses, noting Parton had said yes to being Grand Marshal in 2021, before the pandemic canceled that parade. “That day won’t come the way we’d dreamed, but this New Year’s Day we’ll welcome her just the same, with her music, her love of children and books, and the generous spirit that made so many people feel at home. Dolly, welcome to Pasadena. We’ve been saving you a spot.”"
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "World",
     "mainKeyword": "Houthis threaten Riyadh tower",
     "headline": "Houthis threaten Riyadh tower as Saudi coalition destroys ballistic missile",
     "dek": "Houthis threaten Riyadh tower Al Majdoul early on Thursday, and Saudi authorities lifted a danger alert about 10 minutes later after intercepting a missile.",
