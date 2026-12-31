@@ -1,6 +1,234 @@
 /* FindsMart Daily article data - extracted Dec 21 for homepage speed. Load before main script. */
 var ARTICLES = [
   {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "World",
+    "mainKeyword": "Russia launches missiles",
+    "headline": "Russia launches missiles and 350 drones at Ukraine hours before New Year truce",
+    "dek": "Russia launches missiles and nearly 350 drones at Ukraine energy, heating and water sites overnight, hours before a short New Year truce was due to start.",
+    "slug": "russia-launches-missiles-ukraine-55-350-drones-truce",
+    "img": "assets/hero-ukraine-energy-attack-night.webp",
+    "imgAlt": "Snow-covered city rooftops and power lines at night with a distant fire and smoke rising on the horizon",
+    "caption": "Photo: FindsMart Daily original — created for this story. The second of three short holiday ceasefires was due to run from 2100 GMT on Wednesday until January 2.",
+    "keywords": [
+      "Russia launches missiles Ukraine 55",
+      "350 drones energy heating water",
+      "Zelenskiy New Year truce",
+      "350 prisoners exchanged each"
+    ],
+    "tags": [
+      "Ukraine",
+      "Russia",
+      "WorldNews",
+      "Zelenskiy"
+    ],
+    "take": [
+      "Moscow and Kyiv exchanged 350 prisoners each on Wednesday, the latest in a series of US-brokered swaps, even as the strikes continued.",
+      "Kremlin aide Yuri Ushakov said a new round of US-coordinated talks could be held in Abu Dhabi as early as January."
+    ],
+    "sourceName": "Reuters — Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says, December 30, 2026; Reuters — US working on new round of Russia-Ukraine peace talks in January, Kremlin says, December 30, 2026",
+    "sourceUrl": "https://www.reuters.com/world/russia-launches-around-55-missiles-350-drones-ukraine-zelenskiy-says-2026-12-30/",
+    "sourceNote": "Reuters Dec30: Russia around55 missiles nearly350 drones major attack Ukraine energy heating water overnight into Wed morning Zelenskiy; missile threats might persist throughout day just hours before short New Year truce expected start; quote deprives electricity heat water deprives diplomacy meaning. Second Reuters Dec30: new round US-coordinated talks could next month Kremlin aide Yuri Ushakov Wed after Putin Trump call; Witkoff Kushner working holding new round Abu Dhabi early January; first Abu Dhabi Nov no breakthrough fighting continued; Wed Moscow Kyiv exchanged350 prisoners each latest US-brokered swaps though Russia pounded drones missiles; second of three holiday ceasefires 2100GMT Wed until Jan2; Putin told Trump Russia wanted comprehensive peace settlement not short-term ceasefire; Trump Putin discussed Cuba US strike Havana Mon Kremlin denounced; call Kremlin initiative substantive constructive Trump confirmed.",
+    "body": [
+      "Russia launches missiles and nearly 350 drones in a major overnight attack on Ukraine’s energy, heating and water infrastructure, President Volodymyr Zelenskiy said on Wednesday, December 30, with missile threats possibly persisting throughout the day just hours before a short New Year truce was expected to start. Zelenskiy put the scale at around 55 missiles alongside the drone wave, aimed at the systems that keep homes lit, heated and supplied with water in winter. “Just as this deprives people of electricity, heat, and water, it also deprives the results of diplomacy of any real meaning,” he said.",
+      "The timing sharpened the contradiction at the heart of the week. On the same day, Moscow and Kyiv exchanged 350 prisoners each, the latest in a series of US-brokered swaps, even as Russia pounded Ukraine with drones and missiles. Russia and Ukraine were then due to observe the second of three short holiday ceasefires from 2100 GMT on Wednesday, lasting until January 2. A pause measured in days, preceded by one of the heaviest overnight barrages of the season, underlined how narrow the space for de-escalation remains.",
+      "Diplomacy, at least on paper, is still moving. Kremlin aide Yuri Ushakov said on Wednesday, after a phone call between Russian President Vladimir Putin and US President Donald Trump, that a new round of US-coordinated peace talks between Russia and Ukraine could take place next month. US envoys Steve Witkoff and Jared Kushner are working towards “holding a new round of talks in Abu Dhabi as early as January”, Ushakov told reporters. A first round of US-brokered talks in Abu Dhabi in November did not yield any breakthrough, and the fighting has continued unabated since.",
+      "Ushakov said Putin had told Trump that Russia wanted a “comprehensive peace settlement” with Ukraine, not a short-term ceasefire, and described Wednesday’s call, held at the Kremlin’s initiative, as substantive and constructive; Trump confirmed the call. The two presidents also discussed Cuba following the US missile strike on Havana on Monday, which the Kremlin denounced as unprovoked aggression. For Ukrainians facing the New Year with damaged energy, heating and water networks, the question is whether January’s possible Abu Dhabi round can turn prisoner swaps and holiday pauses into something that actually stops the missiles."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "Tech",
+    "mainKeyword": "SpaceX Anthropic Grok",
+    "headline": "SpaceX Anthropic Grok training report sparks Musk tainted data dispute",
+    "dek": "The SpaceX Anthropic Grok row deepened as Elon Musk said he briefly cut Claude access over tainted data, after a report engineers trained Grok on it.",
+    "slug": "spacex-anthropic-grok-training-claude-access-cut",
+    "img": "assets/hero-spacex-data-centre-rocket.webp",
+    "imgAlt": "Engineer seen from behind beside glowing server racks, with a white rocket on a launch pad visible through glass",
+    "caption": "Photo: FindsMart Daily original — created for this story. SpaceX has a deal worth up to US$120.5 billion to supply Anthropic with cloud capacity through 2029.",
+    "keywords": [
+      "SpaceX Anthropic Grok training",
+      "Claude distillation terms service",
+      "Musk tainted data dispute",
+      "SpaceX shares fall 3 percent"
+    ],
+    "tags": [
+      "SpaceX",
+      "Anthropic",
+      "Grok",
+      "ArtificialIntelligence"
+    ],
+    "take": [
+      "Distillation, using one AI model’s answers to train another, is widespread in the industry but barred by most leading developers’ terms.",
+      "Musk said Grok trains on about 130 trillion tokens and dismissed a microscopic number of Anthropic coding examples as irrelevant."
+    ],
+    "sourceName": "The Straits Times / Reuters — SpaceX used Anthropic AI to train Grok, report says, December 30-31, 2026",
+    "sourceUrl": "https://www.straitstimes.com/world/united-states/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports",
+    "sourceNote": "Straits Times/Reuters crawled Dec31: Musk said briefly cut off access Anthropic AI models SpaceX Tesla dispute tainted data following report covertly used Claude technology train Grok; NYT Dec30 engineers used Anthropic models train competing system complaints startup SpaceX suspend employee access Claude; Tesla lost access same time; used improve Grok more than year workarounds each cutoff; Musk X Dec30 dispute resolved rapidly common sense restored within few days; Tesla signed long-term agreement use Anthropic last week relationship very positive; complex ties compete rely suppliers; SpaceX deal up to US120.5bn S156.9bn provide Anthropic cloud through2029 key revenue xAI models lagged Anthropic OpenAI; SpaceX shares fell >3% Anthropic rose about1%; tainted data SpaceX Tesla data should not become property Anthropic OpenAI Google tools processed; compare other software engineering no IP ownership; Grok trains about130 trillion tokens microscopic Anthropic coding examples irrelevant; Anthropic no respond Reuters; distillation widespread prohibited terms most leading developers; April trial OpenAI Musk testified standard practice use other AIs validate AI asked used OpenAI train xAI.",
+    "body": [
+      "The SpaceX Anthropic Grok dispute took a new turn on December 30 when Elon Musk said he had briefly cut off access to Anthropic’s AI models at SpaceX and Tesla over a disagreement involving “tainted data”, following a report that his space and AI company had covertly used the technology behind Claude to train its Grok system. The New York Times reported earlier that day that SpaceX engineers had used Anthropic’s models to train their own competing AI system, prompting complaints from the startup and leading SpaceX to suspend employee access to Claude. Tesla employees also lost access around the same time.",
+      "According to the report, SpaceX had used Anthropic’s models to improve Grok for more than a year, finding new workarounds each time its access was cut off. Musk presented the episode very differently. “The dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days,” he wrote on X on December 30, adding that Tesla had signed a long-term agreement to use Anthropic’s technology last week and describing the relationship between the companies as “very positive”. Anthropic did not respond to a Reuters request for comment.",
+      "Beneath the public argument sits an awkward commercial reality: the two companies compete in the AI race while relying on each other as suppliers. SpaceX has a deal worth up to US$120.5 billion to provide Anthropic with cloud-computing capacity through 2029, a key revenue driver for its xAI division, whose models have lagged behind leading systems from Anthropic and OpenAI. Investors marked the tension quickly, with SpaceX shares falling more than 3 per cent while Anthropic rose about 1 per cent.",
+      "Musk said the dispute centred on “tainted data”, arguing that data belonging to SpaceX and Tesla should not become the property of Anthropic, OpenAI or Alphabet-owned Google simply because their AI tools had been used to process it, any more than using other engineering software gives its provider ownership of a company’s intellectual property. He said Grok trains on about 130 trillion tokens and dismissed a “microscopic number of Anthropic coding examples” as irrelevant. The practice at issue, distillation — using one AI model’s answers to train another — is widespread in the industry but prohibited by the terms of service of most leading AI developers, which is why who cut off whom, and why, matters well beyond one chatbot."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "Business",
+    "mainKeyword": "Snap settlement child safety",
+    "headline": "Snap settlement child safety deal could cost $500 million across 33 states",
+    "dek": "The Snap settlement child safety agreement covers 33 states and could reach $500 million, with daily time limits and night restrictions for under-18s.",
+    "slug": "snap-settlement-child-safety-500-million-33-states",
+    "img": "assets/hero-teen-phone-night-bedroom.webp",
+    "imgAlt": "Teenager seen from behind sitting on a bed at night looking at a bright blank phone screen",
+    "caption": "Photo: FindsMart Daily original — created for this story. Snap expects to pay about $350 million, rising if more states join, and did not admit wrongdoing.",
+    "keywords": [
+      "Snap settlement child safety 500 million",
+      "33 states Snapchat addict children",
+      "daily time limits under 18",
+      "Meta settlement 18 billion comparison"
+    ],
+    "tags": [
+      "Snap",
+      "Snapchat",
+      "ChildSafety",
+      "BusinessNews"
+    ],
+    "take": [
+      "Court approval is still required, and several states that sued Snap are not participating, so their litigation will continue.",
+      "Meta’s earlier settlements with 47 states, Washington DC, three territories and Texas were valued at up to $18 billion."
+    ],
+    "sourceName": "Moneycontrol / Reuters — Snap to pay up to $500 million to settle US states’ claims over child safety on Snapchat, December 30, 2026",
+    "sourceUrl": "https://www.moneycontrol.com/news/business/snap-to-pay-up-to-500-million-to-settle-us-states-claims-over-child-safety-on-snapchat-14114082.html",
+    "sourceNote": "Moneycontrol/Reuters Dec30 22:14 IST: Snap pay up to500m settle 33 US states other jurisdictions Snapchat designed addict children misled public safety; broader overhaul users13-17 next10 years; shares rose3.3% to5.77 late morning settlement33 states four territories Washington DC; four months after Meta similar larger settlement most states; court approval required several states sued not participating litigation continue; Australia under16 ban UK planned next year; nearly all states sued social media YouTube TikTok teen mental health thousands individuals families >1000 school districts; expects pay about350m grow500m more join accrue Q4 charge; daily time limits under18 nighttime restrictions fewer notifications school greater parental control shorter limits if rivals join; improve age verification parents friendship lists group chats did not admit wrongdoing; general counsel Zachary Briers stronger protections teens more control parents; losing users North America ad revenue other markets growth; CEO Evan Spiegel last month ad revenue below ambitions; Meta settlements47 states DC three territories separate Texas up to18bn sweeping teen changes two hours day blocking overnight; Meta maximum includes5bn conditional Snap TikTok YouTube payouts product changes unclear Snap meets conditions; earlier this year teen depression anxiety compulsive use settlements Kentucky school district costs lost teaching time.",
+    "body": [
+      "The Snap settlement child safety agreement announced on December 30 will see Snap Inc pay up to $500 million to settle claims by a majority of US states that Snapchat was designed to addict children and misled the public about its safety. The deal covers 33 states, four territories and Washington, DC, and pairs the money with a broader overhaul of the platform for users aged 13 to 17 over the next 10 years. Snap’s shares rose 3.3 per cent to $5.77 in late morning trading after the news, which came four months after Facebook and Instagram operator Meta Platforms reached a similar, larger settlement with most states.",
+      "The headline figure needs care. Snap said it expects to pay about $350 million, which could grow to $500 million if more states join the settlement, and it will accrue a related fourth-quarter charge. Court approval is still required, and several states that sued Snap are not participating, so their litigation will continue. Snap did not admit wrongdoing in agreeing to settle. “Today’s agreement introduces stronger protections for teens and more control for parents,” Snap general counsel Zachary Briers said in a statement.",
+      "For families, the product changes are the substance. There will be daily time limits on users under 18, restrictions on nighttime access, fewer notifications during school hours and greater parental control, and Snap agreed to shorter time limits if rivals would agree to join the agreement. The Santa Monica, California-based company also agreed to improve age verification and give parents access to information about their children’s friendship lists and group chats. The settlement lands as governments worldwide try to curb children’s access to harmful online content, including Australia’s ban on social media for under-16s and a similar UK ban planned for next year.",
+      "The wider legal wave is far from over. Nearly all US states have sued one or more major social media companies, including Google’s YouTube and ByteDance’s TikTok, over potential harm to teenagers’ mental health, alongside thousands of individual and family lawsuits and more than 1,000 school districts. Meta’s settlements with 47 states, Washington, DC and three territories, plus a separate Texas deal, were valued at up to $18 billion, including $5 billion conditional on Snap, TikTok and YouTube agreeing their own payouts and product changes; it was not immediately clear whether Snap’s deal meets those conditions. Snap, which has been losing users in North America while CEO Evan Spiegel says ad revenue growth remains “below our ambitions”, now has to rebuild its teen product under court-supervised terms."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "Sports",
+    "mainKeyword": "Carlsen world blitz title",
+    "headline": "Carlsen world blitz title number 10 sealed with 2.5-0.5 win over Gurel",
+    "dek": "The Carlsen world blitz title count reached 10 in Istanbul as Magnus Carlsen beat teenage grandmaster Ediz Gurel 2.5-0.5 for a fifth straight crown.",
+    "slug": "carlsen-world-blitz-title-tenth-gurel-istanbul",
+    "img": "assets/hero-chess-blitz-final-board.webp",
+    "imgAlt": "Chess board and clock in sharp focus in a tournament hall, with players seen from behind out of focus",
+    "caption": "Photo: FindsMart Daily original — created for this story. The 18-year-old Gurel put the world number one under pressure in game one but lost on time.",
+    "keywords": [
+      "Carlsen world blitz title 10",
+      "Magnus Carlsen Ediz Gurel 2.5-0.5",
+      "Istanbul fifth straight blitz",
+      "Freestyle Esports World Cup 2026"
+    ],
+    "tags": [
+      "Chess",
+      "MagnusCarlsen",
+      "WorldBlitz",
+      "SportsNews"
+    ],
+    "take": [
+      "Carlsen, 36, also won the FIDE Freestyle Chess World Championship and the Esports World Cup chess competition this year.",
+      "“It feels great, this was certainly one that did not come easy,” Carlsen said after the final in Istanbul."
+    ],
+    "sourceName": "Channel News Asia / Reuters — Norway’s Carlsen claims 10th world blitz title with dominant win over Gurel, December 30-31, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/sport/chess-norways-carlsen-claims-10th-world-blitz-title-dominant-win-over-gurel-6743611",
+    "sourceNote": "CNA/Reuters Dec30, published Dec31 02:25 SGT updated02:29: Norwegian Magnus Carlsen claimed10th world blitz chess title defeating Turkey teenage GM Ediz Gurel2.5-0.5 final Istanbul Wed; 18yo Gurel put world number one pressure opening game lost on time; capitalised blunder second needing draw secured third fifth blitz title row; 36yo added title successful year also won FIDE Freestyle Chess World Championship Esports World Cup chess; quote feels great certainly one did not come easy rapid performance better did not have margins.",
+    "body": [
+      "The Carlsen world blitz title tally reached double figures on Wednesday, December 30, when Norwegian Magnus Carlsen claimed his 10th world blitz chess title by defeating Turkey’s teenage grandmaster Ediz Gurel 2.5-0.5 in the final in Istanbul. It was Carlsen’s fifth blitz title in a row, a streak that underlines a dominance of the fastest championship format that no rival has yet found a way to break, even on a day when the final was closer than the scoreline suggests.",
+      "Gurel, 18 and playing in front of a home crowd, made the champion work for it. The teenager put the world number one under pressure in the opening game but lost on time, the cruellest margin in blitz chess, where the clock is as much an opponent as the player across the board. Carlsen then capitalised on a blunder in the second game, leaving him needing only a draw to secure the title, which he achieved in the third game to close out the match 2.5-0.5 without needing a fourth.",
+      "The title caps a remarkable year for the 36-year-old Norwegian, who also won the FIDE Freestyle Chess World Championship and the Esports World Cup chess competition in 2026. Winning across classical-adjacent, freestyle and esports formats in a single year is a statement about adaptability as much as raw strength: different time controls, different starting positions and different stages, same name on the trophy. For Gurel, reaching a world final at 18 and troubling Carlsen in the opener marks him as a name the chess world will watch closely in 2027.",
+      "“It feels great, this was certainly one that did not come easy,” Carlsen said. “I felt my rapid performance was better, but I did not have margins there.” That honesty is part of the story: the margins in Istanbul were thin, a flag fall and a blunder, yet the outcome was the same as the previous four years. Ten world blitz titles, five in a row, and a champion still finding a way through when the games refuse to run smoothly."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Rockin Eve Disney",
+    "headline": "Rockin Eve Disney+ debut tonight as Lainey Wilson headlines Times Square",
+    "dek": "The Rockin Eve Disney+ livestream runs for the first time tonight from 8 p.m. ET, with Lainey Wilson headlining Times Square just before midnight.",
+    "slug": "rockin-eve-disney-plus-lainey-wilson-times-square",
+    "img": "assets/hero-new-year-ball-crowd-night.webp",
+    "imgAlt": "Crowd seen from behind under a glowing crystal ball and confetti in a city square at night, blank billboards above",
+    "caption": "Photo: FindsMart Daily original — created for this story. Ryan Seacrest leads the Times Square countdown with co-host Rita Ora.",
+    "keywords": [
+      "Rockin Eve Disney plus first time",
+      "Lainey Wilson Times Square midnight",
+      "Ryan Seacrest Rita Ora hosts",
+      "80 songs Hilary Duff Las Vegas"
+    ],
+    "tags": [
+      "NewYearsEve",
+      "LaineyWilson",
+      "DisneyPlus",
+      "EntertainmentNews"
+    ],
+    "take": [
+      "Hilary Duff kicks things off in Las Vegas with “What Dreams Are Made Of”, 20 years after she co-hosted the show.",
+      "The celebration airs on 150 iHeartRadio stations from 8 p.m. ET and arrives on Hulu the day after the Disney+ livestream."
+    ],
+    "sourceName": "iHeartCountry Radio — What time is New Year’s Rockin’ Eve? How to watch and listen for free, December 30, 2026",
+    "sourceUrl": "https://country.iheart.com/content/2026-12-30-new-years-rockin-eve-2027-how-to-watch-listen-and-whos-performing/",
+    "sourceNote": "iHeartCountry Dec30: Dick Clark New Year Rockin Eve Ryan Seacrest2027 airs live Thu Dec31 8pm ET ABC listen free iHeartRadio stream live Disney+ first time arrive Hulu next day; Seacrest Times Square co-host Rita Ora Druski Chicago Navy Pier Rob Gronkowski Julianne Hough Las Vegas; 150 iHeartRadio stations starting8pm ET app stations listed; night >80 songs Hilary Duff kicks Las Vegas What Dreams Are Made Of 20 years after co-hosted; Lainey Wilson big moment Times Square headline just before midnight; Charlie Puth Chaka Khan each perform Times Square Ball Carly Rae Jepsen Run Away With Me; Chicago Smashing Pumpkins joined My Chemical Romance guitarist Frank Iero; country Brooks Dunn Luke Bryan Megan Moroney Riley Green Shaboozey Stella Lefty Vincent Mason; pop rock Bebe Rexha Becky G JADE Journey Natasha Bedingfield RAYE Teddy Swims The Beaches Third Eye Blind Train; R&B hip-hop Boyz II Men Earth Wind Fire Flo Rida Womack Sisters DJ Cassidy Pass Mic Live Ashanti Nelly NE-YO.",
+    "body": [
+      "The Rockin Eve Disney+ era begins tonight, Thursday, December 31, when Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest 2027 airs live at 8 p.m. ET on ABC and streams live on Disney+ for the first time, before arriving on Hulu the next day. Viewers without cable can also listen to the whole celebration free on iHeartRadio, with the show carried on 150 stations across the country from 8 p.m. ET. It is the biggest change in how the annual countdown reaches its audience in years.",
+      "The hosting map spans three cities. Ryan Seacrest is back in Times Square to lead the countdown with co-host Rita Ora, Druski will help Chicago ring in the new year at Navy Pier, and Rob Gronkowski and Julianne Hough take over Las Vegas. That structure lets the broadcast cut between the ball drop in New York, a Central time celebration in Chicago and a party in Las Vegas, rather than asking one stage to carry the entire night.",
+      "Musically, the night is packed with more than 80 songs. Hilary Duff kicks things off in Las Vegas with “What Dreams Are Made Of”, 20 years after she co-hosted the show, while Lainey Wilson has the big moment in Times Square, headlining just before midnight. Charlie Puth and Chaka Khan will each perform at the Times Square Ball, Carly Rae Jepsen will sing “Run Away With Me”, and in Chicago hometown rockers The Smashing Pumpkins will be joined by My Chemical Romance guitarist Frank Iero.",
+      "The rest of the lineup mixes generations and genres: country from Brooks & Dunn, Luke Bryan, Megan Moroney, Riley Green, Shaboozey and Stella Lefty with Vincent Mason; pop and rock from Bebe Rexha, Becky G, JADE, Journey, Natasha Bedingfield, RAYE, Teddy Swims, The Beaches, Third Eye Blind and Train; and R&B and hip-hop from Boyz II Men, Earth, Wind & Fire, Flo Rida, The Womack Sisters and DJ Cassidy’s “Pass The Mic Live!” with Ashanti, Nelly and NE-YO. However you watch, on ABC, Disney+ or radio, Wilson’s pre-midnight set is the moment the whole night builds towards."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "USA",
+    "mainKeyword": "Yosemite National Park closure",
+    "headline": "Yosemite National Park closure runs to January 1 as storm floods California",
+    "dek": "The Yosemite National Park closure began at 8 a.m. on December 30 and runs to January 1, as an atmospheric river brings flooding, wind and heavy snow.",
+    "slug": "yosemite-national-park-closure-storm-january-1",
+    "img": "assets/hero-yosemite-storm-flood-valley.webp",
+    "imgAlt": "Granite cliffs and pine forest in mist above a swollen muddy river during a winter storm",
+    "caption": "Photo: FindsMart Daily original — created for this story. Forecasts call for 8 to 12 inches of rain in Yosemite over about two and a half days.",
+    "keywords": [
+      "Yosemite National Park closure January 1",
+      "atmospheric river California flooding",
+      "8 to 12 inches rainfall Yosemite",
+      "Curry Village lodging exempt"
+    ],
+    "tags": [
+      "Yosemite",
+      "CaliforniaStorm",
+      "NationalParks",
+      "USANews"
+    ],
+    "take": [
+      "Information centres and shuttle services will not operate during the closure, the National Park Service said.",
+      "Visitors with existing lodging at Curry Village, Yosemite Valley Lodge or The Ahwahnee may still enter the park."
+    ],
+    "sourceName": "USA TODAY — Yosemite National Park closes as winter storm hits California, December 30, 2026",
+    "sourceUrl": "https://www.usatoday.com/story/travel/experience/national-parks/2026/12/30/yosemite-national-park-weather-storm-closure/93424148007/",
+    "sourceNote": "USA TODAY Dec30: Yosemite temporarily close most visitors powerful winter storm heavy rainfall strong winds snow California; NPS closure began8am Wed Dec30 entire park scheduled until8am Fri Jan1 2027 unless extended; potent atmospheric river widespread flash flooding damaging winds significant snowfall mountain communities dangerous travel heading new year; Yosemite forecasts8-12 inches rainfall next2.5 days sustained winds30mph gusts50 heavy snow accumulation; superintendent Ray McPadden safety highest priority appreciate cooperation proactive protect people park resources; exempt existing lodging Curry Village excluding tent cabins Yosemite Valley Lodge Ahwahnee rentals Wawona Foresta Yosemite West; park residents Yosemite communities utility essential delivery contractors documentation; information centers shuttle will not operate; latest website official social.",
+    "body": [
+      "The Yosemite National Park closure began at 8 a.m. on Wednesday, December 30, and is scheduled to remain in effect until 8 a.m. on Friday, January 1, 2027, unless extended, the National Park Service announced, as a powerful winter storm brings heavy rainfall, strong winds and snow to California. The closure applies to the entire park and shuts one of America’s most visited landscapes to most visitors for the final days of the year, a rare step that shows how serious forecasters judge the incoming weather to be.",
+      "The cause is a potent atmospheric river moving across California, bringing widespread flash flooding, damaging winds and significant snowfall in mountain communities, with forecasters warning the storm could create dangerous travel conditions across the state heading into the new year. In Yosemite itself, forecasts call for 8 to 12 inches of rainfall over the next two and a half days, sustained winds of 30 mph with gusts reaching 50 mph, and heavy snow accumulation throughout the park — a combination that threatens roads, trails and the valley floor at once.",
+      "“Safety is our highest priority. We appreciate the public’s cooperation as we take proactive steps to protect people and park resources during this storm,” Ray McPadden, superintendent of Yosemite National Park, said in a statement. Information centres and shuttle services will not operate during the closure, and visitors are being directed to the park website and official social media accounts for the latest information before attempting any journey.",
+      "Not everyone is turned away. Visitors with existing lodging reservations at Curry Village, excluding tent cabins, Yosemite Valley Lodge, The Ahwahnee, or rentals in Wawona, Foresta and Yosemite West may still enter, as may park residents, residents of Yosemite communities, utility providers, essential service providers, delivery services and contractors with appropriate documentation. Everyone else planning a New Year trip to the valley should treat January 1 at 8 a.m. as the earliest possible reopening, not a guarantee, and check conditions before setting out."
+    ]
+  },
+  {
     "dateFull": "Wednesday, December 30, 2026",
     "dateLine": "December 30, 2026",
     "dateShort": "Dec 30, 2026",
