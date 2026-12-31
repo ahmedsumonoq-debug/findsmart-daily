@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "December 31, 2026",
     "dateShort": "Dec 31, 2026",
     "category": "World",
+    "mainKeyword": "Houthis threaten Riyadh tower",
+    "headline": "Houthis threaten Riyadh tower as Saudi coalition destroys ballistic missile",
+    "dek": "Houthis threaten Riyadh tower Al Majdoul early on Thursday, and Saudi authorities lifted a danger alert about 10 minutes later after intercepting a missile.",
+    "slug": "houthis-threaten-riyadh-tower-missile-intercepted",
+    "img": "assets/hero-riyadh-twisted-tower-dawn.webp",
+    "imgAlt": "Twisted glass skyscraper above an empty avenue at dawn in a desert capital, smoke haze on the horizon",
+    "caption": "Photo: FindsMart Daily original — created for this story. Al Majdoul Tower is a 54-storey skyscraper on King Fahd Road, completed in 2019.",
+    "keywords": [
+      "Houthis threaten Riyadh tower Al Majdoul",
+      "Saudi coalition destroys ballistic missile",
+      "Riyadh danger alert 10 minutes",
+      "Vision 2030 investor caution"
+    ],
+    "tags": [
+      "SaudiArabia",
+      "Houthis",
+      "Riyadh",
+      "WorldNews"
+    ],
+    "take": [
+      "There were no immediate reports of damage or casualties after the interception on Thursday morning.",
+      "Saudi Finance Minister Mohammed al-Jadaan said last month the country is resilient enough to withstand a prolonged conflict with the Houthis."
+    ],
+    "sourceName": "bdnews24 / Reuters — Yemen’s Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile, December 31, 2026",
+    "sourceUrl": "https://bdnews24.com/world/middle-east/5udik5rnup",
+    "sourceNote": "bdnews24/Reuters Dec31 04:12 UTC: Saudi-led coalition Thu destroyed ballistic missile launched Iran-aligned Houthis targeted commercial tower Riyadh unrelenting pressure; no immediate damage casualties; attacking commercial towers symbols economic ambitions energy critical infrastructure since July extension Iran conflict ended four years relative calm Yemen decade civil war; Saudi top oil exporter US most important Arab ally; early Thu urged evacuate Al Majdoul Tower 54-storey King Fahd Road target; completed2019 244m 800ft offices hospitality entertainment dining; minutes after warning authorities alert potential danger Riyadh around10min later danger passed; coalition intercepted destroyed missile towards Riyadh region; Saudi backed internationally recognised government since leading coalition2015 seized Sanaa2014; escalating since July resumed air strikes Houthi-held; part Iran proxy network leverage US Israel; investors cautious Vision2030 MBS wean off oil diversify mega-projects; Finance Minister Mohammed al-Jadaan last month resilient enough withstand prolonged conflict.",
+    "body": [
+      "Houthis threaten Riyadh tower Al Majdoul in an early-morning warning on Thursday, December 31, before the Saudi-led coalition said it had destroyed a ballistic missile launched by the Iran-aligned group towards the Saudi capital. There were no immediate reports of damage or casualties. The sequence was fast: the Houthis urged people to evacuate the tower, Saudi authorities issued an alert warning of potential danger in Riyadh minutes later, and around 10 minutes after that they announced the danger had passed. The coalition subsequently said it had intercepted and destroyed a ballistic missile launched towards the Riyadh region.",
+      "The named target matters. Al Majdoul Tower is a 54-storey skyscraper on King Fahd Road, completed in 2019 and standing 244 metres, or 800 feet, tall, housing offices as well as hospitality, entertainment and dining facilities. The Houthis have been attacking commercial towers, symbols of the kingdom’s economic ambitions, as well as energy facilities and other critical infrastructure since July, in an extension of the Iran conflict that ended four years of relative calm in Yemen’s decade-long civil war.",
+      "The wider stakes reach beyond one building. Saudi Arabia, the world’s top oil exporter, is the United States’ most important Arab ally, and it has backed Yemen’s internationally recognised government against the Houthis since leading a military coalition intervention in 2015, after the group seized the capital Sanaa in 2014. In response to escalating Houthi attacks since July, Saudi Arabia has resumed air strikes against Houthi-held areas in Yemen. The Houthis are part of Iran’s regional proxy network, built up over years to give it military leverage over its foes, the United States and Israel.",
+      "Investors have turned cautious as the cross-border hostilities threaten the kingdom’s Vision 2030, Crown Prince Mohammed bin Salman’s plan to wean the country off oil and diversify its economy through mega-projects. Saudi Finance Minister Mohammed al-Jadaan said last month that the country is “resilient enough to withstand a prolonged conflict” with the Houthis. Thursday’s 10-minute alert showed both sides of that claim at once: the defences held, but a landmark tower in the capital can now be named as a target before breakfast on New Year’s Eve."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "Tech",
+    "mainKeyword": "SK hynix ASML equipment",
+    "headline": "SK hynix ASML equipment deal worth nearly $7 billion for AI memory push",
+    "dek": "The SK hynix ASML equipment purchase of about $6.954 billion over two years will equip a new Yongin factory making memory chips for AI data centres.",
+    "slug": "sk-hynix-asml-equipment-7-billion-ai-memory",
+    "img": "assets/hero-chip-cleanroom-lithography.webp",
+    "imgAlt": "Engineer in a white cleanroom suit seen from behind beside a large white lithography machine and silicon wafers",
+    "caption": "Photo: FindsMart Daily original — created for this story. The new equipment should enable production of about 200,000 silicon wafers per month.",
+    "keywords": [
+      "SK hynix ASML equipment 6.954 billion",
+      "Yongin factory AI data centre memory",
+      "200000 silicon wafers per month",
+      "DUV EUV lithography machines"
+    ],
+    "tags": [
+      "SKhynix",
+      "ASML",
+      "AIChips",
+      "TechNews"
+    ],
+    "take": [
+      "ASML is the world’s leading supplier of DUV machinery and its only supplier of the more advanced EUV machines.",
+      "SK hynix raised more than $26 billion in a US initial public offering this summer, after its valuation passed $1 trillion."
+    ],
+    "sourceName": "SiliconANGLE — SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML, December 30-31, 2026",
+    "sourceUrl": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/",
+    "sourceNote": "SiliconANGLE Dec30 published Dec31 02:45 UTC updated03:35: South Korean SK hynix intends splurge around6.954bn new chipmaking equipment Netherlands ASML over next two years; regulatory filing expand manufacturing satisfy AI appetite memory; new DUV EUV lithography equip new factory under construction Yongin south Seoul online next year mass-produce memory AI data centers; hopes acquire install by early2028 pay each delivered timely roadmap; quote lead time signing advance brought sequentially two years production plans; ASML leading DUV only EUV wavelengths etch microscopic circuits wafers; investors concerned revenue US lawmakers tough restrictions sale China big market; EUV smaller intricate patterns computing power; DUV tens millions piece most expensive about75m Omdia M.S. Song Reuters EUV hundreds millions; raised >26bn US IPO summer already Korean traded valuation soared past1 trillion; one month after US listing invest38bn Yongin fab next-gen eight-layer HBM4E; latest purchase enable about200,000 wafers month.",
+    "body": [
+      "The SK hynix ASML equipment deal will see the South Korean chip giant spend around $6.954 billion on new chipmaking equipment from Netherlands-based ASML Holding over the next two years, the company said in a regulatory filing reported on December 30. The investment will reportedly enable it to expand manufacturing capacity to satisfy the artificial intelligence industry’s voracious appetite for memory, the component that has become one of the tightest bottlenecks in building AI data centres.",
+      "The machines are headed for a new factory currently under construction in Yongin, south of Seoul, which is slated to come online next year and will mass-produce memory chips for AI data centers and other applications. SK hynix said the new deep ultraviolet and extreme ultraviolet lithography machines will equip that plant, that it hopes to acquire and install the equipment by early 2028, and that it will pay for each machine as it is delivered. “Considering the lead time required for equipment manufacturing and delivery, the company is signing the purchase agreements in advance, and the actual equipment will be brought in sequentially over the next two years in accordance with the company’s production plans,” SK hynix said.",
+      "For ASML, the order is welcome news. It is the world’s leading supplier of DUV machinery and the only supplier of the more advanced EUV machines, named after the wavelengths of light they use to etch microscopic circuits onto silicon wafers, and investors have grown concerned about its revenue prospects after US lawmakers voted for tough new restrictions on sales of chipmaking equipment to China, one of its biggest markets. Both machine types are essential for advanced semiconductors, but EUV enables much smaller and more intricate patterns, increasing the computing power of the chips produced. DUV machines cost tens of millions of dollars apiece, about $75 million for the most expensive models according to Omdia analyst M.S. Song, while EUV prices rise to hundreds of millions.",
+      "SK hynix can afford the bill. This summer it raised more than $26 billion through a blockbuster initial public offering in the US, a couple of months after its valuation soared past the $1 trillion mark for the first time, and one month after that listing it announced it would invest $38 billion in the Yongin fab, which will manufacture its next-generation eight-layer HBM4E chips among other products. The latest ASML purchase will enable production of about 200,000 silicon wafers per month, the company said — a measure of how much AI memory the world is expected to need."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "Business",
+    "mainKeyword": "Oil prices jump Iran",
+    "headline": "Oil prices jump Iran strike report lifts Brent 3.7% to $87.43 a barrel",
+    "dek": "Oil prices jump Iran fears on Thursday as Brent rose $3.11 to $87.43 and WTI gained 3.8% to $79.28 after a report Trump is weighing fresh attacks.",
+    "slug": "oil-prices-jump-iran-strikes-brent-8743",
+    "img": "assets/hero-oil-tanker-refinery-sunrise.webp",
+    "imgAlt": "Oil tanker sailing past offshore refinery towers under an orange sunrise sky",
+    "caption": "Photo: FindsMart Daily original — created for this story. In 2026 both benchmarks are set to surge at the fastest pace since 2021.",
+    "keywords": [
+      "Oil prices jump Iran strikes report",
+      "Brent 87.43 WTI 79.28",
+      "Strait of Hormuz shipping disruption",
+      "geopolitical premium 2027 oil"
+    ],
+    "tags": [
+      "OilPrices",
+      "BrentCrude",
+      "Iran",
+      "BusinessNews"
+    ],
+    "take": [
+      "Phillip Nova analyst Priyanka Sachdeva said oil could carry a geopolitical premium through at least the first six months of 2027.",
+      "The president has yet to make a final call, but the Pentagon has an array of options ready, the report said."
+    ],
+    "sourceName": "Channel News Asia / Reuters — Oil prices up nearly 4% following report that US is weighing new Iran strikes, December 31, 2026",
+    "sourceUrl": "https://www.channelnewsasia.com/business/oil-prices-up-nearly-4-following-report-us-weighing-new-iran-strikes-6744011",
+    "sourceNote": "CNA/Reuters Dec31 published09:53 SGT updated12:34: oil rose nearly4% Thu NYT Trump weighing fresh attacks Iran adding pressure Houthi strikes Saudi; Brent rose3.11 3.7% to87.43 0420GMT WTI rose2.92 3.8% to79.28; 2026 both benchmarks set surge fastest pace since2021; Phillip Nova Priyanka Sachdeva geopolitical premium at least first six months2027 biggest challenge unresolved disruption shipping Strait Hormuz; Trump seriously weighing return major strikes NYT US Israeli officials yet final call Pentagon array options scale timing not clear; separately Saudi Thu alert potential danger Houthi evacuate Al Majdoul Riyadh around10min danger passed; conflict spillover US-Israeli war Iran started late Feb rattled energy restricting shipments strategic waterways; claimed intensifying attacks energy southern Najran Jazan Aramco pumping east Yanbu key Red Sea hub; past months attacked skyscrapers economic ambitions Aramco PIF buildings King Abdullah Financial District showcase attract global firms.",
+    "body": [
+      "Oil prices jump Iran fears on Thursday, December 31, after the New York Times reported that US President Donald Trump was weighing a fresh round of attacks on Iran, adding to pressure on prices following Houthi strikes on Saudi Arabia. Brent crude futures rose $3.11, or 3.7 per cent, to $87.43 a barrel at 0420 GMT, while US West Texas Intermediate futures rose $2.92, or 3.8 per cent, to $79.28. In 2026, both benchmarks are set to surge at the fastest pace since 2021, a year-end reminder that energy markets have spent the year pricing war risk.",
+      "Analysts see little quick relief. “Oil prices could continue to carry a geopolitical premium through at least the first six months of 2027,” said Phillip Nova analyst Priyanka Sachdeva. “The biggest challenge remains the unresolved disruption to shipping through the Strait of Hormuz.” That waterway is the chokepoint traders watch first: any renewed strikes that further restrict shipments through strategic waterways would tighten supply far beyond Iran itself.",
+      "The report itself leaves the decision open. Trump is seriously weighing a return to major military strikes in Iran, the Times reported, citing US and Israeli officials. The president has yet to make a final call, but the Pentagon has an array of options ready, the report said, adding that the scale and timing of the plans were not clear. Markets, however, do not wait for final calls; they moved within hours, helped by a second shock the same morning, when Saudi authorities issued an alert of potential danger after a Houthi warning urged people to immediately evacuate Al Majdoul Tower in Riyadh, before announcing around 10 minutes later that the danger had passed.",
+      "The two stories are one conflict. The fighting between the Houthis and Saudi Arabia, one of Washington’s closest Arab allies, is a spillover from the US-Israeli war on Iran, which started in late February and has rattled energy markets by restricting shipments. The Iran-aligned group claimed it had been intensifying attacks on energy facilities in the southern Saudi regions of Najran and Jazan and an Aramco pumping station east of Yanbu, the kingdom’s key Red Sea oil export hub, and in recent months it has attacked Saudi skyscrapers including the Aramco and Public Investment Fund buildings in the King Abdullah Financial District. For drivers and businesses heading into 2027, Thursday’s near-4 per cent jump is the premium they may keep paying."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "Sports",
+    "mainKeyword": "Arsenal extend Premier League",
+    "headline": "Arsenal extend Premier League lead to six points with 2-1 win at Fulham",
+    "dek": "Arsenal extend Premier League lead to six points by coming from behind to beat Fulham 2-1, while Liverpool thrashed 10-man Aston Villa 5-2.",
+    "slug": "arsenal-extend-premier-league-lead-fulham-2-1",
+    "img": "assets/hero-football-red-celebration-night.webp",
+    "imgAlt": "Footballers in red shirts seen from behind celebrating under stadium floodlights before a packed crowd",
+    "caption": "Photo: FindsMart Daily original — created for this story. Christos Tzolis grabbed the winner at the end of a rapid counter-attack started by David Raya.",
+    "keywords": [
+      "Arsenal extend Premier League lead six points",
+      "Fulham 2-1 Hincapie Tzolis",
+      "Liverpool Aston Villa 5-2 Mings red",
+      "Manchester United Sunderland 2-0 Rashford"
+    ],
+    "tags": [
+      "Arsenal",
+      "PremierLeague",
+      "Liverpool",
+      "SportsNews"
+    ],
+    "take": [
+      "Manchester United beat Sunderland 2-0 for back-to-back wins, climbing to 15th and four points clear of the relegation zone.",
+      "Moises Caicedo scored twice as Chelsea cruised to a 4-0 win at bottom-of-the-table Ipswich."
+    ],
+    "sourceName": "The New Indian Express / AFP — Arsenal extend Premier League lead, Man Utd pull clear of trouble, December 31, 2026",
+    "sourceUrl": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/31/arsenal-extend-premier-league-lead-man-utd-pull-clear-of-trouble",
+    "sourceNote": "NIE/AFP updated Dec31 06:13: Arsenal came behind beat Fulham2-1 extend lead six points Man Utd step survival2-0 Sunderland; Liverpool two down beat10-man Villa5-2 back top four; draws Man City Brighton Tue chance pull clear despite drawing five previous seven; Fulham11 without win three points safety scare Craven Cottage; wait clean sheet10 Calvin Bassey early lead; Piero Hincapie levelled Christos Tzolis winner rapid counter started David Raya; Arteta needed win been while won away league extremely difficult happy; United breathing Rashford back-to-back first season ended two-year wait Forest Sun netted inside two minutes Old Trafford; Pochettino afford Fernandes waste penalty made amends thunderous Rashford pass midway second; victory20-time champions15th four clear relegation; Pochettino very good week solid; Villa headed top four Pau Torres opener McGinn penalty Liverpool ropes; Mings red just before half wild lunge Mac Allister swung; Trey Nyoni jinking pulled before break; Mac Allister prodded Szoboszlai cross Chiesa classy first touch complete comeback; Koumas empty net Wirtz rounded; Villa eighth tight Champions League after Brentford Chelsea; Caicedo twice Chelsea4-0 bottom Ipswich Rogers third Joao Pedro fourth two games bench; Brentford sixth Coventry defensive3-1 home; Barnes double Newcastle early Forest point Delap Gibbs-White2-2; Palace six unbeaten ended Bournemouth2-0 late Brooks Kluivert.",
+    "body": [
+      "Arsenal extend Premier League lead to six points after coming from behind to beat Fulham 2-1 at Craven Cottage, in results reported on Thursday, December 31. Draws for Manchester City and Brighton on Tuesday gave the Gunners the chance to pull clear at the top once more, despite drawing five of their previous seven league games, and they took it — though not without a scare from a Fulham side now 11 games without a win and three points from safety.",
+      "Arsenal’s wait for a clean sheet extended to 10 games when Calvin Bassey gave the home side an early lead. Piero Hincapie quickly levelled before Christos Tzolis grabbed the winner at the end of a rapid counter-attack started by the quick thinking of goalkeeper David Raya. “We needed a win like this, it’s been a while since we’ve won away from home,” said Arsenal boss Mikel Arteta. “This league is becoming extremely difficult for everybody but we are really happy with where we are.”",
+      "The night’s wildest game was at Villa Park, where Liverpool came from two goals down to beat 10-man Aston Villa 5-2 and move back into the top four. Pau Torres’s opener and a penalty from John McGinn had Liverpool on the ropes and Villa headed into the top four, but Tyrone Mings’s red card just before half-time for a wild lunge on Alexis Mac Allister completely swung momentum. Trey Nyoni pulled a goal back before the break, Mac Allister prodded in from Dominik Szoboszlai’s cross, Federico Chiesa completed the comeback with his first touch, and Lewis Koumas and Florian Wirtz rounded off the scoring. Villa fell to eighth after victories for Brentford and Chelsea.",
+      "Elsewhere, Manchester United took another big step towards survival with a 2-0 win over Sunderland, Marcus Rashford scoring inside two minutes and Bruno Fernandes making amends for a wasted penalty with a thunderous finish, taking the 20-time champions up to 15th and four points clear of the relegation zone. Moises Caicedo scored twice as Chelsea cruised to a 4-0 win at bottom-of-the-table Ipswich, Brentford climbed to sixth by winning 3-1 at Coventry, Nottingham Forest fought back for a 2-2 draw at Newcastle, and Bournemouth ended Crystal Palace’s six-game unbeaten run 2-0. Arsenal, though, end the year six points clear."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "Entertainment",
+    "mainKeyword": "Big NYE Party Steps",
+    "headline": "Big NYE Party Steps and Blue headline BBC One countdown to 2027 tonight",
+    "dek": "The Big NYE Party Steps and Blue special starts at 11.30pm on BBC One tonight, pausing for midnight fireworks before resuming until 12.45am.",
+    "slug": "big-nye-party-steps-blue-bbc-one-countdown",
+    "img": "assets/hero-london-thames-fireworks-nye.webp",
+    "imgAlt": "Crowd with sparklers on a river embankment watching fireworks above a clock tower and bridge at night",
+    "caption": "Photo: FindsMart Daily original — created for this story. Rylan Clark and Michelle Visage host the BBC One party.",
+    "keywords": [
+      "Big NYE Party Steps Blue BBC One",
+      "Jools Annual Hootenanny BBC Two 11.30",
+      "Rylan Clark Michelle Visage host",
+      "Hogmanay BBC One Scotland Lulu"
+    ],
+    "tags": [
+      "NewYearsEve",
+      "BBC",
+      "Steps",
+      "EntertainmentNews"
+    ],
+    "take": [
+      "Jools Holland’s Annual Hootenanny runs on BBC Two from 11.30pm to 1.30am with Simply Red, Jessie Ware and Texas among the guests.",
+      "BBC One Scotland instead carries Hogmanay from 11.30pm to 12.30am, with Lulu among the performers in Edinburgh."
+    ],
+    "sourceName": "Gazette & Herald / PA — How to watch New Year’s Eve countdown on TV and streaming, December 31, 2026",
+    "sourceUrl": "https://www.gazetteherald.co.uk/news/national/uk-today/26854428.watch-new-years-eve-countdown-tv-streaming/",
+    "sourceNote": "Gazette Herald/PA published Dec31 05:00 UTC: as2026 close prepare welcome new year parties; watching countdown essential; channels familiar hosts; Big NYE Party Steps Blue BBC One iPlayer special build-up; pop bands reliving biggest late1990s early00s Rylan Clark Michelle Visage host; synopsis sing heart celebrate perfect build-up world-famous midnight fireworks toast straight after dance into2027; start11.30pm pause briefly fireworks midnight resume12.10am finish12.45am; Jools Annual Hootenanny BBC Two11.30pm-1.30am countdown Rhythm Blues Orchestra guests Simply Red Jessie Ware Texas Andrew Roachford Eve Paul Heaton James Emmanuel Jamie Miller Kingfishr Ruby Turner; Hogmanay BBC One Scotland Amy Irons musicians Lulu; Des Clarke fireworks Edinburgh Princes Street11.30pm-12.30am; ITV News fireworks11.50pm just after midnight.",
+    "body": [
+      "The Big NYE Party Steps and Blue special is BBC One’s answer to New Year’s Eve tonight, Thursday, December 31, with the pop bands reliving some of their biggest songs from the late 1990s and early 00s while Rylan Clark and Michelle Visage host. Like every year, BBC One and BBC iPlayer have a special programme in the build-up to the New Year being welcomed in, and this year it is built on pure nostalgia: two groups whose routines a generation can still copy in the living room.",
+      "The timing is designed around midnight. The programme starts at 11.30pm and pauses briefly for the fireworks display at midnight before resuming at 12.10am to finish at 12.45am. Its synopsis promises viewers they can “sing your heart out and celebrate with the perfect build-up to the world-famous midnight fireworks and then toast the New Year straight after”, adding: “Make it a night to remember as we dance our way into 2027 together.”",
+      "Viewers who prefer live bands have the traditional alternative at exactly the same time. Jools Holland hosts his Annual Hootenanny on BBC Two from 11.30pm to 1.30am, including a countdown, with his Rhythm & Blues Orchestra welcoming Simply Red, Jessie Ware, Texas, Andrew Roachford, Eve, Paul Heaton, James Emmanuel, Jamie Miller, Kingfishr and Ruby Turner. It is the longest-running party on the schedule, and the choice between Steps and Blue on One and Jools on Two is now as much a part of British New Year’s Eve as the fireworks themselves.",
+      "Scotland gets its own celebration. BBC One Scotland hosts Hogmanay with Amy Irons leading coverage and Lulu among the musicians performing, while Des Clarke leads coverage of the fireworks from Edinburgh’s Princes Street between 11.30pm and 12.30am. ITV News is expected to show the fireworks during its programme from 11.50pm until just after midnight. However households watch, the countdown to 2027 tonight offers a clear menu: pop nostalgia, a live-music institution, or Hogmanay in Edinburgh."
+    ]
+  },
+  {
+    "dateFull": "Thursday, December 31, 2026",
+    "dateLine": "December 31, 2026",
+    "dateShort": "Dec 31, 2026",
+    "category": "World",
     "mainKeyword": "Russia launches missiles",
     "headline": "Russia launches missiles and 350 drones at Ukraine hours before New Year truce",
     "dek": "Russia launches missiles and nearly 350 drones at Ukraine energy, heating and water sites overnight, hours before a short New Year truce was due to start.",
