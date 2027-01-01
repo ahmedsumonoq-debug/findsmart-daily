@@ -1,6 +1,234 @@
 /* FindsMart Daily article data - extracted Dec 21 for homepage speed. Load before main script. */
 var ARTICLES = [
   {
+    "body": [
+      "A Kashmir avalanche kills 65 people after burying a remote village in the Himalayas, in a disaster that went unreported for days because survivors had no way to call for help. Indian authorities said the tragedy at GG Sheikh village in the Gurez valley only came to light on Thursday, December 31, when some villagers managed to climb down to an area with a network signal and raise the alarm.",
+      "Federal minister Jitendra Singh said the avalanche likely struck two or three days earlier and that many people remain missing. “More than 65 lives have been lost, and the recovery of the bodies is proving difficult,” he told news agency ANI. The village had already been completely cut off for a week following the heaviest snowfall in decades, and the disaster could become one of the country's deadliest avalanches in years.",
+      "The rescue itself is dangerous. Army teams and national and state disaster response teams are working in Gurez, but Deputy Chief Minister Surinder Choudhary said aircraft landing causes snow to shift, creating a risk of additional avalanches, which forced a temporary pause in flight operations. Footage from the area showed rescuers shifting snow with excavators while locals shovelled deep snow from their roofs. The Indian Air Force set up a task force on Thursday to deal with the adverse weather.",
+      "GG Sheikh sits nearly 200 kilometres from Srinagar at an altitude of around 2,400 metres, surrounded by snow-covered mountains, and is often cut off in winter. Extreme snowfall has triggered multiple avalanches across Indian Kashmir in recent days, killing at least 25 other people, and lawmaker Nazir Ahmad Khan said it is still not clear how many are trapped. Prime Minister Narendra Modi expressed condolences, while scientist Riyaz Ahmad Mir said the El Niño pattern and climate change may have influenced the extreme conditions."
+    ],
+    "caption": "Photo: FindsMart Daily original — created for this story. GG Sheikh village had already been cut off for a week by the heaviest snowfall in decades.",
+    "category": "World",
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "dek": "A Kashmir avalanche kills 65 people in the Gurez valley village of GG Sheikh, reported only on Thursday when survivors reached a network signal to call for help.",
+    "headline": "Kashmir avalanche kills 65 as buried Gurez village waits days for rescue",
+    "img": "assets/hero-kashmir-avalanche-snow-village.webp",
+    "imgAlt": "Snow-buried Himalayan stone village with rescue workers in orange jackets and an excavator under grey mountains",
+    "keywords": [
+      "Kashmir avalanche kills 65 Gurez",
+      "GG Sheikh village buried snow",
+      "Jitendra Singh recovery difficult",
+      "heaviest snowfall decades Himalayas"
+    ],
+    "mainKeyword": "Kashmir avalanche kills 65",
+    "slug": "kashmir-avalanche-kills-65-gurez-village-buried",
+    "sourceName": "Reuters via GMA News Online — At least 65 dead in avalanche in Indian Kashmir, December 31, 2026",
+    "sourceNote": "Reuters Dec31: at least65 killed massive avalanche remote village Indian Kashmir reported Thu survivors reached network signal; buried GG Sheikh Gurez Himalayas likely struck 2-3 days ago many missing minister Jitendra Singh; village cut off week heaviest snowfall decades; more than65 lives lost recovery bodies difficult ANI; villagers climbed down reach network report; extreme snowfall multiple avalanches isolated villages stranded thousands weather incidents at least25 others recent days; experts unusually wet winter storms exceptional Dec snowfall; footage excavators locals shovelling roofs; army national/state disaster teams rescue, aircraft difficult deputy CM Surinder Choudhary landing shifts snow risk additional avalanches temporary pause; nearly200km Srinagar altitude2400m car6h cut off winter; IAF task force Thu coordinating local admin; several villages cut off week lawmaker Nazir Ahmad Khan multiple avalanches unclear trapped; SDRF army police efforts heavy snow hampering; PM Modi condolences; El Nino climate may influenced scientist Riyaz Ahmad Mir National Institute Hydrology.",
+    "sourceUrl": "https://www.gmanetwork.com/news/topstories/world/1014244/at-least-65-dead-in-avalanche-in-indian-kashmir-amid-worst-snowfall-in-decades/story/",
+    "tags": [
+      "Kashmir",
+      "Avalanche",
+      "India",
+      "WorldNews"
+    ],
+    "take": [
+      "The avalanche likely struck two or three days before it was reported, and many people remain missing.",
+      "Rescue flights were paused because aircraft landing can shift snow and trigger further avalanches."
+    ]
+  },
+  {
+    "body": [
+      "An NSA encryption warning has finally named the systems Washington believes are at risk from AI-assisted mathematical discoveries, ending weeks of speculation across the security world. The US National Security Agency publicly identified the vulnerable cryptographic algorithms on Wednesday, December 30, urging organisations to ditch them quickly in favour of newer and more robust forms of encryption.",
+      "The most consequential name on the list is P-256, a curve used among other things to encrypt traffic between internet users and many of the websites they visit. Also identified were older, deprecated algorithms such as DSA and little-used pairing-based elliptic curve cryptography. Cryptographic algorithms protect everything from instant messages and credit card numbers to biometric passports at borders, so even a partial weakness matters far beyond the tech industry.",
+      "The statement follows a far more cryptic announcement on December 2, when the NSA said AI companies had discovered a “significant threat” to encryption without saying which algorithms were at risk. That warning, paired with an urgent call from leading American tech organisations to upgrade as soon as possible, drew widespread concern. The same week, Google and Mozilla said they were moving away from P-256-derived algorithms.",
+      "Officials insist the new detail is guidance, not escalation. A senior administration official said the announcement was not a sign the threat had grown since December 2, but a roadmap to help less well-resourced organisations prioritise upgrades, while the official line remains that the threat is not “immediate and widespread.” Still, anxiety is high: Google, Anthropic and OpenAI have clamped down on advanced cryptographic research by their users, and KU Leuven professor Bart Preneel said recent work on P-256, while far short of a practical attack, showed codebreaking advances are accelerating."
+    ],
+    "caption": "Photo: FindsMart Daily original — created for this story. The NSA urged organisations to move quickly to newer, more robust encryption.",
+    "category": "Tech",
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "dek": "The NSA encryption warning finally names the algorithms at risk from AI-assisted discoveries, including P-256, which helps secure traffic across much of the web.",
+    "headline": "NSA encryption warning names P-256 as AI discoveries threaten web security",
+    "img": "assets/hero-nsa-encryption-code-wall.webp",
+    "imgAlt": "Cybersecurity operations centre with analysts before a curved wall of glowing blue encryption code",
+    "keywords": [
+      "NSA encryption warning P-256",
+      "AI-assisted discoveries algorithms vulnerable",
+      "DSA pairing-based cryptography NSA",
+      "Google Mozilla moving away P-256"
+    ],
+    "mainKeyword": "NSA encryption warning",
+    "slug": "nsa-encryption-warning-p256-ai-discoveries",
+    "sourceName": "Reuters via Channel News Asia — NSA identifies vulnerable cryptographic algorithms, December 31, 2026",
+    "sourceNote": "Reuters/CNA Dec30 Washington: NSA Wed publicly identified crypto algorithms vulnerable new AI-assisted discoveries urging ditch newer robust encryption; follows cryptic Dec2 NSA AI companies significant threat no algorithms named; urgent call leading American tech orgs move advanced encryption asap widespread concern; algorithms protect data authenticate servers devices internet messages credit cards biometric passports travel cards; elliptic curve family; singled P-256 encrypt traffic users many websites; older deprecated DSA nonstandard little-used pairing-based elliptic curve; P-256 inclusion most meaningful widespread web, little surprise cryptographers speculating weaker; same week first announcement Google Mozilla moving away P-256-derived; new announcement not sign threat escalated since Dec2 senior admin official Wed; amplifying info, major tech pledged accelerate resilient, less resourced need explicit roadmap prioritise; threat not immediate widespread not detailed; DSA particularly vulnerable; official did not address adversaries observed cracking; anxiety high Google Anthropic OpenAI clamped users advanced crypto research; NSA weighing security clearances sensitive AI codebreaking send discoveries vetting Reuters previously; researchers found refined undermine P-256 incl announced week fall far short practical attack Bart Preneel KU Leuven codebreaking accelerating substantial progress short time.",
+    "sourceUrl": "https://www.channelnewsasia.com/business/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-6743811",
+    "tags": [
+      "NSA",
+      "Encryption",
+      "Cybersecurity",
+      "TechNews"
+    ],
+    "take": [
+      "The December 30 statement follows a cryptic December 2 warning that AI companies had found a significant threat to encryption.",
+      "A senior official said the new announcement does not mean the threat has escalated since December 2."
+    ]
+  },
+  {
+    "body": [
+      "Wall Street falls for a fourth consecutive day into the New Year, as fears of renewed US military strikes on Iran sent oil sharply higher and pushed bond yields to levels not seen at a year-end since 2001. Shares closed broadly lower in New York on Thursday, December 31, with investors repositioning for higher energy prices for longer, higher overall prices and higher interest rates.",
+      "Brent crude rose more than 7% to trade above $90 a barrel following reports that President Donald Trump was considering a return to major military strikes in Iran, alongside lingering uncertainty over potential action against Cuba. Market analysts said the risk of renewed Middle East conflict pushed oil higher and reinforced the US dollar's upward momentum heading into year-end. Energy was the only one of the eleven industry sectors to edge up.",
+      "The S&P 500 finished 0.9% lower, the Nasdaq Composite slumped 1% and the Dow Jones Industrial Average shed 0.9%, with industrials pacing the losses. The yield on the benchmark 10-year US note leapt 13 basis points to 5.21%, putting it on track to close the year above 5% for the first time since 2001. A key semiconductor index slid 1.6%, and Nvidia fell 1.3% to close the year down about 28%, its valuation at $3.2 trillion against a peak of $5.8 trillion.",
+      "Rate expectations added to the pressure. CME futures priced an 87.3% probability of a 25-basis-point Federal Reserve increase in January, after minutes from the December meeting showed unanimous backing for the central bank's quarter-point rise and most officials anticipating further tightening. Doubts over whether massive AI buildout spending will pay off also weighed on stocks, and Australian ASX 200 futures pointed down 114 points, or 1.3%, to 8946."
+    ],
+    "caption": "Photo: FindsMart Daily original — created for this story. Ten of the eleven industry sectors fell, with energy the only group to edge up.",
+    "category": "Business",
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "dek": "Wall Street falls broadly into year-end as Brent crude jumps more than 7% above $90 a barrel and the 10-year US yield leaps to 5.21% on Iran strike fears.",
+    "headline": "Wall Street falls for fourth day as Brent jumps above $90 and yields hit 5.21%",
+    "img": "assets/hero-wall-street-red-charts.webp",
+    "imgAlt": "Trading floor with red downward market charts on large screens and an American flag",
+    "keywords": [
+      "Wall Street falls Brent above 90",
+      "S&P 500 fourth consecutive decline",
+      "10-year yield 5.21 percent 2001",
+      "Nvidia down 28 percent year"
+    ],
+    "mainKeyword": "Wall Street falls",
+    "slug": "wall-street-falls-brent-above-90-yields-521",
+    "sourceName": "Finance News Network — Wall Street Falls as Geopolitical Tensions and Inflation Fears Mount, January 1, 2027",
+    "sourceNote": "FNN Jan1 2027 published Dec31 23:38Z: Wall Street closed broadly lower concerns Trump poised authorise renewed military attacks Iran uncertainty Cuba; investors reposition higher energy longer higher prices higher rates; Brent rose more7% above US90 reports Trump considering return major strikes Iran; analysts risk renewed Middle East conflict pushed oil reinforced dollar upward year-end; S&P500 0.9% lower fourth consecutive decline Nasdaq slumped1% Dow shed0.9%; industrials paced losses ten eleven sectors energy edged up; 10y yield leapt13bp 5.21% track close year above5% first since2001; semiconductor index slid1.6% Nvidia fell1.3% close year down about28% scrutiny export controls valuation US3.2tn down peak5.8tn; prospect further Fed tightening AI buildout payoff weighed; CME futures probability 25bp increase Jan 87.3%; Dec Fed minutes unanimous backing quarter-point rise most officials anticipating further tightening; ASX200 futures down114pts 1.3% 8946.",
+    "sourceUrl": "https://www.finnewsnetwork.com.au/archives/finance_news_network6493417.html",
+    "tags": [
+      "WallStreet",
+      "OilPrices",
+      "Stocks",
+      "BusinessNews"
+    ],
+    "take": [
+      "The S&P 500 fell 0.9% for a fourth straight day, the Nasdaq lost 1% and the Dow shed 0.9%.",
+      "CME futures priced an 87.3% probability of a 25-basis-point Fed rate rise in January."
+    ]
+  },
+  {
+    "body": [
+      "The Lakers sale 12.5 billion dollar deal moved a decisive step closer to completion on Thursday, December 31, after buyers Josh Kushner and Bob Iger signed a final purchase agreement for the Los Angeles Lakers. “A final purchase agreement has been reached today for the sale of the Los Angeles Lakers to a group of investors led by Josh Kushner and Bob Iger,” the team said. “We look forward to the NBA's review process in the new year.”",
+      "The proposed record-breaking sale of one of the most successful teams in NBA history was first announced in August, but the transaction bogged down amid threats of litigation. ESPN reported that a major obstacle has now been removed, with current team governor Jeanie Buss planning to drop her lawsuit challenging the sale of her family's share of the club. Six Buss siblings had retained a 17.8% share when the Lakers were sold to billionaire Mark Walter in 2025 in a then-record $10 billion deal.",
+      "The family presented the settlement as a clean resolution. Siblings Jimmy, Johnny, Janie, Joey and Jessie told ESPN they were pleased “to reach a resolution of our ownership of the Lakers that treats all beneficiaries fairly and is in the best interests of the Lakers,” while Jeanie Buss's attorney said the agreement lets her build on her father's legacy with new partners. She has served as governor since 2013, taking over after the death of her father, Jerry Buss.",
+      "According to reports, Kushner will take over as the team's governor under the terms of the sale, with former Disney chief executive Iger in charge of day-to-day operations. The deal still requires approval from the NBA Board of Governors, which could vote in January. It also lands amid a separate fight over broadcast rights, after Charter Communications announced it was backing out of a $200 million annual deal to carry Lakers games on Spectrum SportsNet through the 2031-32 season."
+    ],
+    "caption": "Photo: FindsMart Daily original — created for this story. The deal still needs approval from the NBA Board of Governors, which could vote in January.",
+    "category": "Sports",
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "dek": "The Lakers sale 12.5 billion dollar deal moves closer to completion after buyers Josh Kushner and Bob Iger signed a final purchase agreement on Thursday.",
+    "headline": "Lakers sale 12.5 billion deal moves closer as Kushner and Iger sign agreement",
+    "img": "assets/hero-lakers-arena-purple-gold.webp",
+    "imgAlt": "Basketball arena lit in purple and gold with a hoop in the foreground and a cheering crowd",
+    "keywords": [
+      "Lakers sale 12.5 billion agreement",
+      "Josh Kushner Bob Iger Lakers buyers",
+      "Jeanie Buss lawsuit drop sale",
+      "NBA Board Governors approval January"
+    ],
+    "mainKeyword": "Lakers sale 12.5 billion",
+    "slug": "lakers-sale-12-5-billion-final-agreement-signed",
+    "sourceName": "The Manila Times — Lakers sale closer to completion, January 1, 2027",
+    "sourceNote": "Manila Times Jan1 2027 Los Angeles: proposed $12.5bn sale Los Angeles Lakers closer completion Thu team saying buyers Josh Kushner Bob Iger signed final purchase agreement; quote final agreement reached today sale group led Kushner Iger look forward NBA review new year; record-breaking sale one most successful NBA teams announced August bogged down threats litigation; ESPN major obstacle removed governor Jeanie Buss planning drop lawsuit challenging sale family share; six Buss siblings retained17.8% Jeanie governor when Lakers sold Mark Walter 2025 then-record $10bn; Jeanie role since2013 taking over death father Jerry Buss; siblings Jimmy Johnny Janie Joey Jessie statement ESPN pleased resolution treats beneficiaries fairly best interests Lakers; Jeanie attorney agreement build father legacy new partners; reports Kushner brother Jared Kushner take over governor; former Disney CEO Iger day-to-day operations; deal requires NBA Board Governors approval could vote January; separate broadcasting rights Charter backing out $200m annual Spectrum SportsNet through2031-32.",
+    "sourceUrl": "https://www.manilatimes.net/2027/01/01/sports/lakers-sale-closer-to-completion/2499760",
+    "tags": [
+      "Lakers",
+      "NBA",
+      "Basketball",
+      "SportsNews"
+    ],
+    "take": [
+      "Jeanie Buss is planning to drop her lawsuit challenging the sale of her family's share, ESPN reported.",
+      "Kushner would become team governor while Iger runs day-to-day operations, according to reports."
+    ]
+  },
+  {
+    "body": [
+      "Bob Iger leaves Disney with the closing of 2026, announcing his official departure from the company's board of directors on New Year's Eve and bringing a journey of more than 50 years to its end. “Today marks the end of my 52 year journey at The Walt Disney Company and I am filled with gratitude and optimism,” Iger wrote on Instagram on Thursday, December 31.",
+      "His message looked forward as much as back. Iger thanked everyone he had worked with over the years and voiced optimism about the company's future under Josh D'Amaro and his leadership team, calling his career “a ride of a lifetime” and closing with lines from a recent Paul McCartney song: “And nothing stays the same, no one needs to cry, nothing can reclaim the days we left behind.”",
+      "The board exit completes a long, unusual goodbye. Iger announced earlier in 2026 that he was stepping down as chief executive for a second time, ceding the position to D'Amaro. He had first left the CEO job in February 2020, when Bob Chapek took over, then returned to replace Chapek after his dismissal in November 2022. In between, he retired as executive chairman on December 31, 2021 — exactly five years to the day before Thursday's final departure.",
+      "D'Amaro, a 27-year Disney veteran who has served as president of Walt Disney World and Disneyland and most recently as chairman of Disney Experiences, now leads the company without Iger holding any formal role. His first year has been described as defined by brutal cuts and a hardline embrace of emerging technologies, particularly AI, which has rankled some internal creatives who believe the moves are at odds with Disney's history of valuing human creativity."
+    ],
+    "caption": "Photo: FindsMart Daily original — created for this story. Iger called his Disney career a ride of a lifetime in his farewell post.",
+    "category": "Entertainment",
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "dek": "Bob Iger leaves Disney for good on New Year's Eve, ending a 52-year journey as Josh D'Amaro begins 2027 running the company without him in the boardroom.",
+    "headline": "Bob Iger leaves Disney board after 52 years with gratitude and optimism",
+    "img": "assets/hero-disney-castle-fireworks-dusk.webp",
+    "imgAlt": "Fairytale theme park castle at dusk under New Year fireworks with crowd silhouettes",
+    "keywords": [
+      "Bob Iger leaves Disney board",
+      "52 year journey gratitude optimism",
+      "Josh D'Amaro Disney CEO March 2026",
+      "Iger Instagram farewell New Year Eve"
+    ],
+    "mainKeyword": "Bob Iger leaves Disney",
+    "slug": "bob-iger-leaves-disney-board-52-years",
+    "sourceName": "TheWrap — Bob Iger Exits Disney Board With Gratitude and Optimism, December 31, 2026",
+    "sourceNote": "TheWrap Dec31 2026 20:09Z: final day2026 Iger announced official departure Disney board bringing more50 years company New Year Eve end; Instagram Thu today marks end 52 year journey Walt Disney Company filled gratitude optimism; gratitude worked with optimism future under Josh D'Amaro leadership team; announced earlier year stepping down CEO second time ceding D'Amaro; second time left CEO following departure Feb2020 Bob Chapek took over returned replace Chapek dismissed Nov2022; already retired executive chairman leaving Dec31 2021 five years day before Thu re-retirement; ride of lifetime end Paul McCartney recent song nothing stays same no one needs cry nothing reclaim days left behind Happy New Year; D'Amaro 27-year Disney veteran president Walt Disney World Disneyland most recently chairman Disney Experiences; first year defined brutal cuts hardline emerging tech AI rankled creatives; former employee employees on edge worried impacted morale down.",
+    "sourceUrl": "https://www.thewrap.com/industry-news/business/bob-iger-exits-disney-board/",
+    "tags": [
+      "Disney",
+      "BobIger",
+      "Hollywood",
+      "EntertainmentNews"
+    ],
+    "take": [
+      "Iger had already stepped down as CEO earlier in 2026, ceding the job to Josh D'Amaro.",
+      "He previously retired as executive chairman on December 31, 2021, exactly five years earlier."
+    ]
+  },
+  {
+    "body": [
+      "Lee Zeldin acting UN ambassador is President Donald Trump's final personnel move of 2026, handing his Environmental Protection Agency administrator a second senior job effective immediately. Trump announced the appointment on Truth Social on Thursday, December 31, saying Zeldin would keep his EPA post while also serving as acting United States ambassador to the United Nations.",
+      "“I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations,” Trump wrote, adding that Zeldin would advocate for peace and stability and ensure the US receives credit for achieving “peace through strength.” The change comes as the US mission in New York prepares for new leadership.",
+      "Zeldin succeeds Mike Waltz, who becomes White House press secretary on January 1, the third person to hold that position during Trump's second term. Waltz previously served as Trump's national security adviser before being removed after the March 2025 scandal in which he was accused of inadvertently adding a journalist to a Signal group chat discussing upcoming military operations against Yemen's Houthi rebels; he denied knowing the journalist but told Fox News he took full responsibility.",
+      "Zeldin, a former Republican congressman from New York appointed to lead the EPA when Trump returned to office nearly two years ago, has overseen an extensive rollback of environmental regulations put in place under Joe Biden. He becomes the latest cabinet official juggling multiple roles, following Secretary of State Marco Rubio, who also serves as national security adviser. Because the appointment is acting, it does not require Senate confirmation, though any permanent ambassador would need approval from the Senate's incoming Democratic majority."
+    ],
+    "caption": "Photo: FindsMart Daily original — created for this story. An acting appointment does not require US Senate confirmation.",
+    "category": "USA",
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "dek": "Lee Zeldin acting UN ambassador from New Year's Eve, as President Trump gives his EPA administrator a second senior job while Mike Waltz moves to the White House.",
+    "headline": "Lee Zeldin acting UN ambassador as EPA chief takes second Trump role",
+    "img": "assets/hero-un-headquarters-flags-nyc.webp",
+    "imgAlt": "United Nations headquarters tower in New York with rows of national flags and the East River",
+    "keywords": [
+      "Lee Zeldin acting UN ambassador",
+      "Trump EPA administrator second role",
+      "Mike Waltz White House press secretary",
+      "acting ambassador no Senate confirmation"
+    ],
+    "mainKeyword": "Lee Zeldin acting UN ambassador",
+    "slug": "lee-zeldin-acting-un-ambassador-epa-chief",
+    "sourceName": "Al Jazeera — Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations, December 31, 2026",
+    "sourceNote": "Al Jazeera Dec31 22:27Z: Trump appointed EPA administrator Lee Zeldin acting US ambassador UN adding senior role cabinet portfolio; announced Truth Social Thu retain EPA diplomatic role effective immediately; quote pleased announce Lee Zeldin addition EPA Administrator doing fantastic job Acting US Ambassador UN; advocate Peace Stability Globe ensure US credit PEACE THROUGH STRENGTH; UN change leadership US mission New York; Mike Waltz due fill vacancy White House press secretary Jan1 third person position Trump second term; announced earlier month praising UN work; Waltz previously national security adviser removed aftermath March2025 scandal accused inadvertently adding journalist Signal group chat details upcoming military ops Yemen Houthis denied knowing told Fox full responsibility; Zeldin latest cabinet multiple roles Rubio double duty national security adviser once four jobs acting archivist USAID; Bessent Duffy Vought multiple roles; Zeldin former Republican congressman New York appointed EPA Trump returned office nearly two years ago; since Jan2025 overseen extensive rollback environmental regulations air pollution greenhouse gas Biden; acting appointment no Senate confirmation; permanent ambassador approval Senate incoming Democratic majority pledged check administration nominees.",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations",
+    "tags": [
+      "LeeZeldin",
+      "UnitedNations",
+      "Trump",
+      "USANews"
+    ],
+    "take": [
+      "Mike Waltz becomes White House press secretary on January 1, the third person to hold the job in Trump's second term.",
+      "Any permanent ambassador would need approval from the Senate's incoming Democratic majority."
+    ]
+  },
+  {
     "dateFull": "Thursday, December 31, 2026",
     "dateLine": "December 31, 2026",
     "dateShort": "Dec 31, 2026",
