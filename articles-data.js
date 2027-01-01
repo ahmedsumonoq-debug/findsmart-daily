@@ -1,6 +1,196 @@
 /* FindsMart Daily article data - extracted Dec 21 for homepage speed. Load before main script. */
 var ARTICLES = [
   {
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "category": "Tech",
+    "mainKeyword": "California under-16 social media",
+    "headline": "California under-16 social media law takes effect as judge rejects Big Tech challenge",
+    "dek": "The California under-16 social media law starts on January 1, forcing platforms to drop personalised feeds and autoplay for young users or delete accounts.",
+    "slug": "california-under-16-social-media-law-judge-rejects-challenge",
+    "img": "assets/hero-california-teen-phone-courthouse.webp",
+    "imgAlt": "Teenager seen from behind holding a glowing smartphone at a desk, courthouse columns and palm trees through the window at sunset",
+    "caption": "Photo: FindsMart Daily original — created for this story. A federal judge rejected Google, Meta and TikTok bids to block the law.",
+    "keywords": [
+      "California under-16 social media law",
+      "Assembly Bill 1709 personalised feeds",
+      "Judge Edward Davila 61-page decision",
+      "Google Meta TikTok appeal"
+    ],
+    "tags": [
+      "California",
+      "SocialMedia",
+      "ChildSafety",
+      "TechNews"
+    ],
+    "take": [
+      "Google said it disagrees with the decision and will appeal, arguing parents know what is best for their families.",
+      "A July 2026 Pew Research poll found 56% of US adults support banning under-16s from social media platforms."
+    ],
+    "sourceName": "Gizmodo — Google, Meta, and TikTok Fail to Block California Law Banning Addictive Social Media Features for Kids Under 16, December 31, 2026",
+    "sourceUrl": "https://gizmodo.com/google-meta-and-tiktok-fail-to-block-california-law-banning-addictive-social-media-features-for-kids-under-16-2000859195",
+    "sourceNote": "Gizmodo Dec31 13:00 UTC: California bans platforms offering under16 psychologically exploitative features encouraging compulsive scrolling, federal judge rejected Google Meta TikTok; AB1709 signed September, platforms either not offer personalised recommendations and autoplay to underage users or delete accounts Guardian; companies separate lawsuits November injunctions Jan1 2027 First Amendment Section230; Google forcing removal limits parents control; Judge Edward Davila San Jose 61-page personalised feed algorithms not protected expressive activity Reuters, criticised children constitutional right; quote practical realities slightly less convenient not unconstitutional burden; EFF wants federal privacy law, does not like law; Snap settled 39 AGs $337m time limits minors; Pew July2026 56% support ban under16, 21% oppose; at least16 states laws Feb2026; Florida Georgia enforce; Google Jose Castaneda appeal parents know best; AG Rob Bonta pleased resist industry seeking profit children.",
+    "body": [
+      "The California under-16 social media law takes effect on Friday, January 1, after a federal judge rejected attempts by Google, Meta and TikTok to block it. The law, Assembly Bill 1709, was signed in September and targets what it calls psychologically exploitative features that encourage compulsive scrolling. From today, platforms must either stop offering personalised recommendations and auto-playing video to users under 16, or delete those users’ accounts. It is one of the strongest state-level tests yet of how far governments can go in redesigning the feeds children see.",
+      "The three companies filed separate lawsuits in November and asked the court for injunctions to stop parts of the law going into effect on January 1, arguing it violated the First Amendment and Section 230 of the Communications Decency Act. US District Judge Edward Davila in San Jose rejected that argument in a 61-page decision, ruling that personalised feed algorithms do not amount to protected expressive activity. “That practical realities might make access to speech slightly less convenient does not amount to an unconstitutional burden,” Davila wrote, also criticising the idea that children have a constitutional right to access such feeds.",
+      "Reaction split along familiar lines. Google spokesperson José Castaneda said the company disagrees and will appeal, arguing that parents know what is best for their families and that broad laws undermine parental controls. California Attorney General Rob Bonta’s office said it was pleased with the order and would resist future challenges from an industry seeking to profit from children. Digital rights groups are not fully aligned with either side: the Electronic Frontier Foundation wants a comprehensive federal privacy law limiting the data companies collect, and has said it does not like this law.",
+      "The ruling lands in a country where public opinion has shifted. A Pew Research poll published in July 2026 found 56% of US adults support banning those under 16 from social media platforms, with just 21% opposed, and at least 16 states had laws regulating minors’ access as of February 2026. Snapchat owner Snap separately settled with 39 attorneys general for $337 million over accusations it misled the public about safety and inserted addictive features. California’s law now becomes the live experiment other states will watch."
+    ]
+  },
+  {
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "category": "Entertainment",
+    "mainKeyword": "Brazil streaming local content",
+    "headline": "Brazil streaming local content quota law requires 10 percent Brazilian titles by 2032",
+    "dek": "The Brazil streaming local content law will require at least 2 percent Brazilian titles from December 2027, rising to 10 percent of every catalog by 2032.",
+    "slug": "brazil-streaming-local-content-quota-10-percent-2032",
+    "img": "assets/hero-brazil-family-streaming-rio-night.webp",
+    "imgAlt": "Family seen from behind on a sofa watching a colourful film on a large TV, Rio hills and city lights through the window at night",
+    "caption": "Photo: FindsMart Daily original — created for this story. At least half the required Brazilian share must come from independent producers.",
+    "keywords": [
+      "Brazil streaming local content quota",
+      "2 percent December 2027 10 percent 2032",
+      "Apple TV second-largest market Brazil",
+      "streaming levy 3 percent gross revenue"
+    ],
+    "tags": [
+      "Brazil",
+      "Streaming",
+      "AppleTV",
+      "EntertainmentNews"
+    ],
+    "take": [
+      "President Luiz Inácio Lula da Silva signed the law on December 29, vetoing provisions that would have softened it.",
+      "Apple TV has not yet released a Brazilian original, despite Brazil being its second-largest market by subscribers."
+    ],
+    "sourceName": "MacRumors — Apple TV’s Second-Largest Market Gets New Local-Content Rules, December 31, 2026",
+    "sourceUrl": "https://www.macrumors.com/2026/12/31/apple-tv-new-local-content-rules",
+    "sourceNote": "MacRumors Dec31 3:33am PST Tim Hardwick via Folha: Brazil signed law streaming platforms Apple TV host Brazilian shows films, pay revenue levy support film industry; from Dec29 2027 at least2% on-demand library Brazilian, rising1.6pp year to10% 2032; at least half independent producers, Ancine not decided counting; search recommendations dedicated sections home page promote Brazilian content; no originals demanded; levy services 96m reais about $17m+ year pay3% gross incl ads, 4.8-96m pay1.5%, smaller nothing; up to60% offset licensing independent Brazilian; Lula signed Dec29 veto softening, exempt catalogs >700 Brazilian titles bar Culture Ministry 15 of20 platforms cleared, Congress can restore vetoes; Apple TV no Brazilian original, Eddy Cue second-largest market subscribers, Feb local production slower will get there.",
+    "body": [
+      "The Brazil streaming local content law signed this week will force services such as Apple TV to fill a growing share of their catalogs with Brazilian shows and films, and to pay part of their Brazilian revenue into a levy supporting the country’s film industry. From December 29, 2027, at least 2 percent of the on-demand library on each service must be Brazilian, rising by 1.6 percentage points a year until it reaches 10 percent in 2032. At least half of that share has to come from independent Brazilian producers.",
+      "Simply stocking the titles will not be enough. Under the law’s wording, search, recommendations, any dedicated sections and the home page will all have to promote Brazilian content to users in the country. The law does not demand originals, but it sets the date by which Brazilian content must be hosted. One key detail is still open: Ancine, the national film agency, has not yet decided how titles are counted, which will decide how hard the quota is to meet in practice.",
+      "The levy is tiered by size. Streaming services taking 96 million reais, about $17 million, or more a year in Brazil will pay 3 percent of gross revenue, including advertising. Those between 4.8 million and 96 million reais will pay 1.5 percent, and anything smaller will pay nothing. Up to 60 percent of the bill can be offset by licensing independent Brazilian productions, a design meant to push money towards local makers rather than only into a fund.",
+      "President Luiz Inácio Lula da Silva signed the law on December 29, vetoing provisions that would have softened it, including one that would have exempted catalogs with more than 700 Brazilian titles, a bar the Culture Ministry says 15 of the 20 platforms it studied would have cleared. Congress can still vote to restore the vetoes. For Apple, the pressure is pointed: Apple TV has not yet released a Brazilian original, even though services chief Eddy Cue has called Brazil the service’s second-largest market by subscribers."
+    ]
+  },
+  {
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "category": "World",
+    "mainKeyword": "UK energy price cap",
+    "headline": "UK energy price cap rises 26 percent to £2,166 for 20 million households",
+    "dek": "The UK energy price cap rises 26 percent on January 1 to £2,166 a year for a typical Direct Debit home, affecting about 20 million households on variable tariffs.",
+    "slug": "uk-energy-price-cap-rises-26-percent-2166",
+    "img": "assets/hero-uk-home-thermostat-boiler-winter.webp",
+    "imgAlt": "Hand turning down a plain thermostat dial beside a white boiler and radiator, frost on the window of a British home",
+    "caption": "Photo: FindsMart Daily original — created for this story. The cap limits unit rates and standing charges, not total bills.",
+    "keywords": [
+      "UK energy price cap 2166",
+      "Ofgem 26 percent rise January 2027",
+      "20 million households variable tariffs",
+      "gas bills rise 33 percent electricity 19"
+    ],
+    "tags": [
+      "UK",
+      "EnergyBills",
+      "Ofgem",
+      "WorldNews"
+    ],
+    "take": [
+      "The government says around 20 million households will get £100 towards energy bills from January.",
+      "Ofgem will announce the next cap, for April to June, on February 23."
+    ],
+    "sourceName": "TickerQuill — Energy price cap rises 26% to £2,166 for households in Britain, January 1, 2027",
+    "sourceUrl": "https://tickerquill.com/personal-finance/energy-price-cap-rises-26-to-2-166-for-households-in-britain",
+    "sourceNote": "TickerQuill Jan1 00:18 UTC: England Scotland Wales rose26% Friday, Ofgem cap £2166 typical Direct Debit up £1723; runs Jan1-Mar31, typical full year, not ceiling, limits unit rates standing charges; Ofgem blamed Middle East conflict gas prices wholesale roughly tripled, 31.8% higher year earlier inflation adjusted; around20m standard variable affected, about10m fixed no change until end, NI separate; electricity 26.32p to32.69p kWh standing54.83 to54.77, gas7.97 to10.96 standing29.68 to29.65; gas rise33% electricity19%, incl5% VAT gas electricity no VAT; every1000kWh electricity £63.70 more, gas £29.90 more; typical usage lowered July2026 previous £1935 to£2451; government around20m £100 from Jan dates eligibility not set; next cap Apr-Jun Feb23, Cornwall forecast fall <1% April BBC; Jul-Sep May26 Oct-Dec Aug25, zero VAT electricity until Jun30 2027.",
+    "body": [
+      "The UK energy price cap rises 26 percent on Friday, January 1, lifting regulator Ofgem’s cap to £2,166 a year for a typical home paying by Direct Debit, up from £1,723. The new cap runs from January 1 to March 31 in England, Scotland and Wales. The £2,166 figure is what a typical household would pay if these rates lasted a full year; it is not a ceiling on anyone’s bill, because the cap limits unit rates and standing charges, so homes that use more still pay more.",
+      "Ofgem blamed the continuing conflict in the Middle East for pushing up international gas prices, saying wholesale gas has roughly tripled since it began. The new level is 31.8% higher than a year earlier after adjusting for inflation. Gas is the bigger driver, with Ofgem putting the rise in gas bills at 33% and electricity at 19%. Average Direct Debit gas rates jump from 7.97p to 10.96p per kWh, while electricity rises from 26.32p to 32.69p, with standing charges slightly lower.",
+      "Around 20 million households on standard variable, or default, tariffs are affected from today. About 10 million on fixed deals will not see their rates change until those deals end, and Northern Ireland regulates energy separately. In practice, every 1,000kWh of electricity now costs £63.70 more than it did between October and December, and every 1,000kWh of gas costs £29.90 more, so the increase comes through unit rates rather than daily fees.",
+      "Some help is promised alongside the rise. The government says around 20 million households will get £100 towards energy bills from January, though Ofgem’s announcement did not set out payment dates or eligibility rules. The next decision comes soon: Ofgem will announce the cap for April to June on February 23, and Cornwall Insight’s latest forecast points to a fall of less than 1% in April. For households turning the heating up this weekend, that relief is still months away."
+    ]
+  },
+  {
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "category": "USA",
+    "mainKeyword": "Canada car tariff 35 percent",
+    "headline": "Canada car tariff 35 percent ordered by Trump as Carney calls move unjustified",
+    "dek": "The Canada car tariff 35 percent rate ordered by President Trump would replace the current 25 percent duty on passenger vehicles and core parts shipped to the US.",
+    "slug": "canada-car-tariff-35-percent-trump-carney",
+    "img": "assets/hero-car-factory-assembly-line-robots.webp",
+    "imgAlt": "Worker in a yellow hi-vis vest seen from behind watching robotic arms build unbranded SUV bodies on a factory assembly line",
+    "caption": "Photo: FindsMart Daily original — created for this story. Canadian plants build top-selling models including the Toyota RAV4 and Honda CR-V.",
+    "keywords": [
+      "Canada car tariff 35 percent",
+      "Trump proclamation Canadian vehicles parts",
+      "Mark Carney entirely unjustified",
+      "USMCA non-American content tariff"
+    ],
+    "tags": [
+      "Canada",
+      "Tariffs",
+      "AutoIndustry",
+      "USANews"
+    ],
+    "take": [
+      "Ontario Premier Doug Ford wants Canada to match the rate with a 35% tariff on US vehicles.",
+      "The higher rate takes effect within one week of a Commerce Department notice in the Federal Register."
+    ],
+    "sourceName": "TickerQuill — US raises tariff on Canadian cars and core parts to 35% from 25%, January 1, 2027",
+    "sourceUrl": "https://tickerquill.com/economy/us-raises-tariff-on-canadian-cars-and-core-parts-to-35-from-25",
+    "sourceNote": "TickerQuill Jan1 00:04 UTC: US raising tariff Canadian passenger vehicles core parts 35% from25% proclamation Trump signed Thursday; not in force, White House within one week Commerce notice Federal Register, Fox Business none Thu evening; ad valorem share value; USMCA preferential vehicles parts tariff only non-American content, half US content example 17.5% total; Canadian plants Toyota RAV4 Honda CR-V Chrysler Pacifica, SCMP Toyota Honda most exposed popular SUVs, US makers suppliers import billions Canadian parts engines; Section232 Trade Expansion Act1962 national security, car parts Apr2025, Canadian steel50%, refined copper announced Canadian Press; White House answers Canada retaliatory, Matthew Middleton most generous deal senseless retaliation; Axios close deal removing lose interest negotiating; Carney entirely unjustified X carefully reviewing not hesitate; Doug Ford match35% US vehicles, TD earlier escalations countertariffs fiscal support; no individual maker plans, Alliance declined Reuters; industry warned jobs supply chains, Flavio Volpe mutually assured destruction; Kelly Ann Shaw still matter stressed industry; next marker Commerce notice Canada response.",
+    "body": [
+      "The Canada car tariff 35 percent rate ordered by President Donald Trump would raise the US duty on Canadian passenger vehicles and core car parts from 25%, under a proclamation he signed on Thursday. The increase is not in force yet. The White House said it will take effect within one week of the Commerce Department publishing a notice in the Federal Register, and Fox Business reported that no notice had appeared by Thursday evening. That notice now starts the clock for an industry built across the border.",
+      "The 35% rate is ad valorem, charged as a share of the goods’ value, with an important limit for vehicles and core parts that qualify for preferential treatment under the United States-Mexico-Canada Agreement. For those, the tariff applies only to the content that is not American, so a qualifying car with half its value from US content would pay 35% on the other half, or 17.5% of its total value. Canadian plants build several top-selling models for the US market, including the Toyota RAV4, Honda CR-V and Chrysler Pacifica.",
+      "Washington and Ottawa described the move in opposite terms. The White House said it answers Canada’s retaliatory tariffs on the US car industry, with spokesman Matthew Middleton saying Canada had been offered the most generous trade deal of any US partner and chose senseless retaliation instead. Prime Minister Mark Carney called the increase entirely unjustified, writing on X that his government is carefully reviewing the tariffs and will not hesitate to act if they are implemented. Ontario Premier Doug Ford wants Canada to match the rate on US vehicles.",
+      "Industry groups warned the costs would land on both sides. Flavio Volpe, president of the Canadian Automotive Parts Manufacturers’ Association, had said higher tariffs would mean mutually assured destruction for the car sectors in both countries, and US carmakers and suppliers also import billions of dollars of Canadian parts, including engines. The tariff rests on Section 232 of the Trade Expansion Act of 1962, used for import curbs on national security grounds. Canada’s formal response, and the Federal Register notice, are the next markers to watch."
+    ]
+  },
+  {
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "category": "Sports",
+    "mainKeyword": "Kane Williamson knighted",
+    "headline": "Kane Williamson knighted in New Zealand New Year Honours after 19,346 runs",
+    "dek": "Kane Williamson knighted in the 2027 New Year Honours becomes only the second New Zealand cricketer to receive the distinction, after Sir Richard Hadlee.",
+    "slug": "kane-williamson-knighted-new-zealand-honours",
+    "img": "assets/hero-cricket-batsman-black-kit-stadium.webp",
+    "imgAlt": "Cricket batsman in black kit seen from behind raising his bat to a packed floodlit stadium crowd as confetti falls",
+    "caption": "Photo: FindsMart Daily original — created for this story. Williamson led New Zealand to the 2021 World Test Championship title.",
+    "keywords": [
+      "Kane Williamson knighted New Year Honours",
+      "Knight Companion New Zealand Order Merit",
+      "19346 runs retired June 2026",
+      "second cricketer after Richard Hadlee"
+    ],
+    "tags": [
+      "KaneWilliamson",
+      "Cricket",
+      "NewZealand",
+      "SportsNews"
+    ],
+    "take": [
+      "A signed Imran Khan bat fetched about $651,000 at a Karachi charity auction for a cancer hospital facility.",
+      "India, Great Britain, Australia and South Africa have qualified for men’s cricket at the 2028 Los Angeles Olympics alongside hosts USA."
+    ],
+    "sourceName": "myKhel — Sports Bulletin January 1: Imran Khan’s Bat Fetches Rs 6.1 Crore, Kane Williamson Knighted, India Qualify for LA28, January 1, 2027",
+    "sourceUrl": "https://www.mykhel.com/news/sports-bulletin-january-1-imran-khans-bat-fetches-rs-6-1-crore-kane-williamson-knighted-india-qu-463599.html",
+    "sourceNote": "myKhel Jan1 9:09 IST: final day2026 developments; Zimbabwe Eden Gardens Dec31 ODI India Jan3 Sikandar Raza first bilateral since2002 Hyderabad Jan6 Mumbai Jan9; Imran Khan signed bat USD651,000 approx Rs6.1 crore charity Karachi Shaukat Khanum Memorial Cancer Hospital new facility winning woman emotional viral; Kane Williamson knighted 2027 New Year Honours outstanding contribution, Knight Companion NZ Order Merit, only second NZ cricketer after Sir Richard Hadlee, retired international June2026 19,346 runs formats led NZ 2021 World Test Championship; India direct qualification mens cricket LA28, Great Britain Australia South Africa hosts USA five spots, regional ICC T20I rankings Dec31 2026, cricket return Olympics128 years final spot2028; JJ Gabriel Man Utd Real Madrid subject clearance academy age10 three appearances 2026-27 PL2 UEFA Youth; Alexis Sanchez leave CF Montreal free agent designated Aug2026 negotiating Universidad de Chile no goal assist five months.",
+    "body": [
+      "Kane Williamson knighted in New Zealand’s 2027 New Year Honours caps one of the great modern batting careers with a rare national honour. The former New Zealand captain was named a Knight Companion of the New Zealand Order of Merit for his outstanding contribution to cricket. He becomes only the second New Zealand cricketer to receive the distinction, after Sir Richard Hadlee, a pairing that places Williamson’s quiet, prolific era alongside the country’s most celebrated fast bowler.",
+      "The numbers explain the honour. Williamson retired from international cricket in June 2026, finishing with 19,346 runs across formats, and he led New Zealand to the 2021 World Test Championship title, the defining trophy of his captaincy. For more than a decade he was the calm centre of the batting order, a player opponents planned around and teammates leaned on, and the knighthood recognises both the runs and the way he carried the team’s public face.",
+      "The honour arrived in a busy New Year for cricket. A bat signed by former Pakistan captain Imran Khan reportedly fetched about $651,000, approximately Rs 6.1 crore, at a charity auction in Karachi raising funds for a new facility of the Shaukat Khanum Memorial Cancer Hospital and Research Centre, with the winning bidder’s emotional reaction going viral. Zimbabwe, meanwhile, began preparations at Kolkata’s Eden Gardens on December 31 for a three-match ODI series against India starting January 3, their first bilateral tour of India since 2002.",
+      "There was Olympic news too. India have secured direct qualification for the men’s cricket competition at the 2028 Los Angeles Olympics, with Great Britain, Australia and South Africa also qualified alongside hosts USA, completing five confirmed spots based on regional representation and ICC Men’s T20I rankings as of December 31, 2026. Cricket will return to the Olympics after 128 years. Williamson will watch that return as Sir Kane, his place in New Zealand sporting history now formally sealed."
+    ]
+  },
+  {
     "body": [
       "A Kashmir avalanche kills 65 people after burying a remote village in the Himalayas, in a disaster that went unreported for days because survivors had no way to call for help. Indian authorities said the tragedy at GG Sheikh village in the Gurez valley only came to light on Thursday, December 31, when some villagers managed to climb down to an area with a network signal and raise the alarm.",
       "Federal minister Jitendra Singh said the avalanche likely struck two or three days earlier and that many people remain missing. “More than 65 lives have been lost, and the recovery of the bodies is proving difficult,” he told news agency ANI. The village had already been completely cut off for a week following the heaviest snowfall in decades, and the disaster could become one of the country's deadliest avalanches in years.",
