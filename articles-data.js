@@ -4,6 +4,196 @@ var ARTICLES = [
     "dateFull": "Friday, January 1, 2027",
     "dateLine": "January 1, 2027",
     "dateShort": "Jan 1, 2027",
+    "category": "World",
+    "mainKeyword": "Russia Ukraine prisoner swap",
+    "headline": "Russia Ukraine prisoner swap returns 700 as New Year truce accusations fly",
+    "dek": "The Russia Ukraine prisoner swap on Thursday returned 350 servicemen to each side, even as Moscow and Kyiv accused each other of breaking the New Year ceasefire.",
+    "slug": "russia-ukraine-prisoner-swap-700-new-year-truce",
+    "img": "assets/hero-prisoners-snow-border-buses.webp",
+    "imgAlt": "Soldiers seen from behind walking through snow toward waiting buses at a winter border crossing at dawn",
+    "caption": "Photo: FindsMart Daily original — created for this story. A further swap is preliminarily agreed for January 7.",
+    "keywords": [
+      "Russia Ukraine prisoner swap 700",
+      "New Year ceasefire violations 420",
+      "1702 Ukrainians returned December 15",
+      "January 7 swap 500"
+    ],
+    "tags": [
+      "Ukraine",
+      "Russia",
+      "Ceasefire",
+      "WorldNews"
+    ],
+    "take": [
+      "Ukraine says 1,702 Ukrainians have returned home in four swaps since December 15.",
+      "Another ceasefire is set for January 6 to 8 for Russian Orthodox Christmas."
+    ],
+    "sourceName": "Dawn — Russia, Ukraine trade accusations of New Year truce violations, January 1, 2027",
+    "sourceUrl": "https://www.dawn.com/news/2055154",
+    "sourceNote": "Dawn Jan1 2027: Russia Ukraine accused each other violating New Year ceasefire Thursday completed fourth stage large POW exchange; Moscow hundreds violations, Ukraine Russian drone hit civilian vehicle Kharkiv killing driver; neither commented other; Ukraine Defence late Wed observe ceasefire ready respond; swapped 350 each Thursday mediated US UAE total week 1400; Lubinets 1702 Ukrainians returned four swaps since Dec15, preliminary another Jan7 500 Ukrainians expected; ceasefire Dec31-Jan2, followed Jan6-8 Orthodox Christmas; Dec24-25 thousands violations no long-range; Russian Defence 420 violations 257 FPV strikes 79 drops 13 artillery mortar, no Kyiv comment; overall decrease intensity Zvezda; Belgorod Ukrainian attacks killed five past24h governor, unclear after truce; both deny targeting civilians.",
+    "body": [
+      "The Russia Ukraine prisoner swap completed on Thursday returned 350 servicemen to each side, even as Moscow and Kyiv accused each other of violating the New Year ceasefire. The exchange was the fourth stage of a large prisoner-of-war swap mediated by the United States and the United Arab Emirates, bringing the total number exchanged this week to 1,400. For hundreds of families, the New Year began with a homecoming; along the front line, the truce meant to mark the holiday was already in dispute.",
+      "Ukraine’s human rights ombudsman Dmytro Lubinets said a total of 1,702 Ukrainians have now returned home in four such swaps since December 15. He said the sides have reached a preliminary agreement for another swap on January 7, in which 500 Ukrainians are expected to return. The ceasefire now in effect runs from December 31 to January 2 to mark the New Year, and will be followed by another from January 6 to 8 for Russian Orthodox Christmas.",
+      "The accusations came quickly. Moscow accused Kyiv of hundreds of violations along the front line, while Ukraine said a Russian drone attack hit a civilian vehicle in the eastern city of Kharkiv, killing the driver. Neither side commented on the other’s accusations. Ukraine’s Defence Ministry had said late on Wednesday it would observe the ceasefire but stood ready to respond to violations, a formula that leaves room for both restraint and retaliation.",
+      "Russia’s Defence Ministry put a number on its claim, accusing Ukraine of violating the truce 420 times since it took effect, including 257 first-person-view drone strikes, 79 ammunition drops and 13 artillery and mortar bombardments. It also cited an overall decrease in the intensity of fire along the front. A similar pattern held at Christmas, when both sides alleged thousands of violations but refrained from long-range strikes. The January 7 swap, if it happens, will be the next test of whether the holiday pauses can build anything larger."
+    ]
+  },
+  {
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "category": "Tech",
+    "mainKeyword": "Grok 5 closed beta",
+    "headline": "Grok 5 closed beta launches as SpaceX model scores 60 on intelligence index",
+    "dek": "The Grok 5 closed beta is now open by request, with SpaceX saying first responses arrive about 60 percent faster and API pricing discounted by half during testing.",
+    "slug": "grok-5-closed-beta-spacex-scores-60",
+    "img": "assets/hero-ai-datacentre-neural-sphere.webp",
+    "imgAlt": "Engineer seen from behind in a blue-lit data centre corridor watching a glowing holographic neural network sphere",
+    "caption": "Photo: FindsMart Daily original — created for this story. API access is limited to selected enterprise teams during the beta.",
+    "keywords": [
+      "Grok 5 closed beta request access",
+      "Artificial Analysis Intelligence Index 60",
+      "Grok Bot 60 percent faster",
+      "API pricing 50 percent discount beta"
+    ],
+    "tags": [
+      "Grok5",
+      "SpaceX",
+      "ArtificialIntelligence",
+      "TechNews"
+    ],
+    "take": [
+      "Grok 5 scored 60 at maximum effort, one point above Gemini 4 Neon and one below GPT-6.3 Astra in the comparison.",
+      "Claude Opus 5.6 led the comparison group at 65, while Grok 5 topped TeslaBench."
+    ],
+    "sourceName": "iClarified — SpaceX Launches Grok 5 in Beta, January 1, 2027",
+    "sourceUrl": "https://www.iclarified.com/104850/spacex-launches-grok-5-in-beta",
+    "sourceNote": "iClarified Jan1 00:31 UTC: SpaceX launched Grok5 closed beta, built coding engineering knowledge work, request access beta page; early Grok Bot first response about60% faster turns25-40% faster; Grok Build beta accounts select model picker four effort levels; max effort scored60 Artificial Analysis Intelligence Index SpaceX comparison up34 Grok4.7 xhigh, one above Gemini4 Neon one below GPT-6.3 Astra, Claude Opus5.6 led65; highest TeslaBench embedded software Tesla vehicles Optimus; developers50% discount API pricing higher limits beta, API limited selected enterprise teams.",
+    "body": [
+      "The Grok 5 closed beta launched by SpaceX is now open to request, putting the company’s newest model into the hands of selected testers for coding, engineering and knowledge work. SpaceX describes Grok 5 as built for those longer, practical tasks rather than quick chat, and readers can apply for access on Grok’s beta page. API access is narrower still, limited to selected enterprise teams during the beta, so most users will have to wait for a wider release.",
+      "Speed is the first claim SpaceX is making. In early Grok Bot tests, the company says the first response arrived about 60% faster and turns were about 25% to 40% faster overall. In Grok Build, accounts with beta access can select Grok 5 in the model picker and choose from four effort levels, letting users trade speed against depth depending on the task. That kind of control has become standard among frontier models, and SpaceX is matching it.",
+      "On capability, the headline number is 60. At maximum effort, Grok 5 scored 60 on the Artificial Analysis Intelligence Index in SpaceX’s comparison, up sharply from 34 for Grok 4.7 at its xhigh setting. That puts it one point above Gemini 4 Neon and one point below GPT-6.3 Astra, with Claude Opus 5.6 leading the group at 65. Grok 5 also posted the highest score in the table on TeslaBench, a test based on embedded software work for Tesla vehicles and Optimus robots.",
+      "Pricing is being used to pull developers in. SpaceX says developers get a 50% discount on API pricing and higher usage limits during the beta, a familiar play to build an ecosystem before general release. The open questions are the usual ones for a closed launch: how the model performs outside company-run comparisons, when Ultra and general users get access, and whether the speed gains hold under real workloads. For now, Grok 5 has moved SpaceX back into the frontier conversation."
+    ]
+  },
+  {
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "category": "Business",
+    "mainKeyword": "Sensex first trading session",
+    "headline": "Sensex first trading session of 2027 ends lower as Brent jumps above $90",
+    "dek": "The Sensex first trading session of 2027 ended 94.64 points lower at 82,154.55, as Brent crude jumped 7.13 percent to $90.33 on US-Iran escalation worries.",
+    "slug": "sensex-first-trading-session-2027-brent-90",
+    "img": "assets/hero-mumbai-trading-red-oil.webp",
+    "imgAlt": "Traders seen from behind at desks facing large red falling chart screens and oil barrels in a Mumbai dealing room",
+    "caption": "Photo: FindsMart Daily original — created for this story. Robust GST collections and auto sales helped cushion the decline.",
+    "keywords": [
+      "Sensex 82154 Nifty 25275 January 2027",
+      "Brent crude 90.33 jump 7.13 percent",
+      "GST collection 2.16 lakh crore December",
+      "India markets US Iran tensions"
+    ],
+    "tags": [
+      "Sensex",
+      "Nifty",
+      "OilPrices",
+      "BusinessNews"
+    ],
+    "take": [
+      "Gross GST collection grew 24 percent to over Rs 2.16 lakh crore in December.",
+      "Markets in Japan, China, South Korea and Europe were closed for the New Year holiday."
+    ],
+    "sourceName": "The Tribune — Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices, January 1, 2027",
+    "sourceUrl": "https://www.tribuneindia.com/news/business/stock-markets-end-first-trading-session-of-2027-on-bearish-note-amid-sharp-rally-in-oil-prices/",
+    "sourceNote": "Tribune Jan1 17:25 IST: Sensex Nifty bearish start2027 ending marginally lower sharp crude rally US-Iran escalation; robust GST auto sales cushion; Sensex declined94.64 0.12% settle82154.55 intraday dropped466.53 0.56% 81782.66; Nifty dipped34.40 0.14% 25275.50; losers Adani Ports InterGlobe HCL Infosys SBI Tech Mahindra, winners Axis Shriram Titan ITC Maruti; Brent jumped7.13% USD90.33; Enrich Money narrow mixed recovering early losses select sectors, initial broad selling all sectoral negative opening half hour easing afternoon; MidCap Select up0.29 SmallCap0.01; Services -1.66 Insurance-1.17 OilGas-0.62 Metal-0.56 Energy-0.52 PSU-0.52 Realty-0.46; winners Housing Finance MidSmall Private Banks Quality Tilt Consumer Discretionary FMCG Auto Consumer Durables; thin New Year volumes India few open; Geojit Vinod Nair recovery GST auto selective valuations, West Asia dollar US tightening restrained; GST grew24% over Rs2.16 lakh crore Dec; weekly Sensex -24.65 Nifty -4.9; Thu Sensex +702.77 82249.19 Nifty+231.25 25309.90; 2026 Sensex -2971.41 3.48 Nifty-819.7 3.13 first annual decline over decade; FII bought Rs1492.62cr Thu; Japan China South Korea Europe closed; US ended lower Thu.",
+    "body": [
+      "The Sensex first trading session of 2027 ended on a bearish note on Friday, as a sharp rally in crude oil prices amid renewed worries over a possible escalation of the US-Iran conflict weighed on investor sentiment. The 30-share BSE Sensex declined 94.64 points, or 0.12 percent, to settle at 82,154.55 after dropping as much as 466.53 points during the day. The 50-share NSE Nifty dipped 34.40 points, or 0.14 percent, to end at 25,275.50.",
+      "Oil did the damage. Brent crude, the global benchmark, jumped 7.13 percent to $90.33 per barrel, reviving inflation worries for a country that imports most of its crude. Selling was broad at the open, with all sectoral indices negative in the first half-hour, before pressure eased and most sectors recovered part of their losses by the afternoon. Services fell 1.66 percent and Insurance 1.17 percent, while Housing Finance, FMCG, Auto and Consumer Durables ended among the winners.",
+      "Two domestic numbers kept the fall small. Robust GST collections and encouraging automobile sales data helped cushion the decline, with gross GST collection growing 24 percent to over Rs 2.16 lakh crore in December on buoyant domestic transactions and imports. Axis Bank, Shriram Finance, Titan, ITC and Maruti were among the Sensex winners, while Adani Ports, InterGlobe Aviation, HCL Tech, Infosys, State Bank of India and Tech Mahindra ended lower. Trading stayed subdued in thin New Year volumes, with India among the few major markets open.",
+      "The session follows a hard year. In 2026 the Sensex declined 3.48 percent and the Nifty 3.13 percent, their first annual decline in over a decade, even after a strong final Thursday when the Sensex jumped 702.77 points. Foreign institutional investors bought equities worth Rs 1,492.62 crore that day. Whether 2027 turns will depend less on one session and more on oil: if Brent holds above $90, every Indian market rally will have to climb over it."
+    ]
+  },
+  {
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "category": "Sports",
+    "mainKeyword": "Bengals AFC North title",
+    "headline": "Bengals AFC North title clinched in 37-30 overtime win over Ravens",
+    "dek": "The Bengals AFC North title was clinched on New Year’s Eve with a 37-30 overtime win over Baltimore, as Joe Burrow threw four touchdowns and Ja’Marr Chase caught three.",
+    "slug": "bengals-afc-north-title-37-30-ravens-overtime",
+    "img": "assets/hero-football-orange-catch-stadium.webp",
+    "imgAlt": "American football player in orange uniform seen from behind leaping to catch the ball under stadium floodlights as confetti falls",
+    "caption": "Photo: FindsMart Daily original — created for this story. Cincinnati reach the playoffs for the first time since 2022.",
+    "keywords": [
+      "Bengals AFC North 37-30 overtime Ravens",
+      "Joe Burrow 410 yards four touchdowns",
+      "JaMarr Chase 185 yards three touchdowns",
+      "Andrei Iosivas overtime touchdown"
+    ],
+    "tags": [
+      "Bengals",
+      "NFL",
+      "JoeBurrow",
+      "SportsNews"
+    ],
+    "take": [
+      "Chase finished with 12 catches for 185 yards and three touchdowns for Cincinnati.",
+      "A record crowd of 67,504 watched at Paycor Stadium as Dexter Lawrence sealed the win with sacks."
+    ],
+    "sourceName": "Sky Sports — NFL: Cincinnati Bengals win AFC North as Ja’Marr Chase and Joe Burrow star in overtime win over Baltimore Ravens, January 1, 2027",
+    "sourceUrl": "https://www.skysports.com/nfl/news/13629032/nfl-cincinnati-bengals-win-afc-north-as-jamarr-chase-and-joe-burrow-star-in-overtime-win-over-baltimore-ravens",
+    "sourceNote": "Sky Sports Jan1: Bengals clinched AFC North New Years Eve thrilling37-30 OT Ravens, Chase three of Burrow four TD passes; Cincinnati11-5 won three straight playoffs first since2022 scoring opening OT possession 61 yards eight plays; Chase fourth-and-three Ravens41 caught32 went22 sideline to10; two plays Burrow36/59 connected Iosivas lead; Baltimore5-10-1 at47 stalled Dexter Lawrence sacking Brissett third fourth down record crowd67504 Paycor; stats Brissett23/31 328 1TD Henry16 109 2TD Flowers7 120; Burrow36/59 410 4TD Perine8 22 Chase12 185 3TD; Chase fourth game175+ 3TD vs Ravens two more any player vs single opponent only nine multiple such vs one team; Chase quote personal accolades end year help team; turnovers ruined Ravens regulation, Chase third tied30-30 3min, Knight recovered Brissett fumble Bengals31 53sec mishandled snap, no timeouts Sample14 6sec Burrow could not spike FG OT; Minter challenged fourth down ball through DB hands intercept chance limited.",
+    "body": [
+      "The Bengals AFC North title was clinched on New Year’s Eve in a 37-30 overtime win over the Baltimore Ravens, with Ja’Marr Chase claiming three of Joe Burrow’s four touchdown passes. Cincinnati, now 11-5 and winners of three straight, are heading to the NFL playoffs for the first time since 2022. They did it the hard way, scoring on the opening possession of overtime after a fourth quarter that swung on a single mishandled snap.",
+      "Overtime turned on Chase one more time. Facing fourth-and-three from the Ravens’ 41-yard line, he caught Burrow’s pass at the 32 and went 22 yards up the right sideline to the 10. Two plays later Burrow, who completed 36 of 59 passes for 410 yards, connected with Andrei Iosivas for the go-ahead touchdown. Baltimore reached the 47 on its reply before Dexter Lawrence sacked Jacoby Brissett on third and fourth down to end the contest before a record crowd of 67,504 at Paycor Stadium.",
+      "Chase finished with 12 catches for 185 yards and three touchdowns, his fourth game with at least 175 receiving yards and three scores against Baltimore, already two more than any other player in NFL history against a single opponent. His third touchdown tied the game 30-30 with three minutes left. Baltimore then drove towards a winning field goal, only for linebacker Demetrius Knight Jr to recover a Brissett fumble at the Bengals’ 31 with 53 seconds remaining after the quarterback mishandled the snap.",
+      "Baltimore, now 5-10-1, got 328 passing yards from Brissett and 109 rushing yards with two touchdowns from Derrick Henry, but turnovers ruined its chance to win in regulation. Cincinnati had no timeouts on its final drive and could not spike the ball in time for a field goal, so overtime decided it. “I just want to help my team the best I can to get as far as we can,” Chase said. The Bengals enter 2027 as division champions, and finally back in the playoffs."
+    ]
+  },
+  {
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
+    "category": "Entertainment",
+    "mainKeyword": "Alicia Keys 2027 Grammys",
+    "headline": "Alicia Keys 2027 Grammys host return announced for February 7 on ABC",
+    "dek": "The Alicia Keys 2027 Grammys host return was announced just after midnight, with the 17-time winner leading the February 7 ceremony live on ABC, Disney+ and Hulu.",
+    "slug": "alicia-keys-2027-grammys-host-february-7-abc",
+    "img": "assets/hero-grammy-gold-stage-piano.webp",
+    "imgAlt": "Golden gramophone trophy beside a grand piano on a glamorous awards stage, singer in gold gown seen from behind at a microphone",
+    "caption": "Photo: FindsMart Daily original — created for this story. Keys hosts for the third time, after 2019 and 2020.",
+    "keywords": [
+      "Alicia Keys host 2027 Grammys third time",
+      "February 7 Crypto.com Arena ABC Disney Hulu",
+      "Lovers Rose album February 5 Swizz Beatz",
+      "Grammys return ABC first since 1972"
+    ],
+    "tags": [
+      "AliciaKeys",
+      "Grammys",
+      "MusicNews",
+      "EntertainmentNews"
+    ],
+    "take": [
+      "Keys and Swizz Beatz release their first joint album, Lovers Rose, on February 5.",
+      "One week after the Grammys, Keys performs at the Super Bowl LXI opening ceremony on February 14."
+    ],
+    "sourceName": "Grammy.com — Alicia Keys Returns As Host Of The 2027 Grammys, January 1, 2027",
+    "sourceUrl": "https://www.grammy.com/news/alicia-keys-2027-grammys-host/",
+    "sourceNote": "Grammy.com Jan1 2027: Alicia Keys return host2027 Grammys premiere live Sun Feb7 2027 7pm ET4pm PT ABC Disney+ Hulu Crypto.com Arena LA; 17-time winner revealed Times Square Dick Clark New Year Rockin Eve; stage two days after Lovers Rose first joint album husband Swizz Beatz; announcement just after midnight live ABC Disney+; third time following2019 2020, performed Grammy stage nine times won five single night age21; 10-day stretch Feb5 Lovers Rose seven tracks love partnership connection R&B soul Chicano soul lowrider; one week after Super Bowl LXI opening special Swizz Valentine SoFi Feb14 ABC ESPN Disney+; Keys quote story since21 full circle; Harvey Mason thrilled; Debra OConnell visionary Disney first telecast over50 years; return ABC first since1972 Fulwell Ben Winston Raj Kapoor Jesse Collins; about sold65m records 5bn streams No1 RIAA female R&B millennium 37m singles20m albums US Empire State Girl diamond2024.",
+    "body": [
+      "The Alicia Keys 2027 Grammys host return was announced just after midnight during Dick Clark’s New Year’s Rockin’ Eve, setting up a third stint for the 17-time Grammy winner. Keys will host Music’s Biggest Night live on Sunday, February 7, 2027, at 7 p.m. ET and 4 p.m. PT across ABC, Disney+ and Hulu from Crypto.com Arena in Los Angeles. She previously hosted in 2019 and 2020, and has performed on the Grammy stage nine times.",
+      "The timing makes it a landmark week. On Friday, February 5, just two days before the ceremony, Keys and her husband, producer Swizz Beatz, will release Lovers Rose, their first album together. Across seven tracks, the couple explores love, partnership and connection, drawing on Keys’ R&B and soul roots, Chicano soul and lowrider culture. One week after hosting, she will perform at the Super Bowl LXI opening ceremony, with a special appearance by Swizz Beatz, on Valentine’s Day at SoFi Stadium.",
+      "“The Grammys have been part of my story since I was 21 years old, and every time I walk onto that stage, I feel something special,” Keys said, calling the week full circle. Grammys CEO Harvey Mason jr. said the Recording Academy is thrilled to welcome her back, while Disney’s Debra OConnell called her the perfect host to open a new chapter. Keys won five Grammys in a single night at age 21 and has sold over 65 million records.",
+      "The ceremony itself is changing homes. The 2027 Grammys will return to ABC for the first time since 1972, streaming on Disney+ and Hulu alongside the broadcast, in Disney’s first Grammys telecast in over 50 years with the Recording Academy. Fulwell Entertainment will produce, with Ben Winston, Raj Kapoor and Jesse Collins as executive producers. With a new album, the Grammys and the Super Bowl inside ten days, February belongs to Alicia Keys."
+    ]
+  },
+  {
+    "dateFull": "Friday, January 1, 2027",
+    "dateLine": "January 1, 2027",
+    "dateShort": "Jan 1, 2027",
     "category": "Tech",
     "mainKeyword": "California under-16 social media",
     "headline": "California under-16 social media law takes effect as judge rejects Big Tech challenge",
