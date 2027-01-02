@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI Codex sent code to its servers even when | FindsMart</title>
+<meta name="description" content="OpenAI Codex sent code changes from the desktop app to company servers even with analytics off, a June bug the company confirmed on December 31 and has now...">
+<link rel="canonical" href="https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/openai-codex-sent-code-analytics-off.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="OpenAI Codex sent code to its servers even when analytics was switched off">
+<meta property="og:description" content="OpenAI Codex sent code changes from the desktop app to company servers even with analytics off, a June bug the company confirmed on December 31 and has now...">
+<meta property="og:url" content="https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/openai-codex-sent-code-analytics-off.html">
+<meta property="og:image" content="https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/hero-openai-codex-code-warning-laptop.webp">
+<meta property="article:published_time" content="2027-01-02">
+<meta property="article:section" content="Tech">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "OpenAI Codex sent code to its servers even when analytics was switched off",
+  "image": "https://ahmedsumonoq-debug.github.io/findsmart-daily/assets/hero-openai-codex-code-warning-laptop.webp",
+  "datePublished": "2027-01-02",
+  "dateModified": "2027-01-02",
+  "author": {
+    "@type": "Organization",
+    "name": "FindsMart Daily",
+    "url": "https://ahmedsumonoq-debug.github.io/findsmart-daily/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FindsMart Daily",
+    "url": "https://ahmedsumonoq-debug.github.io/findsmart-daily/"
+  },
+  "description": "OpenAI Codex sent code changes from the desktop app to company servers even with analytics off, a June bug the company confirmed on December 31 and has now...",
+  "articleSection": "Tech",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/openai-codex-sent-code-analytics-off.html"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #faf8f4; color: #1c1a17; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.65; }
+  a { color: #8a6d2b; }
+  header.site { background: #141210; color: #f5efe4; padding: 18px 20px; }
+  header.site .wrap { max-width: 760px; margin: 0 auto; display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+  header.site a.brand { color: #f5efe4; text-decoration: none; font-family: Georgia, "Times New Roman", serif; font-size: 26px; font-weight: 700; letter-spacing: .5px; }
+  header.site a.brand span { color: #d4af37; }
+  header.site a.back { color: #d4af37; text-decoration: none; font-size: 14px; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 20px 60px; }
+  .meta { font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #8a6d2b; font-weight: 700; }
+  .meta .date { color: #777; font-weight: 400; letter-spacing: .5px; text-transform: none; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 34px; line-height: 1.25; margin: 10px 0 14px; }
+  .dek { font-size: 19px; line-height: 1.55; color: #44403a; margin: 0 0 22px; }
+  figure { margin: 0 0 22px; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 8px; }
+  figcaption { font-size: 13px; color: #777; margin-top: 8px; line-height: 1.5; }
+  main p { font-size: 17px; margin: 0 0 18px; }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-size: 22px; margin: 30px 0 12px; }
+  .take { background: #fff; border-left: 4px solid #d4af37; border-radius: 0 8px 8px 0; padding: 18px 20px; margin: 28px 0; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  .take h2 { margin-top: 0; }
+  .take p:last-child { margin-bottom: 0; }
+  .source { border-top: 1px solid #ddd6c9; margin-top: 30px; padding-top: 18px; font-size: 14px; color: #555; }
+  .source h2 { font-size: 16px; margin: 0 0 6px; }
+  .source .note { font-size: 13px; color: #777; }
+  .tags { font-size: 13px; color: #777; margin-top: 24px; }
+  .related { border-top: 1px solid #ddd6c9; margin-top: 30px; padding-top: 6px; }
+  .related ul { list-style: none; margin: 0 0 14px; padding: 0; }
+  .related li { padding: 9px 2px; border-bottom: 1px solid #e7e0cf; font-size: 16px; line-height: 1.45; }
+  .related li a { color: #1c1a17; text-decoration: none; font-family: Georgia, "Times New Roman", serif; }
+  .related .cat { font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: #8a6d2b; font-weight: 700; margin-left: 6px; }
+  footer.site { border-top: 1px solid #ddd6c9; padding: 22px 20px 34px; text-align: center; font-size: 14px; color: #777; }
+  footer.site a { text-decoration: none; }
+  @media (max-width: 600px) { h1 { font-size: 27px; } .dek { font-size: 17px; } main p { font-size: 16px; } }
+
+  /* premium-step1 */
+  #read-progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#b91c1c,#d4af37);z-index:99}
+  header.site{position:sticky;top:0;z-index:50;box-shadow:0 2px 14px rgba(0,0,0,.25)}
+  article figure+p::first-letter{font-family:Georgia,serif;font-size:52px;line-height:.85;float:left;padding:4px 10px 0 0;color:#b91c1c;font-weight:700}
+  .sharebar{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0;padding:16px;background:#fff;border:1px solid #e7e0cf;border-radius:10px}
+  .sharebar b{width:100%;font-size:13px;letter-spacing:1.2px;text-transform:uppercase;color:#8a6d2b}
+  .sharebar a,.sharebar button{border:0;cursor:pointer;text-decoration:none;color:#fff;font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px}
+  .share-wa{background:#1faa55}.share-fb{background:#1877f2}.share-x{background:#141210}.share-copy{background:#8a6d2b}
+  .related li{transition:transform .25s ease}.related li:hover{transform:translateX(4px)}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="https://ahmedsumonoq-debug.github.io/findsmart-daily/">FindsMart <span>Daily</span></a>
+    <a class="back" href="https://ahmedsumonoq-debug.github.io/findsmart-daily/">&larr; Back to all stories</a>
+  </div>
+</header>
+<main>
+  <article>
+    <div class="meta">Tech <span class="date">&middot; Saturday, January 2, 2027</span></div>
+    <h1>OpenAI Codex sent code to its servers even when analytics was switched off</h1>
+    <p class="dek">OpenAI Codex sent code changes from the desktop app to company servers even with analytics off, a June bug the company confirmed on December 31 and has now disabled.</p>
+    <figure>
+      <img src="../assets/hero-openai-codex-code-warning-laptop.webp" alt="Developer seen from behind at a laptop in a dark room, screen showing blurred code and a red warning symbol">
+      <figcaption>Photo: FindsMart Daily original — created for this story. OpenAI says the feature is disabled and further events are discarded.</figcaption>
+    </figure>
+    <p>OpenAI Codex sent code changes from users’ computers to company servers even after they had switched analytics off, OpenAI confirmed on December 31, in the second major AI privacy admission of the holiday week. Tibo Sottiaux of OpenAI wrote on X that in June the company shipped a bug in the Codex app that caused it to send local code changes after a turn to its servers even when analytics was turned off. Codex, OpenAI’s coding assistant, now runs inside the ChatGPT desktop app.</p>
+    <p>What left the computer was broader than the assistant’s own work. The changes were uncommitted, meaning not yet saved into the project’s Git history, and new files Git was not tracking went too. In one test, a researcher typed only “hi” with training and analytics both off, and seconds later the app sent the contents of three files, including a settings file holding invented AWS and Stripe keys and a database password. Files created between messages, outside the app, were sent with the next message. Only files listed in .gitignore stayed behind. The app could send up to 1 MiB per turn, roughly a million characters, and it did not look for passwords or remove them first.</p>
+    <p>The cause was a split inside the app. The inner Codex engine obeyed the analytics setting and reported it as off, while the outer part that draws the window had its own route to OpenAI’s analytics address and never checked the setting. Sottiaux described the same fault, saying the code handling the changes took a different path from the rest of the analytics and missed the relevant checks. The separate training switch did not stop the sending either, though OpenAI says it is enforced on the server and data from users who had it off was not used for training.</p>
+    <p>OpenAI has turned the feature off and set its servers to throw away any such event that still arrives. It says the data was stored without processing, that deletion would be finished the same day, and that it will keep no record of what was in it, which means it cannot tell affected users what was collected from them. The company has promised to look for other features that skip the settings and to publish a list of what analytics is meant to collect. For developers, the practical advice is uncomfortable but clear: work out which uncommitted files may have gone since June, and replace any working key that sat in one of them.</p>
+    <section class="take">
+      <h2>The takeaway</h2>
+      <p>Tests showed uncommitted edits, new untracked files and files changed outside the app were sent, while .gitignore files were not.</p>
+      <p>The app could send up to 1 MiB per turn and did not look for passwords or remove them first.</p>
+    </section>
+
+    <section class="source">
+      <h2>Source</h2>
+      <p><a href="https://www.thetechbag.com/blog/chatgpt-desktop-codex-sent-code-analytics-off" target="_blank" rel="noopener">TechBag — ChatGPT desktop app: Codex sent code with analytics off, January 1, 2027</a></p>
+      <p class="note">TechBag Jan1 19:30 IST: desktop sent code analytics off confirmed Dec31; Sottiaux June bug local changes after turn; uncommitted new untracked went, keys risk; Holton Mooth Mac VM training+analytics off typed hi sent codex_turn_diff_event 3 files edited/new Python .env.local invented AWS Stripe DB password server accepted; files made between messages sent; jimmykane Linux Dec30 reported GitHub Dec31 seven keys other files version 26.1218.102019; limit 1048576 bytes 1MiB turn no password removal; inner engine obeyed outer window own route never checked, different path missed checks; config disables across surfaces guide anonymous counters no code; training separate server enforced not trained; anyone ChatGPT sign-in unless Enterprise Zero Data Retention any Git folder; VS Code unclear; command line/API key/ZDR no code; Windows audit Nov23 same code; server switch turned off discard events; data stored without processing deletion same day no record cannot tell affected; promise audit publish analytics list; local copies deleted older 7 days; earliest version Jun2.</p>
+    </section>
+    <p class="tags">Tags: OpenAI, Codex, Privacy, TechNews</p>
+    <nav class="related" aria-label="Related stories">
+      <h2>Related stories</h2>
+      <ul>
+        <li><a href="https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/anthropic-claude-chat-titles-sift-apology.html">Anthropic Claude chat titles apology after private titles sent to Sift for two and a half years</a> <span class="cat">Tech</span></li>
+        <li><a href="https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/ai-ceos-testify-congress-february-9-musk-altman-zuckerberg.html">AI CEOs testify Congress on February 9 as Democrats seek enforceable guardrails</a> <span class="cat">Tech</span></li>
+        <li><a href="https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/oracle-broadcom-loan-157-billion-openai-jalapeno-chips.html">Oracle Broadcom loan of up to $15.7 billion to buy OpenAI Jalapeno chips, report says</a> <span class="cat">Tech</span></li>
+        <li><a href="https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/sam-altman-federal-ai-agency-proposal-capability-limits.html">Sam Altman federal AI agency plan would cap how smart models can get</a> <span class="cat">Tech</span></li>
+      </ul>
+      <p><a href="https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/">All stories</a> &middot; <a href="https://ahmedsumonoq-debug.github.io/findsmart-daily/">FindsMart Daily home</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="site">
+  <p><a href="https://ahmedsumonoq-debug.github.io/findsmart-daily/">&larr; Back to all stories</a> &middot; <a href="https://ahmedsumonoq-debug.github.io/findsmart-daily/">FindsMart Daily</a></p>
+</footer>
+
+<div id="read-progress" aria-hidden="true"></div>
+<script>
+(function(){var bar=document.getElementById('read-progress');
+function upd(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}
+addEventListener('scroll',upd,{passive:true});upd();
+var art=document.querySelector('article');if(!art)return;
+var u=encodeURIComponent(location.href),t=encodeURIComponent(document.title);
+var d=document.createElement('div');d.className='sharebar';
+d.innerHTML='<b>Share this story</b><a class="share-wa" target="_blank" rel="noopener" href="https://wa.me/?text='+t+'%20'+u+'">WhatsApp</a><a class="share-fb" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+u+'">Facebook</a><a class="share-x" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text='+t+'&url='+u+'">X</a><button class="share-copy" type="button">Copy link</button>';
+var rel=art.querySelector('.related');art.insertBefore(d,rel||null);
+d.querySelector('.share-copy').addEventListener('click',function(){var b=this;function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy link';},1600);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).then(done).catch(done);}else{done();}});
+})();
+</script>
+</body>
+</html>
