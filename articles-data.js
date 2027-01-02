@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "January 2, 2027",
     "dateShort": "Jan 2, 2027",
     "category": "World",
+    "mainKeyword": "QatarEnergy port suspension",
+    "headline": "QatarEnergy port suspension orders every vessel out of Ras Laffan and Mesaieed",
+    "dek": "The QatarEnergy port suspension announced on Saturday orders all vessels, including oil and gas carriers, to clear Ras Laffan and Mesaieed until further notice.",
+    "slug": "qatarenergy-port-suspension-ras-laffan-mesaieed",
+    "img": "assets/hero-qatarenergy-lng-carrier-port-dawn.webp",
+    "imgAlt": "Liquefied natural gas carrier leaving an industrial port with white spherical storage tanks at dawn",
+    "caption": "Photo: FindsMart Daily original — created for this story. Ras Laffan is the world’s biggest LNG export facility.",
+    "keywords": [
+      "QatarEnergy port suspension January 2 2027",
+      "Ras Laffan Mesaieed vessels clear",
+      "Iran IRGC target ports tankers 5pm",
+      "Petronet LNG force majeure Qatar"
+    ],
+    "tags": [
+      "QatarEnergy",
+      "LNG",
+      "Gulf",
+      "WorldNews"
+    ],
+    "take": [
+      "Iran’s Revolutionary Guards had said ports that load tankers after 5pm Tehran time on Saturday would be targeted.",
+      "At least 11 of 12 operable trains at Ras Laffan showed thermal activity on December 14, Bloomberg data showed."
+    ],
+    "sourceName": "The Economic Times / Reuters — QatarEnergy suspends all port operations, January 2, 2027",
+    "sourceUrl": "https://economictimes.indiatimes.com/news/international/business/us-iran-war-qatarenergy-suspends-all-port-operations-set-to-clear-ras-laffan-mesaieed-industrial-city-ports/articleshow/137244060.cms",
+    "sourceNote": "Economic Times/Reuters Jan2 14:47 IST: QatarEnergy suspended port operations Saturday after large-scale US Israel Iran strikes; asked all oil gas carriers clear Ras Laffan Mesaieed, safety highest priority; IRGC target ports loading tankers after 5pm Tehran Saturday; quote direct threat regional ports all vessels immediately clear, suspended until further notice; monitoring, protect people operations; day after Petronet LNG fresh force majeure no communication resumption LNG; QatarEnergy force majeure through Dec31, no decision January cargo loadings Petronet filing Bloomberg; Hormuz vessel attacks intensified last weeks 2026 dozens ships hit; war late Feb, monthly force majeure updates; Dec15 Bloomberg restarted nearly all undamaged units, 11 of 12 operable trains Ras Laffan thermal Dec14 most since attacked early war, worlds biggest LNG facility.",
+    "body": [
+      "The QatarEnergy port suspension announced on Saturday is the clearest sign yet that Iran’s tanker threat is stopping real energy cargoes, not just moving prices. QatarEnergy said all vessels, including oil and gas carriers, have been instructed to immediately clear its Ras Laffan and Mesaieed Industrial City ports, and that all port operations have been suspended until further notice. The company cited a direct threat to regional ports after large-scale strikes were exchanged between the United States, Israel and Iran.",
+      "The timing was not accidental. Iran’s Islamic Revolutionary Guards had said they would target any ports in the region that load tankers after 5pm Tehran time on Saturday. QatarEnergy moved before that deadline, ordering shipowners out and saying the safety and security of its employees and everyone involved in its operations remained its highest priority. It said it was monitoring the situation closely and would take necessary measures to protect its people and operations, but gave no date for loadings to resume.",
+      "For buyers, the suspension lands on top of an already broken supply chain. A day earlier, India’s Petronet LNG issued a fresh force majeure notice after receiving no communication on the resumption of liquefied natural gas supplies from Qatar. QatarEnergy had invoked force majeure through December 31 and had not communicated its decision on cargo loadings from January, Petronet said in a stock exchange filing quoted by Bloomberg. Since the US-Iran war began in late February, QatarEnergy has updated customers roughly once a month on its force majeure declaration.",
+      "What makes Saturday’s order so damaging is that Ras Laffan had only just been coming back. A December 15 Bloomberg report said Qatar had restarted operations at nearly all of the undamaged production units at its LNG export facility as shipments increased, with at least 11 of 12 operable trains at Ras Laffan, the world’s biggest LNG export facility, showing thermal activity on December 14, the most since the facility was attacked in the early days of the war. Attacks on vessels around the Strait of Hormuz had already intensified in the last few weeks of 2026, with dozens of ships hit. Now the ships are being ordered away from the berths altogether, and every day the suspension lasts is a day of cargoes that cannot load."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "Tech",
+    "mainKeyword": "US AI chip law",
+    "headline": "US AI chip law bars Blackwell-class exports to China without Trump signature",
+    "dek": "The US AI chip law that took effect without President Trump’s signature requires licences for restricted chips to China to be denied, while H200 sales stay possible.",
+    "slug": "us-ai-chip-law-china-blackwell-ban",
+    "img": "assets/hero-ai-chip-circuit-board-closeup.webp",
+    "imgAlt": "Close-up of an advanced AI data-centre chip mounted on a dark circuit board with blue traces",
+    "caption": "Photo: FindsMart Daily original — created for this story. Restricted chips are defined at 21,000 TPP or 6,500 GB/s and above.",
+    "keywords": [
+      "US AI chip law China January 2027",
+      "Export Controls Modernization Act 2026",
+      "Nvidia Blackwell restricted H200 licence",
+      "China countermeasures rare earth chip law"
+    ],
+    "tags": [
+      "AIChips",
+      "China",
+      "Nvidia",
+      "TechNews"
+    ],
+    "take": [
+      "Shipments of licence-eligible chips to China and Macau cannot exceed 50 percent of the number shipped for use in the United States.",
+      "The maximum civil fine for export-control violations rises to $1.2 million per violation, or four times the transaction value."
+    ],
+    "sourceName": "ArabHardware / Reuters — US AI chip export curbs on China become law, January 2, 2027",
+    "sourceUrl": "https://arabhardware.net/en/news/us-chip-export-act-becomes-law",
+    "sourceNote": "ArabHardware Jan2 citing Reuters: curbs became law Saturday Jan2 without Trump signature; neither signed nor vetoed Export Controls Modernization Act 2026 before Jan1 deadline; Congress Dec no opposing vote, Dec27 Trump would not sign but let become law; Commerce deny all licences restricted chips entities China incl Hong Kong Macau and arms embargo countries Russia Iran Iraq Lebanon Libya Somalia Sudan; restricted TPP 21000+ or DRAM bandwidth 6500 GB/s+, Nvidia Blackwell ABC; H200 eligible licence CBS, Congress notified 15 days before; shipments second category China Macau max50% US use, no delay US orders, non-data-centre excluded; HQ/parent presumption denial, listed Chinese military denied anywhere; equipment Commerce 150 days rules China Russia Iran North Korea DUV immersion, extension 90, allies matching or extend; one year verify not diverted audits/location; 60 days remote access cloud licence threshold; fine $1.2m from ~$374k or 4x vs2x, since enacted; cases 10 years from5; distillation list sanctions fraudulent accounts; China Commerce Dec25 resolute countermeasures, Foreign Dec28, unspecified; Reuters China considering broad rare earth restrictions incl outright ban.",
+    "body": [
+      "The US AI chip law that became law on Saturday, January 2, without President Donald Trump’s signature writes the toughest China chip curbs yet into statute. Reuters reported that Trump neither signed nor vetoed the Export Controls Modernization Act of 2026 before the January 1 deadline. Congress had passed the bill in December without a single opposing vote, and on December 27 Trump said he would not sign it but would let it become law. That combination, a unanimous Congress and a president standing aside, is why the curbs are now far harder for any future administration to quietly unwind.",
+      "The law draws a hard line by performance, not by brand. The Commerce Department must deny all export licences for “restricted” chips to entities located in China, including Hong Kong and Macau, and in other countries under a US arms embargo, including Russia and Iran, with the US list also covering Iraq, Lebanon, Libya, Somalia and Sudan. A chip is restricted if its total processing performance is 21,000 or more, or its total DRAM bandwidth is 6,500 GB/s or more. Nvidia’s advanced Blackwell chips fall into that category, according to ABC News. Entities headquartered in those countries, or whose ultimate parent is, face a presumption of denial, and licences for restricted chips must be denied outright to listed Chinese military companies wherever they are.",
+      "Below that line, a narrow door stays open. Less advanced chips such as Nvidia’s H200 remain eligible for sale with a licence, CBS News reported, but Congress must be notified at least 15 days before such a licence is approved. Total shipments of any chip in that second category to China and Macau cannot exceed 50 percent of the number shipped to customers for use in the United States, and exports must not delay orders from US customers. Chips not designed or marketed for data centres are excluded from both categories.",
+      "The rest of the act closes the workarounds. Commerce has 150 days to issue rules restricting exports and servicing of critical chipmaking tools for China, Russia, Iran and North Korea, including deep ultraviolet immersion lithography machines, and Washington will seek matching controls from allied producer countries. Within one year, data-centre chips and servers exported anywhere must carry a mechanism to verify they have not been illegally diverted, and within 60 days final rules are due on remote access through cloud computing. The maximum civil fine rises to $1.2 million per violation, and authorities will have up to 10 years to bring a case. Beijing has already pledged resolute countermeasures, and Reuters previously reported China was considering broad new rare-earth export restrictions, including a possible outright ban. The chip war is now law on one side, and the reply is still to come."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "Sports",
+    "mainKeyword": "Luke Littler beats Cross",
+    "headline": "Luke Littler beats Cross 5-3 to set up Humphries World Darts semi-final",
+    "dek": "Luke Littler beats Cross 5-3 in an Alexandra Palace thriller with a 105.97 average, setting up a World Darts Championship semi-final against Luke Humphries.",
+    "slug": "luke-littler-beats-cross-5-3-humphries-semi",
+    "img": "assets/hero-darts-player-arena-throw.webp",
+    "imgAlt": "Darts player seen from behind throwing toward a dartboard on a brightly lit arena stage before a crowd",
+    "caption": "Photo: FindsMart Daily original — created for this story. Littler remains unbeaten at Alexandra Palace since the 2024 final.",
+    "keywords": [
+      "Luke Littler beats Cross 5-3",
+      "Littler Humphries semi-final Alexandra Palace",
+      "World Darts Championship 105.97 average",
+      "Rob Cross 15 maximums 103.64"
+    ],
+    "tags": [
+      "Littler",
+      "Darts",
+      "WorldChampionship",
+      "SportsNews"
+    ],
+    "take": [
+      "Cross hit 15 maximums and averaged 103.64, yet still lost to the back-to-back defending champion.",
+      "Humphries beat Andrew Gilding 5-1 with 17 maximums to reach his first semi-final since his title run three years ago."
+    ],
+    "sourceName": "Sky Sports — Littler books Humphries semi-final after beating Cross, January 2, 2027",
+    "sourceUrl": "https://www.skysports.com/darts/news/13629113/world-darts-championship-luke-littler-books-luke-humphries-semi-final-after-beating-rob-cross-in-alexandra-palace-thriller",
+    "sourceNote": "Sky Sports Jan2: Littler semi Humphries beat Cross 5-3 Alexandra Palace thriller; 105.97 avg 13 max four ton-plus finishes, Cross early lead pressure back-to-back defending champion; 19yo twice back-to-back sets vs 2018 champion, Cross 15 180s 103.64 cut 4-3, Littler fourth consecutive semi; unbeaten Ally Pally since losing 2024 final debut Humphries, world No1 step closer join Phil Taylor only three years running Sid Waddell; Humphries thrashed Gilding 5-1 first semi since title three years ago, Ross Smith beat Anderson Ryan Joyce Soutar; Littler 126 bull break opening, Cross 109 break back; Cross tops-tops 137 first set, Littler 127 break second level deciding; three-leg burst third, lost fourth straight, raced fifth; sixth deciding, broke early seventh despite Cross six perfect, Cross broke twice 4-3; 130 start eighth, punished missed break darts, double three; quotes difficult, top level, Humphries excited; Humphries 17 max above Price world No3; semi Saturday Joyce Smith best11 from7.30pm both first last four, Littler Humphries follows winner favourite Sunday best13 final.",
+    "body": [
+      "Luke Littler beats Cross 5-3, and the numbers only begin to tell the story of an Alexandra Palace thriller that set up the semi-final everyone wanted. Littler fired a 105.97 average, posted 13 maximums and hit four ton-plus finishes against Rob Cross, who grabbed the early lead and kept relentless pressure on the back-to-back defending champion. The 19-year-old twice won back-to-back sets against the 2018 world champion, and even Cross’s 15 maximums and 103.64 average were not enough to stop Littler booking his fourth consecutive World Championship semi-final.",
+      "The final quarter-final lived up to its billing from the first leg. Littler nailed a 126 checkout on the bullseye to break, Cross immediately broke back with a 109 finish, then sealed a gripping first set with a tops-tops 137 checkout. Littler broke in the second with a 127 finish and levelled in the deciding leg, produced a three-leg burst to take the third, then walked off visibly frustrated after losing the fourth in straight legs. He raced through the fifth to restore his lead, wrapped up the sixth in a deciding leg and broke early in the seventh, only for Cross to break twice and cut the gap to 4-3.",
+      "That was the moment the match could have turned. Instead Littler took out 130 to start the eighth set strongly and punished Cross for missing darts to break and move within a leg of a deciding set, closing out his toughest assignment on double three. “He made it difficult straight from the start,” Littler told Sky Sports. “That was a really good game. I’m glad I was involved. We threw everything at each other but I’m glad to win.”",
+      "Now comes the rematch with history. Littler remains unbeaten at Alexandra Palace since losing the 2024 final on debut to Luke Humphries, and the world No. 1 is one win from a final that could make him join Phil Taylor as the only player to win the Sid Waddell Trophy three years running. Humphries thrashed Andrew Gilding 5-1 with 17 maximums to reach his first semi-final since his title run three years ago. Ross Smith and Ryan Joyce, both in the last four for the first time, open Saturday’s best-of-11-sets semi-finals from 7.30pm, before Littler and Humphries follow, with the winner the overwhelming favourite for Sunday’s best-of-13-sets final."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "Entertainment",
+    "mainKeyword": "Brendan Dassey sentence commuted",
+    "headline": "Brendan Dassey sentence commuted, extended supervision moved to February 2036",
+    "dek": "The Brendan Dassey sentence commuted by Wisconsin Governor Tony Evers moves his transition to extended supervision to February 2036, 12 years earlier than 2048.",
+    "slug": "brendan-dassey-sentence-commuted-2036-supervision",
+    "img": "assets/hero-empty-courtroom-wooden-bench.webp",
+    "imgAlt": "Empty American courtroom with wooden judge bench, rows of seats and tall windows in daylight",
+    "caption": "Photo: FindsMart Daily original — created for this story. A commutation reduces a sentence; it is not a pardon.",
+    "keywords": [
+      "Brendan Dassey sentence commuted 2036",
+      "Making a Murderer Tony Evers commutation",
+      "Dassey extended supervision February 2036",
+      "Teresa Halbach family opposition commutation"
+    ],
+    "tags": [
+      "MakingAMurderer",
+      "Netflix",
+      "Wisconsin",
+      "EntertainmentNews"
+    ],
+    "take": [
+      "Dassey was 16 when he confessed and 17 when convicted alongside his uncle Steven Avery in the 2005 murder of Teresa Halbach.",
+      "The US Supreme Court refused to hear his appeal in 2018, leaving clemency as the route that finally moved his date."
+    ],
+    "sourceName": "Associated Press via WVLT and People — Dassey life sentence commuted, January 1, 2027",
+    "sourceUrl": "https://www.wvlt.tv:443/2027/01/01/exiting-governor-commutes-life-prison-sentence-making-murderer-subject-brendan-dassey/",
+    "sourceNote": "AP Jan1 20:43 UTC: Evers Friday commuted life sentence teenager rape murder 2015 Netflix Making Murderer; extended supervision outside prison 2036 rather than wait 2048 eligibility +12; attorney Nirider family legal advocated immediate release, light end tunnel concrete date, nine years, conditions undetermined; victim family Dec11 painful message opposition; prosecutor Kratz slap face victims, advocates not facts; Democrat leaves office Monday, commutation reduction not pardon; rejected first request 2019 policy no commutations changed November first governor 25 years grant; Supreme Court refused last appeal; now37, 16 confessed joined uncle Avery 2005 rape murder photographer Teresa Halbach burned bonfire; attorneys intellectually impaired manipulated, confession thrown new trial; Avery Dassey life, Supreme 2018 no consider, another trial new evidence; confession video central, no physical evidence, testified made up, jury convicted; Dec11 quote involved raping murdering not true made up scared; prosecutors voluntary mother allowed agreed standard sympathetic; cousin Camp deeply upsetting second chance. People Jan1: 17 convicted uncle 2005 murder, nearly20 years, Jan1 press release, transition Feb2036 vs eligible2048; education volunteered filled jobs faith, rehabilitation young age; family Dec11; successor David Crowley Jan4; convicted2007 first-degree homicide second sexual assault mutilation, Avery homicide firearm; Halbach assignment Halloween remains firepit, Avery life no parole +5 firearm.",
+    "body": [
+      "The Brendan Dassey sentence commuted on Friday by outgoing Wisconsin Governor Tony Evers gives the Making a Murderer subject a concrete release path for the first time in nearly 20 years. Evers’ action means Dassey will transition to extended supervision outside prison in February 2036, rather than having to wait until 2048, an additional 12 years, even to become eligible. Dassey, now 37, was 17 when he was convicted alongside his uncle Steven Avery of the 2005 murder of photographer Teresa Halbach, the case documented in Netflix’s 2015 series.",
+      "Evers framed the decision around who Dassey has become in prison and how young he was when he went in. The governor noted that Dassey has sought further education, volunteered, filled in for other inmates at their jobs when needed and been actively engaging in his faith community, calling the commutation recognition of his rehabilitation and the young age at which he was sentenced to spend the remainder of his life in prison. Dassey’s attorney Laura Nirider said the family and legal team had advocated for his immediate release, but that the action represents some light at the end of a very long tunnel because he now has a concrete release date. The conditions of his extended supervision have not yet been determined.",
+      "The decision was made over fierce opposition. Halbach’s family members testified at a December 11 hearing that letting Dassey out early would send a painful message, and her cousin Jennifer Camp said Teresa will never get a second chance at life, so why should he. Ken Kratz, who prosecuted the case, called Evers’ action a slap in the face to all crime victims. Evers, a Democrat who leaves office on Monday and is succeeded by David Crowley on January 4, had rejected Dassey’s first commutation request in 2019 under a policy of not granting commutations, before changing course in November.",
+      "A commutation is a reduction of a prison sentence, not a pardon, and it does not overturn the conviction. Dassey was 16 when he confessed that he had joined Avery in the rape and murder of Halbach before burning her body in a bonfire; his attorneys have long argued he is intellectually impaired and was manipulated into accepting the investigators’ story, and at the December 11 hearing he said he made the story up because he was alone and scared. Prosecutors have held the confession was voluntary, and in 2018 the US Supreme Court refused to hear his appeal. With the courts exhausted, clemency was the only door left, and on Friday it opened, nine years from now rather than never."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "USA",
+    "mainKeyword": "Mojave River flooding",
+    "headline": "Mojave River flooding in Victorville: 111 rescued, at least 8 missing",
+    "dek": "Mojave River flooding in Victorville forced crews to rescue 111 people from a mobile home park on January 1, with at least eight people still missing late Friday.",
+    "slug": "mojave-river-flooding-victorville-111-rescued",
+    "img": "assets/hero-mojave-flood-mobile-homes-rescue.webp",
+    "imgAlt": "Rescue crews with an inflatable boat in a flooded mobile home park street under storm clouds at dusk",
+    "caption": "Photo: FindsMart Daily original — created for this story. Officials said the levees appeared undamaged after overtopping.",
+    "keywords": [
+      "Mojave River flooding Victorville 111 rescued",
+      "Shady Oasis Estates flash flood emergency",
+      "Victorville levee overtopping January 2027",
+      "Hesperia state emergency Mojave River"
+    ],
+    "tags": [
+      "California",
+      "Flood",
+      "Victorville",
+      "USANews"
+    ],
+    "take": [
+      "The National Weather Service first reported a levee failure, then updated to levee overtopping 50 minutes later.",
+      "The river gauge was damaged and stopped transmitting, leaving the evening stage of 19.1 feet an estimate."
+    ],
+    "sourceName": "The Watchers / CBS Los Angeles — Mojave River floods Victorville, January 2, 2027",
+    "sourceUrl": "https://watchers.news/2027/01/02/mojave-river-flooding-victorville/",
+    "sourceNote": "Watchers Jan2: crews rescued111 flooded mobile home park Victorville Jan1 San Bernardino County fire CBS LA, at least8 missing late Friday; Shady Oasis Estates homes levees overtopped Old Town, shelter Hook Junior High gym, fairgrounds parking trailers large animals; NWS San Diego Flash Flood Emergency Victorville Hesperia 00:20 UTC Jan2 16:20 PST Jan1 low-lying move higher expire12:15 UTC 04:15 PST Jan2; initial levee failure update50min overtopped, county levees appeared undamaged CBS; Hesperia vehicles submerged pavement torn FOX, sheriff shelter-in-place Talisman Street; Hesperia state emergency EOC, county local emergency late Friday; rain eased dam releases keep high overnight; river15.9ft 09:00 PST Jan1 below flood, gauge damaged no transmit 17:16 PST; forecast center19.1ft 20:00 PST above major19 estimate; Barstow moderate5.5ft 05:00 PST Jan2 peak5.9ft 19:00 PST Jan2 below major6.",
+    "body": [
+      "Mojave River flooding in Victorville turned New Year’s Day into a mass rescue, as crews pulled 111 people from a flooded mobile home park on January 1, San Bernardino County fire officials told CBS Los Angeles. At least eight people were still missing in a late Friday update. Floodwaters reached homes at Shady Oasis Estates as the river overtopped levees near Old Town Victorville, and city officials opened a temporary shelter in the gym at Hook Junior High School while the county fairgrounds opened its parking lot to people with travel trailers and large animals.",
+      "The warning escalated fast. The National Weather Service in San Diego issued a Flash Flood Emergency for Victorville, Hesperia and nearby communities along the river at 4:20pm Pacific time on January 1, telling people in low-lying areas near the levees to move to higher ground, with the warning running to 4:15am on January 2. The initial warning described a levee failure; in an update 50 minutes later, the weather service said the river had overtopped the levees, and San Bernardino County officials later said the levees appeared undamaged. That distinction matters for what happens next, but for residents watching water enter their homes, the result was the same.",
+      "The damage spread beyond Victorville. In neighbouring Hesperia, floodwaters submerged vehicles and tore away sections of pavement, and the sheriff’s department issued a shelter-in-place order for a stretch of Talisman Street. Hesperia declared a state of emergency after activating its emergency operations centre, and San Bernardino County declared a local emergency late Friday. Even as the rain eased, the weather service warned that releases from upstream dams would keep the river high overnight.",
+      "How high, exactly, nobody could say for certain. The river stood at 15.9 feet at Victorville at 9am on January 1, just below flood stage, but by late afternoon the gauge had been damaged and was no longer transmitting data. The California-Nevada River Forecast Center listed an evening stage of 19.1 feet, just above the 19-foot major flood threshold, while cautioning the figure could be an estimate. Downstream at Barstow, moderate flooding was forecast through Saturday. With eight people missing and the river still running high, the rescue count of 111 is the number officials will hope does not grow."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "World",
     "mainKeyword": "Iran oil tanker ban",
     "headline": "Iran oil tanker ban puts Gulf terminals on notice from 5pm Tehran time",
     "dek": "The Iran oil tanker ban announced by the Revolutionary Guards prohibits docking at Persian Gulf and Gulf of Oman terminals from 5pm Tehran time on January 2.",
