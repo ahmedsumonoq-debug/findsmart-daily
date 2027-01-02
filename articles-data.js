@@ -1,6 +1,234 @@
 /* FindsMart Daily article data - extracted Dec 21 for homepage speed. Load before main script. */
 var ARTICLES = [
   {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "World",
+    "mainKeyword": "US Israel strikes Iran",
+    "headline": "US Israel strikes Iran again as Trump warns of obliteration and Tehran vows heavy consequences",
+    "dek": "The US Israel strikes Iran operation launched overnight targeted commanders, missile sites and air defences, with Iran firing back and Saudi Arabia calling for an end to escalation.",
+    "slug": "us-israel-strikes-iran-trump-obliteration-warning",
+    "img": "assets/hero-iran-night-missile-trails-city.webp",
+    "imgAlt": "Missile trails arcing over a Middle Eastern city skyline at night with an orange glow on the horizon",
+    "caption": "Photo: FindsMart Daily original — created for this story. Explosions were reported in Tehran and other cities.",
+    "keywords": [
+      "US Israel strikes Iran January 2 2027",
+      "Operation True Alliance Iran targets",
+      "Trump obliterated warning Iran energy",
+      "Iran heavy consequences response"
+    ],
+    "tags": [
+      "Iran",
+      "Israel",
+      "Trump",
+      "WorldNews"
+    ],
+    "take": [
+      "Israel said opening strikes targeted commanders, missile launch sites and aerial defence systems in central and western Iran.",
+      "Iran closed its airspace until 8:00 AM local time and Netblocks reported a near-total internet blackout."
+    ],
+    "sourceName": "The Hindu — U.S.-Israel strikes on Iran LIVE updates, January 2, 2027",
+    "sourceUrl": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+    "sourceNote": "Hindu live Jan2 06:25 IST: Trump Saturday said US struck Iran missile aerial drone attack, warning if Iran attacks regional energy or Iranian energy infrastructure economy simultaneously obliterated; claimed without evidence vast lethal plotting assassination campaign, chemical weapons aerosolised fentanyl, shipping attacks; Iran threatened heavy consequences, extent targets not immediately clear; Saudi called end escalation; Eisenkot joint powerful targeted operation degrade nuclear military long term, US concluded diplomacy run course; Saudi crown prince tried dissuade Trump Reuters; explosions Tel Aviv Jerusalem interceptors AFP; Hegseth precision strikes IRGC; UAE missile threat; Israel targeted commanders missile sites air defences central western Iran; Iran airspace closed until 8am, Netblocks near-total blackout; Israel suspended flights, sirens; Jeffries House Democrats advance binding legislation end war early next week; Operation True Alliance degrade nuclear disrupt rebuild weaken regime.",
+    "body": [
+      "The US Israel strikes Iran operation launched overnight has reopened a war many hoped was winding down, with President Donald Trump confirming on Saturday that the United States struck Iran in a missile, aerial and drone attack. Trump warned that if Iran attacks regional energy, or elements of Iranian energy, infrastructure or the economy, they will be, in his words, simultaneously obliterated. Explosions were reported in Tehran and other cities, while the full extent of the strikes and their targets was not immediately clear.",
+      "Israel gave the clearest account of what was hit. Its military said the opening strikes targeted military assets across Iran, including military commanders, missile launch sites and aerial defence systems in central and western Iran. Prime Minister Gadi Eisenkot, less than a month into the job, called it a joint, powerful and targeted operation aimed at significantly degrading the Iranian regime’s nuclear and military capabilities for the long term. The Israeli statement named the campaign Operation True Alliance and said it aims to degrade Iran’s nuclear program and disrupt efforts to rebuild it.",
+      "Iran answered with threats and fire of its own. Its Joint Staff said the armed forces had begun a firm and decisive response and that the aggressors will face heavy consequences, while state television reported Iranian forces firing at targets. Explosions were heard in Tel Aviv and Jerusalem as interceptor missiles were fired after Israel detected missile launches from Iran, sirens sounded across Israel, and Israel suspended civil aviation at all airports. The United Arab Emirates said it detected a missile threat, and the US Embassy in Amman advised Americans not to travel to Jordan.",
+      "Inside Iran, the signs of a country bracing for more were immediate. Civil aviation closed the airspace until 8:00 AM local time, hospitals were put on alert, and the internet monitor Netblocks reported a near-total internet blackout. Trump justified the strikes by citing what he called Iran’s increasingly brazen conduct, including alleged assassination plotting and chemical weapons development, claims reported without supporting evidence. Saudi Arabia called for an end to the escalation, even as Reuters reported its crown prince had tried to dissuade Trump beforehand. In Washington, incoming House Speaker Hakeem Jeffries said House Democrats will advance binding legislation to end the war early next week, setting up a political fight alongside the military one."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "Tech",
+    "mainKeyword": "Anthropic Claude chat titles",
+    "headline": "Anthropic Claude chat titles apology after private titles sent to Sift for two and a half years",
+    "dek": "The Anthropic Claude chat titles apology came late on New Year’s Eve, after the company admitted private chat titles were sent to fraud-prevention firm Sift for two and a half years.",
+    "slug": "anthropic-claude-chat-titles-sift-apology",
+    "img": "assets/hero-claude-chat-privacy-laptop.webp",
+    "imgAlt": "Person seen from behind at a laptop in a dark room, screen showing blurred chat bubbles and a red warning symbol",
+    "caption": "Photo: FindsMart Daily original — created for this story. Anthropic said full conversations were not shared.",
+    "keywords": [
+      "Anthropic Claude chat titles Sift 2.5 years",
+      "Rahul Patil apology privacy incidents",
+      "Claude Desktop Umber Finch backlash",
+      "chat titles repeat prompt verbatim"
+    ],
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Privacy",
+      "TechNews"
+    ],
+    "take": [
+      "Anthropic said automatically generated titles can repeat a user’s prompt verbatim, and page addresses could contain prefilled prompts.",
+      "The company said the sharing did not affect the Claude API, Amazon Bedrock, Google Vertex AI or Claude for Government."
+    ],
+    "sourceName": "Gizmodo — Anthropic Apologizes for Sending Claude Chat Information to Sift, January 1-2, 2027",
+    "sourceUrl": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371",
+    "sourceNote": "Gizmodo: Anthropic apologized late NYE admitting Claude sending private chat titles outside fraud-prevention company 2.5 years; days after backlash undisclosed device-scanning Umber Finch comparable spyware; critics questioned sincerity timing; users flagged Sift tracker after Umber Finch removed; Kaamel documented Sift script Oct served Anthropic domain device fingerprint page address title; David Bellamy Wed examined Mac files GitHub plaintext titles; quote hundreds requests account ID hardware fingerprint chat URLs plaintext titles personal health; Vishwakarma audit macOS Windows enterprise tracked staff email switched off, recent requests no titles dozens fields held back; Patil X apology both incidents learned outside first communicated too slowly, pledge privacy principles audit vendors internal collection staffing infrastructure; Help Center full conversations not shared titles can repeat prompt verbatim page addresses prefilled prompts Console search; not API Bedrock Vertex Foundry Code terminal Desktop third-party Government; number affected not said; email Team Enterprise included no sorry; class actions Umber Finch 11 claims CA TX MI.",
+    "body": [
+      "The Anthropic Claude chat titles apology arrived late on New Year’s Eve, after the company admitted that Claude had been sending users’ private chat titles to an outside fraud-prevention company, Sift, for two and a half years. For a company that sells trust as much as intelligence, the admission landed badly, and critics quickly questioned both its sincerity and the timing of an apology posted while most users were celebrating the new year.",
+      "The problem surfaced from outside Anthropic, not inside it. Users began flagging a Sift tracker in Claude Desktop earlier in the week, after Anthropic removed a separate undisclosed device-scanning module known as Umber Finch. Researcher David Bellamy examined files Claude Desktop had stored on his Mac and published evidence showing the requests carried the plaintext titles of private conversations, alongside his account ID, a detailed hardware fingerprint and specific chat URLs. He said the titles described personal health queries and other sensitive topics. A separate forensic audit confirmed the tracker ran on both macOS and Windows.",
+      "Anthropic’s own disclosure explains why titles matter more than they sound. Full conversations were not shared, the company said, but automatically generated titles can repeat a user’s prompt verbatim, and shared page addresses could contain prefilled prompts or Console search text. In other words, what left the app could still reveal what a person had asked. Anthropic said the sharing did not affect the Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal or Claude for Government, but it did not say how many users were affected, and a reported email to users said Team and Enterprise plans were included.",
+      "Chief Technology Officer Rahul Patil posted a personal apology covering both privacy incidents, acknowledging users probably learned about them from outside sources first and that the company communicated too slowly. He pledged published privacy principles, an audit of all vendor relationships and internal data collection, and more staffing and infrastructure to prevent a repeat. Whether that rebuilds confidence is another question: the earlier Umber Finch episode has already reached federal court in proposed class actions, and privacy-focused rivals were mocking the late-night disclosure within minutes."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "Business",
+    "mainKeyword": "Wall Street jobs report",
+    "headline": "Wall Street jobs report focus as December payrolls due January 8 after November drop",
+    "dek": "The Wall Street jobs report due January 8 is expected to show 67,000 new payrolls and 4.1 percent unemployment, after November surprised markets with a 6,000 job drop.",
+    "slug": "wall-street-jobs-report-january-8-payrolls-67000",
+    "img": "assets/hero-wall-street-trading-jobs-report.webp",
+    "imgAlt": "Traders seen from behind at desks facing large green and red stock chart screens in a bright dealing room",
+    "caption": "Photo: FindsMart Daily original — created for this story. Consumer price inflation data follows on January 13.",
+    "keywords": [
+      "Wall Street jobs report January 8 2027",
+      "December nonfarm payrolls 67000 forecast",
+      "unemployment 4.1 percent LSEG poll",
+      "Fed rate hike January March April odds"
+    ],
+    "tags": [
+      "WallStreet",
+      "JobsReport",
+      "FederalReserve",
+      "BusinessNews"
+    ],
+    "take": [
+      "The S&P 500 had gained 7.1 percent in 2026 through Wednesday, below its 7.8 percent average annual rise since 1929.",
+      "Investors see the Fed raising rates in January and again in March or April, with even odds of a third hike later in 2027."
+    ],
+    "sourceName": "Business Recorder / Reuters — Wall Street Week Ahead: Jobs data could provide early 2027 jolt for US stocks, January 2, 2027",
+    "sourceUrl": "https://www.brecorder.com/news/amp/40456397",
+    "sourceNote": "BRecorder Jan2 05:37 PKT Reuters: US investors ring new year focused labor market employment report health economy interest policy; tumultuous year S&P500 through Wed 7.1% gain 2026 below 7.8 avg since1929; January busy December employment Jan8; Pavlik herd mentality; third election cycle avg17.2 since1950 gaining89% Detrick; risks AI spending profit slowdown Fed hiking more; Democrats Congress stringent AI legislation; Nvidia competition customers leader political troubles; Cuba strikes; Dec expected payrolls +67000 unemployment4.1 LSEG; Nov weak -6000 unemployment near two-year low4.0 stable; Miskin fluke or negative growth; weak report Fed attention employment dual mandate inflation above target Hogan; Fed twice hiked quarter point 2026; investors see Jan hike again Mar/Apr even odds third CME FedWatch; manufacturing services sentiment; CPI Jan13; earnings Constellation Brands early.",
+    "body": [
+      "The Wall Street jobs report due on January 8 will be the first big test of 2027 for US stocks, as investors look for evidence on the health of the economy and clues about interest rate policy. The December employment report is expected to show nonfarm payrolls rose by 67,000 with an unemployment rate of 4.1 percent, according to an LSEG poll of economists. After a tumultuous 2026, that single release could set the tone for the whole first quarter.",
+      "The uncertainty comes from November. That report was surprisingly weak, showing a 6,000 drop in payrolls that caught markets off guard, even as unemployment fell to a near two-year low of 4.0 percent. Economists have viewed the labour market as stable, but as Manulife John Hancock strategist Matthew Miskin put it, the question is whether November was a fluke or the start of negative jobs growth. Another weak report could force the Federal Reserve to divert more attention to employment, one half of its dual mandate, after years of focusing on inflation running above target.",
+      "Rate expectations are already tight. The Fed twice hiked rates by a quarter percentage point in 2026 to bring down inflation, and investors currently see it raising again at its January meeting and once more in either March or April, with roughly even odds of a third increase later in the year, according to CME Group FedWatch analysis. A strong jobs number would support that path; a second weak one would challenge it. The monthly consumer price index, due January 13, is the next major input before the Fed meets.",
+      "The backdrop is a market that finished 2026 tired but not beaten. Through Wednesday, with one session left, the S&P 500 had gained 7.1 percent for the year, below its 7.8 percent average annual increase since 1929. History offers some comfort: the third year of the four-year election cycle has seen the index rise an average of 17.2 percent since 1950, gaining in 89 percent of those years. But investors remain wary of AI spending doubts, a profit slowdown, a new Democratic Congress, and developments in Cuba. January, starting with jobs, will test which story wins."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "Sports",
+    "mainKeyword": "Leeds Everton 3-1",
+    "headline": "Leeds Everton 3-1 win lifts Farke side fourth as Calvert-Lewin haunts former club",
+    "dek": "The Leeds Everton 3-1 win at Elland Road sent Daniel Farke’s side fourth in the Premier League, with Dominic Calvert-Lewin scoring his 12th goal of the season against his old club.",
+    "slug": "leeds-everton-3-1-calvert-lewin-fourth",
+    "img": "assets/hero-leeds-white-stadium-celebration.webp",
+    "imgAlt": "Footballer in white kit seen from behind with arms raised toward a packed stadium crowd as confetti falls",
+    "caption": "Photo: FindsMart Daily original — created for this story. Everton are now nine Premier League games without a win.",
+    "keywords": [
+      "Leeds Everton 3-1 Premier League",
+      "Calvert-Lewin 12th goal former club",
+      "Okafor Longstaff goals Elland Road",
+      "Everton nine games without win Moyes"
+    ],
+    "tags": [
+      "LeedsUnited",
+      "Everton",
+      "PremierLeague",
+      "SportsNews"
+    ],
+    "take": [
+      "Leeds raced into a 3-0 first-half lead for the second game in a row, leapfrogging Liverpool into fourth place.",
+      "Jordan Pickford did not face a shot on target at the other end until the 73rd minute, and his passing accuracy was his worst of the season."
+    ],
+    "sourceName": "Sky Sports — Leeds 3-1 Everton: Dominic Calvert-Lewin shines as Daniel Farke’s side move fourth, January 1-2, 2027",
+    "sourceUrl": "https://www.skysports.com/football/news/13626788/leeds-3-1-everton-dominic-calvert-lewin-shines-and-jordan-pickford-has-difficult-night-as-daniel-farkes-move-fourth",
+    "sourceNote": "Sky Sports: Calvert-Lewin shone former club Leeds beat Everton3-1 Pickford behind Trafford; Moyes booed off Leeds 3-0 first half second game row; opener9 Pickford poor long ball Elvedi pass Calvert-Lewin set Okafor near post; Longstaff curled second edge box24 after foul call Rohl Gudmundsson; 45 Calvert-Lewin 12th season Pickford pushed Bogle shot path VAR handball turned down; Barry Grealish interval Mykolenko Pickford red calls stayed; Trafford no shot target until73; Pickford passing38.4 worst season chants No2 to No4 analysis36.8 lowest nearly3yrs; Alcaraz consolation81 deflection nine PL without win relegation spiral; Leeds leapfrog Liverpool fourth halfway; Redknapp abysmal; Moyes hugely disappointed sorry supporters three bad goals new players; Farke dominant pressing humble grounded 25yrs two decent seasons.",
+    "body": [
+      "The Leeds Everton 3-1 win at Elland Road lifted Daniel Farke’s side into fourth place in the Premier League, and it was Dominic Calvert-Lewin, against the club that let him go, who made sure of it. Leeds raced into a 3-0 first-half lead for the second game in a row, leapfrogging Liverpool at the halfway stage of the season, while David Moyes’ Everton were booed off by their own fans again.",
+      "The opener after nine minutes summed up Everton’s night. Jordan Pickford’s long ball out was poor, Nico Elvedi played one simple pass up to Calvert-Lewin on the edge of the box, and he set up Noah Okafor, who slid his shot past Pickford at the near post. Leeds were rampant, and although Calvert-Lewin missed a big chance at the back post, the second arrived on 24 minutes when Sean Longstaff curled home from the edge of the box. Then, bang on 45 minutes, Pickford pushed Jayden Bogle’s shot into Calvert-Lewin’s path and the former Everton hero tucked home his 12th goal of the season, with VAR turning down handball appeals.",
+      "Everton improved after bringing on Thierno Barry and Jack Grealish at the interval, and Charly Alcaraz pulled one back with a deflected long-range effort on 81 minutes. But the damage was done. That is now nine Premier League games without a win for the Toffees, who are spiralling towards a relegation battle. Pickford, meanwhile, endured a torrid personal night in his England battle with James Trafford, who did not face a shot on target until the 73rd minute. Pickford’s passing accuracy was his worst of the season, and the home crowd downgraded their chant from England’s No 2 to No 4.",
+      "Moyes apologised to supporters, saying Everton gave away three really bad goals and need new players now. Farke, by contrast, called for humility, noting Leeds have not strung together two decent Premier League seasons in 25 years and must stay grounded. On this evidence, fourth place looks no accident: Leeds pressed, passed and finished like a side enjoying its football, while Everton looked like one afraid of the ball."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "Entertainment",
+    "mainKeyword": "Elizabeth Banks She’s Fine",
+    "headline": "Elizabeth Banks She’s Fine first look drops ahead of January 27 Apple TV premiere",
+    "dek": "The Elizabeth Banks She’s Fine first look arrived on December 31, introducing her as divorced mother Heidi alongside Ted Danson, Rob Delaney and Katey Sagal before the January 27 premiere.",
+    "slug": "elizabeth-banks-shes-fine-apple-tv-january-27",
+    "img": "assets/hero-shes-fine-moving-boxes-apartment.webp",
+    "imgAlt": "Woman seen from behind carrying moving boxes into a bright sunny apartment as an older couple stands in the doorway",
+    "caption": "Photo: FindsMart Daily original — created for this story. The 10-episode season runs weekly through March 24.",
+    "keywords": [
+      "Elizabeth Banks Shes Fine Apple TV",
+      "January 27 2027 premiere two episodes",
+      "Ted Danson Katey Sagal Rob Delaney cast",
+      "Liz Heldens Matt Ward creators"
+    ],
+    "tags": [
+      "ElizabethBanks",
+      "AppleTV",
+      "Streaming",
+      "EntertainmentNews"
+    ],
+    "take": [
+      "Banks stars as Heidi, a recently divorced mother rebuilding her life, and also executive produces the series.",
+      "Apple has not yet released a trailer, so the first-look photos are the first real look at Heidi’s world."
+    ],
+    "sourceName": "ReelBuzzUSA — Elizabeth Banks Is ‘She’s Fine’: Apple TV Drops First Look, January 1, 2027",
+    "sourceUrl": "https://reelbuzzusa.com/articles/elizabeth-banks-shes-fine-apple-tv-first-look-ted-danson-katey-sagal-january-27-2027",
+    "sourceNote": "ReelBuzzUSA Jan1: Banks newly divorced mother Shes Fine Apple unveiled first-look photos Thu Dec31 2026 global premiere Wed Jan27 2027; Banks Heidi recently divorced rebuilding fresh start children executive produces; photos pair Banks Delaney Danson, Danson Sagal family relationships no trailer first real look; cast Jared Goldstein Spencer Moss Titus Collier Thaddaeus Collier; Danson Cheers Good Place, Sagal Married Children Sons Anarchy, Delaney Catastrophe Deadpool; created executive produced Liz Heldens Matt Ward showrunners 20th Television; 10 episodes first two Jan27 weekly through Mar24; sources Apple release ABC Audio.",
+    "body": [
+      "The Elizabeth Banks She’s Fine first look has landed, with Apple TV unveiling photos from the comedy on Thursday, December 31, ahead of a global premiere on Wednesday, January 27, 2027. Banks stars as Heidi, a recently divorced mother attempting to rebuild her life and create a fresh start for herself and her children, and she also executive produces the series. The title does a lot of emotional labour: this is a woman insisting she is fine, and a show built to test that claim.",
+      "The casting is the headline. Rob Delaney, Ted Danson and Katey Sagal co-star, alongside Jared Goldstein, Spencer Moss, Titus Collier and Thaddaeus Collier. The first-look photos pair Banks with Delaney and Danson, and Danson together with Sagal, introducing the family relationships at the centre of the series before a single trailer frame exists. Apple has not yet released a trailer, so these photographs are the first real look at Heidi’s world and at the comic generations stacked around her.",
+      "It is a deliberate piece of casting arithmetic. Danson brings the warm patriarch lineage of Cheers to The Good Place, Sagal brings range from Married… with Children to Sons of Anarchy in a single name, and Delaney brings the dry, bruised register of Catastrophe and Deadpool. Banks, who has spent a decade moving between acting, directing and producing, sits in the middle as the generation trying to hold the family, and herself, together.",
+      "She’s Fine was created and executive produced by Liz Heldens and Matt Ward, who also serve as showrunners, and is produced for Apple TV by 20th Television. The season runs 10 episodes: the first two arrive together on January 27, followed by weekly instalments through March 24, 2027. That two-episode launch is Apple’s standard comedy pattern, enough to establish Heidi’s new life before a weekly appointment through the end of winter. A trailer should follow within days, and that, not the photos, will reveal the tone."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "USA",
+    "mainKeyword": "Democrats control Congress",
+    "headline": "Democrats control Congress from January 3 with 259-175 House and 56-44 Senate majorities",
+    "dek": "Democrats control Congress from January 3, holding a 259-175 House majority and 56-44 in the Senate, with Medicaid, Cuba war powers and investigations topping the agenda.",
+    "slug": "democrats-control-congress-january-3-majorities",
+    "img": "assets/hero-us-capitol-dawn-democrats.webp",
+    "imgAlt": "United States Capitol building at dawn under a pink sky with the American flag flying and people on the steps",
+    "caption": "Photo: FindsMart Daily original — created for this story. Lawmakers are sworn in on January 3 for the 120th Congress.",
+    "keywords": [
+      "Democrats control Congress January 3 2027",
+      "House 259-175 Senate 56-44 majority",
+      "Cuba war powers vote January 5",
+      "Medicaid cuts reversal first priority"
+    ],
+    "tags": [
+      "Congress",
+      "Democrats",
+      "Trump",
+      "USANews"
+    ],
+    "take": [
+      "The House is looking to vote on a Cuba war powers resolution on January 5, though Democrats expect Trump to veto it.",
+      "Most Senate legislation needs 60 votes to advance, leaving Democrats short of a filibuster-proof majority."
+    ],
+    "sourceName": "USA TODAY — Democrats have control of Congress. Here’s what they want to do, January 1, 2027",
+    "sourceUrl": "https://www.usatoday.com/story/news/politics/2027/01/01/democrats-congress-100-days-priorities/93423667007/",
+    "sourceNote": "USA Today Jan1: Democrats control Congress in two days; reverse Trump actions Medicaid cuts ACA credits expire; investigate Hegseth Rubio Iran war Cuba strikes; won House Senate rebuke 259-175 House 56-44 Senate sworn Jan3; Schumer Dec7 pessimism optimism; Cuba strike less week before control Dec28 Havana drone weapons direct threat backlash Schumer not informed; war powers limit president veto subject House vote Jan5 Meeks joint resolution expect veto; health care Schumer Jeffries first priority 120th reverse Medicaid cuts 2025 tax spending law protect children families seniors veterans restore ACA subsidies expired end2025 reverse SNAP no details filibuster60 veto; investigations Hegseth testify Iran Reed Armed Services Jan12 ten months no hearing, Coons Rubio Cuba Iran; tariffs undo hurt small business courts illegal Schumer Canada EU retaliatory border USTR up20% 14 partners; minimum wage $25 Ramirez Living Wage federal7.25 since2009 tipped2.13 since1991 Schumer immediate goal Trump veto warning.",
+    "body": [
+      "Democrats control Congress from January 3, when lawmakers are sworn in with a 259-175 majority in the House and a 56-44 majority in the Senate. The party won both chambers in what USA TODAY described as a resounding rebuke to President Donald Trump and his policies, and leaders have laid out a long to-do list: reversing Medicaid cuts, restoring expired health care subsidies, investigating administration officials, and confronting the president over military strikes and tariffs.",
+      "The first fight may be over Cuba. Less than a week before Democrats were to take control, Trump ordered a military strike on Cuba on December 28, saying it targeted Havana’s drone and weapons program. Democrats, including incoming Senate majority leader Chuck Schumer, said Congress had not been informed. Now both chambers are expected to vote on a war powers resolution limiting the president’s power to involve the United States in conflicts abroad, with the House looking to vote on January 5. Representative Gregory Meeks, who will be the top Democrat on the House Foreign Affairs Committee, said he expects the resolution to pass both chambers and Trump to veto it.",
+      "Health care is the stated first priority of the 120th Congress. Schumer and Hakeem Jeffries, expected to be the next House speaker, say they will reverse Medicaid cuts enacted through Trump’s tax-and-spending legislation that became law in 2025, restore Affordable Care Act subsidies that expired at the end of 2025, and reverse cuts to SNAP coverage. Neither has provided details of how, and the maths is unforgiving: most Senate legislation needs 60 votes to advance, and any bill that reaches Trump’s desk faces a potential veto.",
+      "Investigations will run alongside legislation. Democratic leaders have ordered officials including Defense Secretary Pete Hegseth to testify on the Iran war, with a Senate Armed Services hearing set for January 12, and Secretary of State Marco Rubio has been called to testify on Cuba and Iran. Schumer also wants to undo Trump’s widespread tariffs, which he said have hurt small businesses, and some lawmakers are pushing a $25 federal minimum wage, up from $7.25 unchanged since 2009. Divided government returns to Washington on Sunday, and the confrontation starts immediately."
+    ]
+  },
+  {
     "dateFull": "Friday, January 1, 2027",
     "dateLine": "January 1, 2027",
     "dateShort": "Jan 1, 2027",
