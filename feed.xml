@@ -6,7 +6,42 @@
   <description>World, tech, sports and entertainment news, updated through the day.</description>
   <language>en</language>
   <atom:link href="https://ahmedsumonoq-debug.github.io/findsmart-daily/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 02 Jan 2027 01:10:00 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 07:10:00 GMT</lastBuildDate>
+  <item>
+    <title>Iran oil tanker ban puts Gulf terminals on notice from 5pm Tehran time</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/iran-oil-tanker-ban-gulf-terminals-5pm.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/iran-oil-tanker-ban-gulf-terminals-5pm.html</guid>
+    <description>The Iran oil tanker ban announced by the Revolutionary Guards prohibits docking at Persian Gulf and Gulf of Oman terminals from 5pm Tehran time on January 2.</description>
+    <category>World</category>
+  </item>
+  <item>
+    <title>OpenAI Codex sent code to its servers even when analytics was switched off</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/openai-codex-sent-code-analytics-off.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/openai-codex-sent-code-analytics-off.html</guid>
+    <description>OpenAI Codex sent code changes from the desktop app to company servers even with analytics off, a June bug the company confirmed on December 31 and has now disabled.</description>
+    <category>Tech</category>
+  </item>
+  <item>
+    <title>Emma Raducanu comeback win seals Britain 3-0 United Cup sweep of France</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/emma-raducanu-comeback-win-united-cup-france.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/emma-raducanu-comeback-win-united-cup-france.html</guid>
+    <description>The Emma Raducanu comeback win over Diane Parry, 7-5 6-4 in Sydney, sealed Great Britain’s 3-0 United Cup sweep of France after six months out injured.</description>
+    <category>Sports</category>
+  </item>
+  <item>
+    <title>Marvel box office 2026 closes near $4.4 billion from just three films</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/marvel-box-office-2026-44-billion-three-films.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/marvel-box-office-2026-44-billion-three-films.html</guid>
+    <description>The Marvel box office 2026 total closed close to $4.4 billion worldwide from only three releases, more than 12 percent of the estimated global box office.</description>
+    <category>Entertainment</category>
+  </item>
+  <item>
+    <title>JetBlue nose gear landing in Florida leaves five in hospital, 141 evacuated</title>
+    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/jetblue-nose-gear-landing-fort-lauderdale-141.html</link>
+    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/jetblue-nose-gear-landing-fort-lauderdale-141.html</guid>
+    <description>The JetBlue nose gear landing at Fort Lauderdale saw Flight 1784 slide on its nose with 141 people aboard, five taken to hospital after evacuating by slides.</description>
+    <category>USA</category>
+  </item>
   <item>
     <title>US Israel strikes Iran again as Trump warns of obliteration and Tehran vows heavy consequences</title>
     <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/us-israel-strikes-iran-trump-obliteration-warning.html</link>
@@ -320,41 +355,6 @@
     <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/oracle-broadcom-loan-157-billion-openai-jalapeno-chips.html</link>
     <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/oracle-broadcom-loan-157-billion-openai-jalapeno-chips.html</guid>
     <description>The Oracle Broadcom loan of up to $15.7 billion would finance purchases of OpenAI’s Jalapeño chips, in a first such arrangement for the AI developer.</description>
-    <category>Tech</category>
-  </item>
-  <item>
-    <title>Asian shares mixed as Kospi falls 1.6% while Nikkei and Hang Seng rise</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/asian-shares-mixed-kospi-falls-nikkei-hang-seng-rise.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/asian-shares-mixed-kospi-falls-nikkei-hang-seng-rise.html</guid>
-    <description>Asian shares mixed on Wednesday as South Korea’s Kospi dropped 1.6% on chip losses, while Japan’s Nikkei added 0.4% and Hong Kong’s Hang Seng gained 1.1%.</description>
-    <category>Business</category>
-  </item>
-  <item>
-    <title>South Africa level series with 191-run win over England at Centurion</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/south-africa-level-series-191-run-win-england-centurion.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/south-africa-level-series-191-run-win-england-centurion.html</guid>
-    <description>South Africa level series at 1-1 after beating England by 191 runs at Centurion, with David Bedingham’s 182 and four wickets each for Rabada and Nortje.</description>
-    <category>Sports</category>
-  </item>
-  <item>
-    <title>Disney box office crosses $6 billion in 2026 as Avengers Doomsday powers studio</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/disney-box-office-6-billion-avengers-doomsday-2026.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/disney-box-office-6-billion-avengers-doomsday-2026.html</guid>
-    <description>The Disney box office crossed $6 billion worldwide on December 27, the first studio to reach the mark in 2026, powered by Avengers: Doomsday’s $1.545 billion.</description>
-    <category>Entertainment</category>
-  </item>
-  <item>
-    <title>Russia Ukraine prisoner swap of 700 each begins in Belarus before New Year ceasefire</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/russia-ukraine-prisoner-swap-700-belarus-new-year.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/russia-ukraine-prisoner-swap-700-belarus-new-year.html</guid>
-    <description>The Russia Ukraine prisoner swap will free 700 captives from each side over two days in Belarus, completing the largest exchange of the nearly five-year war.</description>
-    <category>World</category>
-  </item>
-  <item>
-    <title>Gemini code stolen from Google testing environment in Christmas breach, company confirms</title>
-    <link>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/gemini-code-stolen-google-testing-environment-christmas.html</link>
-    <guid>https://ahmedsumonoq-debug.github.io/findsmart-daily/articles/gemini-code-stolen-google-testing-environment-christmas.html</guid>
-    <description>Gemini code stolen by a hacker came from versions of Google’s Hydrogen and Carbon models, taken through an employee credential over Christmas, Google said.</description>
     <category>Tech</category>
   </item>
 </channel>

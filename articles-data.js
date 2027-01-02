@@ -5,6 +5,196 @@ var ARTICLES = [
     "dateLine": "January 2, 2027",
     "dateShort": "Jan 2, 2027",
     "category": "World",
+    "mainKeyword": "Iran oil tanker ban",
+    "headline": "Iran oil tanker ban puts Gulf terminals on notice from 5pm Tehran time",
+    "dek": "The Iran oil tanker ban announced by the Revolutionary Guards prohibits docking at Persian Gulf and Gulf of Oman terminals from 5pm Tehran time on January 2.",
+    "slug": "iran-oil-tanker-ban-gulf-terminals-5pm",
+    "img": "assets/hero-iran-oil-tanker-gulf-terminal-dusk.webp",
+    "imgAlt": "Oil tanker near an industrial oil terminal with storage tanks at sunset over calm water",
+    "caption": "Photo: FindsMart Daily original — created for this story. The ban covers terminals in the Persian Gulf and the Gulf of Oman.",
+    "keywords": [
+      "Iran oil tanker ban January 2 2027",
+      "IRGC Gulf oil terminals legitimate target",
+      "Persian Gulf Gulf of Oman tanker docking",
+      "oil prices Strait of Hormuz 20 percent"
+    ],
+    "tags": [
+      "Iran",
+      "Oil",
+      "Gulf",
+      "WorldNews"
+    ],
+    "take": [
+      "The Revolutionary Guards said any oil terminal that violates the order will be treated as a legitimate target.",
+      "Brent crude rose about 48 percent during 2026 as the conflict disrupted flows through the Strait of Hormuz."
+    ],
+    "sourceName": "The Week — IRGC issues oil tanker ultimatum, January 2, 2027",
+    "sourceUrl": "https://www.theweek.in/news/middle-east/2027/01/02/irgc-issues-oil-tanker-ultimatum-what-happens-after-5-pm.html",
+    "sourceNote": "The Week Jan2: IRGC deadline tankers docking Persian Gulf Gulf Oman targeted post 5pm Tehran (7pm IST); retaliation enemy targeting civilians leaders; quote from 5pm Jan2 docking prohibited any terminal violates legitimate target Rudaw via Entekhab; enemy targeted civilian scientific political figures bridges power stations, right target infrastructure; Operation True Alliance escalated conflict oil soaring global economy; Middle East supplies near pre-war; Brent +48% 2026 US crude +41%, Hormuz 20% world oil pre-conflict; Kpler Xu supply chain fragile costly further attacks supply tightness shipping premiums freight; renewed upward oil momentum; KCM Waterer broader regional conflict energy infrastructure tanker movements support prices near term.",
+    "body": [
+      "The Iran oil tanker ban announced on Saturday is the sharpest economic threat to come out of the renewed US-Israeli strikes, with the Revolutionary Guards setting a hard deadline for shipping across the region. From 5pm Tehran time on January 2, the docking of oil tankers at oil terminals in the Persian Gulf and the Gulf of Oman is prohibited, and the Guards warned that any oil terminal that violates the order will be treated as a legitimate target.",
+      "Tehran framed the move as retaliation. In the statement carried by Iranian outlet Entekhab and quoted by Rudaw English, the Guards accused the enemy of targeting a number of civilian, scientific and political figures, as well as civilian infrastructure including bridges and power stations, in the overnight attacks. It said Iran has the right to target infrastructure in response. The threat is aimed not only at tankers but at the terminals themselves, which raises the stakes for every Gulf exporter that loads crude through those ports.",
+      "The timing is what makes traders nervous. Middle East oil supplies to markets had returned to near pre-war levels, and the new escalation arrives just as flows were normalising. Global benchmark Brent prices rose about 48 percent during 2026 while US crude gained 41 percent, as the conflict damaged oil facilities and disrupted flows through the Strait of Hormuz, through which 20 percent of the world’s oil flowed before the conflict began. A ban covering both the Persian Gulf and the Gulf of Oman threatens the workaround routes as well as the main one.",
+      "Analysts quoted by Reuters were blunt about the risk. Muyu Xu, principal crude analyst at Kpler, said the supply chain remains fragile, inefficient and costly, and that further attacks materially disrupting oil flows could lead to significant supply tightness, if not another major supply disruption, while driving up shipping risk premiums and freight rates. Tim Waterer of KCM Trade said the key concern is whether this escalates into a broader regional conflict threatening energy infrastructure or tanker movements, adding that even the possibility is enough to support prices in the near term. Whether terminals obey, defy or quietly pause loadings after 5pm will be the first real test."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "Tech",
+    "mainKeyword": "OpenAI Codex sent code",
+    "headline": "OpenAI Codex sent code to its servers even when analytics was switched off",
+    "dek": "OpenAI Codex sent code changes from the desktop app to company servers even with analytics off, a June bug the company confirmed on December 31 and has now disabled.",
+    "slug": "openai-codex-sent-code-analytics-off",
+    "img": "assets/hero-openai-codex-code-warning-laptop.webp",
+    "imgAlt": "Developer seen from behind at a laptop in a dark room, screen showing blurred code and a red warning symbol",
+    "caption": "Photo: FindsMart Daily original — created for this story. OpenAI says the feature is disabled and further events are discarded.",
+    "keywords": [
+      "OpenAI Codex sent code analytics off",
+      "Codex desktop app bug June 2026",
+      "codex_turn_diff_event uncommitted files",
+      "Tibo Sottiaux Codex deletion"
+    ],
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "Privacy",
+      "TechNews"
+    ],
+    "take": [
+      "Tests showed uncommitted edits, new untracked files and files changed outside the app were sent, while .gitignore files were not.",
+      "The app could send up to 1 MiB per turn and did not look for passwords or remove them first."
+    ],
+    "sourceName": "TechBag — ChatGPT desktop app: Codex sent code with analytics off, January 1, 2027",
+    "sourceUrl": "https://www.thetechbag.com/blog/chatgpt-desktop-codex-sent-code-analytics-off",
+    "sourceNote": "TechBag Jan1 19:30 IST: desktop sent code analytics off confirmed Dec31; Sottiaux June bug local changes after turn; uncommitted new untracked went, keys risk; Holton Mooth Mac VM training+analytics off typed hi sent codex_turn_diff_event 3 files edited/new Python .env.local invented AWS Stripe DB password server accepted; files made between messages sent; jimmykane Linux Dec30 reported GitHub Dec31 seven keys other files version 26.1218.102019; limit 1048576 bytes 1MiB turn no password removal; inner engine obeyed outer window own route never checked, different path missed checks; config disables across surfaces guide anonymous counters no code; training separate server enforced not trained; anyone ChatGPT sign-in unless Enterprise Zero Data Retention any Git folder; VS Code unclear; command line/API key/ZDR no code; Windows audit Nov23 same code; server switch turned off discard events; data stored without processing deletion same day no record cannot tell affected; promise audit publish analytics list; local copies deleted older 7 days; earliest version Jun2.",
+    "body": [
+      "OpenAI Codex sent code changes from users’ computers to company servers even after they had switched analytics off, OpenAI confirmed on December 31, in the second major AI privacy admission of the holiday week. Tibo Sottiaux of OpenAI wrote on X that in June the company shipped a bug in the Codex app that caused it to send local code changes after a turn to its servers even when analytics was turned off. Codex, OpenAI’s coding assistant, now runs inside the ChatGPT desktop app.",
+      "What left the computer was broader than the assistant’s own work. The changes were uncommitted, meaning not yet saved into the project’s Git history, and new files Git was not tracking went too. In one test, a researcher typed only “hi” with training and analytics both off, and seconds later the app sent the contents of three files, including a settings file holding invented AWS and Stripe keys and a database password. Files created between messages, outside the app, were sent with the next message. Only files listed in .gitignore stayed behind. The app could send up to 1 MiB per turn, roughly a million characters, and it did not look for passwords or remove them first.",
+      "The cause was a split inside the app. The inner Codex engine obeyed the analytics setting and reported it as off, while the outer part that draws the window had its own route to OpenAI’s analytics address and never checked the setting. Sottiaux described the same fault, saying the code handling the changes took a different path from the rest of the analytics and missed the relevant checks. The separate training switch did not stop the sending either, though OpenAI says it is enforced on the server and data from users who had it off was not used for training.",
+      "OpenAI has turned the feature off and set its servers to throw away any such event that still arrives. It says the data was stored without processing, that deletion would be finished the same day, and that it will keep no record of what was in it, which means it cannot tell affected users what was collected from them. The company has promised to look for other features that skip the settings and to publish a list of what analytics is meant to collect. For developers, the practical advice is uncomfortable but clear: work out which uncommitted files may have gone since June, and replace any working key that sat in one of them."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "Sports",
+    "mainKeyword": "Emma Raducanu comeback win",
+    "headline": "Emma Raducanu comeback win seals Britain 3-0 United Cup sweep of France",
+    "dek": "The Emma Raducanu comeback win over Diane Parry, 7-5 6-4 in Sydney, sealed Great Britain’s 3-0 United Cup sweep of France after six months out injured.",
+    "slug": "emma-raducanu-comeback-win-united-cup-france",
+    "img": "assets/hero-raducanu-tennis-serve-stadium.webp",
+    "imgAlt": "Female tennis player seen from behind serving on a blue hard court before a packed stadium crowd",
+    "caption": "Photo: FindsMart Daily original — created for this story. Britain face host nation Australia next in Group D.",
+    "keywords": [
+      "Emma Raducanu comeback win United Cup",
+      "Raducanu Parry 7-5 6-4 Sydney",
+      "Great Britain France 3-0 Group D",
+      "Arthur Fery 6-0 6-0 Blancaneaux"
+    ],
+    "tags": [
+      "Raducanu",
+      "UnitedCup",
+      "Tennis",
+      "SportsNews"
+    ],
+    "take": [
+      "Arthur Fery beat late replacement Geoffrey Blancaneaux 6-0, 6-0 in just 51 minutes in the men’s singles opener.",
+      "Olivia Nicholls and Neal Skupski completed the sweep with a 6-1, 6-4 mixed doubles win."
+    ],
+    "sourceName": "IWN News — Raducanu Wins Comeback Match as Britain Sweep France 3-0, January 2, 2027",
+    "sourceUrl": "https://iwnnews.com/story/emma-raducanu-comeback-win-great-britain-sweep-france-united-cup-2027",
+    "sourceNote": "IWN Jan2: Raducanu return six-month foot stress fracture 7-5 6-4 Parry Britain 3-0 Group D United Cup Sydney; first match since withdrawing ahead Wimbledon head-to-head world34 Parry 2-1; second set 4-1 lead Parry rallied 4-4 closed final two games 2-0 lead; Fery No34 beat late replacement Blancaneaux No441 for ill Fils No6 6-0 6-0 51min six of eight break points around9000 spectators; Nicholls Skupski beat Jeanjean Guinard 6-1 6-4; next Australia Raducanu vs Talia Gibson Fery vs Rinky Hijikata.",
+    "body": [
+      "The Emma Raducanu comeback win in Sydney was exactly the start British tennis needed in 2027, as she beat France’s Diane Parry 7-5, 6-4 on Saturday to help Great Britain seal a 3-0 Group D sweep at the United Cup. It was Raducanu’s first competitive match after roughly six months sidelined by a foot stress fracture, and her first since withdrawing ahead of Wimbledon, which made the straight-sets result against the world No. 34 all the more significant.",
+      "It was not a stroll. Raducanu built a 4-1 lead in the second set before Parry rallied back to 4-4, forcing the British player to dig deep on serve and return to close out the final two games. That kind of late-set pressure is precisely what a comeback match is supposed to test, and she passed it, strengthening her head-to-head record against Parry to 2-1 and giving Britain a commanding 2-0 lead in the tie ahead of the mixed doubles.",
+      "By then, the tie was already leaning Britain’s way. In the men’s singles opener before around 9,000 spectators, Arthur Fery, ranked No. 34, overwhelmed late French replacement Geoffrey Blancaneaux, the world No. 441 stepping in for an ill Arthur Fils, by 6-0, 6-0 in just 51 minutes, converting six of eight break points. Olivia Nicholls and Neal Skupski then defeated Leolia Jeanjean and Manuel Guinard 6-1, 6-4 to complete the 3-0 sweep.",
+      "The reward is a sterner test. Great Britain will face host nation Australia next in Group D, where Raducanu is scheduled to meet Talia Gibson and Fery will play Rinky Hijikata. One comeback win does not settle the questions around Raducanu’s fitness over a full season, but a 7-5, 6-4 victory over a top-35 opponent, closing out a tight second set after six months away, is about as convincing a first answer as she could have given."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "Entertainment",
+    "mainKeyword": "Marvel box office 2026",
+    "headline": "Marvel box office 2026 closes near $4.4 billion from just three films",
+    "dek": "The Marvel box office 2026 total closed close to $4.4 billion worldwide from only three releases, more than 12 percent of the estimated global box office.",
+    "slug": "marvel-box-office-2026-44-billion-three-films",
+    "img": "assets/hero-marvel-cinema-audience-screen.webp",
+    "imgAlt": "Cinema audience seen from behind facing a huge screen showing a superhero silhouette over a city skyline",
+    "caption": "Photo: FindsMart Daily original — created for this story. Spider-Man: Brand New Day led the year with $2.54 billion.",
+    "keywords": [
+      "Marvel box office 2026 4.4 billion",
+      "Spider-Man Brand New Day 2.54 billion",
+      "Avengers Doomsday 1.709 billion",
+      "global box office 35.4 billion Deadline"
+    ],
+    "tags": [
+      "Marvel",
+      "BoxOffice",
+      "Movies",
+      "EntertainmentNews"
+    ],
+    "take": [
+      "Avengers: Doomsday added $1.709 billion and is still playing, while the Endgame re-release contributed $143.3 million.",
+      "Three Marvel titles outgrossed the entire 2026 slates of Warner Bros. and Paramount combined."
+    ],
+    "sourceName": "ReelBuzzUSA / Deadline — Daily Buzz January 2, 2027",
+    "sourceUrl": "https://reelbuzzusa.com/articles/daily-buzz-january-2-2027-rose-parade-game-marvel-4-4-billion-dassey-anne-hathaway",
+    "sourceNote": "ReelBuzzUSA Jan2 citing Deadline Jan1: MCU closed 2026 close $4.4bn worldwide more than12% estimated $35.4bn global box office only three releases; Spider-Man Brand New Day $2.54bn; Avengers Doomsday $1.709bn still playing; Endgame re-release $143.3m lifting lifetime $2.94bn; three titles outgrossed entire 2026 slates Warner Bros Paramount combined.",
+    "body": [
+      "The Marvel box office 2026 verdict is in, and it is staggering: the Marvel Cinematic Universe closed the year at close to $4.4 billion worldwide from only three releases, Deadline reported on January 1. That is more than 12 percent of the estimated $35.4 billion global box office, taken by a single franchise with a slate smaller than most studios release in a single quarter.",
+      "The breakdown shows how top-heavy the year was. Spider-Man: Brand New Day led with $2.54 billion, a figure that on its own would headline almost any studio’s year. Avengers: Doomsday added $1.709 billion and is still playing, meaning the Marvel total is not even final. The third release was not a new film at all: the Avengers: Endgame re-release contributed $143.3 million, lifting Endgame to a $2.94 billion lifetime total.",
+      "Put together, three Marvel titles outgrossed the entire 2026 slates of Warner Bros. and Paramount combined. That comparison is the real story of the modern box office. Theatrical revenue is concentrating into a handful of event titles that audiences treat as must-see in cinemas, while everything else fights over the remainder. Marvel’s 2026 shows the strategy at its most extreme: fewer releases, each positioned as an event, each grossing at a scale that reshapes the annual chart.",
+      "It also sets the bar for 2027 brutally high. Doomsday is still adding to its total, Brand New Day has already delivered a $2.54 billion anchor, and rival studios now have to plan around a franchise that can take an eighth of the world’s ticket sales with three films. Whether that concentration is healthy for cinemas is a fair question. Whether it works for Marvel, on these numbers, is not."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "USA",
+    "mainKeyword": "JetBlue nose gear landing",
+    "headline": "JetBlue nose gear landing in Florida leaves five in hospital, 141 evacuated",
+    "dek": "The JetBlue nose gear landing at Fort Lauderdale saw Flight 1784 slide on its nose with 141 people aboard, five taken to hospital after evacuating by slides.",
+    "slug": "jetblue-nose-gear-landing-fort-lauderdale-141",
+    "img": "assets/hero-jetblue-nose-down-runway-slides.webp",
+    "imgAlt": "Passenger jet resting nose-down on a wet runway at dusk with emergency slides deployed and fire trucks nearby",
+    "caption": "Photo: FindsMart Daily original — created for this story. The FAA said it will investigate the January 1 incident.",
+    "keywords": [
+      "JetBlue nose gear landing Fort Lauderdale",
+      "JetBlue Flight 1784 Cartagena 141",
+      "Airbus A320 nose gear up 4:50 pm",
+      "five hospital Broward Health stable"
+    ],
+    "tags": [
+      "JetBlue",
+      "Florida",
+      "Aviation",
+      "USANews"
+    ],
+    "take": [
+      "The Airbus A320 was carrying 135 passengers and six crew members from Cartagena, Colombia, when it reported a hydraulic problem.",
+      "Broward Health Medical Center said it received four patients, all of whom were in stable condition."
+    ],
+    "sourceName": "News18 — JetBlue Plane Lands In Florida With Nose Gear Up, January 2, 2027",
+    "sourceUrl": "https://www.news18.com/world/jetblue-plane-lands-in-florida-with-nose-gear-up-several-passengers-injured-in-emergency-evacuation-video-ws-l-10492335.html",
+    "sourceNote": "News18 Jan2 09:30 IST: A320 135 passengers six crew hydraulic problem approaching Fort Lauderdale from Cartagena Friday; tilted forward scraping nose sparks; five hospital JetBlue, Broward Health four stable CNN; Flight B6 1784 Jan1 nose gear retracted slid partially off runway evacuated slides fire-rescue; FAA landed approx4:50pm EST; foam precaution severity not fully disclosed initial three injured two hospital; temporary closure FAA ground stop operations resuming runway restrictions; aircraft N536JB same A320 Sep2005 nose gear sideways Burbank-New York emergency Los Angeles; FAA investigate cause hydraulic/mechanism/control why not extend previous relevance; pilot LiveATC hydraulic issue gear not coming out; uninjured bus terminal; passenger Cristina Mendoza absolute terror WSVN.",
+    "body": [
+      "The JetBlue nose gear landing at Fort Lauderdale-Hollywood International Airport turned a New Year’s Day arrival into an emergency evacuation, after Flight 1784 touched down with its front landing gear still retracted and slid along the runway on its nose. The Airbus A320 was carrying 135 passengers and six crew members, 141 people in total, on a flight from Cartagena, Colombia, when the crew reported a hydraulic problem while approaching Fort Lauderdale on Friday.",
+      "The pilot told air traffic control, in a recording captured by LiveATC.net, “We have a hydraulic issue. Our landing gear is not coming out.” According to the Federal Aviation Administration, the aircraft landed at approximately 4:50 pm local time with its nose gear up, tilted forward as it touched down, scraping its nose along the runway and producing sparks before sliding partially off the runway and coming to a stop. Passengers and crew evacuated using emergency slides as fire-rescue teams surrounded the aircraft and applied foam as a precaution.",
+      "Five passengers were taken to hospital, JetBlue said, and Broward Health Medical Center told CNN it received four patients, all in stable condition. The severity of the injuries has not been fully disclosed. Uninjured passengers were transported by bus to the terminal. One passenger, Cristina Mendoza, told CNN affiliate WSVN she experienced “absolute terror” after the pilot informed passengers the aircraft would have to make an emergency landing. The incident forced a temporary airport closure and an FAA ground stop before operations began resuming with runway restrictions.",
+      "The aircraft itself carries an extraordinary history. Registration N536JB is the same Airbus A320 involved in a widely publicised nose-gear incident in September 2005, when its front gear became stuck in an abnormal sideways position on a flight from Burbank to New York and it made an emergency landing at Los Angeles. More than two decades later, the same jet has been through another serious nose-gear emergency. The FAA has confirmed it will investigate, and investigators will need to establish the technical cause, why the gear could not be extended, and whether the earlier incident has any relevance. No definitive cause has been established."
+    ]
+  },
+  {
+    "dateFull": "Saturday, January 2, 2027",
+    "dateLine": "January 2, 2027",
+    "dateShort": "Jan 2, 2027",
+    "category": "World",
     "mainKeyword": "US Israel strikes Iran",
     "headline": "US Israel strikes Iran again as Trump warns of obliteration and Tehran vows heavy consequences",
     "dek": "The US Israel strikes Iran operation launched overnight targeted commanders, missile sites and air defences, with Iran firing back and Saudi Arabia calling for an end to escalation.",
